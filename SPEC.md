@@ -69,6 +69,14 @@ From docs/quality-plan.md. It starts after the second V1 score.
 - FR-34: Every message ends as "ready to send", "check this" or "needs a person". A handed-over draft names who, why and what is missing.
 - FR-35: The app compares a draft with the reply that Meera sent and proposes a practice case or card. Nothing is stored in the knowledge base until a person accepts it.
 
+### The new look
+
+Approved by Richard on 2026-12-23 ("Approve all three"). It copies the look of the clickable design.
+
+- FR-36: The desk sorts the open conversations into "Ready to send", "Check first" and "Needs a person". One step copies the reply and finishes the conversation, with undo. An edited reply is saved as what she sent. Finished is stored. It has keyboard shortcuts, dark mode and a phone layout. Until FR-34 is built, ready means that needs is kb, every check passed and confidence is not "not sure"; ops and bug need a person; everything else is check first.
+- FR-37: Clicking a sentence opens its source with the words highlighted. A sentence its source does not support is flagged and can be removed in one click. Each step shows while a draft is being written.
+- FR-38: The screen shows each question of a message with where it goes, a handover ready to copy, and a Results page with the real scores.
+
 ## Non-functional requirements
 
 - NFR-1: A draft appears in under 10 seconds. "10 seconds, $0.02" (A19). Budget: understand 1, search 1, write 3, one retry 3, the rest 1, spare 1.
@@ -130,6 +138,9 @@ From docs/quality-plan.md. It starts after the second V1 score.
 - AC-20: At least 7 of the 10 held-out account causes match, none of the drafts is harmful, and the V1 numbers are no worse. C-0258 was seen in the dry run and is reported apart.
 - AC-21: The practice exam holds none of the 50 held-out ids, and its judge agrees with Richard on 18 of 20 drafts.
 - AC-22: Search takes under 0.3 s on 20 live drafts.
+- AC-23: A message goes from pasted to finished using only the keyboard, and is still finished after a reload.
+- AC-24: Every claim in a draft opens its own source, and a planted wrong sentence is flagged.
+- AC-25: A refund plus a how-to shows two questions and one handover, and Results matches the latest scoring run.
 
 ## Risks
 

@@ -6,7 +6,7 @@ import logging
 from app import llm
 from app.checks import plain
 
-GATE_MODEL = llm.WRITE_MODEL  # the strong one, because a wrong "allow" is the expensive mistake
+GATE_MODEL = "openai/gpt-oss-safeguard-20b"  # 20 of 20 on the gate set, and it does not use up the writer's daily limit
 TIMEOUT = 6  # seconds
 LONGEST_REASON = 200  # characters
 

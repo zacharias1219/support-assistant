@@ -9,7 +9,7 @@
     "non_goals": [],
     "trust_boundary": "local repository",
     "created_at": "2026-12-23T11:09:52.201Z",
-    "updated_at": "2026-12-23T20:04:00.007Z"
+    "updated_at": "2026-12-23T20:11:48.531Z"
   },
   "policy": {
     "ponytail": "full",
@@ -23,19 +23,19 @@
     }
   },
   "lifecycle": {
-    "phase": "build",
+    "phase": "planning",
     "status": "active",
-    "active_task": "V2-T1",
+    "active_task": null,
     "blocker": null,
-    "next_action": "See it: paste an injected message and read why the account was not checked"
+    "next_action": "Finish defining requirement-linked tasks, then run genesis plan check."
   },
   "commands": {},
   "workflow": {
     "type": "new-product",
     "started_at": "2026-12-23T11:09:52.206Z",
     "spec_check": {
-      "at": "2026-12-23T19:59:14.589Z",
-      "source_hash": "8e5fbb63b677a22638f47a009e3f180e238a3847b3b6809179d9ea8edd1265c2",
+      "at": "2026-12-23T20:11:37.530Z",
+      "source_hash": "b98aaa3bc5bc8d28736d25bcdecb57e32ded320302c1a8082813c0f1056046f2",
       "requirements": [
         "AC-1",
         "AC-10",
@@ -52,6 +52,9 @@
         "AC-20",
         "AC-21",
         "AC-22",
+        "AC-23",
+        "AC-24",
+        "AC-25",
         "AC-3",
         "AC-4",
         "AC-5",
@@ -88,6 +91,9 @@
         "FR-33",
         "FR-34",
         "FR-35",
+        "FR-36",
+        "FR-37",
+        "FR-38",
         "FR-4",
         "FR-5",
         "FR-6",
@@ -105,15 +111,10 @@
       ]
     },
     "plan_check": {
-      "at": "2026-12-23T19:59:44.784Z",
-      "source_hash": "b0d731f426ded182af496c12865a878feed692e73b15592357c308167769b178"
+      "at": "2026-12-23T20:11:48.531Z",
+      "source_hash": "45280eff9d35b8a0017501f777b6cb7b9cbe1280f0bc26f1f55ee260bc65e464"
     },
-    "plan_approval": {
-      "human": "Richard",
-      "reason": "Richard tapped \"Approve both\" on the card \"Approve the version 2 spec and its five tasks?\" (2026-12-23 19:44 UTC), and \"Approve, stay on Groq only\" for the eight-task quality plan (19:56 UTC)",
-      "at": "2026-12-23T19:59:46.657Z",
-      "source_hash": "b0d731f426ded182af496c12865a878feed692e73b15592357c308167769b178"
-    }
+    "plan_approval": null
   },
   "artifacts": [
     {
@@ -137,6 +138,9 @@
         "AC-20",
         "AC-21",
         "AC-22",
+        "AC-23",
+        "AC-24",
+        "AC-25",
         "AC-3",
         "AC-4",
         "AC-5",
@@ -173,6 +177,9 @@
         "FR-33",
         "FR-34",
         "FR-35",
+        "FR-36",
+        "FR-37",
+        "FR-38",
         "FR-4",
         "FR-5",
         "FR-6",
@@ -188,12 +195,12 @@
         "NFR-7",
         "NFR-8"
       ],
-      "source_hash": "8e5fbb63b677a22638f47a009e3f180e238a3847b3b6809179d9ea8edd1265c2",
+      "source_hash": "b98aaa3bc5bc8d28736d25bcdecb57e32ded320302c1a8082813c0f1056046f2",
       "approval": {
         "human": "Richard",
-        "reason": "Richard tapped \"Approve both\" on the card \"Approve the version 2 spec and its five tasks?\" (2026-12-23 19:44 UTC), and \"Approve, stay on Groq only\" for the eight-task quality plan (19:56 UTC)",
-        "at": "2026-12-23T19:59:16.470Z",
-        "source_hash": "8e5fbb63b677a22638f47a009e3f180e238a3847b3b6809179d9ea8edd1265c2"
+        "reason": "Chose \"Approve all three\" on the card \"Approve these three tasks to bring the new look into the app?\" (2026-12-23 20:07 UTC)",
+        "at": "2026-12-23T20:11:39.587Z",
+        "source_hash": "b98aaa3bc5bc8d28736d25bcdecb57e32ded320302c1a8082813c0f1056046f2"
       }
     }
   ],
@@ -221,9 +228,9 @@
           "status": "pass",
           "evidence": {
             "human": "Richard",
-            "reason": "Richard tapped \"Approve both\" on the card \"Approve the version 2 spec and its five tasks?\" (2026-12-23 19:44 UTC), and \"Approve, stay on Groq only\" for the eight-task quality plan (19:56 UTC)",
-            "source_hash": "1661521a92b0cb5faac4e8103a1eb40461213f236c911b8510f686a6573f561c",
-            "observed_at": "2026-12-23T19:59:16.470Z"
+            "reason": "Chose \"Approve all three\" on the card \"Approve these three tasks to bring the new look into the app?\" (2026-12-23 20:07 UTC)",
+            "source_hash": "25e8af92dae1122d6351d25408889837261496c22b702fd528fb1ad27b9506b3",
+            "observed_at": "2026-12-23T20:11:39.587Z"
           },
           "kind": "review"
         }
@@ -234,7 +241,7 @@
       "failures": [],
       "limitations": [],
       "created_at": "2026-12-23T11:09:52.206Z",
-      "updated_at": "2026-12-23T19:59:16.470Z"
+      "updated_at": "2026-12-23T20:11:39.587Z"
     },
     {
       "id": "V1-1",
@@ -8142,7 +8149,7 @@
     {
       "id": "V2-T1",
       "outcome": "Every message passes a gate that allows or refuses an account check, and refuses when it cannot decide",
-      "state": "active",
+      "state": "paused",
       "risk": "medium",
       "owner": null,
       "scope": [
@@ -9334,6 +9341,159 @@
       "limitations": [],
       "created_at": "2026-12-23T19:59:42.802Z",
       "updated_at": "2026-12-23T19:59:42.802Z"
+    },
+    {
+      "id": "D-T1",
+      "outcome": "The new desk: three groups, copy and finish with undo, edit, keyboard, dark mode, phone",
+      "state": "queued",
+      "risk": "low",
+      "owner": null,
+      "scope": [
+        "app",
+        "web",
+        "evals",
+        "tests",
+        "scripts",
+        "docs",
+        "SPEC.md",
+        "mock",
+        "README.md",
+        "requirements.txt",
+        "requirements-dev.txt",
+        "build-log.md"
+      ],
+      "dependencies": [
+        "V2-T2"
+      ],
+      "requirements": [
+        "FR-36",
+        "AC-23"
+      ],
+      "inputs": [],
+      "environment": [
+        "DATABASE_URL"
+      ],
+      "scenarios": [],
+      "gates": [
+        {
+          "id": "desk",
+          "kind": "command",
+          "command": "python -m pytest -q tests/test_desk.py",
+          "mandatory": true,
+          "status": "pending",
+          "evidence": null
+        }
+      ],
+      "next_action": "See it: paste, copy and finish a message with the keyboard only, then reload",
+      "blocker": null,
+      "notes": [],
+      "failures": [],
+      "limitations": [],
+      "created_at": "2026-12-23T20:11:41.837Z",
+      "updated_at": "2026-12-23T20:11:41.838Z"
+    },
+    {
+      "id": "D-T2",
+      "outcome": "Proof on each sentence",
+      "state": "queued",
+      "risk": "low",
+      "owner": null,
+      "scope": [
+        "app",
+        "web",
+        "evals",
+        "tests",
+        "scripts",
+        "docs",
+        "SPEC.md",
+        "mock",
+        "README.md",
+        "requirements.txt",
+        "requirements-dev.txt",
+        "build-log.md"
+      ],
+      "dependencies": [
+        "Q-T4",
+        "D-T1"
+      ],
+      "requirements": [
+        "FR-37",
+        "AC-24"
+      ],
+      "inputs": [],
+      "environment": [
+        "DATABASE_URL"
+      ],
+      "scenarios": [],
+      "gates": [
+        {
+          "id": "proof",
+          "kind": "command",
+          "command": "python -m pytest -q tests/test_proof.py",
+          "mandatory": true,
+          "status": "pending",
+          "evidence": null
+        }
+      ],
+      "next_action": "See it: click a sentence",
+      "blocker": null,
+      "notes": [],
+      "failures": [],
+      "limitations": [],
+      "created_at": "2026-12-23T20:11:44.055Z",
+      "updated_at": "2026-12-23T20:11:44.055Z"
+    },
+    {
+      "id": "D-T3",
+      "outcome": "Questions, handovers and a Results page",
+      "state": "queued",
+      "risk": "low",
+      "owner": null,
+      "scope": [
+        "app",
+        "web",
+        "evals",
+        "tests",
+        "scripts",
+        "docs",
+        "SPEC.md",
+        "mock",
+        "README.md",
+        "requirements.txt",
+        "requirements-dev.txt",
+        "build-log.md"
+      ],
+      "dependencies": [
+        "Q-T5",
+        "Q-T6",
+        "D-T1"
+      ],
+      "requirements": [
+        "FR-38",
+        "AC-25"
+      ],
+      "inputs": [],
+      "environment": [
+        "DATABASE_URL"
+      ],
+      "scenarios": [],
+      "gates": [
+        {
+          "id": "results",
+          "kind": "command",
+          "command": "python -m pytest -q tests/test_results_page.py",
+          "mandatory": true,
+          "status": "pending",
+          "evidence": null
+        }
+      ],
+      "next_action": "See it: a refund plus a how-to",
+      "blocker": null,
+      "notes": [],
+      "failures": [],
+      "limitations": [],
+      "created_at": "2026-12-23T20:11:46.300Z",
+      "updated_at": "2026-12-23T20:11:46.300Z"
     }
   ],
   "learning_proposals": [],
@@ -9677,6 +9837,15 @@
       "at": "2026-12-23T19:59:12.626Z",
       "action": "pause",
       "task": "V1-T10",
+      "human": null,
+      "reason": null,
+      "revision": null
+    },
+    {
+      "id": "b86ab9c3-5354-442d-9629-8c174ff368d8",
+      "at": "2026-12-23T20:11:35.087Z",
+      "action": "pause",
+      "task": "V2-T1",
       "human": null,
       "reason": null,
       "revision": null

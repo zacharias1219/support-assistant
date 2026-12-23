@@ -218,5 +218,19 @@ Changed:       Richard asked to complete everything, so V2 starts before V1's se
                copy of commit 92a22de and is scored there.
 Built:         app/gate.py asks the strong model, beside the understand step, so it adds no waiting. Only a clear
                "allow" allows; an error, a timeout (6 s), a missing key or any other answer refuses.
-Result:        6 of 6 right on the gate set so far, under 1 s and $0.0002 each. 14 wait for Groq's daily limit.
-Costs:         one more request to the writing model per draft, so Groq's 100 a day now give 50 drafts.
+Decision:      gpt-oss-safeguard-20b judges. It got 20 of 20 on the gate set, for $0.00006 each and in about 0.3 s, and
+               by the adopted rule the small model wins when it gets all 20. The strong one had 6 of 6 when Groq's daily
+               limit stopped it.
+Why:           it has its own daily limit, so the gate takes nothing from the drafts.
+Still unsure:  Groq calls it a preview model, so it may disappear, and it allows 3 requests a minute. In both cases the
+               gate refuses, and the draft still comes.
+
+## 2026-12-24 · V2-T2, V2-T3 · the customer and the investigation
+Built:         an email field; four workspaces lead to a question before anything is read. Then one overview, up to three
+               model calls and eight lookups, 30 s, $0.02. Every query carries the workspace in code.
+Decision:      Qwen investigates, because Groq limits each model apart. The first real one cost $0.006 and took 3.2 s.
+Still unsure:  Qwen also judges the eval, so both share its 100 requests a day.
+
+## 2026-12-24 · the new look
+Decision:      Richard approved three tasks (D-T1 to D-T3) from the clickable design. The desk comes before the findings
+               are put on screen, so that screen is built once.
