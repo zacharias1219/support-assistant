@@ -201,3 +201,8 @@ Found:         senders.status is wrong for 94 of 259 senders, and the latest hea
                read-only login failed to write, locally. Logs as a table: 38 MB, 2 ms a question.
 I recommend:   an overview read by code, then a small agent (design B). Richard has not chosen.
 Still unsure:  the gate is untested, and Groq's limits may be too small for the tests. Paying may not raise them.
+
+## 2026-12-24 · V2 · decisions and dry run
+Decision:      Richard adopted the 18 answers and design B, and allowed one held-out case for the dry run.
+Result:        for C-0258 the finding, written first, matched the expected cause: an expired LinkedIn session.
+Spec change:   sender health is the latest line with a state, of either kind. The notes and the workbook are both wrong.

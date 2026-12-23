@@ -8,7 +8,7 @@ A second Neon project, apart from the knowledge base. Neon's free plan allows 10
 ([plans](https://neon.com/docs/introduction/plans)). Expected rows: users 200, workspaces 120, memberships 204,
 subscriptions 120, campaigns 250, senders 259, events 1,176. That is 8 MB, and 38 MB more with the logs.
 
-The login in `readonly-role.sql`, tried locally: reading a row works; an insert, an update and a new table each fail
+The login that `load_accounts.py` makes, tried locally: reading a row works; an insert, an update and a new table each fail
 with "permission denied", even in a transaction opened for writing. It must be shown again on Neon.
 
 ## Logs: a table or files?

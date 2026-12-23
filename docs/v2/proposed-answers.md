@@ -1,7 +1,7 @@
 # V2: proposed answers to the eighteen questions
 
-Drafted by the agent on 2026-12-24 from the breaks, the account data and a dry run. **PROPOSED: nothing here is
-decided until Richard adopts it.** They are not words Richard typed.
+Drafted by the agent on 2026-12-24 from the breaks, the account data and a dry run. **Adopted by Richard on 2026-12-23
+(19:42 UTC) by choosing "Adopt all of it" on a card.** They are not words Richard typed.
 
 **Outcome.** For an account question, Meera sees the likely cause with its evidence in under 30 seconds, instead of
 waiting about two days for Rohan. Goals: 20 of 20 on the gate set, 0 wrong allows, at least 7 of the 10 held-out
