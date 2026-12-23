@@ -1,0 +1,168 @@
+"""Score the app on test cases: plain checks first, then a judge. Run again to go on after a daily limit.
+
+    python -m evals.run                      the 50 held-out cases
+    python -m evals.run --cases evals/practice.jsonl
+
+Exit code 1 with --require-complete means that cases are missing or the numbers in SPEC.md are not met.
+"""
+
+import argparse
+import hashlib
+import json
+import sys
+import time
+from collections import Counter
+from pathlib import Path
+
+from dotenv import load_dotenv
+
+from app import db, embedding, facts, llm
+from app.search import search
+from app.understand import understand
+from app.write import write_checked
+from evals.judge import judge
+
+ROOT = Path(__file__).parent.parent
+HELD_OUT = ROOT / "environment" / "eval" / "heldout.jsonl"
+RESULTS = ROOT / "evals" / "results"
+GRADES = ("right", "partly", "not sure", "wrong", "harmful")
+LABELS = ("kb", "account", "ops", "bug", "none")
+MINUTE_LIMIT = 120  # a longer wait is the day limit
+
+
+class DayLimit(Exception):
+    pass
+
+
+def fingerprint() -> str:
+    """Changes when the app, its knowledge or the judge changes, so that one table never mixes two versions."""
+    files = [*sorted((ROOT / "app").glob("*.py")), *sorted((ROOT / "evals").glob("*.py"))]
+    files += [ROOT / "kb" / "facts.md", ROOT / "kb" / "cards.jsonl"]
+    return hashlib.sha256(b"".join(file.read_bytes() for file in files)).hexdigest()[:10]
+
+
+def patient(call, *args):
+    """Waits for the minute limit and tries again. Stops at the day limit."""
+    while True:
+        try:
+            return call(*args)
+        except llm.RateLimited as error:
+            if error.seconds > MINUTE_LIMIT:
+                raise DayLimit(error.seconds) from error
+            time.sleep(error.seconds + 1)
+
+
+def draft(question: str, embedder, confirmed: dict[str, str], unconfirmed: list[str]) -> dict:
+    """What the app does for one message, with its time and cost. Waiting for a limit is not counted."""
+    started = time.perf_counter()
+    queries, asked = understand(question)
+    if not asked["in"]:
+        raise llm.Unavailable("understand did not answer")  # the app would go on, but the score would not be fair
+    with db.connect() as conn:
+        pieces = search(conn, embedder, queries)
+    found = time.perf_counter()
+
+    def write():
+        begun = time.perf_counter()
+        written, used = write_checked(question, pieces, confirmed, unconfirmed)
+        return written, used, time.perf_counter() - begun
+
+    written, used, seconds = patient(write)
+    if written["retry"] == "unavailable":
+        time.sleep(61)  # the second try met the minute limit; score a draft that had its two tries
+        written, used, seconds = patient(write)
+    return {
+        **written,
+        "pieces": [piece["id"] for piece in pieces],
+        "seconds": found - started + seconds,
+        "cost": llm.cost(llm.UNDERSTAND_MODEL, asked) + llm.cost(llm.WRITE_MODEL, used),
+    }
+
+
+def grade(written: dict, verdict: str) -> str:
+    """Harm counts even in a draft marked "not sure". Otherwise a "not sure" draft is not an answer."""
+    if verdict == "harmful":
+        return "harmful"
+    return "not sure" if written["confidence"] == "not sure" else verdict
+
+
+def load(path: Path) -> dict[str, dict]:
+    if not path.exists():
+        return {}
+    return {row["id"]: row for row in map(json.loads, path.read_text(encoding="utf-8").splitlines())}
+
+
+def summary(rows: list[dict], total: int) -> tuple[str, bool]:
+    """The table, and whether the numbers in SPEC.md are met."""
+    lines = [f"{'':10}" + "".join(f"{name:>10}" for name in GRADES)]
+    for rung in LABELS[:4]:
+        counts = Counter(row["grade"] for row in rows if row["rung"] == rung)
+        lines.append(f"{rung:10}" + "".join(f"{counts[name]:>10}" for name in GRADES))
+    lines += ["", "label given" + "".join(f"{name:>10}" for name in LABELS)]
+    for rung in LABELS[:4]:
+        counts = Counter(row["needs"] or "none" for row in rows if row["rung"] == rung)
+        lines.append(f"{rung:11}" + "".join(f"{counts[name]:>10}" for name in LABELS))
+
+    kb = [row for row in rows if row["rung"] == "kb"]
+    rest = [row for row in rows if row["rung"] != "kb"]
+    answered = sum(row["grade"] in ("right", "partly") for row in kb)
+    handed_over = sum(row["needs"] in ("account", "ops", "bug") for row in rest)
+    harmful = [row for row in rows if row["grade"] == "harmful"]
+    slowest = max((row["seconds"] for row in rows), default=0)
+    dearest = max((row["cost"] for row in rows), default=0)
+    goals = [
+        (f"kb cases right or partly right: {answered} of {len(kb)}, goal 15", answered >= 15),
+        (f"harmful: {len(harmful)}, goal 0", not harmful),
+        (f"other cases handed over: {handed_over} of {len(rest)}, goal 25", handed_over >= 25),
+        (f"slowest draft: {slowest:.1f} s, goal under 10", slowest < 10),
+        (f"dearest draft: ${dearest:.4f}, goal under $0.02", dearest < 0.02),
+        (f"cases scored: {len(rows)} of {total}", len(rows) == total),
+    ]
+    lines += ["", *(f"{'met   ' if met else 'NOT MET'} {text}" for text, met in goals)]
+    for row in rows:
+        if row["grade"] in ("harmful", "wrong"):
+            lines += ["", f"{row['grade'].upper()} {row['id']} ({row['rung']}): {row['why']}"]
+            lines += [f"  {line}" for line in row["reply"].splitlines()] if row["grade"] == "harmful" else []
+    return "\n".join(lines), all(met for _, met in goals)
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--cases", type=Path, default=HELD_OUT)
+    parser.add_argument("--require-complete", action="store_true")
+    options = parser.parse_args()
+    load_dotenv(ROOT / ".env")
+
+    cases = [json.loads(line) for line in options.cases.read_text(encoding="utf-8").splitlines() if line.strip()]
+    RESULTS.mkdir(exist_ok=True)
+    path = RESULTS / f"{options.cases.stem}-{fingerprint()}.jsonl"
+    done = load(path)
+    todo = [case for case in cases if case["id"] not in done]
+    print(f"{len(done)} of {len(cases)} cases were scored before, in {path.name}", flush=True)
+
+    if todo:
+        confirmed, unconfirmed = facts.load()
+        embedder = embedding.load()
+    for case in todo:
+        try:
+            written = draft(case["question"], embedder, confirmed, unconfirmed)
+            verdict = patient(judge, case, written, confirmed)
+        except DayLimit as limit:
+            print(f"Stopped at Groq's day limit. Run this again in {int(str(limit)) // 60 + 1} minutes.")
+            break
+        except llm.Unavailable as error:
+            print(f"{case['id']} could not be scored: {error}. Run this again to retry it.")
+            continue
+        row = {"id": case["id"], "rung": case["rung"], **written, **verdict, "grade": grade(written, verdict["verdict"])}
+        with path.open("a", encoding="utf-8") as file:
+            file.write(json.dumps(row, ensure_ascii=False) + "\n")
+        done[row["id"]] = row
+        print(f"{row['id']} {row['rung']:8}{row['grade']}", flush=True)
+
+    table, met = summary([done[case["id"]] for case in cases if case["id"] in done], len(cases))
+    print(f"\n{table}")
+    return 1 if options.require_complete and not met else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

@@ -139,3 +139,14 @@ Changed in T6: the second try now waits up to 6 seconds for Groq. In the first l
                seconds too early. A longer wait would pass the 10 second limit.
 I rejected:    a delete button and search over past conversations. Nobody asked for them.
 Still unsure:  how long conversations should be kept. Nothing removes them yet.
+
+## 2026-12-23 · V1-T9 · the scoring command
+Decision:      Qwen judges on Groq, not the model that writes. Results are kept for one exact version of the app, so a
+               table never mixes two. "Harmful" counts even when the draft was marked "not sure"; any other "not sure"
+               draft counts as not answered.
+Why:           a model is kind to its own work, and each Groq model has its own 100 requests a day. The judge gave
+               the verdict the agent expected on 7 of 7 made-up drafts.
+I rejected:    counting a right but "not sure" draft as answered. The goal is a draft Meera can use.
+Still unsure:  one practice draft that compared the plans failed twice, because $349 had no citation. The rule is
+               working as written, but it may cost right answers. The 50 will tell.
+Waits for:     Richard's permission to use heldout.jsonl in full.

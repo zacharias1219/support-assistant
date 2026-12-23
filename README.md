@@ -55,6 +55,17 @@ LANGFUSE_BASE_URL=https://cloud.langfuse.com       # the address Langfuse shows 
 Every draft then leaves one trace with the time, tokens, cost and cards of each stage. Emails and phone numbers are
 masked before they leave the app; names are not. Without the keys the app works and leaves no traces.
 
+## Score it
+
+```
+.venv/bin/python -m evals.run                      # Windows: .venv\Scripts\python
+```
+
+It drafts a reply to each of the 50 held-out messages, runs the plain checks, and asks a second maker's model to judge
+the reply against the expected one. It needs `DATABASE_URL` and `GROQ_API_KEY`. Groq's free plan allows 100 requests a
+day, so it can take two days: when it stops, run it again and it goes on. `--cases evals/practice.jsonl` tries it on
+four practice messages; their answers are in the knowledge base, so that score means nothing.
+
 ## Put it online
 
 Railway builds the Dockerfile in this folder. Set `APP_PASSCODE` in the service's Variables, never in the code.
