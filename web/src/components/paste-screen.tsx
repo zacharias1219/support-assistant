@@ -1,14 +1,52 @@
-import { useState } from 'react'
+import { useRef, useState } from 'react'
+import { Pieces, type Found } from '@/components/pieces'
 import { Button } from '@/components/ui/button'
 import { Textarea } from '@/components/ui/textarea'
 
-export function PasteScreen() {
+const NO_ANSWER = 'The app did not answer. Your message is still here, so try again.'
+
+export function PasteScreen({ onClosed }: { onClosed: () => void }) {
   const [message, setMessage] = useState('')
   const [notice, setNotice] = useState('')
+  const [error, setError] = useState('')
+  const [busy, setBusy] = useState(false)
+  const [found, setFound] = useState<Found | null>(null)
+  const latest = useRef(0) // an answer that arrives after "New conversation" is dropped
 
-  function startNew() {
-    setMessage('')
+  function reset() {
+    latest.current++
     setNotice('')
+    setError('')
+    setBusy(false)
+    setFound(null)
+  }
+
+  async function send() {
+    reset()
+    if (!message.trim()) return setNotice('Paste a message first.')
+    const run = latest.current
+    setBusy(true)
+    let result: Found | null = null
+    let problem = ''
+    try {
+      const r = await fetch('/api/pieces', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ message }),
+      })
+      if (r.status === 401) return onClosed()
+      if (r.ok) result = await r.json()
+      else if (r.status === 503) problem = (await r.json()).detail
+      else if (r.status === 422) problem = 'This message is too long. Paste at most 10,000 characters.'
+      else problem = NO_ANSWER
+    } catch {
+      problem = NO_ANSWER
+    }
+    if (run !== latest.current) return
+    setBusy(false)
+    setFound(result)
+    setError(problem)
+    if (result) setNotice('Writing the draft is not built yet. The pieces found are listed under “Why this answer”.')
   }
 
   return (
@@ -19,7 +57,13 @@ export function PasteScreen() {
       </header>
       <div className="grid flex-1 grid-cols-1 lg:grid-cols-[240px_minmax(0,1fr)_330px]">
         <nav aria-label="Conversations" className="bg-secondary p-4">
-          <Button className="h-11 w-full" onClick={startNew}>
+          <Button
+            className="h-11 w-full"
+            onClick={() => {
+              reset()
+              setMessage('')
+            }}
+          >
             New conversation
           </Button>
         </nav>
@@ -32,21 +76,21 @@ export function PasteScreen() {
             value={message}
             onChange={(e) => setMessage(e.target.value)}
           />
-          <Button
-            className="h-11"
-            onClick={() =>
-              setNotice(message.trim() ? 'Drafting is not built yet. Nothing was sent.' : 'Paste a message first.')
-            }
-          >
+          <Button className="h-11" disabled={busy} onClick={send}>
             Draft a reply
           </Button>
           <p role="status" className="text-muted-foreground">
             {notice}
           </p>
+          {error && (
+            <p role="alert" className="rounded-md border border-destructive px-4 py-3 text-destructive">
+              {error}
+            </p>
+          )}
         </main>
-        <aside className="bg-secondary p-5">
+        <aside className="min-w-0 bg-secondary p-5">
           <h2 className="mb-2 font-semibold">Why this answer</h2>
-          <p className="text-muted-foreground">The steps, the pieces found and the cost appear here.</p>
+          <Pieces found={found} busy={busy} />
         </aside>
       </div>
     </div>

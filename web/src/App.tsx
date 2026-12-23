@@ -10,5 +10,5 @@ export default function App() {
   }, [])
 
   if (open === null) return null
-  return open ? <PasteScreen /> : <PasscodeScreen onOpen={() => setOpen(true)} />
+  return open ? <PasteScreen onClosed={() => setOpen(false)} /> : <PasscodeScreen onOpen={() => setOpen(true)} />
 }

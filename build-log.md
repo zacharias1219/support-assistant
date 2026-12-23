@@ -69,3 +69,16 @@ I rejected:    adding or updating single cards; 108 cards load in seconds.
 Still unsure:  Tiger's free service. So far this ran on a local Postgres with the same two extensions.
 Note:          the agent started this task before V1-T2 finished, inside the approved plan. Genesis lists that
                step under Richard's name, but the choice was the agent's.
+
+## 2026-12-23 · V1-T4 · search before the cards are reviewed
+Decision:      Richard let search start on a local database. Tasks 2 to 9 were re-added with a "b" in Genesis.
+Why:           task 3 waits for Richard's Tiger Data account; its cards are the same on the local copy.
+I rejected:    signing off task 3 in Richard's place.
+Still unsure:  whether Tiger's free service has pg_textsearch; keyword search needs it.
+
+## 2026-12-23 · V1-T4 · the understand prompt
+Decision:      short questions, as a help page would title them, keeping amounts, dates and codes.
+Why:           on five practice messages, with a page picked by the agent as the right one for each, this version
+               ranked it 2, 1, 3, 2 and not found. The first ranked it 8, 1, 2, 1 and 7, and dropped the $99 and $129.
+I rejected:    full sentences with every detail: 4, 1, 5, 5 and not found.
+Still unsure:  five messages are too few to choose a prompt by. The 50 decide.

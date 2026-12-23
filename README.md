@@ -1,7 +1,8 @@
 # support-assistant
 
 Meera pastes a customer message and gets a cited, checked draft she can edit and send. The spec is in SPEC.md
-and the plan in .genesis/PLAN.md. Built so far: the passcode and paste screens.
+and the plan in .genesis/PLAN.md. Built so far: the passcode and paste screens, and
+search. Pasting a message shows the queries and the 8 pieces found; it does not write a draft yet.
 
 ## Run it
 
@@ -19,13 +20,16 @@ Put a long passcode of your own in `.env` as `APP_PASSCODE=...`; the file is nev
 .venv/bin/uvicorn app.main:app --env-file .env     # Windows: .venv\Scripts\uvicorn
 ```
 
+Search also needs `DATABASE_URL` (see below) and `GROQ_API_KEY` in `.env`. Without a Groq key it searches with the
+message as it was pasted.
+
 Open http://localhost:8000. The first start downloads the embedding model, about 67 MB.
 To run the tests, build `web` first, set `DATABASE_URL`, then `.venv/bin/python -m pytest`. The tests work in a
 schema of their own and do not touch your cards.
 
 ## Load the knowledge base
 
-Put `DATABASE_URL=...` (Postgres with pgvector) in `.env`, then:
+Put `DATABASE_URL=...` (Postgres with pgvector and pg_textsearch) in `.env`, then:
 
 ```
 .venv/bin/python -m app.ingest                     # Windows: .venv\Scripts\python

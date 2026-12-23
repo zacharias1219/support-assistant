@@ -1,17 +1,24 @@
 import hashlib
 import hmac
+import logging
 import os
+import time
 from contextlib import asynccontextmanager
 from pathlib import Path
 
+import psycopg
 from fastapi import FastAPI, HTTPException, Request, Response
 from fastapi.responses import JSONResponse
 from fastapi.staticfiles import StaticFiles
-from pydantic import BaseModel
+from pydantic import BaseModel, Field
 
-from app import embedding
+from app import db, embedding
+from app.search import search
+from app.understand import understand
 
 WEB = Path(__file__).parent.parent / "web" / "dist"
+
+log = logging.getLogger("uvicorn.error")
 
 
 def passcode() -> str:
@@ -60,6 +67,29 @@ def login(body: Login, request: Request, response: Response):
 @app.get("/api/session")
 def session():
     return {"ok": True}
+
+
+class Message(BaseModel):
+    message: str = Field(min_length=1, max_length=10_000, pattern=r"\S")
+
+
+@app.post("/api/pieces")
+def pieces(body: Message, request: Request):
+    started = time.perf_counter()
+    queries, tokens = understand(body.message)
+    understood = time.perf_counter()
+    try:
+        with db.connect() as conn:
+            found = search(conn, request.app.state.embedder, queries)
+    except psycopg.Error as error:
+        log.error("search failed: %s", type(error).__name__)
+        raise HTTPException(503, "The knowledge base is unavailable. Your message is still here, so try again.")
+    return {
+        "queries": queries,
+        "pieces": found,
+        "seconds": {"understand": understood - started, "search": time.perf_counter() - understood},
+        "tokens": tokens,
+    }
 
 
 @app.get("/health")

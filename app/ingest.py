@@ -64,6 +64,7 @@ def ingest(cards: list[dict], conn, model) -> int:
     vectors = list(model.passage_embed([row[4] for row in rows]))
     with conn.transaction(), conn.cursor() as cur:
         cur.execute(TABLE)
+        cur.execute("CREATE INDEX IF NOT EXISTS cards_text ON cards USING bm25(text) WITH (text_config='english')")
         cur.execute("DELETE FROM cards")
         cur.executemany(
             "INSERT INTO cards (id, kind, source, date, text, embedding) VALUES (%s, %s, %s, %s, %s, %s)",
@@ -75,5 +76,6 @@ def ingest(cards: list[dict], conn, model) -> int:
 
 if __name__ == "__main__":
     load_dotenv(ROOT / ".env")
+    db.create_extensions()
     with db.connect() as conn:
         ingest(read_jsonl(CARDS), conn, embedding.load())
