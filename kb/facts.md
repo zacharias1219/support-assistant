@@ -1,13 +1,13 @@
 # Larkline facts sheet
 
-Owner: PROPOSED Kabir for product rows, Tara for billing rows. Reviewed: ____ (waiting for Richard).
+Owner: Kabir for product rows, Tara for billing rows. Reviewed: 2026-12-23, Richard ("facts okay").
 
-> DRAFT. The rows are unchanged from environment/facts/facts.md. The decisions below are
-> proposals until Richard confirms them. Only `confirmed` rows may reach the model.
+> The rows are unchanged from environment/facts/facts.md. The agent proposed the decisions below and Richard
+> confirmed them. Only `confirmed` rows may reach the model.
 
-## Proposed decisions on the contradictions
+## Decisions on the contradictions
 
-| # | The sheet says | Something else says | Proposed |
+| # | The sheet says | Something else says | Decision |
 |---|---|---|---|
 | 1 | Growth is $129; subscribers from before 2026-09-01 keep $99 until their renewal after 2026-12-01 | $99: docs/old-pricing.md and replies from before 2026-09-01 (C-0014, C-0029, C-0085, C-0141) | $129 for every new customer. The old-customer row stays, and may be cited only when the customer says they subscribed before September. |
 | 2 | Trial is 7 days | 14 days: docs/getting-started.md, docs/old-pricing.md, replies from before 2026-08-01 (C-0082) | 7 days. Trials already running on 2026-08-01 kept 14 (Slack #general, 2026-08-01), and those are long over. |

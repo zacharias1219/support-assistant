@@ -82,3 +82,11 @@ Why:           on five practice messages, with a page picked by the agent as the
                ranked it 2, 1, 3, 2 and not found. The first ranked it 8, 1, 2, 1 and 7, and dropped the $99 and $129.
 I rejected:    full sentences with every detail: 4, 1, 5, 5 and not found.
 Still unsure:  five messages are too few to choose a prompt by. The 50 decide.
+
+## 2026-12-23 · V1 · facts and database
+Decision:      Richard confirmed kb/facts.md. The database is open again: Tiger Data paused signups until January 4.
+Why:           Richard could not create an account.
+I rejected:    nothing yet; Richard is choosing between Neon, Railway and waiting.
+Still unsure:  Neon has no pg_textsearch. On 61 past questions, each with its own card stored, Postgres's built-in
+               text search merged with meaning search kept that card in the top 8 every time, as BM25 did; it came
+               first 55 times against 59. That test is easy, because the question is in the card.
