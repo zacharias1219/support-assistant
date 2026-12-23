@@ -195,3 +195,9 @@ Memory:        Railway shows 492 MB; the trial allows 1 GB, the free plan after 
                512 MB limit through 40 requests, 10 at once, at 275 MB, and was not stopped. Those had no Groq key, so
                they ended before writing. One thread or no memory arena for the model saved nothing, so I left it.
 Still unsure:  why Railway counts more. Perhaps it includes files kept in memory, which can be dropped when needed.
+
+## 2026-12-24 · V2 · preparation, nothing decided
+Found:         senders.status is wrong for 94 of 259 senders, and the latest health line is behind for 5 more cases. A
+               read-only login failed to write, locally. Logs as a table: 38 MB, 2 ms a question.
+I recommend:   an overview read by code, then a small agent (design B). Richard has not chosen.
+Still unsure:  the gate is untested, and Groq's limits may be too small for the tests. Paying may not raise them.
