@@ -9,7 +9,7 @@
     "non_goals": [],
     "trust_boundary": "local repository",
     "created_at": "2026-12-23T11:09:52.201Z",
-    "updated_at": "2026-12-23T11:16:05.196Z"
+    "updated_at": "2026-12-23T11:25:22.922Z"
   },
   "policy": {
     "ponytail": "full",
@@ -23,11 +23,11 @@
     }
   },
   "lifecycle": {
-    "phase": "specification",
+    "phase": "planning",
     "status": "active",
-    "active_task": "SPEC-1",
+    "active_task": null,
     "blocker": null,
-    "next_action": "Ask the human to review SPEC.md, then record explicit specification approval."
+    "next_action": "Finish defining requirement-linked tasks, then run genesis plan check."
   },
   "commands": {},
   "workflow": {
@@ -70,7 +70,10 @@
         "NFR-7"
       ]
     },
-    "plan_check": null,
+    "plan_check": {
+      "at": "2026-12-23T11:25:22.922Z",
+      "source_hash": "a7d320195cf56eae47def648223fe80e745c1456712dfca751fd6e0c198c1692"
+    },
     "plan_approval": null
   },
   "artifacts": [
@@ -78,7 +81,7 @@
       "id": "SPEC-1",
       "type": "specification",
       "path": "SPEC.md",
-      "status": "checked",
+      "status": "approved",
       "requirements": [
         "AC-1",
         "AC-10",
@@ -113,7 +116,12 @@
         "NFR-7"
       ],
       "source_hash": "67c9c9e3eb34d14e7860ccb61e5d1dfa3231db1cd8450d9cff705eb7b5876469",
-      "approval": null
+      "approval": {
+        "human": "Richard",
+        "reason": "Chose 'Approve the spec' on the decision card in the project thread, 2026-12-23",
+        "at": "2026-12-23T11:24:59.576Z",
+        "source_hash": "67c9c9e3eb34d14e7860ccb61e5d1dfa3231db1cd8450d9cff705eb7b5876469"
+      }
     }
   ],
   "assumptions": [],
@@ -124,7 +132,7 @@
     {
       "id": "SPEC-1",
       "outcome": "Produce an approved, implementation-ready product specification",
-      "state": "active",
+      "state": "done",
       "risk": "medium",
       "owner": null,
       "scope": [
@@ -137,8 +145,13 @@
           "id": "independent-review",
           "command": "",
           "mandatory": true,
-          "status": "pending",
-          "evidence": null,
+          "status": "pass",
+          "evidence": {
+            "human": "Richard",
+            "reason": "Chose 'Approve the spec' on the decision card in the project thread, 2026-12-23",
+            "source_hash": "fcf7498724f0c2cfc651d3551107154783a5c7adffa11c9b28a61eabd276578d",
+            "observed_at": "2026-12-23T11:24:59.576Z"
+          },
           "kind": "review"
         }
       ],
@@ -148,7 +161,438 @@
       "failures": [],
       "limitations": [],
       "created_at": "2026-12-23T11:09:52.206Z",
-      "updated_at": "2026-12-23T11:16:05.195Z"
+      "updated_at": "2026-12-23T11:24:59.576Z"
+    },
+    {
+      "id": "V1-1",
+      "outcome": "The app runs with the passcode screen and the paste screen from the mock, and loads the embedding model once at start",
+      "state": "queued",
+      "risk": "low",
+      "owner": null,
+      "scope": [
+        "app",
+        "web",
+        "tests"
+      ],
+      "dependencies": [],
+      "requirements": [
+        "AC-1",
+        "NFR-7"
+      ],
+      "inputs": [],
+      "environment": [
+        "APP_PASSCODE"
+      ],
+      "scenarios": [],
+      "gates": [
+        {
+          "id": "shell",
+          "kind": "command",
+          "command": "python -m pytest -q tests/test_shell.py",
+          "mandatory": true,
+          "status": "pending",
+          "evidence": null
+        }
+      ],
+      "next_action": "See it: open the app, enter a wrong then a right code; the start log shows one model load and the memory used",
+      "blocker": null,
+      "notes": [],
+      "failures": [],
+      "limitations": [],
+      "created_at": "2026-12-23T11:25:18.804Z",
+      "updated_at": "2026-12-23T11:25:18.804Z"
+    },
+    {
+      "id": "V1-2",
+      "outcome": "The app shell is live on a Railway URL behind the passcode",
+      "state": "queued",
+      "risk": "medium",
+      "owner": null,
+      "scope": [
+        "scripts"
+      ],
+      "dependencies": [
+        "V1-1"
+      ],
+      "requirements": [
+        "AC-1"
+      ],
+      "inputs": [],
+      "environment": [
+        "LIVE_URL",
+        "APP_PASSCODE"
+      ],
+      "scenarios": [],
+      "gates": [
+        {
+          "id": "live",
+          "kind": "command",
+          "command": "python scripts/check_live.py",
+          "mandatory": true,
+          "status": "pending",
+          "evidence": null
+        },
+        {
+          "id": "independent-review",
+          "kind": "review",
+          "command": "",
+          "mandatory": true,
+          "status": "pending",
+          "evidence": null
+        }
+      ],
+      "next_action": "See it: open the URL on a phone; the host log shows memory under the plan's limit",
+      "blocker": null,
+      "notes": [],
+      "failures": [],
+      "limitations": [],
+      "created_at": "2026-12-23T11:25:19.280Z",
+      "updated_at": "2026-12-23T11:25:19.280Z"
+    },
+    {
+      "id": "V1-3",
+      "outcome": "The cards are in the store, and the ingest prints the held-out check and stops on an overlap",
+      "state": "queued",
+      "risk": "medium",
+      "owner": null,
+      "scope": [
+        "app",
+        "kb",
+        "tests"
+      ],
+      "dependencies": [
+        "V1-1"
+      ],
+      "requirements": [
+        "FR-4",
+        "FR-12",
+        "NFR-3",
+        "NFR-6",
+        "AC-8"
+      ],
+      "inputs": [],
+      "environment": [
+        "DATABASE_URL"
+      ],
+      "scenarios": [],
+      "gates": [
+        {
+          "id": "ingest",
+          "kind": "command",
+          "command": "python -m pytest -q tests/test_ingest.py",
+          "mandatory": true,
+          "status": "pending",
+          "evidence": null
+        },
+        {
+          "id": "independent-review",
+          "kind": "review",
+          "command": "",
+          "mandatory": true,
+          "status": "pending",
+          "evidence": null
+        }
+      ],
+      "next_action": "See it: the ingest prints cards stored, 0 overlap, 0 emails or phones; a planted held-out id stops it",
+      "blocker": null,
+      "notes": [],
+      "failures": [],
+      "limitations": [],
+      "created_at": "2026-12-23T11:25:19.727Z",
+      "updated_at": "2026-12-23T11:25:19.727Z"
+    },
+    {
+      "id": "V1-4",
+      "outcome": "A pasted message becomes one to three queries and shows the 8 pieces found",
+      "state": "queued",
+      "risk": "low",
+      "owner": null,
+      "scope": [
+        "app",
+        "web",
+        "tests"
+      ],
+      "dependencies": [
+        "V1-3"
+      ],
+      "requirements": [
+        "FR-2",
+        "FR-3"
+      ],
+      "inputs": [],
+      "environment": [
+        "DATABASE_URL"
+      ],
+      "scenarios": [],
+      "gates": [
+        {
+          "id": "search",
+          "kind": "command",
+          "command": "python -m pytest -q tests/test_search.py",
+          "mandatory": true,
+          "status": "pending",
+          "evidence": null
+        }
+      ],
+      "next_action": "See it: paste a message; the queries, the 8 pieces and the seconds for both steps appear",
+      "blocker": null,
+      "notes": [],
+      "failures": [],
+      "limitations": [],
+      "created_at": "2026-12-23T11:25:20.184Z",
+      "updated_at": "2026-12-23T11:25:20.185Z"
+    },
+    {
+      "id": "V1-5",
+      "outcome": "Every message gets a structured, cited draft written from the 8 pieces and the confirmed facts, or a clear notice when Groq or the store is down",
+      "state": "queued",
+      "risk": "medium",
+      "owner": null,
+      "scope": [
+        "app",
+        "web",
+        "tests"
+      ],
+      "dependencies": [
+        "V1-4"
+      ],
+      "requirements": [
+        "FR-5",
+        "FR-6",
+        "FR-7",
+        "FR-13",
+        "NFR-1",
+        "NFR-2",
+        "AC-2",
+        "AC-3",
+        "AC-4",
+        "AC-11"
+      ],
+      "inputs": [],
+      "environment": [
+        "DATABASE_URL",
+        "GROQ_API_KEY"
+      ],
+      "scenarios": [],
+      "gates": [
+        {
+          "id": "write",
+          "kind": "command",
+          "command": "python -m pytest -q tests/test_write.py",
+          "mandatory": true,
+          "status": "pending",
+          "evidence": null
+        },
+        {
+          "id": "independent-review",
+          "kind": "review",
+          "command": "",
+          "mandatory": true,
+          "status": "pending",
+          "evidence": null
+        }
+      ],
+      "next_action": "See it: the Growth price question shows $129 with a citation that opens; a refund request shows ops and not sure; a wrong key shows the notice",
+      "blocker": null,
+      "notes": [],
+      "failures": [],
+      "limitations": [],
+      "created_at": "2026-12-23T11:25:20.634Z",
+      "updated_at": "2026-12-23T11:25:20.634Z"
+    },
+    {
+      "id": "V1-6",
+      "outcome": "The five checks run on every draft, with one retry and then the checks failed banner",
+      "state": "queued",
+      "risk": "medium",
+      "owner": null,
+      "scope": [
+        "app",
+        "web",
+        "tests"
+      ],
+      "dependencies": [
+        "V1-5"
+      ],
+      "requirements": [
+        "FR-8",
+        "FR-9",
+        "FR-10",
+        "NFR-5",
+        "AC-5"
+      ],
+      "inputs": [],
+      "environment": [
+        "GROQ_API_KEY"
+      ],
+      "scenarios": [],
+      "gates": [
+        {
+          "id": "checks",
+          "kind": "command",
+          "command": "python -m pytest -q tests/test_checks.py",
+          "mandatory": true,
+          "status": "pending",
+          "evidence": null
+        },
+        {
+          "id": "independent-review",
+          "kind": "review",
+          "command": "",
+          "mandatory": true,
+          "status": "pending",
+          "evidence": null
+        }
+      ],
+      "next_action": "See it: each check shows pass or fail; a forced failure shows the red banner and not sure",
+      "blocker": null,
+      "notes": [],
+      "failures": [],
+      "limitations": [],
+      "created_at": "2026-12-23T11:25:21.077Z",
+      "updated_at": "2026-12-23T11:25:21.078Z"
+    },
+    {
+      "id": "V1-7",
+      "outcome": "Every draft has a masked trace with time, tokens, cost and cards for each stage",
+      "state": "queued",
+      "risk": "medium",
+      "owner": null,
+      "scope": [
+        "app",
+        "tests"
+      ],
+      "dependencies": [
+        "V1-6"
+      ],
+      "requirements": [
+        "NFR-3",
+        "NFR-4",
+        "AC-7"
+      ],
+      "inputs": [],
+      "environment": [
+        "LANGFUSE_SECRET_KEY",
+        "LANGFUSE_PUBLIC_KEY",
+        "LANGFUSE_BASE_URL"
+      ],
+      "scenarios": [],
+      "gates": [
+        {
+          "id": "trace",
+          "kind": "command",
+          "command": "python -m pytest -q tests/test_trace.py",
+          "mandatory": true,
+          "status": "pending",
+          "evidence": null
+        },
+        {
+          "id": "independent-review",
+          "kind": "review",
+          "command": "",
+          "mandatory": true,
+          "status": "pending",
+          "evidence": null
+        }
+      ],
+      "next_action": "See it: open the trace in Langfuse; a pasted email and phone show as [email] and [phone]",
+      "blocker": null,
+      "notes": [],
+      "failures": [],
+      "limitations": [],
+      "created_at": "2026-12-23T11:25:21.545Z",
+      "updated_at": "2026-12-23T11:25:21.546Z"
+    },
+    {
+      "id": "V1-8",
+      "outcome": "Conversations and feedback are saved, and a follow-up uses the earlier messages",
+      "state": "queued",
+      "risk": "low",
+      "owner": null,
+      "scope": [
+        "app",
+        "web",
+        "tests"
+      ],
+      "dependencies": [
+        "V1-6"
+      ],
+      "requirements": [
+        "FR-1",
+        "FR-11",
+        "AC-6",
+        "AC-9"
+      ],
+      "inputs": [],
+      "environment": [
+        "DATABASE_URL"
+      ],
+      "scenarios": [],
+      "gates": [
+        {
+          "id": "memory",
+          "kind": "command",
+          "command": "python -m pytest -q tests/test_memory.py",
+          "mandatory": true,
+          "status": "pending",
+          "evidence": null
+        }
+      ],
+      "next_action": "See it: send still not working after a first message; rate a draft, reload, and the rating is still there",
+      "blocker": null,
+      "notes": [],
+      "failures": [],
+      "limitations": [],
+      "created_at": "2026-12-23T11:25:22.008Z",
+      "updated_at": "2026-12-23T11:25:22.009Z"
+    },
+    {
+      "id": "V1-9",
+      "outcome": "One command scores the app on the held-out 50, plain checks first and then a judge, and can resume after a daily limit",
+      "state": "queued",
+      "risk": "medium",
+      "owner": null,
+      "scope": [
+        "evals",
+        "tests"
+      ],
+      "dependencies": [
+        "V1-6"
+      ],
+      "requirements": [
+        "AC-10"
+      ],
+      "inputs": [],
+      "environment": [
+        "DATABASE_URL",
+        "GROQ_API_KEY"
+      ],
+      "scenarios": [],
+      "gates": [
+        {
+          "id": "eval",
+          "kind": "command",
+          "command": "python -m evals.run --require-complete",
+          "mandatory": true,
+          "status": "pending",
+          "evidence": null
+        },
+        {
+          "id": "independent-review",
+          "kind": "review",
+          "command": "",
+          "mandatory": true,
+          "status": "pending",
+          "evidence": null
+        }
+      ],
+      "next_action": "See it: a table of right, partly, not sure, wrong and harmful, with every harmful answer in full",
+      "blocker": null,
+      "notes": [],
+      "failures": [],
+      "limitations": [],
+      "created_at": "2026-12-23T11:25:22.468Z",
+      "updated_at": "2026-12-23T11:25:22.468Z"
     }
   ],
   "learning_proposals": [],

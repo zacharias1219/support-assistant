@@ -43,3 +43,9 @@ Decision:      PROPOSED. No calculated amounts, at most 8 citations, no claim of
 Why:           the model invented $1,170 a year (it would be $1,290), and one bad quote in 16 failed a draft.
 I rejected:    loosening the checks.
 Still unsure:  how often a clean draft still fails; two messages do not measure that.
+
+## 2026-12-23 · V1 · spec and plan
+Decision:      Richard approved SPEC.md by card. PROPOSED plan: 9 tasks covering all 31 requirements.
+Why:           each task ends in something visible and has one gate to run.
+I rejected:    making the live URL the first task; it needs a Railway account, so the shell is built first.
+Still unsure:  whether the model fits Railway's free memory.
