@@ -9,7 +9,7 @@
     "non_goals": [],
     "trust_boundary": "local repository",
     "created_at": "2026-12-23T11:09:52.201Z",
-    "updated_at": "2026-12-23T19:59:46.753Z"
+    "updated_at": "2026-12-23T20:02:40.310Z"
   },
   "policy": {
     "ponytail": "full",
@@ -8179,8 +8179,14 @@
           "kind": "command",
           "command": "python -m pytest -q tests/test_gate.py",
           "mandatory": true,
-          "status": "pending",
-          "evidence": null
+          "status": "fail",
+          "evidence": {
+            "path": ".genesis/evidence/V2-T1-gate-7b5743b4-19df-4f3c-9a30-b7887e25a20c.json",
+            "hash": "cffc3e51516118063a09d05ae6e4625ffed7a54d9cc4f21ffd51eb945aeb7a5c",
+            "source_hash": "107d0c80850c20f94ed1d99d8b0de66482973667164f43aeed3f5901cd9e132b",
+            "config_hash": "0de0005871b90d68b134e9479c003fd21b7d64a7daaeaa1f25d650926677f57a",
+            "observed_at": "2026-12-23T20:02:40.124Z"
+          }
         },
         {
           "id": "independent-review",
@@ -10152,6 +10158,32 @@
       "cost": null,
       "stop_reason": null,
       "ended_at": "2026-12-23T18:47:23.914Z"
+    },
+    {
+      "id": "7b5743b4-19df-4f3c-9a30-b7887e25a20c",
+      "task": "V2-T1",
+      "kind": "gate",
+      "command": "python -m pytest -q tests/test_gate.py",
+      "timeout": 120000,
+      "authorization": null,
+      "pid": 20613,
+      "child_pid": 21379,
+      "started_at": "2026-12-23T20:02:35.869Z",
+      "status": "failed",
+      "before_hash": "107d0c80850c20f94ed1d99d8b0de66482973667164f43aeed3f5901cd9e132b",
+      "config_hash": "0de0005871b90d68b134e9479c003fd21b7d64a7daaeaa1f25d650926677f57a",
+      "environment": {
+        "node": "v22.24.0",
+        "platform": "linux",
+        "arch": "x64",
+        "verifier": "1adde5ccac938552d9c999ec62ea00f0277b3842bc4a48f005fb9424b6e6a40e",
+        "variables": {
+          "DATABASE_URL": "38b803e96f3b75e41b2c24c1eeb0ec14124707d6444698d4f891e25bf2e81dd3"
+        }
+      },
+      "cost": null,
+      "stop_reason": "command-failed",
+      "ended_at": "2026-12-23T20:02:40.124Z"
     }
   ],
   "authorizations": [],
