@@ -1,32 +1,43 @@
 @import 'tailwindcss';
+@import '@fontsource-variable/geist';
+@import '@fontsource-variable/geist-mono';
 
-/* The mock's colours under shadcn's token names, light and dark by system setting. */
+/* The approved design's colours under shadcn's token names. Light or dark follows the system until Meera chooses. */
 :root {
   color-scheme: light dark;
   --radius: 0.5rem;
-  --background: light-dark(#fff, #161614);
-  --foreground: light-dark(#171715, #efeee9);
-  --primary: light-dark(#171715, #efeee9);
-  --primary-foreground: light-dark(#fff, #161614);
-  --secondary: light-dark(#f3f2ed, #1e1e1b);
+  --background: light-dark(#fff, #17191e);
+  --foreground: light-dark(#16181d, #f1f2f4);
+  --primary: light-dark(#2340e0, #3a55f0);
+  --primary-foreground: #fff;
+  --secondary: light-dark(#f4f4f2, #1f2228);
   --secondary-foreground: var(--foreground);
-  --muted: var(--secondary);
-  --muted-foreground: light-dark(#66655f, #a5a39b);
-  --accent: light-dark(#e9e7df, #2a2a26);
+  --muted-foreground: light-dark(#5a5f6b, #a9afbb);
+  --accent: light-dark(#e9e9e6, #2a2e36);
   --accent-foreground: var(--foreground);
-  --destructive: light-dark(#b3260c, #ff9a82);
-  --border: light-dark(#dddbd3, #3a3933);
-  --input: var(--border);
-  --good: light-dark(#e7f5ec, #173524);
-  --good-foreground: light-dark(#176b3a, #7fd6a1);
-  --warn: light-dark(#fff0eb, #43201a);
-  --warn-foreground: light-dark(#b3260c, #ff9a82);
-  --highlight: light-dark(#ffe89a, #6b5510);
-  --ring: light-dark(#1d4fb8, #9dbcff);
+  --destructive: light-dark(#b3261e, #ff9d92);
+  --bad: light-dark(#fde9e6, #48221f);
+  --border: light-dark(#dfe0de, #343842);
+  --input: light-dark(#5a5f6b, #a9afbb);
+  --check: light-dark(#ff9c54, #f59a58);
+  --person: light-dark(#16181d, #e4e5e8);
+  --person-foreground: light-dark(#fff, #16181d);
+  --highlight: light-dark(#ffe95c, #f3dc55);
+  --ring: var(--foreground);
+}
+
+:root[data-theme='light'] {
+  color-scheme: light;
+}
+:root[data-theme='dark'] {
+  color-scheme: dark;
 }
 
 @theme inline {
-  --font-sans: Inter, system-ui, sans-serif;
+  --font-sans: 'Geist Variable', system-ui, sans-serif;
+  --font-mono: 'Geist Mono Variable', ui-monospace, monospace;
+  --breakpoint-lg: 1120px;
+  --breakpoint-md: 720px;
   --radius-md: var(--radius);
   --color-background: var(--background);
   --color-foreground: var(--foreground);
@@ -34,17 +45,16 @@
   --color-primary-foreground: var(--primary-foreground);
   --color-secondary: var(--secondary);
   --color-secondary-foreground: var(--secondary-foreground);
-  --color-muted: var(--muted);
   --color-muted-foreground: var(--muted-foreground);
   --color-accent: var(--accent);
   --color-accent-foreground: var(--accent-foreground);
   --color-destructive: var(--destructive);
+  --color-bad: var(--bad);
   --color-border: var(--border);
   --color-input: var(--input);
-  --color-good: var(--good);
-  --color-good-foreground: var(--good-foreground);
-  --color-warn: var(--warn);
-  --color-warn-foreground: var(--warn-foreground);
+  --color-check: var(--check);
+  --color-person: var(--person);
+  --color-person-foreground: var(--person-foreground);
   --color-highlight: var(--highlight);
   --color-ring: var(--ring);
 }
@@ -55,5 +65,19 @@
   }
   body {
     @apply bg-background text-foreground;
+  }
+}
+
+/* One focus mark that shows on white, on blue and on orange. */
+:focus-visible {
+  outline: 3px solid var(--highlight) !important;
+  outline-offset: 2px;
+  box-shadow: 0 0 0 2px #16181d !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
   }
 }

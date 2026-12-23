@@ -1,0 +1,210 @@
+import { FeedbackForm } from '@/components/feedback-form'
+import { Key } from '@/components/header'
+import { NAMES, TONES } from '@/components/queue'
+import { Button } from '@/components/ui/button'
+import { Textarea } from '@/components/ui/textarea'
+import { judged, stateOf, type AccountStatus, type Result, type Turn } from '@/lib'
+import type { Job } from '@/components/desk'
+
+const NOT_CHECKED: Partial<Record<AccountStatus, string>> = {
+  unclear: 'the app could not tell whether it is needed.',
+  'no email': "paste the message again with the customer's email.",
+  'unknown email': 'no customer has exactly this email.',
+  unavailable: 'data unavailable.',
+}
+
+const ACT = 'h-11 bg-white text-[15px] text-[#16181d] hover:bg-white/85'
+const ALT = 'h-11 border border-current bg-transparent text-[15px] text-inherit hover:bg-black/10'
+
+function reason({ draft }: Result) {
+  if (judged({ draft } as Result).failed) return 'A check failed. Read why below, and do not send this as it is.'
+  if (draft.needs === 'ops') return 'Tara in ops has to act on this. The reply promises nothing.'
+  if (draft.needs === 'bug') return 'An engineer has to look at this. The reply promises nothing.'
+  if (draft.needs === 'account') return 'The cause is somewhere in their account.'
+  if (draft.confidence === 'not sure') return 'The assistant is not sure of this answer.'
+  return 'The help pages answer this, and every check passed.'
+}
+
+export function Verdict({ title, about, tone, children }: { title: string; about: string; tone: string; children?: React.ReactNode }) {
+  return (
+    <div className={`px-[clamp(18px,3vw,40px)] py-6 ${tone}`}>
+      <h2 className="text-[34px] leading-[1.1] font-semibold tracking-tight">{title}</h2>
+      <p className="mt-1.5 max-w-[58ch] break-words">{about}</p>
+      {children && <div className="mt-4.5 flex flex-wrap gap-2">{children}</div>}
+    </div>
+  )
+}
+
+export function Message({ children }: { children: string }) {
+  return (
+    <p className="rounded-[4px_14px_14px_14px] bg-secondary px-4.5 py-3.5 break-words whitespace-pre-wrap">{children}</p>
+  )
+}
+
+/** A message that has no draft yet, and what Meera can do about it. */
+export function JobView({ job, onChoose, onRetry, onEdit, onRemove }: {
+  job: Job
+  onChoose: (workspace: string) => void
+  onRetry: () => void
+  onEdit: () => void
+  onRemove: () => void
+}) {
+  const { state, note, choices, asked } = job
+  const titles = { writing: 'Writing the draft', waiting: 'Waiting for Groq', choose: 'Choose a workspace', failed: 'No draft', unsaved: '' }
+  return (
+    <section aria-label="Conversation" className="min-h-0 overflow-y-auto">
+      <div role={state === 'failed' ? 'alert' : 'status'}>
+        <Verdict title={titles[state]} about={note} tone={state === 'choose' || state === 'failed' ? TONES.check : TONES.person}>
+          {state === 'failed' && (
+            <>
+              <Button className={ACT} onClick={onRetry}>
+                Try again
+              </Button>
+              <Button className={ALT} onClick={onEdit}>
+                Change the message
+              </Button>
+            </>
+          )}
+          {(state === 'failed' || state === 'choose') && (
+            <Button className={ALT} onClick={onRemove}>
+              Remove this message
+            </Button>
+          )}
+        </Verdict>
+      </div>
+      <div className="max-w-[820px] space-y-6 px-[clamp(18px,3vw,40px)] py-6">
+        <Message>{asked.message}</Message>
+        {state === 'choose' && (
+          <div role="group" aria-label="Workspaces">
+            <h3 className="mb-2.5 text-lg font-semibold">Which workspace are they writing about?</h3>
+            <div className="grid gap-2">
+              {choices.map(({ id, name, plan }) => (
+                <Button
+                  key={id}
+                  variant="outline"
+                  className="h-auto min-h-14 justify-between text-[15px] whitespace-normal"
+                  onClick={() => onChoose(id)}
+                >
+                  <span className="text-left break-words">{name}</span>
+                  <span className="font-normal text-muted-foreground">{plan ?? 'no plan'}</span>
+                </Button>
+              ))}
+            </div>
+          </div>
+        )}
+      </div>
+    </section>
+  )
+}
+
+export function ConversationView(props: {
+  turns: Turn[]
+  finished: boolean
+  edit: string | null // the reply as Meera changes it, or null while she reads the draft
+  editing: boolean
+  onEdit: (text: string) => void
+  onToggleEdit: () => void
+  onFinish: () => void
+  onReopen: () => void
+  onFollowUp: () => void
+}) {
+  const { turns, finished, edit, editing } = props
+  const turn = turns.at(-1)!
+  const { result } = turn
+  const { reply, note, checks, retry } = result.draft
+  const state = stateOf(judged(result))
+  const failed = checks.flatMap((check) => check.problems)
+  const notChecked =
+    result.gate?.allow === false
+      ? `the gate refused this message, because: ${result.gate.reason}`
+      : result.account && NOT_CHECKED[result.account.status]
+
+  return (
+    <section aria-label="Conversation" className="min-h-0 overflow-y-auto">
+      {finished ? (
+        <Verdict title="Finished" about="A new message from them brings it back too." tone="bg-secondary">
+          <Button variant="outline" className="h-11 text-[15px]" onClick={props.onReopen}>
+            Bring it back
+          </Button>
+        </Verdict>
+      ) : (
+        <Verdict title={NAMES[state]} about={reason(result)} tone={TONES[state]}>
+          <Button
+            className={failed.length ? ALT : state === 'person' ? 'h-11 bg-background text-[15px] text-foreground hover:bg-background/85' : ACT}
+            onClick={props.onFinish}
+          >
+            {failed.length ? 'Copy anyway and finish' : 'Copy reply and finish'}
+            {failed.length === 0 && <Key>C</Key>}
+          </Button>
+          <Button className={ALT} aria-pressed={editing} onClick={props.onToggleEdit}>
+            {editing ? 'Done editing' : 'Edit'}
+          </Button>
+        </Verdict>
+      )}
+      <div className="max-w-[820px] space-y-6 px-[clamp(18px,3vw,40px)] pt-6 pb-10">
+        {turn.id === null && (
+          <p role="alert" className="rounded-[10px] bg-bad px-4.5 py-3.5 text-destructive">
+            This draft could not be saved. Copy what you need before you leave the page.
+          </p>
+        )}
+        {turns.slice(0, -1).map((before, i) => (
+          <div key={before.id ?? i} className="space-y-3">
+            <Message>{before.message}</Message>
+            <p className="border-l-2 pl-4 text-[15px] break-words whitespace-pre-wrap text-muted-foreground">
+              {before.feedback?.sent ?? before.result.draft.reply}
+            </p>
+          </div>
+        ))}
+        <Message>{turn.message}</Message>
+        {notChecked && (
+          <p role="note" className="rounded-[10px] bg-bad px-4.5 py-3.5 break-words">
+            <b className="font-semibold">Account not checked:</b> {notChecked}
+          </p>
+        )}
+        <div>
+          <h3 className="mb-2.5 text-sm font-semibold">{edit === null ? 'Draft reply' : 'Your reply'}</h3>
+          {editing ? (
+            <>
+              <label htmlFor="edit" className="text-sm text-muted-foreground">
+                What you send is saved beside the draft, so the misses can be studied. The proof covers the original only.
+              </label>
+              <Textarea
+                id="edit"
+                autoFocus
+                maxLength={10_000}
+                className="mt-2 text-lg leading-relaxed md:text-lg"
+                value={edit ?? reply}
+                onChange={(e) => props.onEdit(e.target.value)}
+              />
+            </>
+          ) : (
+            <p className="text-xl leading-[1.75] break-words whitespace-pre-wrap">{edit ?? reply}</p>
+          )}
+          {failed.length > 0 && (
+            <div role="alert" className="mt-4 rounded-[10px] bg-bad px-4.5 py-3.5">
+              <b className="font-semibold">
+                {retry === 'done' ? 'Checks failed after one retry.' : 'Checks failed, and the retry could not run.'}
+              </b>
+              <ul className="mt-1 list-disc pl-5 text-[15px] break-words">
+                {failed.map((problem, i) => (
+                  <li key={i}>{problem}</li>
+                ))}
+              </ul>
+            </div>
+          )}
+          {note && (
+            <p className="mt-4.5 text-[15px] break-words text-muted-foreground">
+              <b className="font-semibold text-foreground">For you, Meera:</b> {note}
+            </p>
+          )}
+        </div>
+        {finished && turn.id && <FeedbackForm key={turn.id} turn={turn.id} given={turn.feedback} />}
+        {turn.id && (
+          <Button variant="outline" className="h-11 text-[15px]" onClick={props.onFollowUp}>
+            They wrote again
+          </Button>
+        )}
+      </div>
+    </section>
+  )
+}

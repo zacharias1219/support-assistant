@@ -234,3 +234,10 @@ Still unsure:  Qwen also judges the eval, so both share its 100 requests a day.
 ## 2026-12-24 · the new look
 Decision:      Richard approved three tasks (D-T1 to D-T3) from the clickable design. The desk comes before the findings
                are put on screen, so that screen is built once.
+
+## 2026-12-24 · D-T1 · the new desk
+Built:         the approved design as the live screen. Several messages can be written at once. Walked from pasted to
+               finished with the keyboard only; it was still finished after a reload.
+Decision:      proof numbers belong to the sources for now, not to sentences. That comes with D-T2. The Results page
+               comes with D-T3, so its button is not shown yet. After a blocked copy nothing is finished by itself.
+Kept:          the customer's email is not stored, so after a reload it must be typed again for a follow-up.

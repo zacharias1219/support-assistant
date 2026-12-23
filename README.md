@@ -5,7 +5,9 @@ and the plan in .genesis/PLAN.md. Built so far: pasting a message
 gives a draft with its label, confidence and sources, and shows the pieces found, the time and the cost. Five
 plain-code checks run on every draft (`app/checks.py`). A draft that fails is written once more, and if it fails again
 the page says "Checks failed". Conversations are kept, a follow-up uses the earlier messages, and Meera can rate each
-draft. What is stored has no emails or phone numbers, and never enters the knowledge base.
+draft. The desk sorts open conversations into ready to send, check first and needs a person, and copying a reply
+finishes one. Every message passes a gate (`app/gate.py`). With the customer's email, and `ACCOUNTS_READONLY_URL` in
+`.env`, an account question is looked into with read-only lookups (`app/investigate.py`). What is stored has no emails or phone numbers, and never enters the knowledge base.
 
 ## Run it
 

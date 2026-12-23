@@ -83,7 +83,8 @@ def test_conversations_are_listed_by_last_use_and_read_back(conn, client):
     b = ask(client, "second one")["conversation"]
     again = ask(client, "more", a)
     assert again["conversation"] == a
-    assert client.get("/api/conversations").json() == [{"id": a, "title": "first one"}, {"id": b, "title": "second one"}]
+    listed = client.get("/api/conversations").json()
+    assert [(c["id"], c["title"]) for c in listed] == [(a, "first one"), (b, "second one")]
     turns = read(client, a)
     assert [t["message"] for t in turns] == ["first one", "more"]
     assert turns[1]["result"] == again["result"] and turns[1]["feedback"] is None

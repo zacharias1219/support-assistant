@@ -29,6 +29,12 @@ export function pieceName(piece: Piece) {
   return piece.kind === 'doc' ? piece.source : `Past conversation ${piece.id}`
 }
 
+/** plan.growth.price becomes "Growth price". */
+export function factName(id: string) {
+  const words = id.replace(/^plan\./, '').replace(/[._]/g, ' ')
+  return words.charAt(0).toUpperCase() + words.slice(1)
+}
+
 export const RATINGS = ['good', 'bad', 'sent something else'] as const
 
 export type Feedback = { rating: (typeof RATINGS)[number]; reason: string; sent: string | null }
@@ -36,14 +42,35 @@ export type Feedback = { rating: (typeof RATINGS)[number]; reason: string; sent:
 /** One customer message and its draft. Without an id it could not be saved. */
 export type Turn = { id: string | null; message: string; result: Result; feedback: Feedback | null }
 
-export type Conversation = { id: string; title: string }
+/** Why a draft can be sent, or not yet. */
+type Judged = { needs: Result['draft']['needs']; confidence: Result['draft']['confidence']; failed: boolean }
+
+export type Conversation = Judged & {
+  id: string
+  title: string
+  updated: string
+  finished: string | null
+  workspace: string | null
+}
+
+export type State = 'ready' | 'check' | 'person'
+
+export function stateOf({ needs, confidence, failed }: Judged): State {
+  if (needs === 'ops' || needs === 'bug') return 'person'
+  return needs === 'kb' && confidence !== 'not sure' && !failed ? 'ready' : 'check'
+}
+
+export function judged(result: Result): Judged {
+  const { needs, confidence, checks } = result.draft
+  return { needs, confidence, failed: checks.some((check) => check.problems.length > 0) }
+}
 
 export type Answer = { turn: Turn; conversation: string } | { choose: Workspace[] } | { problem: string } | { wait: number } | 'closed'
 
 const NO_ANSWER = 'The app did not answer. Your message is still here, so try again.'
 
-const json = (body: unknown) => ({
-  method: 'POST',
+const json = (body: unknown, method = 'POST') => ({
+  method,
   headers: { 'Content-Type': 'application/json' },
   body: JSON.stringify(body),
 })
@@ -66,12 +93,17 @@ export async function saveFeedback(turn: string, feedback: Feedback): Promise<bo
   }
 }
 
-export async function requestDraft(asked: {
-  message: string
-  conversation: string | null
-  email: string
-  workspace: string | null
-}): Promise<Answer> {
+export async function saveFinished(conversation: string, finished: boolean): Promise<boolean> {
+  try {
+    return (await fetch(`/api/conversations/${conversation}/finished`, json({ finished }, 'PUT'))).ok
+  } catch {
+    return false
+  }
+}
+
+export type Asked = { message: string; conversation: string | null; email: string; workspace: string | null }
+
+export async function requestDraft(asked: Asked): Promise<Answer> {
   const { message } = asked
   try {
     const r = await fetch('/api/draft', json(asked))

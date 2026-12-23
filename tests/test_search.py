@@ -68,7 +68,7 @@ def test_the_page_gets_queries_pieces_and_seconds(conn, groq, client):
     groq.reply = {"queries": ["550 5.7.26"]}
     r = client.post("/api/draft", json={"message": "bounce 550 5.7.26 ??"}).json()["result"]
     assert r["queries"] == ["550 5.7.26"] and r["pieces"][0]["id"] == "spf" and len(r["pieces"]) == 8
-    assert set(r["seconds"]) == {"understand", "search", "write"}
+    assert set(r["seconds"]) == {"understand", "account", "search", "write"}
 
 
 @pytest.mark.parametrize("message", ["", "   ", "x" * 10_001])

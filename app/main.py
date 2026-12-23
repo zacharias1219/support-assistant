@@ -185,6 +185,19 @@ def read_conversation(conversation: UUID):
     return found
 
 
+class Finished(BaseModel):
+    finished: bool
+
+
+@app.put("/api/conversations/{conversation}/finished")
+def finish_conversation(conversation: UUID, body: Finished):
+    with store("This was not saved. Try again.") as conn:
+        found = conversations.finish(conn, conversation, body.finished)
+    if not found:
+        raise HTTPException(404, "This conversation does not exist.")
+    return {"ok": True}
+
+
 class Feedback(BaseModel):
     rating: Literal["good", "bad", "sent something else"]
     reason: str = Field(default="", max_length=2_000)
