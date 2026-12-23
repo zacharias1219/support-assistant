@@ -1,9 +1,12 @@
 """Shared fakes. conn needs DATABASE_URL and works in a schema of its own, so real cards are never touched."""
 
 import json
+import os
+from pathlib import Path
 
 import httpx
 import numpy as np
+import psycopg
 import pytest
 from fastapi.testclient import TestClient
 
@@ -40,6 +43,7 @@ CARDS = [
 def no_real_traces(monkeypatch):
     monkeypatch.delenv("LANGFUSE_PUBLIC_KEY", raising=False)
     monkeypatch.delenv("LANGFUSE_SECRET_KEY", raising=False)
+    monkeypatch.delenv("ACCOUNTS_READONLY_URL", raising=False)
 
 
 @pytest.fixture
@@ -63,6 +67,25 @@ def conn(monkeypatch):
         yield c
     with real_connect() as c:
         c.execute("DROP SCHEMA search_test CASCADE")
+
+
+@pytest.fixture(scope="session")
+def account_data():
+    """Larkline's made-up customers in a schema of their own. Returns the address that reads them."""
+    url = os.environ["DATABASE_URL"]
+    with psycopg.connect(url) as c:
+        c.execute("DROP SCHEMA IF EXISTS accounts_test CASCADE")
+        c.execute("CREATE SCHEMA accounts_test")
+        c.execute("SET search_path TO accounts_test")
+        c.execute((Path(__file__).parents[1] / "environment" / "accounts" / "larkline.sql").read_text(encoding="utf-8"))
+    yield f"{url}{'&' if '?' in url else '?'}options=-csearch_path%3Daccounts_test"
+    with psycopg.connect(url) as c:
+        c.execute("DROP SCHEMA accounts_test CASCADE")
+
+
+@pytest.fixture
+def accounts_on(account_data, monkeypatch):
+    monkeypatch.setenv("ACCOUNTS_READONLY_URL", account_data)
 
 
 @pytest.fixture

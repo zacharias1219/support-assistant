@@ -2,13 +2,17 @@ import { useEffect, useRef, useState } from 'react'
 import { DraftCard } from '@/components/draft-card'
 import { Pieces } from '@/components/pieces'
 import { Button } from '@/components/ui/button'
+import { Input } from '@/components/ui/input'
 import { Textarea } from '@/components/ui/textarea'
-import { get, requestDraft, type Conversation, type Turn } from '@/lib'
+import { get, requestDraft, type Conversation, type Turn, type Workspace } from '@/lib'
 
 const MINUTE_LIMIT = 120 // Groq's minute limit clears within this many seconds; a longer wait is the day limit
 
 export function PasteScreen({ onClosed }: { onClosed: () => void }) {
   const [message, setMessage] = useState('')
+  const [email, setEmail] = useState('')
+  const [workspace, setWorkspace] = useState<string | null>(null) // picked, when the email has several
+  const [choices, setChoices] = useState<Workspace[]>([])
   const [notice, setNotice] = useState('')
   const [error, setError] = useState('')
   const [busy, setBusy] = useState(false)
@@ -28,6 +32,9 @@ export function PasteScreen({ onClosed }: { onClosed: () => void }) {
   function start(id: string | null) {
     latest.current++
     setMessage('')
+    setEmail('')
+    setWorkspace(null)
+    setChoices([])
     setNotice('')
     setError('')
     setBusy(false)
@@ -60,13 +67,15 @@ export function PasteScreen({ onClosed }: { onClosed: () => void }) {
     }
   }
 
-  async function send() {
+  async function send(picked = workspace) {
     if (!message.trim()) return setNotice('Paste a message first.')
     const run = ++latest.current
+    const asked = { message, conversation, email, workspace: picked }
+    setChoices([])
     setError('')
     setBusy(true)
     setNotice('Drafting a reply.')
-    let answer = await requestDraft(message, conversation)
+    let answer = await requestDraft(asked)
     if (run === latest.current && answer !== 'closed' && 'wait' in answer && answer.wait <= MINUTE_LIMIT) {
       for (let left = answer.wait; left > 0; left--) {
         setNotice(`Waiting for Groq's limit, ${left} s. Then it tries once more.`)
@@ -74,7 +83,7 @@ export function PasteScreen({ onClosed }: { onClosed: () => void }) {
         if (run !== latest.current) return
       }
       setNotice('Drafting a reply.')
-      answer = await requestDraft(message, conversation)
+      answer = await requestDraft(asked)
     }
     if (answer !== 'closed' && 'turn' in answer) void refresh()
     if (run !== latest.current) return
@@ -86,7 +95,8 @@ export function PasteScreen({ onClosed }: { onClosed: () => void }) {
       setTurns((before) => [...before, turn])
       remember(answer.conversation)
       setMessage('')
-    } else if ('problem' in answer) setError(answer.problem)
+    } else if ('choose' in answer) setChoices(answer.choose)
+    else if ('problem' in answer) setError(answer.problem)
     else if (answer.wait <= MINUTE_LIMIT) setError('Groq is still at its limit. Your message is still here, so try again in a minute.')
     else {
       const back = new Date(Date.now() + answer.wait * 1000).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })
@@ -136,7 +146,41 @@ export function PasteScreen({ onClosed }: { onClosed: () => void }) {
             value={message}
             onChange={(e) => setMessage(e.target.value)}
           />
-          <Button className="h-11" disabled={busy} onClick={send}>
+          <Input
+            className="h-11"
+            type="email"
+            aria-label="Customer's email"
+            placeholder="Customer's email, to check their account (optional)"
+            autoComplete="off"
+            value={email}
+            onChange={(e) => {
+              setEmail(e.target.value)
+              setWorkspace(null)
+              setChoices([])
+            }}
+          />
+          {choices.length > 0 && (
+            <div role="group" aria-label="Workspaces" className="space-y-3 rounded-xl border px-5 py-4">
+              <p>This email has {choices.length} workspaces. Which one is this about?</p>
+              <div className="flex flex-wrap gap-2">
+                {choices.map(({ id, name, plan }) => (
+                  <Button
+                    key={id}
+                    variant="outline"
+                    className="h-auto min-h-11 max-w-full whitespace-normal break-words font-normal"
+                    onClick={() => {
+                      setWorkspace(id)
+                      void send(id)
+                    }}
+                  >
+                    {name}, {plan ?? 'no plan'}
+                  </Button>
+                ))}
+              </div>
+              <p className="text-sm text-muted-foreground">Nothing in these accounts is read until you choose.</p>
+            </div>
+          )}
+          <Button className="h-11" disabled={busy} onClick={() => send()}>
             {turns.length ? 'Draft a follow-up' : 'Draft a reply'}
           </Button>
           <p role="status" className="text-muted-foreground">

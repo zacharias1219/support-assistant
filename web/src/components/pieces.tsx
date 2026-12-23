@@ -16,14 +16,21 @@ export function Pieces({ result, busy }: { result: Result | null; busy: boolean 
   if (busy) return <p className="text-muted-foreground">Reading the message, searching and writing.</p>
   if (!result) return <p className="text-muted-foreground">The steps, the pieces found and the cost appear here.</p>
 
-  const { gate, queries, pieces, draft, seconds, tokens, cost } = result
-  const total = seconds.understand + seconds.search + seconds.write
+  const { gate, account, queries, pieces, draft, seconds, tokens, cost } = result
+  const total = seconds.understand + (seconds.account ?? 0) + seconds.search + seconds.write
   const written = tokens.write.in + tokens.write.out
   return (
     <>
       <ol>
         {gate && <Step name={gate.allow ? 'Gate: allowed' : 'Gate: refused'} detail={gate.reason} />}
         <Step name="Understand" detail={queries.map((q) => `“${q}”`).join(', ')} seconds={seconds.understand} />
+        {account && (
+          <Step
+            name={account.status === 'found' ? 'Account' : 'Account: not checked'}
+            detail={account.workspace ? `${account.workspace.name}, ${account.workspace.plan ?? 'no plan'}` : account.status}
+            seconds={seconds.account}
+          />
+        )}
         <Step name="Search" detail={`${pieces.length} pieces`} seconds={seconds.search} />
         <Step name={draft.retry === 'done' ? 'Write, twice' : 'Write'} detail={`${written.toLocaleString('en')} tokens`} seconds={seconds.write} />
         <li className="border-t py-2">

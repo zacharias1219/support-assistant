@@ -2,7 +2,7 @@ import { useState } from 'react'
 import { Badge } from '@/components/ui/badge'
 import { Button } from '@/components/ui/button'
 import { FeedbackForm } from '@/components/feedback-form'
-import { pieceName, type Result, type Turn } from '@/lib'
+import { pieceName, type AccountStatus, type Result, type Turn } from '@/lib'
 
 const NEEDS = {
   kb: 'nothing else',
@@ -10,6 +10,13 @@ const NEEDS = {
   ops: 'Tara (ops)',
   bug: 'engineering (bug)',
   unknown: 'your judgement',
+}
+
+const NOT_CHECKED: Partial<Record<AccountStatus, string>> = {
+  unclear: 'the app could not tell whether it is needed.',
+  'no email': "add the customer's email and draft again.",
+  'unknown email': 'no customer has exactly this email.',
+  unavailable: 'data unavailable.',
 }
 
 function Source({ result, index }: { result: Result; index: number }) {
@@ -39,6 +46,10 @@ function Source({ result, index }: { result: Result; index: number }) {
 export function DraftCard({ turn }: { turn: Turn }) {
   const { result } = turn
   const { reply, note, needs, confidence, citations, checks, retry } = result.draft
+  const notChecked =
+    result.gate?.allow === false
+      ? `the gate refused this message, because: ${result.gate.reason}`
+      : result.account && NOT_CHECKED[result.account.status]
   const failed = checks.filter((check) => check.problems.length > 0)
   const [open, setOpen] = useState<number | null>(null)
   const [copied, setCopied] = useState('Copy reply')
@@ -57,9 +68,9 @@ export function DraftCard({ turn }: { turn: Turn }) {
           </ul>
         </div>
       )}
-      {result.gate?.allow === false && (
-        <div role="note" className="bg-warn px-5 py-3 text-warn-foreground first:rounded-t-xl">
-          <b>Account not checked.</b> The gate refused this message: <span className="break-words">{result.gate.reason}</span>
+      {notChecked && (
+        <div role="note" className="break-words bg-warn px-5 py-3 text-warn-foreground first:rounded-t-xl">
+          <b>Account not checked:</b> {notChecked}
         </div>
       )}
       <div className="flex flex-wrap items-center gap-2 px-5 py-3">

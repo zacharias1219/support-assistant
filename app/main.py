@@ -16,7 +16,7 @@ from fastapi.responses import JSONResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 
-from app import conversations, db, embedding, facts, gate, llm, trace
+from app import accounts, conversations, db, embedding, facts, gate, llm, trace
 from app.search import search
 from app.understand import understand
 from app.write import write_checked
@@ -94,6 +94,8 @@ def store(problem: str):
 class Message(BaseModel):
     message: str = Field(min_length=1, max_length=10_000, pattern=r"\S")
     conversation: UUID | None = None  # none starts a new conversation
+    email: str = Field(default="", max_length=320)  # the customer's, typed by Meera; without it no account is checked
+    workspace: str | None = Field(default=None, max_length=50)  # her choice, when the email has several
 
 
 @app.post("/api/draft")
@@ -101,6 +103,9 @@ def draft(body: Message, request: Request):
     conversation = body.conversation or uuid4()
     with trace.step("draft", "chain", input=body.message) as span:
         result = make_draft(body, request)
+        if "choose" in result:  # nothing is drafted until Meera picks a workspace
+            span.update(output="asked which workspace")
+            return result
         span.update(output=result["draft"], metadata={"seconds": result["seconds"], "cost": result["cost"]})
         trace_id = trace.current()
     try:
@@ -125,6 +130,10 @@ def make_draft(body: Message, request: Request) -> dict:
         queries, first, understand_tokens = understand(body.message, earlier)
         gated, gate_tokens = asked.result()
     understood = time.perf_counter()
+    account = accounts.find(gated, first, body.email, body.workspace)
+    if account["status"] == "choose":
+        return {"choose": account["workspaces"]}
+    looked = time.perf_counter()
     with trace.step("search", "retriever", input=queries) as span, store(unavailable) as conn:
         pieces = search(conn, state.embedder, queries)
         span.update(output=[{key: piece[key] for key in ("id", "source", "date")} for piece in pieces])
@@ -139,13 +148,15 @@ def make_draft(body: Message, request: Request) -> dict:
         raise HTTPException(503, f"Drafting is unavailable, so nothing was drafted. {KEPT}") from error
     return {
         "gate": gated,
+        "account": account,
         "queries": queries,
         "pieces": pieces,
         "draft": written,
         "facts": {c["id"]: state.facts[c["id"]] for c in written["citations"] if c["id"] in state.facts},
         "seconds": {
             "understand": understood - started,
-            "search": searched - understood,
+            "account": looked - understood,
+            "search": searched - looked,
             "write": time.perf_counter() - searched,
         },
         "tokens": {"gate": gate_tokens, "understand": understand_tokens, "write": write_tokens},
