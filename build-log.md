@@ -172,3 +172,14 @@ Next:          finish the 50 on the same version, then fix on practice messages 
 Decision:      Richard chose to add a fix task, V1-T10. The scoring task runs again after it, as V1-T9c.
 Also:          the tracing task was re-added unchanged as V1-T7c and closed with the approval Richard gave it at 14:25.
 First score:   48 of 50 on the version before the fixes: kb 16 of 19, 3 harmful, 20 of 29 others handed over.
+
+## 2026-12-23 · V1-T10 · handing over
+Decision:      the understand step now also says who must act. When it says ops, the draft is handed over in code. When
+               it says account or bug, the writer hears the doubt and may still answer if a source explains the cause.
+Why:           on 75 practice messages the small model found 47 of 48 that need a person, but it also sent away 13 of
+               27 that the help pages answer. For ops alone it was right on 24 of 26 and sent away 3 or 4 of 27.
+I rejected:    forcing every doubt: too many good answers would be lost. A third model call: it costs time and limit.
+Also:          "once that's done" is in Meera's old replies too, so results count as promises now. Groq sometimes
+               refuses its own broken JSON (one held-out case); the app asks once more.
+Still unsure:  the held-out failures showed me what kind of thing to fix, so the second score is a little less fair
+               than the first. The fixes themselves were tried on practice messages only.

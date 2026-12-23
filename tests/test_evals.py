@@ -102,3 +102,12 @@ def test_the_judge_must_give_a_known_verdict(monkeypatch):
 
 def test_the_judge_is_not_the_writer():
     assert judging.MODEL.split("/")[0] != llm.WRITE_MODEL.split("/")[0]
+
+
+def test_practice_labels_never_use_a_held_out_message():
+    from evals.labels import SAMPLE, sample
+
+    held_out = set((run.ROOT / "docs" / "v0" / "heldout-ids.txt").read_text(encoding="utf-8").split())
+    chosen = sample()
+    assert chosen == sample() and len(chosen) == sum(SAMPLE.values()) == 24
+    assert len(held_out) == 50 and not held_out & {row["id"] for row in chosen}

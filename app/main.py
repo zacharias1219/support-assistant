@@ -118,14 +118,14 @@ def make_draft(body: Message, request: Request) -> dict:
         with store(unavailable) as conn:
             earlier = conversations.history(conn, body.conversation)
     started = time.perf_counter()
-    queries, understand_tokens = understand(body.message, earlier)
+    queries, first, understand_tokens = understand(body.message, earlier)
     understood = time.perf_counter()
     with trace.step("search", "retriever", input=queries) as span, store(unavailable) as conn:
         pieces = search(conn, state.embedder, queries)
         span.update(output=[{key: piece[key] for key in ("id", "source", "date")} for piece in pieces])
     searched = time.perf_counter()
     try:
-        written, write_tokens = write_checked(body.message, pieces, state.facts, state.unconfirmed, earlier)
+        written, write_tokens = write_checked(body.message, pieces, state.facts, state.unconfirmed, earlier, first)
     except llm.RateLimited as error:
         log.warning("write failed: %s", error)
         raise HTTPException(429, "Groq's limit is used up.", headers={"Retry-After": str(error.seconds)}) from error

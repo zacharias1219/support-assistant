@@ -52,19 +52,20 @@ def patient(call, *args):
             time.sleep(error.seconds + 1)
 
 
-def draft(question: str, embedder, confirmed: dict[str, str], unconfirmed: list[str]) -> dict:
-    """What the app does for one message, with its time and cost. Waiting for a limit is not counted."""
+def draft(question: str, embedder, confirmed: dict[str, str], unconfirmed: list[str], without: str = "") -> dict:
+    """What the app does for one message, with its time and cost. Waiting for a limit is not counted.
+    without is a card to leave out: a practice message must not find its own old answer."""
     started = time.perf_counter()
-    queries, asked = understand(question)
+    queries, first, asked = understand(question)
     if not asked["in"]:
         raise llm.Unavailable("understand did not answer")  # the app would go on, but the score would not be fair
     with db.connect() as conn:
-        pieces = search(conn, embedder, queries)
+        pieces = [piece for piece in search(conn, embedder, queries) if piece["id"] != without]
     found = time.perf_counter()
 
     def write():
         begun = time.perf_counter()
-        written, used = write_checked(question, pieces, confirmed, unconfirmed)
+        written, used = write_checked(question, pieces, confirmed, unconfirmed, first=first)
         return written, used, time.perf_counter() - begun
 
     written, used, seconds = patient(write)

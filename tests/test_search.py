@@ -42,7 +42,7 @@ def test_odd_characters_are_searched_not_run(conn):
 
 def test_understand_gives_one_to_three_queries(groq):
     groq.reply = {"queries": ["one", " two ", "", 3, "three", "four"]}
-    assert understand("msg") == (["one", "two", "three"], {"in": 160, "out": 40})
+    assert understand("msg") == (["one", "two", "three"], None, {"in": 160, "out": 40})
     assert groq.sent["model"] == "openai/gpt-oss-20b"
 
 

@@ -51,26 +51,25 @@ def _ask(model: str, messages: list[dict], max_tokens: int) -> tuple[dict, dict]
     key = os.environ.get("GROQ_API_KEY")
     if not key:
         raise Unavailable("GROQ_API_KEY is not set")
+    body = {
+        "model": model,
+        "messages": messages,
+        "response_format": {"type": "json_object"},
+        "max_completion_tokens": max_tokens,
+        "reasoning_effort": "low",
+        "temperature": 0,
+    }
     try:
-        response = httpx.post(
-            URL,
-            headers={"Authorization": f"Bearer {key}"},
-            json={
-                "model": model,
-                "messages": messages,
-                "response_format": {"type": "json_object"},
-                "max_completion_tokens": max_tokens,
-                "reasoning_effort": "low",
-                "temperature": 0,
-            },
-            timeout=20,
-        )
+        response = httpx.post(URL, headers={"Authorization": f"Bearer {key}"}, json=body, timeout=20)
+        if response.status_code == 400 and "json_validate_failed" in response.text:
+            # The model wrote broken JSON. Asked again, it mostly does not.
+            response = httpx.post(URL, headers={"Authorization": f"Bearer {key}"}, json=body, timeout=20)
         if response.status_code == 429:
             raise RateLimited(math.ceil(float(response.headers.get("retry-after", 60))))
         response.raise_for_status()
-        body = response.json()
-        answer = json.loads(body["choices"][0]["message"]["content"])
-        usage = {"in": body["usage"]["prompt_tokens"], "out": body["usage"]["completion_tokens"]}
+        got = response.json()
+        answer = json.loads(got["choices"][0]["message"]["content"])
+        usage = {"in": got["usage"]["prompt_tokens"], "out": got["usage"]["completion_tokens"]}
     except httpx.HTTPStatusError as error:
         raise Unavailable(f"HTTP {error.response.status_code}") from error
     except (httpx.HTTPError, ValueError, KeyError, IndexError, TypeError) as error:

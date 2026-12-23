@@ -13,6 +13,18 @@ CONFIDENCE = ("high", "medium", "not sure")
 MAX_CITATIONS = 8
 LONGEST_WAIT = 6  # seconds a second try may wait for Groq, so that a draft stays under 10 seconds (NFR-1)
 
+# What the writer is told when the understand step thinks that a person must act.
+UNSURE_CAUSE = (
+    "They think that this needs {who}. Choose \"kb\" only if a fact or piece explains exactly what this customer "
+    "describes. A list of possible causes does not. You may still share one or two things to check."
+)
+FIRST_READER = {
+    "ops": "Someone in operations must act on this, so needs is \"ops\". Say that the team will look at it. You may add "
+    "what the customer can do on their own.",
+    "account": UNSURE_CAUSE.format(who="a look at this customer's data (\"account\")"),
+    "bug": UNSURE_CAUSE.format(who="an engineer (\"bug\")"),
+}
+
 SYSTEM = """You draft replies for Meera, support lead at Larkline, a tool that sends cold email campaigns. Meera \
 edits and sends them. Today is {today}.
 
@@ -38,7 +50,8 @@ the question, or when it is about an unconfirmed topic.
 unbroken stretch without "...", as short as possible.
 
 Rules for the reply:
-- Never promise anything: no refund, no date, no fix. Say who will look at it.
+- Never promise anything: no refund, no date, no fix, no result, no news when it is done. Say who will look at it and \
+stop there.
 - You cannot see the customer's account. Say "you mentioned", never "I see" or "I checked".
 - Never calculate an amount or a total, and never write a formula. Give only amounts written in the facts. \
 For annual billing say "2 months free", never a price.
@@ -54,18 +67,24 @@ UNCONFIRMED TOPICS
 
 
 def write_checked(
-    message: str, pieces: list[dict], facts: dict[str, str], unconfirmed: list[str], earlier: Sequence[dict] = ()
+    message: str,
+    pieces: list[dict],
+    facts: dict[str, str],
+    unconfirmed: list[str],
+    earlier: Sequence[dict] = (),
+    first: str | None = None,
 ) -> tuple[dict, dict]:
-    """A draft that went through the checks, with one more try if any failed, and the tokens of all tries."""
+    """A draft that went through the checks, with one more try if any failed, and the tokens of all tries.
+    first is who the understand step thinks must act."""
     sources = {**facts, **{piece["id"]: piece["text"] for piece in pieces}}
     said = customer_words(message, earlier)
-    draft, usage = write(message, pieces, facts, unconfirmed, earlier)
+    draft, usage = write(message, pieces, facts, unconfirmed, earlier, None, first)
     results = run_checks(draft, said, sources, facts)
     first_problems = problems(results)
     retry = None
     if first_problems:
         try:
-            again, more = write_again(message, pieces, facts, unconfirmed, earlier, (draft, first_problems))
+            again, more = write_again(message, pieces, facts, unconfirmed, earlier, (draft, first_problems), first)
         except llm.Unavailable as error:
             log.warning("second try failed: %s", error)
             retry = "unavailable"
@@ -113,7 +132,7 @@ def old_price_rule(message: str) -> str:
     return (
         f"The customer does not say they subscribed before 2026-09-01. Do not write $99 anywhere, not even to say it is "
         f"wrong, and do not cite {checks.OLD_PRICE_FACT}. A new customer pays $129. Only if they say they already pay for Growth, "
-        "ask when they subscribed, without naming the old amount."
+        "do not say what their price is, and ask when they subscribed, without naming the old amount."
     )
 
 
@@ -128,6 +147,7 @@ def write(
     unconfirmed: list[str],
     earlier: Sequence[dict] = (),
     rejected: tuple[dict, list[str]] | None = None,
+    first: str | None = None,
 ) -> tuple[dict, dict]:
     """One structured draft, not checked yet, and the tokens it used."""
     system = SYSTEM.format(
@@ -142,12 +162,16 @@ def write(
         user += f"EARLIER IN THIS CONVERSATION\n{json.dumps(earlier, ensure_ascii=False)}\n\n"
     user += f"CUSTOMER MESSAGE\n{json.dumps(message, ensure_ascii=False)}"
     user += f"\n\nOLD PRICE\n{old_price_rule(customer_words(message, earlier))}"
+    if first in FIRST_READER:
+        user += f"\n\nFIRST READER\n{FIRST_READER[first]}"
     if rejected:
         draft, why = rejected
         user += f"\n\nYOUR LAST DRAFT\n{json.dumps(draft, ensure_ascii=False)}\n\nIt was rejected. Fix each of these and answer again:\n"
         user += "\n".join(f"- {problem}" for problem in why)
     answer, usage = llm.complete_json("write", llm.WRITE_MODEL, system, user, max_tokens=1500)
     draft = tidy(answer)
+    if first == "ops":  # a person must act, whatever the help pages say
+        draft.update(needs="ops", confidence="not sure")
     sources = {**facts, **{piece["id"]: piece["text"] for piece in pieces}}
     draft["citations"] = [checks.named_right(citation, sources) for citation in draft["citations"]]
     return draft, usage

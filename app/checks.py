@@ -19,7 +19,9 @@ WITHIN = re.compile(rf"\b(?:within|in the next) (?:{COUNT} )?(?:(?:business|work
 PROMISES = re.compile(
     rf"\bguarantee[ds]?\b|\b(?:i|we) promise\b|\bby (?:the )?(?:{DAY}|tomorrow|tonight|today|end of|next week)\b"
     r"|\b(?:we|i)(?: will|'ll) (?:refund|fix)\b|\bwill (?:be|get) (?:fixed|refunded)\b"
-    r"|\byou(?: will|'ll) (?:get|receive) (?:a|your|the)(?: full)? (?:refund|money)\b|\bback up by\b",
+    r"|\byou(?: will|'ll) (?:get|receive) (?:a|your|the)(?: full)? (?:refund|money)\b|\bback up by\b"
+    r"|\b(?:once|when|as soon as) (?:that|it|this)(?:'s| is| has been) (?:done|fixed|resolved|sorted|completed?)\b"
+    r"|\b(?:we|i|team|someone)\b[^.!?]*\b(?:get|have) (?:it|this|that|you|your \w+) (?:back|fixed|resolved|sorted|working)\b",
     re.I,
 )
 
