@@ -10,7 +10,12 @@ URL = "https://api.groq.com/openai/v1/chat/completions"
 UNDERSTAND_MODEL = "openai/gpt-oss-20b"
 WRITE_MODEL = "openai/gpt-oss-120b"
 # Dollars per million tokens, in and out. https://console.groq.com/docs/models, 2026-12-23
-PRICES = {UNDERSTAND_MODEL: (0.17, 0.36), WRITE_MODEL: (0.33, 0.71)}
+PRICES = {
+    UNDERSTAND_MODEL: (0.17, 0.36),
+    WRITE_MODEL: (0.33, 0.71),
+    "openai/gpt-oss-safeguard-20b": (0.17, 0.36),
+    "qwen/qwen3.8-27b": (0.80, 4.00),
+}
 
 
 class Unavailable(Exception):

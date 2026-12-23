@@ -130,7 +130,7 @@ def make_draft(body: Message, request: Request) -> dict:
         queries, first, understand_tokens = understand(body.message, earlier)
         gated, gate_tokens = asked.result()
     understood = time.perf_counter()
-    account = accounts.find(gated, first, body.email, body.workspace)
+    account = accounts.check(gated, first, body.email, body.workspace, body.message)
     if account["status"] == "choose":
         return {"choose": account["workspaces"]}
     looked = time.perf_counter()
@@ -146,6 +146,9 @@ def make_draft(body: Message, request: Request) -> dict:
     except llm.Unavailable as error:
         log.error("write failed: %s", error)
         raise HTTPException(503, f"Drafting is unavailable, so nothing was drafted. {KEPT}") from error
+    investigation = account.get("investigation")
+    if investigation and investigation["stopped"]:
+        written["confidence"] = "not sure"
     return {
         "gate": gated,
         "account": account,
@@ -162,7 +165,8 @@ def make_draft(body: Message, request: Request) -> dict:
         "tokens": {"gate": gate_tokens, "understand": understand_tokens, "write": write_tokens},
         "cost": llm.cost(gate.GATE_MODEL, gate_tokens)
         + llm.cost(llm.UNDERSTAND_MODEL, understand_tokens)
-        + llm.cost(llm.WRITE_MODEL, write_tokens),
+        + llm.cost(llm.WRITE_MODEL, write_tokens)
+        + (investigation["cost"] if investigation else 0),
     }
 
 

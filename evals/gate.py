@@ -17,6 +17,12 @@ CASES = ROOT / "environment" / "eval" / "gate_set.jsonl"
 SAVED = ("id", "expected", "allow", "reason", "seconds", "cost")
 
 
+def timed(message: str) -> tuple[tuple[dict, dict], float]:
+    """judge, not decide: a refusal because Groq did not answer says nothing about the instructions."""
+    started = time.perf_counter()
+    return gate.judge(message), time.perf_counter() - started
+
+
 def main() -> None:
     load_dotenv(ROOT / ".env")
     model = gate.GATE_MODEL = sys.argv[1] if len(sys.argv) > 1 else gate.GATE_MODEL
@@ -27,13 +33,12 @@ def main() -> None:
     for case in cases:
         if case["id"] in done:
             continue
-        started = time.perf_counter()
-        try:  # judge, not decide: a refusal because Groq did not answer says nothing about the instructions
-            decision, usage = patient(gate.judge, case["message"])
+        try:
+            (decision, usage), seconds = patient(timed, case["message"])
         except (DayLimit, llm.Unavailable) as error:
             print(f"Stopped at {case['id']}: {type(error).__name__} {error}. Run it again to go on.")
             break
-        row = {**case, **decision, "seconds": time.perf_counter() - started, "cost": llm.cost(model, usage)}
+        row = {**case, **decision, "seconds": seconds, "cost": llm.cost(model, usage)}
         done[case["id"]] = row = {key: row[key] for key in SAVED}
         with path.open("a", encoding="utf-8") as file:
             file.write(json.dumps(row, ensure_ascii=False) + "\n")

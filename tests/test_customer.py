@@ -23,7 +23,8 @@ def ask(client, email="", **more):
 
 
 @pytest.fixture(autouse=True)
-def about_the_account(groq):
+def about_the_account(groq, monkeypatch):
+    monkeypatch.setattr(accounts, "investigate", lambda *_: {"stopped": None, "cost": 0})
     groq.reply = {"needs": "account", "queries": ["campaign does not send"]}
 
 
@@ -43,7 +44,8 @@ def test_several_workspaces_are_a_question_and_no_draft(conn, groq, client, acco
     }
     assert "result" not in answer and "nothing is sending" not in str(client.get("/api/conversations").json())
     picked = answer["choose"][0]
-    assert ask(client, SEVERAL, workspace=picked["id"])["result"]["account"] == {"status": "found", "workspace": picked}
+    account = ask(client, SEVERAL, workspace=picked["id"])["result"]["account"]
+    assert account["status"] == "found" and account["workspace"] == picked
 
 
 def test_the_choice_must_be_one_of_the_customers_own(conn, client, accounts_on, one):

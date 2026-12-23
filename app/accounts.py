@@ -1,4 +1,4 @@
-"""Finds the customer's workspace in the account data, through a login that can only read."""
+"""Finds the customer's workspace and has it investigated, through a login that can only read."""
 
 import os
 from contextlib import contextmanager
@@ -7,6 +7,7 @@ import psycopg
 from psycopg.rows import dict_row
 
 from app import trace
+from app.investigate import investigate
 
 CHECKED = ("account", "bug")  # who must act, from the understand step, when the account may show the cause
 
@@ -45,18 +46,20 @@ def why_not(gated: dict, needs: str | None, email: str) -> str | None:
     return None if email.strip() else "no email"
 
 
-def find(gated: dict, needs: str | None, email: str, picked: str | None) -> dict:
-    """{"status": ...} with the workspace when it is "found", or the workspaces to choose from when it is "choose"."""
+def check(gated: dict, needs: str | None, email: str, picked: str | None, message: str) -> dict:
+    """{"status": ...}, with the workspace and what was found in it when that is "found", or the workspaces to choose
+    from when it is "choose"."""
     status = why_not(gated, needs, email)
     if status:
         return {"status": status}
     try:
         with connect() as conn:
             rows = workspaces(conn, email)
+            chosen = rows if len(rows) == 1 else [row for row in rows if row["id"] == picked]
+            if chosen:
+                found = investigate(conn, chosen[0]["id"], message)
+                return {"status": "found", "workspace": chosen[0], "investigation": found}
     except psycopg.Error as error:
         trace.log.error("account data unavailable: %s", type(error).__name__)
         return {"status": "unavailable"}
-    if not rows:
-        return {"status": "unknown email"}
-    chosen = rows if len(rows) == 1 else [row for row in rows if row["id"] == picked]
-    return {"status": "found", "workspace": chosen[0]} if chosen else {"status": "choose", "workspaces": rows}
+    return {"status": "choose", "workspaces": rows} if rows else {"status": "unknown email"}
