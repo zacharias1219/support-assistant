@@ -190,7 +190,8 @@ Result:        version 61fa7ddf91, all 50 held-out messages. kb right or partly 
 
 ## 2026-12-24 · V1-T2 · live on Railway
 Result:        https://support-assistant-production-cae5fbce.up.railway.app. The closed-door checks pass. Richard
-               logged in and got a cited draft in 5.1 s, 4.0 s of it search, probably Neon waking up.
+               logged in and got a cited draft in 5.1 s, 4.0 s of it search. I first blamed Neon waking up. That was
+               wrong: it was already awake. The likely cause is about 22 round trips to Singapore per search.
 Memory:        Railway shows 492 MB; the trial allows 1 GB, the free plan after it 512 MB. Here the app ran under a hard
                512 MB limit through 40 requests, 10 at once, at 275 MB, and was not stopped. Those had no Groq key, so
                they ended before writing. One thread or no memory arena for the model saved nothing, so I left it.
@@ -207,3 +208,7 @@ Decision:      Richard adopted the 18 answers and design B, and allowed one held
 Result:        for C-0258 the finding, written first, matched the expected cause: an expired LinkedIn session.
 Spec change:   sender health is the latest line with a state, of either kind. The notes and the workbook are both wrong.
 Approved:      the V2 spec (docs/v2/spec.md) and its five tasks, by Richard on a card. Building starts when V1 is closed.
+
+## 2026-12-23 · quality plan approved
+Decision:      Richard approved eight tasks with stricter targets, tested on Groq only (docs/quality-plan.md). They wait for
+               the second score, like the V2 tasks.
