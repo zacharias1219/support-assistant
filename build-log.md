@@ -25,3 +25,21 @@ Decision:      PROPOSED. Five contradictions resolved in kb/facts.md, 9 rows lef
 Why:           the sheet, the current docs and the announcements agree with each other.
 I rejected:    the older threads, docs/old-pricing.md and two stale doc lines.
 Still unsure:  the owner of the sheet.
+
+## 2026-12-23 · V1 · whose words
+Decision:      Richard adopted the 20 drafted answers, by card.
+Why:           they chose it; no reason given.
+I rejected:    waiting for a recorded transcript.
+Still unsure:  any single answer Richard later corrects.
+
+## 2026-12-23 · V1 · models
+Decision:      Groq, chosen by Richard. PROPOSED split: gpt-oss-20b understands, gpt-oss-120b writes.
+Why:           already connected. About $0.0015 a draft; 81 facts in every prompt.
+I rejected:    a new key with OpenAI or Anthropic.
+Still unsure:  100 requests a day and 8,000 tokens a minute: whole-KB search cannot be tested, and tests take days.
+
+## 2026-12-23 · V1 · dry run
+Decision:      PROPOSED. No calculated amounts, at most 8 citations, no claim of having seen the account.
+Why:           the model invented $1,170 a year (it would be $1,290), and one bad quote in 16 failed a draft.
+I rejected:    loosening the checks.
+Still unsure:  how often a clean draft still fails; two messages do not measure that.

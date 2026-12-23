@@ -1,8 +1,8 @@
 # V1: proposed answers to the twenty questions
 
-These are NOT Richard's words. The agent wrote them from the workbook's defaults and the V0 numbers, so
-that Richard can correct them instead of starting from a blank page. transcripts/v1.md stays empty until
-Richard speaks, writes, or adopts these. The spec may quote an answer only after that.
+Drafted by the agent from the workbook's defaults and the V0 numbers. **Adopted by Richard on 2026-12-23** by
+choosing "Adopt your proposed answers" on a card in the project thread. They are not words Richard typed.
+Richard corrects any that are wrong. The spec cites them as A1 to A20, plus "Outcome" and "My thought".
 
 **Outcome.** When Meera pastes a kb question, she gets a cited draft in under 10 seconds, for under $0.02.
 On the 50 held-out cases: at least 15 of about 20 kb cases right or partly right, 0 harmful, and at least
