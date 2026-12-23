@@ -8,13 +8,12 @@ def _open() -> psycopg.Connection:
     url = os.environ.get("DATABASE_URL")
     if not url:
         raise psycopg.OperationalError("DATABASE_URL is not set")
-    return psycopg.connect(url, connect_timeout=5)
+    return psycopg.connect(url, connect_timeout=10)  # Neon sleeps when idle and needs a moment to wake
 
 
-def create_extensions() -> None:
+def create_extension() -> None:
     with _open() as conn:
         conn.execute("CREATE EXTENSION IF NOT EXISTS vector")
-        conn.execute("CREATE EXTENSION IF NOT EXISTS pg_textsearch")
 
 
 def connect() -> psycopg.Connection:

@@ -9,7 +9,7 @@ import pytest
 from fastapi.testclient import TestClient
 
 from app import db, embedding, ingest, llm, main
-from app.search import LIMIT, merge, search
+from app.search import KEYWORD, LIMIT, merge, search
 from app.understand import understand
 
 
@@ -41,7 +41,7 @@ CARDS = [
 
 @pytest.fixture
 def conn(monkeypatch):
-    db.create_extensions()
+    db.create_extension()
     real_connect = db.connect
 
     def connect():
@@ -106,6 +106,11 @@ def test_exact_words_find_an_error_code(conn):
     assert found[0]["date"] == "2026-06-01" and found[0]["source"] == "docs/spf.md"
 
 
+def test_one_matching_word_is_enough(conn):
+    ids = [row[0] for row in conn.execute(KEYWORD, ("SPF record on my unicorn", 30))]
+    assert ids == ["spf"]
+
+
 def test_meaning_finds_a_card_that_shares_no_words(conn):
     assert search(conn, FakeModel(), ["charged twice"])[0]["id"] == "invoice"
 
@@ -117,7 +122,7 @@ def test_returns_8_pieces_and_no_duplicates_for_two_queries(conn):
 
 
 def test_odd_characters_are_searched_not_run(conn):
-    for query in ["'; DROP TABLE cards; --", '"(:*&|!', "%s %(x)s", "🙂"]:
+    for query in ["'; DROP TABLE cards; --", '"(:*&|!', "%s %(x)s", "🙂", "https://x.example/?a=1 & b | c", "the and of"]:
         assert len(search(conn, FakeModel(), [query])) == LIMIT
 
 

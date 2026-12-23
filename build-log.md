@@ -90,3 +90,9 @@ I rejected:    nothing yet; Richard is choosing between Neon, Railway and waitin
 Still unsure:  Neon has no pg_textsearch. On 61 past questions, each with its own card stored, Postgres's built-in
                text search merged with meaning search kept that card in the top 8 every time, as BM25 did; it came
                first 55 times against 59. That test is easy, because the question is in the card.
+
+## 2026-12-23 · V1-T4c · Neon
+Decision:      Richard chose Neon's free plan. Keyword search now uses Postgres's built-in text search.
+Why:           free, no wait until January 4, and it needs only the vector extension.
+I rejected:    lakebase_text, Neon's own keyword search: it cannot be tested on a local Postgres, and ties us to Neon.
+Still unsure:  how long the first search takes after Neon has slept for 5 idle minutes. Measure it on the live app.

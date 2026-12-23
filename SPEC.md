@@ -98,7 +98,7 @@ other 30 labelled account, ops or bug instead of answered." (Outcome)
 
 Not from the human. These are workbook defaults or the agent's additions; approving the spec accepts them:
 
-- Knowledge store: Tiger Data. Host: Railway. Tracing: Langfuse. Screen: shadcn/ui in a Vite React app served by FastAPI.
+- Knowledge store: Neon, free plan, chosen by Richard on 2026-12-23 because Tiger Data paused signups. Exact words are matched with Postgres's built-in text search. Host: Railway. Tracing: Langfuse. Screen: shadcn/ui in a Vite React app served by FastAPI.
 - Embeddings: bge-small-en-v1.5, 384 numbers, running inside the app.
 - One shared passcode on the whole app.
 - The service-down table, and the five guesses in docs/v1/ui.md.

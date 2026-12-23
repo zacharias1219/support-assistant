@@ -4,7 +4,7 @@
 
 - workflow: new-product
 - phase: verify
-- plan approval: Richard at 2026-12-23T11:39:05.742Z
+- plan approval: Richard at 2026-12-23T11:49:00.929Z
 
 ## Tasks
 
@@ -215,4 +215,12 @@
 - scope: evals, tests, README.md, requirements.txt, requirements-dev.txt, build-log.md
 - gates: eval: python -m evals.run --require-complete, independent-review: pending
 - next: See it: a table of right, partly, not sure, wrong and harmful, with every harmful answer in full
+
+### V1-T4c — Exact-word search uses Postgres's built-in text search, so the store can be Neon
+
+- state/risk: done / low
+- requirements: FR-3
+- scope: app, tests, README.md, requirements.txt, requirements-dev.txt, build-log.md
+- gates: search: python -m pytest -q tests/test_search.py tests/test_ingest.py
+- next: See it: search finds the same pieces with only the vector extension installed
 

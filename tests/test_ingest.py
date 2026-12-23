@@ -19,7 +19,7 @@ class BrokenModel:
 
 @pytest.fixture
 def conn():
-    db.create_extensions()
+    db.create_extension()
     with db.connect() as c:
         c.execute("DROP SCHEMA IF EXISTS ingest_test CASCADE")
         c.execute("CREATE SCHEMA ingest_test")

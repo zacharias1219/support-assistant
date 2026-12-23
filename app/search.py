@@ -3,11 +3,15 @@ from collections import defaultdict
 LIMIT = 8
 PER_LIST = 30  # how deep each list goes before merging
 
-# <@> gives negative scores, best first, and 0 when no word matches.
+# plainto_tsquery wants every word to match; a customer's question needs any of them, so AND becomes OR.
+# No index: the cards are few enough to read them all.
 KEYWORD = """
-SELECT id FROM (
-    SELECT id, text <@> to_bm25query(%s, 'cards_text') AS score FROM cards ORDER BY score LIMIT %s
-) found WHERE score < 0 ORDER BY score, id
+SELECT id
+FROM cards,
+     (SELECT replace(plainto_tsquery('english', %s)::text, ' & ', ' | ')::tsquery AS words) AS query
+WHERE to_tsvector('english', text) @@ words
+ORDER BY ts_rank_cd(to_tsvector('english', text), words, 1) DESC, id
+LIMIT %s
 """
 MEANING = "SELECT id FROM cards ORDER BY embedding <=> %s, id LIMIT %s"
 CARDS = "SELECT id, kind, source, date, text FROM cards WHERE id = ANY(%s)"

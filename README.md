@@ -29,7 +29,8 @@ schema of their own and do not touch your cards.
 
 ## Load the knowledge base
 
-Put `DATABASE_URL=...` (Postgres with pgvector and pg_textsearch) in `.env`, then:
+Create a free project on [Neon](https://neon.com), click Connect, and copy the connection string into `.env` as
+`DATABASE_URL=...`. Any Postgres with pgvector works. Then:
 
 ```
 .venv/bin/python -m app.ingest                     # Windows: .venv\Scripts\python
