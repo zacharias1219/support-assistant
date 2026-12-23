@@ -187,3 +187,11 @@ Still unsure:  the held-out failures showed me what kind of thing to fix, so the
 ## 2026-12-23 · V1-T9 · first score, final
 Result:        version 61fa7ddf91, all 50 held-out messages. kb right or partly right 17 of 20 (goal 15, met). Harmful
                3 (goal 0, not met). Others handed over 21 of 30 (goal 25, not met). Slowest 3.7 s, dearest $0.0033.
+
+## 2026-12-24 · V1-T2 · live on Railway
+Result:        https://support-assistant-production-cae5fbce.up.railway.app. The closed-door checks pass. Richard
+               logged in and got a cited draft in 5.1 s, 4.0 s of it search, probably Neon waking up.
+Memory:        Railway shows 492 MB; the trial allows 1 GB, the free plan after it 512 MB. Here the app ran under a hard
+               512 MB limit through 40 requests, 10 at once, at 275 MB, and was not stopped. Those had no Groq key, so
+               they ended before writing. One thread or no memory arena for the model saved nothing, so I left it.
+Still unsure:  why Railway counts more. Perhaps it includes files kept in memory, which can be dropped when needed.
