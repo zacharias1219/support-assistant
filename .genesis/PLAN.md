@@ -186,15 +186,15 @@
 
 ### V1-T6b — The five checks run on every draft, with one retry and then the checks failed banner
 
-- state/risk: active / medium
+- state/risk: done / medium
 - requirements: FR-8, FR-9, FR-10, NFR-5, AC-5
 - scope: app, web, tests, README.md, requirements.txt, requirements-dev.txt, build-log.md
-- gates: checks: python -m pytest -q tests/test_checks.py, independent-review: pending
+- gates: checks: python -m pytest -q tests/test_checks.py, independent-review: pass
 - next: See it: each check shows pass or fail; a forced failure shows the red banner and not sure
 
 ### V1-T7b — Every draft has a masked trace with time, tokens, cost and cards for each stage
 
-- state/risk: queued / medium
+- state/risk: active / medium
 - requirements: NFR-3, NFR-4, AC-7
 - scope: app, tests, README.md, requirements.txt, requirements-dev.txt, build-log.md
 - gates: trace: python -m pytest -q tests/test_trace.py, independent-review: pending

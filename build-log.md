@@ -119,3 +119,11 @@ Also:          a quote may differ from its source in line breaks, typography and
 Still unsure:  a draft with its retry uses about 9,000 tokens, more than Groq's 8,000 a minute. A retry that follows
                another draft closely is refused; the first draft is then shown as "checks failed", not lost.
                Promise words are a list, so a promise worded another way passes. The eval judge looks for those.
+
+## 2026-12-23 · V1-T7 · tracing
+Decision:      one Langfuse trace for each draft: understand, search, each write and each round of checks. Langfuse's
+               own mask setting runs our masking on every input and output, so no stage can forget it.
+Why:           one real draft, sent to a local stand-in for Langfuse, held [email] and [phone] and neither original.
+I rejected:    recording the text of errors. A database error can name the host; only its type is traced.
+Still unsure:  customer names are in the traces. The spec masks emails and phone numbers only.
+               Nothing has been sent to the real Langfuse yet: its keys stay with Richard.

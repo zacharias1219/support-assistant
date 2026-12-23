@@ -41,6 +41,19 @@ Create a free project on [Neon](https://neon.com), click Connect, and copy the c
 It prints the held-out check, and stops without storing anything if there is an overlap. Run it again after
 changing `kb/cards.jsonl`; it replaces the old cards.
 
+## See the traces
+
+Create a free project on [Langfuse](https://langfuse.com), make API keys in its settings, and add to `.env`:
+
+```
+LANGFUSE_PUBLIC_KEY=pk-lf-...
+LANGFUSE_SECRET_KEY=sk-lf-...
+LANGFUSE_BASE_URL=https://cloud.langfuse.com       # the address Langfuse shows next to the keys
+```
+
+Every draft then leaves one trace with the time, tokens, cost and cards of each stage. Emails and phone numbers are
+masked before they leave the app; names are not. Without the keys the app works and leaves no traces.
+
 ## Put it online
 
 Railway builds the Dockerfile in this folder. Set `APP_PASSCODE` in the service's Variables, never in the code.

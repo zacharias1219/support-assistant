@@ -20,7 +20,7 @@ log = logging.getLogger("uvicorn.error")
 def understand(message: str) -> tuple[list[str], dict]:
     """Search queries for the message. If the model fails, the message itself is the query."""
     try:
-        answer, usage = llm.complete_json(llm.UNDERSTAND_MODEL, SYSTEM, message, max_tokens=400)
+        answer, usage = llm.complete_json("understand", llm.UNDERSTAND_MODEL, SYSTEM, message, max_tokens=400)
     except llm.Unavailable as error:
         log.warning("understand failed, searching with the message itself: %s", error)
         return [message], {"in": 0, "out": 0}

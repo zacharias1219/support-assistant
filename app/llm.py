@@ -4,6 +4,8 @@ import os
 
 import httpx
 
+from app import trace
+
 URL = "https://api.groq.com/openai/v1/chat/completions"
 UNDERSTAND_MODEL = "openai/gpt-oss-20b"
 WRITE_MODEL = "openai/gpt-oss-120b"
@@ -12,7 +14,11 @@ PRICES = {UNDERSTAND_MODEL: (0.17, 0.36), WRITE_MODEL: (0.33, 0.71)}
 
 
 class Unavailable(Exception):
-    """The model did not give a usable answer."""
+    """The model did not give a usable answer. Its text never holds the message or the key."""
+
+    @property
+    def trace_text(self) -> str:
+        return str(self)
 
 
 class RateLimited(Unavailable):
@@ -28,8 +34,20 @@ def cost(model: str, usage: dict) -> float:
     return (usage["in"] * price_in + usage["out"] * price_out) / 1_000_000
 
 
-def complete_json(model: str, system: str, user: str, max_tokens: int) -> tuple[dict, dict]:
-    """One JSON answer, and the tokens it used as {"in": ..., "out": ...}."""
+def complete_json(name: str, model: str, system: str, user: str, max_tokens: int) -> tuple[dict, dict]:
+    """One JSON answer, and the tokens it used as {"in": ..., "out": ...}. Traced under the name."""
+    messages = [{"role": "system", "content": system}, {"role": "user", "content": user}]
+    with trace.step(name, "generation", model=model, input=messages) as span:
+        answer, usage = _ask(model, messages, max_tokens)
+        span.update(
+            output=answer,
+            usage_details={"input": usage["in"], "output": usage["out"]},
+            cost_details={"total": cost(model, usage)},
+        )
+    return answer, usage
+
+
+def _ask(model: str, messages: list[dict], max_tokens: int) -> tuple[dict, dict]:
     key = os.environ.get("GROQ_API_KEY")
     if not key:
         raise Unavailable("GROQ_API_KEY is not set")
@@ -39,7 +57,7 @@ def complete_json(model: str, system: str, user: str, max_tokens: int) -> tuple[
             headers={"Authorization": f"Bearer {key}"},
             json={
                 "model": model,
-                "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}],
+                "messages": messages,
                 "response_format": {"type": "json_object"},
                 "max_completion_tokens": max_tokens,
                 "reasoning_effort": "low",

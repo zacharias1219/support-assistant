@@ -2,7 +2,7 @@ import json
 import logging
 from datetime import date
 
-from app import checks, llm
+from app import checks, llm, trace
 
 log = logging.getLogger("uvicorn.error")
 
@@ -54,7 +54,7 @@ def write_checked(
     """A draft that went through the checks, with one more try if any failed, and the tokens of all tries."""
     sources = {**facts, **{piece["id"]: piece["text"] for piece in pieces}}
     draft, usage = write(message, pieces, facts, unconfirmed)
-    results = checks.check(draft, message, sources, facts, date.today())
+    results = run_checks(draft, message, sources, facts)
     first_problems = problems(results)
     retry = None
     if first_problems:
@@ -66,7 +66,7 @@ def write_checked(
         else:
             draft, retry = again, "done"
             usage = {key: usage[key] + more[key] for key in usage}
-            results = checks.check(draft, message, sources, facts, date.today())
+            results = run_checks(draft, message, sources, facts)
     if problems(results):
         draft["confidence"] = "not sure"
     for citation in draft["citations"]:
@@ -76,6 +76,13 @@ def write_checked(
     draft["retry"] = retry
     draft["first_problems"] = first_problems
     return draft, usage
+
+
+def run_checks(draft: dict, message: str, sources: dict[str, str], facts: dict[str, str]) -> dict[str, list[str]]:
+    with trace.step("checks", "evaluator") as span:
+        results = checks.check(draft, message, sources, facts, date.today())
+        span.update(output=results)
+    return results
 
 
 def old_price_rule(message: str) -> str:
@@ -113,7 +120,7 @@ def write(
         draft, why = rejected
         user += f"\n\nYOUR LAST DRAFT\n{json.dumps(draft, ensure_ascii=False)}\n\nIt was rejected. Fix each of these and answer again:\n"
         user += "\n".join(f"- {problem}" for problem in why)
-    answer, usage = llm.complete_json(llm.WRITE_MODEL, system, user, max_tokens=1500)
+    answer, usage = llm.complete_json("write", llm.WRITE_MODEL, system, user, max_tokens=1500)
     draft = tidy(answer)
     sources = {**facts, **{piece["id"]: piece["text"] for piece in pieces}}
     draft["citations"] = [checks.named_right(citation, sources) for citation in draft["citations"]]

@@ -12,7 +12,7 @@ from fastapi.responses import JSONResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 
-from app import db, embedding, facts, llm
+from app import db, embedding, facts, llm, trace
 from app.search import search
 from app.understand import understand
 from app.write import write_checked
@@ -37,7 +37,9 @@ async def lifespan(app: FastAPI):
         raise RuntimeError("Set APP_PASSCODE before starting the app")
     app.state.facts, app.state.unconfirmed = facts.load()
     app.state.embedder = embedding.load()
+    trace.start()
     yield
+    trace.stop()
 
 
 app = FastAPI(lifespan=lifespan, docs_url=None, redoc_url=None, openapi_url=None)
@@ -77,13 +79,21 @@ class Message(BaseModel):
 
 @app.post("/api/draft")
 def draft(body: Message, request: Request):
+    with trace.step("draft", "chain", input=body.message) as span:
+        answer = make_draft(body, request)
+        span.update(output=answer["draft"], metadata={"seconds": answer["seconds"], "cost": answer["cost"]})
+    return answer
+
+
+def make_draft(body: Message, request: Request) -> dict:
     state = request.app.state
     started = time.perf_counter()
     queries, understand_tokens = understand(body.message)
     understood = time.perf_counter()
     try:
-        with db.connect() as conn:
+        with trace.step("search", "retriever", input=queries) as span, db.connect() as conn:
             pieces = search(conn, state.embedder, queries)
+            span.update(output=[{key: piece[key] for key in ("id", "source", "date")} for piece in pieces])
     except psycopg.Error as error:
         log.error("search failed: %s", type(error).__name__)
         raise HTTPException(503, "The knowledge base is unavailable, so nothing was drafted. Your message is still here.")
