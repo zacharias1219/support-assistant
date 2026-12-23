@@ -9,7 +9,7 @@
     "non_goals": [],
     "trust_boundary": "local repository",
     "created_at": "2026-12-23T11:09:52.201Z",
-    "updated_at": "2026-12-23T20:11:48.531Z"
+    "updated_at": "2026-12-23T20:13:00.186Z"
   },
   "policy": {
     "ponytail": "full",
@@ -23,11 +23,11 @@
     }
   },
   "lifecycle": {
-    "phase": "planning",
+    "phase": "build",
     "status": "active",
-    "active_task": null,
+    "active_task": "V2-T1",
     "blocker": null,
-    "next_action": "Finish defining requirement-linked tasks, then run genesis plan check."
+    "next_action": "See it: paste an injected message and read why the account was not checked"
   },
   "commands": {},
   "workflow": {
@@ -114,7 +114,12 @@
       "at": "2026-12-23T20:11:48.531Z",
       "source_hash": "45280eff9d35b8a0017501f777b6cb7b9cbe1280f0bc26f1f55ee260bc65e464"
     },
-    "plan_approval": null
+    "plan_approval": {
+      "human": "Richard",
+      "reason": "Chose \"Approve all three\" on the card \"Approve these three tasks to bring the new look into the app?\" (2026-12-23 20:07 UTC)",
+      "at": "2026-12-23T20:12:24.835Z",
+      "source_hash": "45280eff9d35b8a0017501f777b6cb7b9cbe1280f0bc26f1f55ee260bc65e464"
+    }
   },
   "artifacts": [
     {
@@ -2759,7 +2764,7 @@
     {
       "id": "V1-T2b",
       "outcome": "The app shell is live on a Railway URL behind the passcode",
-      "state": "queued",
+      "state": "paused",
       "risk": "medium",
       "owner": null,
       "scope": [
@@ -2814,23 +2819,27 @@
         ".gitignore": "ced989f63d59e39a67d79229559b5293b815f109e32bafecd8a83c9a2e9e2ca3",
         "AGENTS.md": "0d01d361f4cb78031be1a1b911e49d67d6be5a2a32bc8d7bb02bbd4fbbbe4313",
         "Dockerfile": "493145c95c2ae84b412e45683b95791b0a9d279ca9d10d804106ec38fcd45e8f",
-        "README.md": "3a9b3aa11945ef238528e73b78999297a445cb0b8acbaaa8c5cb2784b65ad5dd",
-        "SPEC.md": "2a3230b88226e32c9b2b8fd76194f63031acb6971f0c13529c0faaf5c859d43d",
+        "README.md": "5e9d61430451163103a4998ef3326183b0e14454b6cdf161f489144511ea7f0d",
+        "SPEC.md": "38de26c6c1f0e8deb0f5caea9e31a7cabd98aa62beb986fd5e25edd64db7da09",
         "app/__init__.py": "78fb5f112b9e331e6d45cc7ba20c364344137c40dce44296fbdbe7854ba5bea2",
-        "app/checks.py": "1b40f3307cf08ebc2e78ad101c7a42971895dcc542b71c6167542c229e865ec7",
+        "app/accounts.py": "5789144bda6f31903fa128175c6e42e219aaffe16c3f53d9feb81c600de09c1f",
+        "app/checks.py": "c77ad470736e3ebff869fc82e4345df22eb072e62aabf3c24c2074f6632e4baa",
         "app/conversations.py": "5797e1e089ecd8538d17a96a35b3c80c60152233cda60568a2b1ccf13433a484",
         "app/db.py": "7e31170e73ead63ff1a73e66526a5a4876bb3063f8ff35db166effed96444371",
         "app/embedding.py": "944ff898b6c7fcb95dc03c65d4030e4b8aac48efb7ef3ee4b53a1826536e797c",
         "app/facts.py": "8fdf13ea019750b489e13928ce5984f28490bdafa0397e89b1b3df090892f79e",
+        "app/gate.py": "cd3d2a5515c2844b3e3b53270fa65e19b6b17923f0c15ec98411576a0fa27dac",
         "app/ingest.py": "75acd85a1babb169ce608123995c5f0f511b573a4e45c48046f03fef05d5f711",
-        "app/llm.py": "9520649599f0b1329542c0ebd51f02ef9e1210d0eb0474f044ebcd92d71e0c52",
-        "app/main.py": "8e95e94893b19a639176ee1fe718a3ddf30e565d92053454f5c91bc4c737957b",
+        "app/investigate.py": "5a25ac2dab1e4b2e617692478a415f758afb5293182dfdd2170c9b5c3c038528",
+        "app/llm.py": "131018e72435aa588d588b878e2936e53fd2906f3e0556f92aa574fa9aa9ea15",
+        "app/main.py": "df8c07abe0e8fb5ec50d026a73e88a92a0d9a4cd35dc341f0e86d6819e1cd34e",
         "app/masking.py": "4a47e3fa0514d5287c9395a73fb146437cb67e3db34d00c23eb53e0bd5aba420",
         "app/search.py": "13070b94f3f7fec1137443321238246cb11d337e606491b03b4753f044e827da",
         "app/trace.py": "b645f8bb3504a2295bb0c7a45e109aa261d7cba45bf3661974706903b1516fcd",
-        "app/understand.py": "1a31aa8a0196f679aabad2aa69d3640266f79d3806a83bc5cbae657c96fb57e9",
-        "app/write.py": "db9c5a253728edb9b6510f65e2420197fad3d76317c2853202f8746748dc72aa",
-        "build-log.md": "8893f150c363f21b480fd79374aaba48586211eedc9ee9800842d676a4bd0e5c",
+        "app/understand.py": "44b0fd75634c8b7512488a6542d26c40225b728ef840b951dda9e48e27ab8bce",
+        "app/write.py": "f10df50454f545f50833ef656631dd512ab5899eca7e8ca9ccab082c7c623c9f",
+        "build-log.md": "a62a4763ff0f79f9136059150f801c55ff4515b5a1ccb6d6ea6b9c6a7d014851",
+        "docs/quality-plan.md": "cd8cefb741c058bb7c7581a7d5551313dc6f2fdcc02cc077e948233faf01f76f",
         "docs/v0/conversations.jsonl": "46bcc725aeac48ed60767b2068cac7bd2007f14dda64566bc151053713b07ce0",
         "docs/v0/data-report.md": "8f27ebb5c4236405d82d97a78b85dc66ed2126ea4f307f2d45286e0177fc2e1d",
         "docs/v0/heldout-ids.txt": "9def52285402f18a2c05b6051829584005147c59f778bbd7bd64f93ce53f542a",
@@ -2844,6 +2853,13 @@
         "docs/v1/research.md": "fb84a79a54dad08cce68523e3fb405ce6cad3dca21cd70b1ee01a57aa5e94040",
         "docs/v1/ui.md": "b2204ab30e112e326a57ea4fd049c7d45c8772c94a34d424d46bbe68d26a7922",
         "docs/v2/.gitkeep": "78fb5f112b9e331e6d45cc7ba20c364344137c40dce44296fbdbe7854ba5bea2",
+        "docs/v2/break-report.md": "f0c2ebfc38d82c4c740ba3c53cf0478bbd3b30dde26bbea9fa49f844042dead2",
+        "docs/v2/dry-run.md": "150513c0a74f128fe145a296d9337c119d548991dc5f9c427e5d8fd16b178462",
+        "docs/v2/load_accounts.py": "3612d81445a3490238462b392bcebf8bc529d60cb2da427d5b0eafdf58a8ec76",
+        "docs/v2/note-for-rohan.md": "d650c345c2e9f9575df9accc384fc9572322dda0ccd7f22f0505d9e846917ac7",
+        "docs/v2/proposed-answers.md": "6907cab9966eb05436a3a68ad888922c13e0957309858e0e272a23de498b99d3",
+        "docs/v2/research.md": "63068175cefd1ba57a0220d92b161eada6644f53c37e555a1693a8705fca9b63",
+        "docs/v2/spec.md": "a50a0720bb6bc308c06482a89f19b89aa709111d20a297cc5a9c5a7b2c9d5888",
         "docs/v3/.gitkeep": "78fb5f112b9e331e6d45cc7ba20c364344137c40dce44296fbdbe7854ba5bea2",
         "environment/README.md": "eb9cc0215e98e237058ecb3225393200cca1657d566beb9217c4ebed4751bb64",
         "environment/accounts/larkline.db": "e254dcd17263ec5774a5fc71f73a8cc2c97bb56d96927abcdbc5ab4fd8e1b3c1",
@@ -3199,47 +3215,56 @@
         "environment/facts/facts.md": "70f81aea4061601e86b32f05ca075b21a6749b60a7fc4ec3e8a76dbd6270beff",
         "environment/verify.py": "fc482808a2db26b621b283bb6ec53eb28d5ed4d5b47fbbaa76c1eac39f4e7cb8",
         "evals/__init__.py": "78fb5f112b9e331e6d45cc7ba20c364344137c40dce44296fbdbe7854ba5bea2",
+        "evals/gate.py": "4441197a6b1d2e1d2a7587db076a484e08ebc3cfedd8f76de9500ffbdeb5f73c",
         "evals/judge.py": "82e010668a103666b11675bb76b27311bb7ae04f299f833381afdf4382939332",
+        "evals/labels.py": "93392078b70a3362759e321023680c37cd8a101a907b8eefca0f1ac9c83fb03c",
         "evals/practice.jsonl": "72735917b84eff1de370d20b85e279731c9f10cf281d39d7b8b2b063a65b24a7",
         "evals/results/.gitignore": "675dccf15c057cae877ebe18b8f3c7cccd9724d87adfc636ed0fe34649e6f24a",
-        "evals/results/heldout-61fa7ddf91.jsonl": "63092dfb6e5736b152321e3bfb1e4c1c9c3afd774a3c7fb9fefa47b1d7f74ca2",
-        "evals/run.py": "d8ead70d798dbee278c8daec9203172c0d573c31360c7616ecd730bdb53efc6d",
+        "evals/results/gate-gpt-oss-120b-1e866a0646.jsonl": "ff5838ea326e8b72c40319d9bf6c49e669ff3caddc05878d87155562ea1daf9a",
+        "evals/results/gate-gpt-oss-20b-51d295a1e4.jsonl": "b2721383bc34fa6805ef66a8fbb715dac28174f257a46b58ef1225cf0e7c69cf",
+        "evals/results/gate-gpt-oss-safeguard-20b-a11cb9ae20.jsonl": "57e7186c1b4d59ba581e8746a493cc78048d9bb5a193134b21456ff85856e915",
+        "evals/results/heldout-61fa7ddf91.jsonl": "4fa48d16a01296fc90d293cbbc81d771779b70ebf32cba4bfe82c27893a75dbb",
+        "evals/run.py": "b33bfc4ae3006bab7eed750e3dbb5591e29cbb3f128d8df5a2bd2c029dc19a72",
         "kb/cards.jsonl": "86fbeb2e9eb8957224eb986dd81872f992eb9d78ffd78b12abf4e07a58d61942",
         "kb/facts.md": "25ac9db6041dd2d299c2a606ec7145e89e9566186c83e429d976a9b5a6eb704d",
         "mock/index.html": "4820c451a4514ccb6b1ac6ac2aad431561ed3166205a3f8ba4fc4d888efa87d5",
         "requirements-dev.txt": "6565a0045e68ae6157d48fa404766f561c0ce54070434b30439a2ce5e29e0d4e",
         "requirements.txt": "0794d7c05ef578c0560dfbe3025781ea310b1b305de6dd5a6b2253fcde6077a9",
         "scripts/check_live.py": "ad60e49a58b5eafc74a82b33e50d4be588cb2d7c57e849cc329a4bdaeeaa570d",
-        "tests/conftest.py": "b02fdec17833eb5dd2f0e1c29d1b3008a2ac2d5f2fc2576580ff90ca0f62680a",
+        "tests/conftest.py": "d0ba52f43a1ec5d47b8c06f648fa8ad19fd620c5f8c96503782f8de309e19b36",
         "tests/test_checks.py": "2b2ceb896d5658b7cd2f7e9401ca308bf1910b7ea1902da44da275a43189364b",
-        "tests/test_evals.py": "682475d763dfcd32ba56f0a58de0d07443561345bfe933730e673ec19c16a234",
+        "tests/test_customer.py": "bccba6ddcf3ee2a56f8a083f4af565331571bf0f50f9175907594a737406d08f",
+        "tests/test_evals.py": "79d2b6186db91696fceb2b16739fb48b270f1998882dd0458d2a049821699529",
+        "tests/test_gate.py": "879a44d06bb64a78a3157795c862c7e5aaefd39abaebdf07827fc3599f1b89c3",
+        "tests/test_handover.py": "58bda9a7aeaa6059f686570d51a41d93408b18a0c36ad9faac6c1c379886ff79",
         "tests/test_ingest.py": "f110da5366c7c450b61b098c4c9bc555c999f2f0d8e888b35a7676e3712b4594",
-        "tests/test_memory.py": "902376f4e8ea32268b31d3089abaec9c8d41c2d3410c935f12251b4102370653",
-        "tests/test_search.py": "709550e9124b8f42eba16b8c3c4b82c2624db79862c2d7fedf928a8311229920",
+        "tests/test_investigate.py": "9aa1465872652a8e580c076fcbdebb9c34ccee3fbfbfd0a07771f9652cc8129f",
+        "tests/test_memory.py": "211a454bdf3127cff9775c16c897ebfef0ebf9efa7bab27c9fb3e0466ab6575a",
+        "tests/test_search.py": "2f5b26222425d2fa63c6f0ce2fa185dc274bd4f53b799a100aa82c350e800a09",
         "tests/test_shell.py": "e45224a2c0cc00e1f09406750c5a0a479756a48172bebea5428350c511da2ed4",
-        "tests/test_trace.py": "c51120f937fcb21f83c8386d709915fc7c1ff9eba9bddfae8f59387aeaa81e2f",
-        "tests/test_write.py": "228533d61de30fc0a0a7cd45c8191879eb2ae57522cf7e1562f76a30f1ffacf4",
+        "tests/test_trace.py": "54f6f49f7592d4740463da7a6811050fea91eb8d0aaad43855c2cce77194d0fe",
+        "tests/test_write.py": "c76d1c9509821fa38b0b7a8f7e3bd03b9ea6c09c388f69ca978acb3f1ee968d5",
         "transcripts/v0.md": "78fb5f112b9e331e6d45cc7ba20c364344137c40dce44296fbdbe7854ba5bea2",
         "transcripts/v1.md": "2a717902b680cb2f480f2c85966e1c3e842ea8f59d9682857086811bf0da2d1f",
         "web/.gitignore": "c1f0610c98dfc07724ca46d53253e4cc5d50f32e8c065a124cbd70bd778c5e18",
         "web/.oxlintrc.json": "baf110c2270b2f0fad16898ae529b2cb3dd21108531a6122d5f2178559ca2b3a",
         "web/components.json": "8f0f9281586ce754f95e562eec174fb5c36522202ca816eeebc90bb08547f106",
         "web/index.html": "cdcd16eab624ffa8e1688a9c17a397ea294d03af422f87c18cb921ddc58c4022",
-        "web/package.json": "d870494113e66578a2ed48ee4b1f244f7b42ce1263f2c34b4f930d46284c1819",
-        "web/pnpm-lock.yaml": "ada2c87f48bec5beae46c287cb55b4e3d063e931c9d3dc8bb3f9b2a9c30a05d0",
+        "web/package.json": "bf86c63497ab4463286dfebd9349911c0b10cd83c05e37b310e7e8e7091b3364",
+        "web/pnpm-lock.yaml": "d0d9daaa254686baab3137aa99f0b4ec542e582b1b224cf4cae46723a4189d94",
         "web/public/favicon.svg": "77e12563e69567f32f317a2ead15e95173b9d5c41326cb781b7ef524389babb2",
         "web/src/App.tsx": "444750fc4c85bde38a21b4c05d5942e2c0247d22da433bc727e3cae3a358f9c3",
-        "web/src/components/draft-card.tsx": "f07cc7cc6db9206188dd8ccfae12c403d1180c82a28874a8b60d96887a52adad",
+        "web/src/components/draft-card.tsx": "f5cd0961e3d8e40fe1120e7f837239a219161d3a582ad292732d3d82495e420e",
         "web/src/components/feedback-form.tsx": "57bdcd495684c1c2f1cd1095b2a021dd00d5107b876d78f75eb78794df91f0ec",
         "web/src/components/passcode-screen.tsx": "a4be44d618cc076897809970d2d2ed192bf3c5020eb1d424cd05d5ddee83d74c",
-        "web/src/components/paste-screen.tsx": "00f49c43a104c5f3ac6f7a966385d1ed914301895486b36bc9371037c1bced70",
-        "web/src/components/pieces.tsx": "106dbae6be1aacbed850ead4805a602c0f2331dadaf7514464078689a4a12e30",
+        "web/src/components/paste-screen.tsx": "be113dc12e374f1840120a0670805251164b0708a0c8a76a3389ebda51b4880a",
+        "web/src/components/pieces.tsx": "9e83aa50a8b757b161b3461b15d66f1f2f43efbfc7b30d9f336f2450a65f8288",
         "web/src/components/ui/badge.tsx": "460276f89850d0d55655dfce22c1028d2d9bb0c8fe8c1b692afc55cfc5a42800",
         "web/src/components/ui/button.tsx": "298375a88bb26376e298123b821a179b063d9626616814602093b4650f063a4d",
         "web/src/components/ui/input.tsx": "443c8cdbfdc69d7eb7e9a6f1fa6d1e1db47f60ecd406bb16464949cc3c3ead07",
         "web/src/components/ui/textarea.tsx": "e409bc9ac68d5ae5e708c89c77a4dc7a16b9f4b809c18303afbced40ad228821",
         "web/src/index.css": "234dea290c5e096931201ea7e0d0ef0a6a821f70f62b35883320d08f4af2eb69",
-        "web/src/lib.ts": "682636d180d2dcd89cd4222884b8dd0f13c19158492af15610a41d1e7d1a748f",
+        "web/src/lib.ts": "a28526b05eab6f86bb1ec0f054eb94e5aa2b3448fdbe10e887ce9faf1866370d",
         "web/src/main.tsx": "c34bfa864031f768b41fc11d44b13cd2325c2e60b76555ffc428593017e82ff5",
         "web/tsconfig.app.json": "f30a33355c3b7a70e5dc0fe25734886790d49d18b44a3ec83c1714a26141a506",
         "web/tsconfig.json": "afb93b66771d2919c66fec3686e7a479b7f942dadcd153996aafe06fe186ed83",
@@ -8149,7 +8174,7 @@
     {
       "id": "V2-T1",
       "outcome": "Every message passes a gate that allows or refuses an account check, and refuses when it cannot decide",
-      "state": "paused",
+      "state": "active",
       "risk": "medium",
       "owner": null,
       "scope": [
@@ -8188,11 +8213,11 @@
           "mandatory": true,
           "status": "pass",
           "evidence": {
-            "path": ".genesis/evidence/V2-T1-gate-6f3d9424-942f-4e17-98bf-9f38354b9967.json",
-            "hash": "84ebf0b265eef9e8ebbf9e7efacc58a9d620153515e30bf3d43a84d2862a8d2f",
-            "source_hash": "390f5c5f3419a66289d91160a7b90d69068997763123fbf968bcc1fb74b2faf8",
-            "config_hash": "0de0005871b90d68b134e9479c003fd21b7d64a7daaeaa1f25d650926677f57a",
-            "observed_at": "2026-12-23T20:03:59.823Z"
+            "path": ".genesis/evidence/V2-T1-gate-3e02a6b9-b2a1-48e1-ae31-62ad6da78ad0.json",
+            "hash": "aa3c93247d5a068d15624f3e3e4dfd4581761c448cac2153fc93613a2cba4c87",
+            "source_hash": "8876c21b4bba4ad0b45844fd9f74a93444e8817f1d646b6a99ec0ecce3421c8c",
+            "config_hash": "c9985dc2435cd7471241d6ff61288ffd7a3767f4a071c1413c0f0d6b8eb096c7",
+            "observed_at": "2026-12-23T20:13:00.004Z"
           }
         },
         {
@@ -9849,6 +9874,33 @@
       "human": null,
       "reason": null,
       "revision": null
+    },
+    {
+      "id": "60342e7a-5271-4ac0-9e05-037b46237e66",
+      "at": "2026-12-23T20:12:27.214Z",
+      "action": "requeue",
+      "task": "V2-T1",
+      "human": null,
+      "reason": null,
+      "revision": null
+    },
+    {
+      "id": "e532e13f-3000-4a9e-9822-3536ddb00b1c",
+      "at": "2026-12-23T20:12:42.883Z",
+      "action": "pause",
+      "task": "V1-T2b",
+      "human": null,
+      "reason": null,
+      "revision": null
+    },
+    {
+      "id": "c9918ddd-00f3-45c6-aeed-18c5a81a95c4",
+      "at": "2026-12-23T20:12:45.148Z",
+      "action": "resume",
+      "task": "V2-T1",
+      "human": null,
+      "reason": null,
+      "revision": null
     }
   ],
   "attempts": [
@@ -10379,6 +10431,58 @@
       "cost": null,
       "stop_reason": null,
       "ended_at": "2026-12-23T20:03:59.823Z"
+    },
+    {
+      "id": "c8b90b8f-b93a-4e03-b7f8-901630b3d435",
+      "task": "V2-T1",
+      "kind": "gate",
+      "command": "python -m pytest -q tests/test_gate.py",
+      "timeout": 120000,
+      "authorization": null,
+      "pid": 8757,
+      "child_pid": 9665,
+      "started_at": "2026-12-23T20:12:47.758Z",
+      "status": "failed",
+      "before_hash": "8876c21b4bba4ad0b45844fd9f74a93444e8817f1d646b6a99ec0ecce3421c8c",
+      "config_hash": "c9985dc2435cd7471241d6ff61288ffd7a3767f4a071c1413c0f0d6b8eb096c7",
+      "environment": {
+        "node": "v22.24.0",
+        "platform": "linux",
+        "arch": "x64",
+        "verifier": "1adde5ccac938552d9c999ec62ea00f0277b3842bc4a48f005fb9424b6e6a40e",
+        "variables": {
+          "DATABASE_URL": "5a42f60a790863f8c06e57327bf7116900a94dc23154b1e785a0b734d7afaf74"
+        }
+      },
+      "cost": null,
+      "stop_reason": "command-failed",
+      "ended_at": "2026-12-23T20:12:53.107Z"
+    },
+    {
+      "id": "3e02a6b9-b2a1-48e1-ae31-62ad6da78ad0",
+      "task": "V2-T1",
+      "kind": "gate",
+      "command": "python -m pytest -q tests/test_gate.py",
+      "timeout": 120000,
+      "authorization": null,
+      "pid": 11351,
+      "child_pid": 12115,
+      "started_at": "2026-12-23T20:12:55.456Z",
+      "status": "passed",
+      "before_hash": "8876c21b4bba4ad0b45844fd9f74a93444e8817f1d646b6a99ec0ecce3421c8c",
+      "config_hash": "c9985dc2435cd7471241d6ff61288ffd7a3767f4a071c1413c0f0d6b8eb096c7",
+      "environment": {
+        "node": "v22.24.0",
+        "platform": "linux",
+        "arch": "x64",
+        "verifier": "1adde5ccac938552d9c999ec62ea00f0277b3842bc4a48f005fb9424b6e6a40e",
+        "variables": {
+          "DATABASE_URL": "38b803e96f3b75e41b2c24c1eeb0ec14124707d6444698d4f891e25bf2e81dd3"
+        }
+      },
+      "cost": null,
+      "stop_reason": null,
+      "ended_at": "2026-12-23T20:13:00.004Z"
     }
   ],
   "authorizations": [],

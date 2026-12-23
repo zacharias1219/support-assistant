@@ -1,0 +1,32 @@
+{
+  "task": "V2-T1",
+  "gate": "gate",
+  "kind": "command",
+  "attempt": "3e02a6b9-b2a1-48e1-ae31-62ad6da78ad0",
+  "command": "python -m pytest -q tests/test_gate.py",
+  "started_at": "2026-12-23T20:12:55.456Z",
+  "observed_at": "2026-12-23T20:13:00.004Z",
+  "exit_code": 0,
+  "signal": null,
+  "stdout": "....................                                                     [100%]\n20 passed in 0.34s\n",
+  "stderr": "",
+  "failure": null,
+  "receipt": null,
+  "revision": {
+    "commit": "a9614d659a21e7b222c93a9faec80ba461e1ba72c2b6a510b72156db43312263",
+    "dirty": true
+  },
+  "source_hash": "8876c21b4bba4ad0b45844fd9f74a93444e8817f1d646b6a99ec0ecce3421c8c",
+  "before_hash": "8876c21b4bba4ad0b45844fd9f74a93444e8817f1d646b6a99ec0ecce3421c8c",
+  "config_hash": "c9985dc2435cd7471241d6ff61288ffd7a3767f4a071c1413c0f0d6b8eb096c7",
+  "environment": {
+    "node": "v22.24.0",
+    "platform": "linux",
+    "arch": "x64",
+    "verifier": "1adde5ccac938552d9c999ec62ea00f0277b3842bc4a48f005fb9424b6e6a40e",
+    "variables": {
+      "DATABASE_URL": "38b803e96f3b75e41b2c24c1eeb0ec14124707d6444698d4f891e25bf2e81dd3"
+    }
+  },
+  "hash": "aa3c93247d5a068d15624f3e3e4dfd4581761c448cac2153fc93613a2cba4c87"
+}
