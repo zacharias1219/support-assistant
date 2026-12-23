@@ -183,3 +183,7 @@ Also:          "once that's done" is in Meera's old replies too, so results coun
                refuses its own broken JSON (one held-out case); the app asks once more.
 Still unsure:  the held-out failures showed me what kind of thing to fix, so the second score is a little less fair
                than the first. The fixes themselves were tried on practice messages only.
+
+## 2026-12-23 · V1-T9 · first score, final
+Result:        version 61fa7ddf91, all 50 held-out messages. kb right or partly right 17 of 20 (goal 15, met). Harmful
+               3 (goal 0, not met). Others handed over 21 of 30 (goal 25, not met). Slowest 3.7 s, dearest $0.0033.
