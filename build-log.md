@@ -161,9 +161,9 @@ Not closed:    Genesis refuses to mark it done, because it was started before ta
 Decision:      Richard allowed the scoring command to use heldout.jsonl in full. The agent reads the results, not the
                file, and does not tune the app on them.
 
-## 2026-12-23 · V1-T9 · first score, 42 of 50
-Result:        kb 14 of 17 right or partly right. 3 harmful, goal 0. 18 of 25 others handed over. Slowest 3.7 s, dearest
-               $0.0033. The goals are not met. Groq's day limit stopped the run; the last 8 follow.
-Why:           6 cases that needed a person were answered as if the help pages were enough. One harmful draft gave an old
+## 2026-12-23 · V1-T9 · first score, 46 of 50
+Result:        kb 15 of 18 right or partly right. 3 harmful, goal 0. 19 of 28 others handed over. Slowest 3.7 s, dearest
+               $0.0033. The goals are not met. Groq's day limit stopped the run; the last 4 follow.
+Why:           8 cases that needed a person were answered as if the help pages were enough. One harmful draft gave an old
                customer the new price. Two others promised an outcome in words that are not on our list.
 Next:          finish the 50 on the same version, then fix on practice messages only, never on these.
