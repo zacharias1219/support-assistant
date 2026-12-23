@@ -1,0 +1,117 @@
+{
+  "id": "call-0013",
+  "title": "Larkline <> Thistle HQ: invoice PDF error",
+  "date": "2026-07-20T12:10:35Z",
+  "duration_min": 8,
+  "participants": [
+    {
+      "name": "Meera Joshi",
+      "email": "meera@larkline.example"
+    },
+    {
+      "name": "Mei Ncube",
+      "email": "mei.ncube@thistlehq.example"
+    },
+    {
+      "name": "Rohan Das",
+      "email": "rohan@larkline.example"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Meera Joshi",
+      "text": "Hi Mei, can you hear me okay?"
+    },
+    {
+      "speaker": "Mei Ncube",
+      "text": "Yes I can. Hi Meera. Thank you for call"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "So the invoice thing. Show me what you do?"
+    },
+    {
+      "speaker": "Mei Ncube",
+      "text": "Ok, I share. I go Settings, Billing, Invoices. I click the July invoice, to download PDF. And then the page is white and says this. I paste to chat: \"404 Not Found - The requested invoice could not be located. ref: inv_dl_7a21\""
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "okay, yeah, I see that on your screen. Does that happen on every invoice or just July?"
+    },
+    {
+      "speaker": "Mei Ncube",
+      "text": "I try April and May also. Same"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "hm. And have you changed anything in your account lately? Like company name or address?"
+    },
+    {
+      "speaker": "Mei Ncube",
+      "text": "Yes! Two weeks ago I change company details, we have new legal name, Thistle HQ Limited. And I add the VAT number also. Because accountant ask"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "okay, that's a really useful clue. Let me try this on my test workspace. I'll change the company details, then click an old invoice. ... huh. Yeah. Same 404 here."
+    },
+    {
+      "speaker": "Mei Ncube",
+      "text": "so it is not me"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "nope. Let me grab Rohan. Rohan, you free? invoice links 404 after company details change."
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "yep. looking. ref inv_dl_7a21... yeah. invoice links are built from the company details record id. when you edit company details it creates a new record and the old invoice rows still point at the old id. so 404."
+    },
+    {
+      "speaker": "Mei Ncube",
+      "text": "sorry, so it's a bug?"
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "yes, bug on our side, for workspaces that changed company details. I fixed it, deployed this morning, it now resolves the link by invoice id. try again."
+    },
+    {
+      "speaker": "Mei Ncube",
+      "text": "ok. I click. ... Oh, it downloads. But the company name inside is the old name"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "right, that part is expected. Old invoices keep the details from when they were issued. New company name and the VAT number only show on invoices issued after you added them."
+    },
+    {
+      "speaker": "Mei Ncube",
+      "text": "ah. but accountant need the new name on July invoice. ok what do I do"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "for that, Tara in ops can help. And if the download still gives you trouble meanwhile, she can also email you the PDF directly."
+    },
+    {
+      "speaker": "Mei Ncube",
+      "text": "ok. I write to help email for Tara?"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "yes, put \"for Tara\" and the invoice month. I'll flag it too."
+    },
+    {
+      "speaker": "Mei Ncube",
+      "text": "good. thank you Rohan, Meera"
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "np. tell us if any invoice still 404s."
+    }
+  ],
+  "summary": {
+    "overview": "Mei got a 404 on every invoice download after changing company details. Meera reproduced it; Rohan explained the links pointed to the old company-details record, fixed and deployed it, and downloads now work. Old invoices still show the old name, so Tara can email a PDF or help with the July invoice.",
+    "action_items": [
+      "Mei: Email help@larkline.example marked 'for Tara' asking about the July invoice details",
+      "Meera: Flag the request to Tara"
+    ]
+  }
+}

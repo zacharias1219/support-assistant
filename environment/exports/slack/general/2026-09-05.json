@@ -1,0 +1,23 @@
+[
+    {
+        "client_msg_id": "3d3403a6285e1bab3cbb2e3f987450b6",
+        "type": "message",
+        "text": "ok did the sender now doing csv. thx",
+        "user": "U0BBCF89A9",
+        "ts": "1788570418.020321",
+        "team": "T0LARK001",
+        "thread_ts": "1788426956.510138",
+        "parent_user_id": "U0BBCF89A9",
+        "user_profile": {
+            "avatar_hash": "a6533f450612",
+            "image_72": "https://avatars.larkline.example/U0BBCF89A9_72.png",
+            "first_name": "Tomas",
+            "real_name": "Tomas Lindqvist",
+            "display_name": "tomas",
+            "team": "T0LARK001",
+            "name": "tomaslindqvist",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

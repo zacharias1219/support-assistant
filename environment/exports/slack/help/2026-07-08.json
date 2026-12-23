@@ -1,0 +1,126 @@
+[
+    {
+        "client_msg_id": "3c941267a67c63620958ffe9288686eb",
+        "type": "message",
+        "text": "Good afternoon,\n\nWe are wrapping up a Q2 review and my director has asked me to pull a full list of the leads we contacted over the last quarter together with the replies they sent. I could not find an obvious button for this. Could someone please point me to where to export it? I would be very grateful, as the review is early next week.\n\nBest regards,\nFelix Halvorsen\nHead of Growth, Tandem Analytics",
+        "user": "U069FC12AE",
+        "ts": "1783501521.071701",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "f76e2a8dec3e",
+            "image_72": "https://avatars.larkline.example/U069FC12AE_72.png",
+            "first_name": "Felix",
+            "real_name": "Felix Halvorsen",
+            "display_name": "felix",
+            "team": "T0LARK001",
+            "name": "felixhalvorsen",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1783501521.071701",
+        "reply_count": 1,
+        "reply_users_count": 1,
+        "latest_reply": "1783510540.898796",
+        "reply_users": [
+            "U072C6BBE6"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1783510540.898796"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "3ebcd0069c8ce31d5ccecb6c031b9302",
+        "type": "message",
+        "text": "Hello, I am from procurement of Indigo Partners. We need a DPA signed before we can start. also our invoice need our VAT number, how I add it",
+        "user": "U07CDFE42A",
+        "ts": "1783504857.495128",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "326724581b38",
+            "image_72": "https://avatars.larkline.example/U07CDFE42A_72.png",
+            "first_name": "Priya",
+            "real_name": "Priya Szabo",
+            "display_name": "priya",
+            "team": "T0LARK001",
+            "name": "priyasza74",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1783504857.495128",
+        "reply_count": 3,
+        "reply_users_count": 3,
+        "latest_reply": "1784014949.438419",
+        "reply_users": [
+            "U072C6BBE6",
+            "U010FE57FF",
+            "U07CDFE42A"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1783546875.713274"
+            },
+            {
+                "user": "U010FE57FF",
+                "ts": "1783774929.051228"
+            },
+            {
+                "user": "U07CDFE42A",
+                "ts": "1784014949.438419"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "5a7fbbc6694395faab2fb729720082a0",
+        "type": "message",
+        "text": "hi Felix. two exports, both on every plan:\n- *Leads > Export CSV* for the leads list\n- *Campaign > Activity > Export* for sends and replies per campaign\nfor the whole quarter do the activity export per campaign and put them together in Excel.",
+        "user": "U072C6BBE6",
+        "ts": "1783510540.898796",
+        "team": "T0LARK001",
+        "thread_ts": "1783501521.071701",
+        "parent_user_id": "U069FC12AE",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "6efbd2b2ea9110b5bfa2cef22b5d63ad",
+        "type": "message",
+        "text": "hi priya, vat first: Settings > Billing > Company details, add the VAT or tax ID. it only shows on invoices issued after you add it. for the DPA, its available on request, looping <@U010FE57FF> who sends it",
+        "user": "U072C6BBE6",
+        "ts": "1783546875.713274",
+        "team": "T0LARK001",
+        "thread_ts": "1783504857.495128",
+        "parent_user_id": "U07CDFE42A",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

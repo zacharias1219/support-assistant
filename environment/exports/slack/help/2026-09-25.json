@@ -1,0 +1,44 @@
+[
+    {
+        "client_msg_id": "25348c5be84a0d8fe47f688c8c45fe85",
+        "type": "message",
+        "text": "Hi Nora, got it, request logged for the Tallow Digital workspace. we delete within 30 days and i'll confirm here once it's done.",
+        "user": "U010FE57FF",
+        "ts": "1790337386.984289",
+        "team": "T0LARK001",
+        "thread_ts": "1790154946.718972",
+        "parent_user_id": "U075729C0D",
+        "user_profile": {
+            "avatar_hash": "304795ab3d46",
+            "image_72": "https://avatars.larkline.example/U010FE57FF_72.png",
+            "first_name": "Tara",
+            "real_name": "Tara Lindqvist",
+            "display_name": "Tara",
+            "team": "T0LARK001",
+            "name": "tara",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "2fb85e9242c131640155bb51eeee4a59",
+        "type": "message",
+        "text": "thank you, i exported everything first",
+        "user": "U075729C0D",
+        "ts": "1790355412.014598",
+        "team": "T0LARK001",
+        "thread_ts": "1790154946.718972",
+        "parent_user_id": "U075729C0D",
+        "user_profile": {
+            "avatar_hash": "5f80734c0abd",
+            "image_72": "https://avatars.larkline.example/U075729C0D_72.png",
+            "first_name": "Nora",
+            "real_name": "Nora Bianchi",
+            "display_name": "nora",
+            "team": "T0LARK001",
+            "name": "norabianchi",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

@@ -1,0 +1,65 @@
+[
+    {
+        "client_msg_id": "149a746e1a860f22e0a76b733a82a6b8",
+        "type": "message",
+        "text": "No native Salesforce integration at the moment. Two ways in today: the CRM webhook (JSON posted on reply_received, lead_interested and campaign_ended, 3 retries with backoff), or Zapier which is on all plans. HubSpot has a native sync but only Growth/Agency.",
+        "user": "U03D9BD474",
+        "ts": "1781142101.011529",
+        "team": "T0LARK001",
+        "thread_ts": "1780999238.089569",
+        "parent_user_id": "U01E769054",
+        "user_profile": {
+            "avatar_hash": "39a3ad9f376b",
+            "image_72": "https://avatars.larkline.example/U03D9BD474_72.png",
+            "first_name": "Kabir",
+            "real_name": "Kabir Sethi",
+            "display_name": "Kabir",
+            "team": "T0LARK001",
+            "name": "kabir",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "e33d465ba3639a67164bed71021db7ee",
+        "type": "message",
+        "text": "so Niko, for Ife: webhook or Zapier into Salesforce for now. Zapier is the quicker one to set up, no dev needed. i've logged the native Salesforce ask against your workspace too.",
+        "user": "U072C6BBE6",
+        "ts": "1781146354.280834",
+        "team": "T0LARK001",
+        "thread_ts": "1780999238.089569",
+        "parent_user_id": "U01E769054",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "5277297806af8c05857cdbc99bd08ad1",
+        "type": "message",
+        "text": "perfect, I'll tell her to try Zapier first. thanks both",
+        "user": "U01E769054",
+        "ts": "1781170393.237085",
+        "team": "T0LARK001",
+        "thread_ts": "1780999238.089569",
+        "parent_user_id": "U01E769054",
+        "user_profile": {
+            "avatar_hash": "d83fadd0351a",
+            "image_72": "https://avatars.larkline.example/U01E769054_72.png",
+            "first_name": "Niko",
+            "real_name": "Niko Marchetti",
+            "display_name": "niko",
+            "team": "T0LARK001",
+            "name": "niko",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

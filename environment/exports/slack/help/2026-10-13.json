@@ -1,0 +1,135 @@
+[
+    {
+        "client_msg_id": "920d77bef2c4c246fe7859249441fff7",
+        "type": "message",
+        "text": "our campaign says RUNNING but sent count has been stuck at 143 since tuesday. also ive changed my gmail password last week bc IT forced us. my colleague priya.okoro@lumenpartners.example has same problem on hers. this is the third time something breaks",
+        "user": "U00C6D97C7",
+        "ts": "1791881448.385527",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "d1037bad42d5",
+            "image_72": "https://avatars.larkline.example/U00C6D97C7_72.png",
+            "first_name": "Elena",
+            "real_name": "Elena Demir",
+            "display_name": "elena",
+            "team": "T0LARK001",
+            "name": "elenademir",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1791881448.385527",
+        "reply_count": 4,
+        "reply_users_count": 3,
+        "latest_reply": "1792010607.213764",
+        "reply_users": [
+            "U072C6BBE6",
+            "U0ED8C00C7",
+            "U00C6D97C7"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1791888679.557355"
+            },
+            {
+                "user": "U0ED8C00C7",
+                "ts": "1791990729.294890"
+            },
+            {
+                "user": "U00C6D97C7",
+                "ts": "1792005751.028978"
+            },
+            {
+                "user": "U072C6BBE6",
+                "ts": "1792010607.213764"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "c0b3d190806da0ad16a71366b2723dbf",
+        "type": "message",
+        "text": "its not working?? cant login new phone the code never comes. call me +44 7700 900341 this is urgent for a campaign",
+        "user": "U09C257F33",
+        "ts": "1791885018.717125",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "63a4a9fc3f3b",
+            "image_72": "https://avatars.larkline.example/U09C257F33_72.png",
+            "first_name": "Anton",
+            "real_name": "Anton Diallo",
+            "display_name": "anton",
+            "team": "T0LARK001",
+            "name": "anton",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1791885018.717125",
+        "reply_count": 2,
+        "reply_users_count": 2,
+        "latest_reply": "1792073499.130006",
+        "reply_users": [
+            "U010FE57FF",
+            "U09C257F33"
+        ],
+        "replies": [
+            {
+                "user": "U010FE57FF",
+                "ts": "1791899455.743940"
+            },
+            {
+                "user": "U09C257F33",
+                "ts": "1792073499.130006"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "d6b100bbfb97a039f91ade8a8e904716",
+        "type": "message",
+        "text": "hi elena, sorry. changing the mailbox password can disconnect the sender, but i want rohan to confirm in the logs. <@U0ED8C00C7>",
+        "user": "U072C6BBE6",
+        "ts": "1791888679.557355",
+        "team": "T0LARK001",
+        "thread_ts": "1791881448.385527",
+        "parent_user_id": "U00C6D97C7",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "f3916497a232cc37fc80ef40308c6e1a",
+        "type": "message",
+        "text": "hi anton, please remove the phone number from your post, this is a public channel. i can't reset 2FA from chat, i need to verify it's you first: email help@larkline.example from the address on the account, say you lost the device and give the workspace name, and i'll take it from there.",
+        "user": "U010FE57FF",
+        "ts": "1791899455.743940",
+        "team": "T0LARK001",
+        "thread_ts": "1791885018.717125",
+        "parent_user_id": "U09C257F33",
+        "user_profile": {
+            "avatar_hash": "304795ab3d46",
+            "image_72": "https://avatars.larkline.example/U010FE57FF_72.png",
+            "first_name": "Tara",
+            "real_name": "Tara Lindqvist",
+            "display_name": "Tara",
+            "team": "T0LARK001",
+            "name": "tara",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

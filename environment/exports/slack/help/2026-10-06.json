@@ -1,0 +1,85 @@
+[
+    {
+        "client_msg_id": "9c882d223fe7e0393787601c6ca02d3c",
+        "type": "message",
+        "text": "<@U010FE57FF> hey, yesterday morning all our campaigns didnt send for like a full day, your status page showed a sender-worker problem. we lost a whole day of sends on a launch campaign. can we get some credits back or something? also do the credits we have left roll over if we dont use them",
+        "user": "U0772F0E74",
+        "ts": "1791275159.725717",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "d914c59d2873",
+            "image_72": "https://avatars.larkline.example/U0772F0E74_72.png",
+            "first_name": "Malik",
+            "real_name": "Malik Laurent",
+            "display_name": "malik",
+            "team": "T0LARK001",
+            "name": "malik",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1791275159.725717",
+        "reply_count": 2,
+        "reply_users_count": 2,
+        "latest_reply": "1791298645.583695",
+        "reply_users": [
+            "U010FE57FF",
+            "U0772F0E74"
+        ],
+        "replies": [
+            {
+                "user": "U010FE57FF",
+                "ts": "1791293197.577735"
+            },
+            {
+                "user": "U0772F0E74",
+                "ts": "1791298645.583695"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "4301b6f5440b200f5a1f3c264d822443",
+        "type": "message",
+        "text": "Hi Malik. Yes, we had a sender-worker issue yesterday, sorry for the lost day. I look at courtesy credits case by case, and in your case I've added 150 credits to your balance, you'll see them now. On the second question: no, unused plan credits don't roll over, the balance resets to the plan amount when you renew. So use them before renewal if you can.",
+        "user": "U010FE57FF",
+        "ts": "1791293197.577735",
+        "team": "T0LARK001",
+        "thread_ts": "1791275159.725717",
+        "parent_user_id": "U0772F0E74",
+        "user_profile": {
+            "avatar_hash": "304795ab3d46",
+            "image_72": "https://avatars.larkline.example/U010FE57FF_72.png",
+            "first_name": "Tara",
+            "real_name": "Tara Lindqvist",
+            "display_name": "Tara",
+            "team": "T0LARK001",
+            "name": "tara",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "964d7dfce74b1e1c9a41c89ae7b1ed7e",
+        "type": "message",
+        "text": "appreciate that, thanks. will use them up before renewal",
+        "user": "U0772F0E74",
+        "ts": "1791298645.583695",
+        "team": "T0LARK001",
+        "thread_ts": "1791275159.725717",
+        "parent_user_id": "U0772F0E74",
+        "user_profile": {
+            "avatar_hash": "d914c59d2873",
+            "image_72": "https://avatars.larkline.example/U0772F0E74_72.png",
+            "first_name": "Malik",
+            "real_name": "Malik Laurent",
+            "display_name": "malik",
+            "team": "T0LARK001",
+            "name": "malik",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

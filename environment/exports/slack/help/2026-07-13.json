@@ -1,0 +1,124 @@
+[
+    {
+        "client_msg_id": "0c460b34131ba8f82f5b79191d480e68",
+        "type": "message",
+        "text": "hi, posting for my colleague dara (dara@lumenwell.example) she cant connect her mailbox. it says authentication failed even tho shes sure the password is right. its a google workspace account i think",
+        "user": "U09BC84084",
+        "ts": "1783938016.109784",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "420a51f58ca3",
+            "image_72": "https://avatars.larkline.example/U09BC84084_72.png",
+            "first_name": "Owen",
+            "real_name": "Owen Brandt",
+            "display_name": "owen",
+            "team": "T0LARK001",
+            "name": "owen",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1783938016.109784",
+        "reply_count": 4,
+        "reply_users_count": 4,
+        "latest_reply": "1784246576.139879",
+        "reply_users": [
+            "U09BC84084",
+            "U072C6BBE6",
+            "U03D9BD474",
+            "U03E15A6BD"
+        ],
+        "replies": [
+            {
+                "user": "U09BC84084",
+                "ts": "1784094039.856349"
+            },
+            {
+                "user": "U072C6BBE6",
+                "ts": "1784104890.200644"
+            },
+            {
+                "user": "U03D9BD474",
+                "ts": "1784236931.957801"
+            },
+            {
+                "user": "U03E15A6BD",
+                "ts": "1784246576.139879"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "d79b83910c7c2ffb6d13077199503594",
+        "type": "message",
+        "text": "hey, asking for my teammate Jonas who wrote the sequence: there's a typo in step 2 of a campaign that's already running (\"Quick follow up regarding you're request\"). do we have to pause it to fix? we're scared of messing up the leads in progress",
+        "user": "U07C779AC7",
+        "ts": "1783947654.971489",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "94d7d8f71bcf",
+            "image_72": "https://avatars.larkline.example/U07C779AC7_72.png",
+            "first_name": "Pablo",
+            "real_name": "Pablo Lund",
+            "display_name": "pablo",
+            "team": "T0LARK001",
+            "name": "pablolund",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1783947654.971489",
+        "reply_count": 4,
+        "reply_users_count": 3,
+        "latest_reply": "1784047144.722632",
+        "reply_users": [
+            "U072C6BBE6",
+            "U03D9BD474",
+            "U07C779AC7"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1783950406.501838"
+            },
+            {
+                "user": "U03D9BD474",
+                "ts": "1784040452.650406"
+            },
+            {
+                "user": "U072C6BBE6",
+                "ts": "1784041690.202246"
+            },
+            {
+                "user": "U07C779AC7",
+                "ts": "1784047144.722632"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "8c31e269289565770de28d9529f0564c",
+        "type": "message",
+        "text": "hi Pablo, i think you can edit live but let me confirm with <@U03D9BD474> first, don't want to give you half an answer",
+        "user": "U072C6BBE6",
+        "ts": "1783950406.501838",
+        "team": "T0LARK001",
+        "thread_ts": "1783947654.971489",
+        "parent_user_id": "U07C779AC7",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

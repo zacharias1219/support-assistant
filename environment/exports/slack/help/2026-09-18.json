@@ -1,0 +1,90 @@
+[
+    {
+        "client_msg_id": "f411fd6471af9130335b4a4206f68169",
+        "type": "message",
+        "text": "ok upgrading now, thanks",
+        "user": "U07C779AC7",
+        "ts": "1789691589.512447",
+        "team": "T0LARK001",
+        "thread_ts": "1789461027.267511",
+        "parent_user_id": "U07C779AC7",
+        "user_profile": {
+            "avatar_hash": "94d7d8f71bcf",
+            "image_72": "https://avatars.larkline.example/U07C779AC7_72.png",
+            "first_name": "Pablo",
+            "real_name": "Pablo Lund",
+            "display_name": "pablo",
+            "team": "T0LARK001",
+            "name": "pablolund",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "47bcdb82ae8643ea30fb159413d768b0",
+        "type": "message",
+        "text": "my teammate gets this when he opens billing: `403 You do not have permission to view this page`. he needs to see invoices. also can i make someone else the owner, im leaving the company next month",
+        "user": "U070B4E704",
+        "ts": "1789732828.280386",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "fe0f0d7c78da",
+            "image_72": "https://avatars.larkline.example/U070B4E704_72.png",
+            "first_name": "Mikkel",
+            "real_name": "Mikkel Quinn",
+            "display_name": "mikkel",
+            "team": "T0LARK001",
+            "name": "mikkelquinn",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1789732828.280386",
+        "reply_count": 3,
+        "reply_users_count": 3,
+        "latest_reply": "1789873938.316427",
+        "reply_users": [
+            "U072C6BBE6",
+            "U03D9BD474",
+            "U070B4E704"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1789741876.179131"
+            },
+            {
+                "user": "U03D9BD474",
+                "ts": "1789855907.641524"
+            },
+            {
+                "user": "U070B4E704",
+                "ts": "1789873938.316427"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "dfe9fa56ec4df2b5b5b1892f044852d0",
+        "type": "message",
+        "text": "hi mikkel, let me check the details with <@U03D9BD474>",
+        "user": "U072C6BBE6",
+        "ts": "1789741876.179131",
+        "team": "T0LARK001",
+        "thread_ts": "1789732828.280386",
+        "parent_user_id": "U070B4E704",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

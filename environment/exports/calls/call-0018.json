@@ -1,0 +1,149 @@
+{
+  "id": "call-0018",
+  "title": "Larkline <> Emberbridge: unsubscribe link 404",
+  "date": "2026-08-18T13:00:39Z",
+  "duration_min": 12,
+  "participants": [
+    {
+      "name": "Meera Joshi",
+      "email": "meera@larkline.example"
+    },
+    {
+      "name": "Tomas Mehta",
+      "email": "tomas.mehta@emberbridge.example"
+    },
+    {
+      "name": "Rohan Das",
+      "email": "rohan@larkline.example"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Meera Joshi",
+      "text": "hi Tomas, can you hear me ok?"
+    },
+    {
+      "speaker": "Tomas Mehta",
+      "text": "Hello Meera, yes, loud and clear. Thank you for setting this up at short notice, I know it is a busy week."
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "no problem. so tell me what happened, you said a lead complained?"
+    },
+    {
+      "speaker": "Tomas Mehta",
+      "text": "Yes. One of the people on our Q3 list replied, rather annoyed I'm afraid, to say that the unsubscribe link at the bottom of our email leads to a page that says not found. As you will appreciate, in our line of work that is not only embarrassing but potentially a compliance issue, so I would like to understand it properly."
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "totally, that's serious. can you forward me that email, or do you have one of the sent emails handy"
+    },
+    {
+      "speaker": "Tomas Mehta",
+      "text": "I have the lead's message and I can send you a test email from the same campaign if that is easier."
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "test email is perfect. send it to me"
+    },
+    {
+      "speaker": "Tomas Mehta",
+      "text": "Sent just now to your address. It uses our custom tracking domain, go.emberbridge.example, which we set up a few weeks ago with the CNAME as in your documentation."
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "got it. ok I'm opening it... clicking unsubscribe at the bottom"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "yeah. I get a 404 page. white page, \"404 Not Found\""
+    },
+    {
+      "speaker": "Tomas Mehta",
+      "text": "So you see the same as the lead."
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "I do. let me check if it's every link or just that one. open tracking link works fine, the click link works. only the unsubscribe path"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "ok that's enough for me, this smells like a bug. Rohan, can you join"
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "hi. reading back"
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "Tomas, is the tracking domain set up as CNAME to track.larkline.example?"
+    },
+    {
+      "speaker": "Tomas Mehta",
+      "text": "Yes, exactly that."
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "ok. found it. bug on custom tracking domains. the unsubscribe path wasn't being proxied through to our side, so only the default domain resolved it. open and click paths were fine"
+    },
+    {
+      "speaker": "Tomas Mehta",
+      "text": "I see. And does that mean every email we have sent with that domain has a broken link?"
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "yes, any email going out on a custom tracking domain. default tracking domain isn't affected. I'm pushing a fix now, give me a few minutes"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "while he does that, Tomas, do you know roughly how many emails went out?"
+    },
+    {
+      "speaker": "Tomas Mehta",
+      "text": "Around four thousand over the last three weeks."
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "fix deployed"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "try the test email again"
+    },
+    {
+      "speaker": "Tomas Mehta",
+      "text": "Clicking now. I get the unsubscribe confirmation page. It works."
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "and links in emails already sent use the same path, so they should resolve now too. can you try one of the older ones"
+    },
+    {
+      "speaker": "Tomas Mehta",
+      "text": "Yes, I will open one from two weeks ago. ... It works as well."
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "and that lead, did they get unsubscribed or do you want us to do it manually"
+    },
+    {
+      "speaker": "Tomas Mehta",
+      "text": "I will reply to them and ask them to click again, with an apology."
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "sounds right. anything else?"
+    },
+    {
+      "speaker": "Tomas Mehta",
+      "text": "No, thank you both. Very prompt."
+    }
+  ],
+  "summary": {
+    "overview": "Meera reproduced the 404 on the unsubscribe link using Tomas's custom tracking domain. Rohan found the unsubscribe path was not proxied on custom tracking domains, deployed a fix during the call, and old and new links were verified working.",
+    "action_items": [
+      "Customer: reply to the complaining lead with an apology and new link",
+      "Rohan: monitor custom tracking domain traffic"
+    ]
+  }
+}

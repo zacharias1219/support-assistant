@@ -1,0 +1,69 @@
+[
+    {
+        "client_msg_id": "f494af139afb43eeea7805f0a328c93b",
+        "type": "message",
+        "text": "hi, do you do discounts for nonprofits / small agencies? we mostly work with charities. tried a code a friend gave us and got\n`Coupon code NONPROFIT10 is not valid`\nwe are on Starter",
+        "user": "U09682F1B1",
+        "ts": "1781005830.270822",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "62707fb25625",
+            "image_72": "https://avatars.larkline.example/U09682F1B1_72.png",
+            "first_name": "Maya",
+            "real_name": "Maya Demir",
+            "display_name": "maya",
+            "team": "T0LARK001",
+            "name": "mayademir",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1781005830.270822",
+        "reply_count": 3,
+        "reply_users_count": 3,
+        "latest_reply": "1781232706.877141",
+        "reply_users": [
+            "U072C6BBE6",
+            "U010FE57FF",
+            "U09682F1B1"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1781016678.761679"
+            },
+            {
+                "user": "U010FE57FF",
+                "ts": "1781208680.478231"
+            },
+            {
+                "user": "U09682F1B1",
+                "ts": "1781232706.877141"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "d138acf0f15795f4343a739077c810e1",
+        "type": "message",
+        "text": "hi maya, thats not something i can decide, looping in <@U010FE57FF>. fyi annual billing is already 2 months free",
+        "user": "U072C6BBE6",
+        "ts": "1781016678.761679",
+        "team": "T0LARK001",
+        "thread_ts": "1781005830.270822",
+        "parent_user_id": "U09682F1B1",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

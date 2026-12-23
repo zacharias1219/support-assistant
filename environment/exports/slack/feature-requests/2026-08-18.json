@@ -1,0 +1,85 @@
+[
+    {
+        "client_msg_id": "6c53e211a6bc800f911620286db4d9a7",
+        "type": "message",
+        "text": "Feature ask: InMail please. In my LinkedIn Sales Navigator I see the blue InMail button next to every profile (screenshot: the button right below the Message one, says \"1 of 50 credits\"). In Larkline sequence builder there's only Invite and Message. Can you add the InMail step?",
+        "user": "U0FE028E9B",
+        "ts": "1787045444.406177",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "2e581ee525a6",
+            "image_72": "https://avatars.larkline.example/U0FE028E9B_72.png",
+            "first_name": "Aisha",
+            "real_name": "Aisha Mwangi",
+            "display_name": "aisha",
+            "team": "T0LARK001",
+            "name": "aishamwangi",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1787045444.406177",
+        "reply_count": 2,
+        "reply_users_count": 2,
+        "latest_reply": "1787096516.966996",
+        "reply_users": [
+            "U072C6BBE6",
+            "U0FE028E9B"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1787060503.689860"
+            },
+            {
+                "user": "U0FE028E9B",
+                "ts": "1787096516.966996"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "0d8133a0c862f9501b3950d8fd180f18",
+        "type": "message",
+        "text": "hi Aisha, InMail isn't supported in Larkline right now so there's no step for it. closest thing is a connection invite step with a note, then a LinkedIn message step after they accept. i'll log your request.",
+        "user": "U072C6BBE6",
+        "ts": "1787060503.689860",
+        "team": "T0LARK001",
+        "thread_ts": "1787045444.406177",
+        "parent_user_id": "U0FE028E9B",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "0b70316450d3c341daa9621573aad478",
+        "type": "message",
+        "text": "but my targets dont accept invites, thats the whole reason i use InMail credits. so i can't run the campaign the way I planned then",
+        "user": "U0FE028E9B",
+        "ts": "1787096516.966996",
+        "team": "T0LARK001",
+        "thread_ts": "1787045444.406177",
+        "parent_user_id": "U0FE028E9B",
+        "user_profile": {
+            "avatar_hash": "2e581ee525a6",
+            "image_72": "https://avatars.larkline.example/U0FE028E9B_72.png",
+            "first_name": "Aisha",
+            "real_name": "Aisha Mwangi",
+            "display_name": "aisha",
+            "team": "T0LARK001",
+            "name": "aishamwangi",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

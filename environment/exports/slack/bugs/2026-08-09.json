@@ -1,0 +1,23 @@
+[
+    {
+        "client_msg_id": "fb53b3bc21d0ecf1cbc38ca86f979c90",
+        "type": "message",
+        "text": "payload builder dropped email for LinkedIn-sourced leads, and campaign_ended was firing twice on the final step. both fixed and deployed. your retries will redeliver the missing ones for the last 3 attempts, older ones won't, re-export if you need them",
+        "user": "U0ED8C00C7",
+        "ts": "1786284661.100495",
+        "team": "T0LARK001",
+        "thread_ts": "1786109436.439665",
+        "parent_user_id": "U0BF76A440",
+        "user_profile": {
+            "avatar_hash": "44c123a289d0",
+            "image_72": "https://avatars.larkline.example/U0ED8C00C7_72.png",
+            "first_name": "Rohan",
+            "real_name": "Rohan Das",
+            "display_name": "Rohan",
+            "team": "T0LARK001",
+            "name": "rohan",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

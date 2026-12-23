@@ -1,0 +1,122 @@
+{
+  "id": "call-0039",
+  "title": "Larkline <> Emberbridge: two workspaces",
+  "date": "2026-10-27T15:20:33Z",
+  "duration_min": 8,
+  "participants": [
+    {
+      "name": "Meera Joshi",
+      "email": "meera@larkline.example"
+    },
+    {
+      "name": "Tomas Mehta",
+      "email": "tomas.mehta@emberbridge.example"
+    },
+    {
+      "name": "Tara Lindqvist",
+      "email": "tara@larkline.example"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Meera Joshi",
+      "text": "Hi Tomas, thanks for hopping on. Can you hear me?"
+    },
+    {
+      "speaker": "Tomas Mehta",
+      "text": "ya hi. im calling for my collegue Hanna she is out today and asked me to sort it. is it ok"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "sure. what's up?"
+    },
+    {
+      "speaker": "Tomas Mehta",
+      "text": "so we have 2 workspaces by mistake. one Emberbridge and one Emberbridge Outbound. hanna made one and i made other. and now campaigns are in both and leads in both and its a mess. we want everything in 1"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "okay. I'm not sure there's a merge button, I don't think there is. Tara would know, she's ops. let me get her. Tara?"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "hi, here. hi Tomas. I read the ticket."
+    },
+    {
+      "speaker": "Tomas Mehta",
+      "text": "hi"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "so, no, there isn't a self-serve merge. You can't move campaigns or leads between workspaces yourself. What we do is, Ops moves the campaigns and leads from one workspace into the other."
+    },
+    {
+      "speaker": "Tomas Mehta",
+      "text": "ok good. so you do it"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "yes, I can. but before I touch anything I need two things. Which workspace should be the one you keep, and who's the Owner on each?"
+    },
+    {
+      "speaker": "Tomas Mehta",
+      "text": "keep Emberbridge i think. the Outbound can go. Hanna is Owner on Emberbridge. me I am owner on Outbound"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "okay. So I'd move the Outbound campaigns and leads into Emberbridge. Since it's moving things into Hanna's workspace, I want Hanna to ask for it, in an email from her address. Just so we don't move data into somebody's account without them knowing."
+    },
+    {
+      "speaker": "Tomas Mehta",
+      "text": "but she is out. i can write"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "I know, sorry, but I'd rather she confirms it. It can be one line. \"Please move Outbound into Emberbridge\", from her own email."
+    },
+    {
+      "speaker": "Tomas Mehta",
+      "text": "and its ok if i say she asked me"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "not for this one. sorry Tomas. one line from Hanna and I'll do it."
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "a thing worth doing in the meantime, Tomas, pause the campaigns on the Outbound one, so nothing new goes out while it's being moved. And export leads from both as CSV, just in case."
+    },
+    {
+      "speaker": "Tomas Mehta",
+      "text": "ok. ok i do the export. when she is back thursday she write the email then"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "that's fine. When the move is done the Outbound workspace is just empty, and you can ask for it to be deleted."
+    },
+    {
+      "speaker": "Tomas Mehta",
+      "text": "ok. and the leads who are in both? duplicate?"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "leads with the same email are skipped on import, so it doesn't duplicate. for a move I'll look at it myself."
+    },
+    {
+      "speaker": "Tomas Mehta",
+      "text": "ok. thanks. i tell Hanna. sorry its not done today"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "no problem."
+    }
+  ],
+  "summary": {
+    "overview": "Tomas, calling for Hanna, wanted two accidental workspaces merged. Tara explained there is no self-serve merge and that Ops moves campaigns and leads, but she wants the request in an email from the Owner of the destination workspace, Hanna, who is out until Thursday. Nothing was moved on the call.",
+    "action_items": [
+      "Hanna: Email help@larkline.example asking to move Emberbridge Outbound into Emberbridge",
+      "Tomas: Pause the Outbound campaigns and export leads from both workspaces",
+      "Tara: Move campaigns and leads once Hanna confirms"
+    ]
+  }
+}

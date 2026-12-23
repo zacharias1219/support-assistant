@@ -1,0 +1,157 @@
+[
+    {
+        "client_msg_id": "dde6bdd894af865333b7fbf7d164ee97",
+        "type": "message",
+        "text": "hi i signed up on monday and paid for growth by mistake, the tool is not what we need. can i get the money back?? i used it maybe 20 minutes. call me if needed +1-555-0143, or my colleague joel@quillpartners.example has the invoice",
+        "user": "U0B5F287E6",
+        "ts": "1791016844.500174",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "4b7a1832839f",
+            "image_72": "https://avatars.larkline.example/U0B5F287E6_72.png",
+            "first_name": "Mei",
+            "real_name": "Mei Mwangi",
+            "display_name": "mei",
+            "team": "T0LARK001",
+            "name": "mei",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1791016844.500174",
+        "reply_count": 4,
+        "reply_users_count": 3,
+        "latest_reply": "1791138440.459910",
+        "reply_users": [
+            "U072C6BBE6",
+            "U010FE57FF",
+            "U0B5F287E6"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1791022282.743835"
+            },
+            {
+                "user": "U010FE57FF",
+                "ts": "1791130294.350918"
+            },
+            {
+                "user": "U0B5F287E6",
+                "ts": "1791133900.336413"
+            },
+            {
+                "user": "U010FE57FF",
+                "ts": "1791138440.459910"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "d5891fc6d3a34516188d8adab3fc19d0",
+        "type": "message",
+        "text": "hi mei, sorry it wasn't a fit. refunds are approved by ops only so i can't promise anything from my side, but looping <@U010FE57FF> now with your details",
+        "user": "U072C6BBE6",
+        "ts": "1791022282.743835",
+        "team": "T0LARK001",
+        "thread_ts": "1791016844.500174",
+        "parent_user_id": "U0B5F287E6",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "3b52cb3685d13456fca162c237390c75",
+        "type": "message",
+        "text": "any update? status says expired. card was renewed by bank, new number",
+        "user": "U09682F1B1",
+        "ts": "1791028901.289178",
+        "team": "T0LARK001",
+        "thread_ts": "1790843417.971266",
+        "parent_user_id": "U09682F1B1",
+        "user_profile": {
+            "avatar_hash": "62707fb25625",
+            "image_72": "https://avatars.larkline.example/U09682F1B1_72.png",
+            "first_name": "Maya",
+            "real_name": "Maya Demir",
+            "display_name": "maya",
+            "team": "T0LARK001",
+            "name": "mayademir",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "7d32a2128806ad2cc25d3a63acd92973",
+        "type": "message",
+        "text": "Not a bug: the daily limit is per sender per day, not a total for the campaign. 100 with 2 senders = up to 200. New campaigns default to 50 per sender. For 100 total, set 50 per sender. Hard caps: 200 emails per mailbox per day, 25 LinkedIn invites per sender per day.",
+        "user": "U03D9BD474",
+        "ts": "1791064269.315037",
+        "team": "T0LARK001",
+        "thread_ts": "1790946613.445721",
+        "parent_user_id": "U01E7F63C5",
+        "user_profile": {
+            "avatar_hash": "39a3ad9f376b",
+            "image_72": "https://avatars.larkline.example/U03D9BD474_72.png",
+            "first_name": "Kabir",
+            "real_name": "Kabir Sethi",
+            "display_name": "Kabir",
+            "team": "T0LARK001",
+            "name": "kabir",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "5bed5533a839621bb64727f291f75c82",
+        "type": "message",
+        "text": "Checked. Renewal charge declined on the old card number, 3 days grace, then past_due, then expired. Campaigns are paused with reason subscription_inactive. Update the card in Settings > Billing with the new number, then press Resume on each campaign. They won't restart on their own.",
+        "user": "U0ED8C00C7",
+        "ts": "1791064912.769910",
+        "team": "T0LARK001",
+        "thread_ts": "1790843417.971266",
+        "parent_user_id": "U09682F1B1",
+        "user_profile": {
+            "avatar_hash": "44c123a289d0",
+            "image_72": "https://avatars.larkline.example/U0ED8C00C7_72.png",
+            "first_name": "Rohan",
+            "real_name": "Rohan Das",
+            "display_name": "Rohan",
+            "team": "T0LARK001",
+            "name": "rohan",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "fa03c800f33786d0aa6b7008af61a478",
+        "type": "message",
+        "text": "ok that explains it. docs weren't clear about it imo",
+        "user": "U0AE74AED2",
+        "ts": "1791071511.904258",
+        "team": "T0LARK001",
+        "thread_ts": "1790946613.445721",
+        "parent_user_id": "U01E7F63C5",
+        "user_profile": {
+            "avatar_hash": "d7bd7135f063",
+            "image_72": "https://avatars.larkline.example/U0AE74AED2_72.png",
+            "first_name": "Dan",
+            "real_name": "Dan Okafor",
+            "display_name": "dan",
+            "team": "T0LARK001",
+            "name": "danokafor",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

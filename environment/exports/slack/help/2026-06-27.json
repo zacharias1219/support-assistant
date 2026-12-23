@@ -1,0 +1,65 @@
+[
+    {
+        "client_msg_id": "20d87d4667b23d1b56a378b1d1e002f1",
+        "type": "message",
+        "text": "Hi Leila, to do this I need to verify it's really your company, so please confirm from an address on your company domain, tell me who should become the Owner, and Marcus's email if you have it.",
+        "user": "U010FE57FF",
+        "ts": "1782568226.937586",
+        "team": "T0LARK001",
+        "thread_ts": "1782306602.392006",
+        "parent_user_id": "U05766F376",
+        "user_profile": {
+            "avatar_hash": "304795ab3d46",
+            "image_72": "https://avatars.larkline.example/U010FE57FF_72.png",
+            "first_name": "Tara",
+            "real_name": "Tara Lindqvist",
+            "display_name": "Tara",
+            "team": "T0LARK001",
+            "name": "tara",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "9bfcff1dee04809926ee04013ee10426",
+        "type": "message",
+        "text": "done, you are the Owner now. check Settings > Billing, you should see it",
+        "user": "U010FE57FF",
+        "ts": "1782582403.244342",
+        "team": "T0LARK001",
+        "thread_ts": "1782378911.922941",
+        "parent_user_id": "U0CD2D1D57",
+        "user_profile": {
+            "avatar_hash": "304795ab3d46",
+            "image_72": "https://avatars.larkline.example/U010FE57FF_72.png",
+            "first_name": "Tara",
+            "real_name": "Tara Lindqvist",
+            "display_name": "Tara",
+            "team": "T0LARK001",
+            "name": "tara",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "e2524a95a79e47d59fc8056d0c6abbfe",
+        "type": "message",
+        "text": "yes i see it. thank you",
+        "user": "U0CD2D1D57",
+        "ts": "1782585136.417046",
+        "team": "T0LARK001",
+        "thread_ts": "1782378911.922941",
+        "parent_user_id": "U0CD2D1D57",
+        "user_profile": {
+            "avatar_hash": "d509cc220252",
+            "image_72": "https://avatars.larkline.example/U0CD2D1D57_72.png",
+            "first_name": "Nadia",
+            "real_name": "Nadia Banerjee",
+            "display_name": "nadia",
+            "team": "T0LARK001",
+            "name": "nadia",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

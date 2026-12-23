@@ -1,0 +1,85 @@
+[
+    {
+        "client_msg_id": "c7b6cd537f13b95d2e86dccb695b3ead",
+        "type": "message",
+        "text": "Hello everyone,\n\nI hope you are all doing well. I just created my account this morning and I am honestly a bit lost. I clicked on Campaigns > New and the page showed a yellow box saying \"No sender available. Connect a sender to continue\" and I did not know what to do next. I am not very technical, so I would be grateful if somebody could explain, step by step, what the right order of things is. Thank you very much in advance for your patience, I really appreciate this community.",
+        "user": "U0802823D4",
+        "ts": "1781166648.014101",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "37256995b7cb",
+            "image_72": "https://avatars.larkline.example/U0802823D4_72.png",
+            "first_name": "Grace",
+            "real_name": "Grace Kowalski",
+            "display_name": "grace",
+            "team": "T0LARK001",
+            "name": "grace",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1781166648.014101",
+        "reply_count": 2,
+        "reply_users_count": 2,
+        "latest_reply": "1781186179.310715",
+        "reply_users": [
+            "U072C6BBE6",
+            "U0802823D4"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1781171769.453229"
+            },
+            {
+                "user": "U0802823D4",
+                "ts": "1781186179.310715"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "0ad5a7d5712e28b6c59db2b64c9a9b96",
+        "type": "message",
+        "text": "hi Grace, welcome! that yellow box is actually telling you the first step. order is:\n1. Senders > Add sender, connect your Gmail/Outlook (or LinkedIn)\n2. import your leads (Leads > Import, CSV with an email or linkedin_url column)\n3. Campaigns > New, pick the leads\n4. add your sequence steps (email, follow-up with a delay etc)\n5. set working hours and daily limit\n6. press Launch\nthe Getting started page in the help menu has the same list in this order. start with step 1 and you will be fine, shout here if something blocks",
+        "user": "U072C6BBE6",
+        "ts": "1781171769.453229",
+        "team": "T0LARK001",
+        "thread_ts": "1781166648.014101",
+        "parent_user_id": "U0802823D4",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "9307b6dd17fcc3590808480b5ea7b4f2",
+        "type": "message",
+        "text": "Thank you so much Meera, this is very clear. I connected my Gmail and the banner disappeared. Going to import the leads now.",
+        "user": "U0802823D4",
+        "ts": "1781186179.310715",
+        "team": "T0LARK001",
+        "thread_ts": "1781166648.014101",
+        "parent_user_id": "U0802823D4",
+        "user_profile": {
+            "avatar_hash": "37256995b7cb",
+            "image_72": "https://avatars.larkline.example/U0802823D4_72.png",
+            "first_name": "Grace",
+            "real_name": "Grace Kowalski",
+            "display_name": "grace",
+            "team": "T0LARK001",
+            "name": "grace",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

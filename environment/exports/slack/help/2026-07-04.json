@@ -1,0 +1,73 @@
+[
+    {
+        "client_msg_id": "db20144a0026a85dd6fa872a4f245dcc",
+        "type": "message",
+        "text": "Hi all, posting for my colleague Dev (he does our outbound, not on slack). He says open rates dropped to like 12% and 3 prospects told him our mails go to spam. We started a new mailbox 5 days ago and send about 80 a day from it. What should he check?",
+        "user": "U0A1E0068C",
+        "ts": "1783157743.165888",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "f042d8520e6b",
+            "image_72": "https://avatars.larkline.example/U0A1E0068C_72.png",
+            "first_name": "Hanna",
+            "real_name": "Hanna Rahman",
+            "display_name": "hanna",
+            "team": "T0LARK001",
+            "name": "hanna",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1783157743.165888",
+        "reply_count": 4,
+        "reply_users_count": 3,
+        "latest_reply": "1783316241.454479",
+        "reply_users": [
+            "U072C6BBE6",
+            "U03D9BD474",
+            "U0A1E0068C"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1783173382.562148"
+            },
+            {
+                "user": "U03D9BD474",
+                "ts": "1783281412.304678"
+            },
+            {
+                "user": "U072C6BBE6",
+                "ts": "1783286227.074890"
+            },
+            {
+                "user": "U0A1E0068C",
+                "ts": "1783316241.454479"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "40b0c9cae2c9c6a9f4d821f53706cac1",
+        "type": "message",
+        "text": "hi Hanna, asking <@U03D9BD474>, deliverability is his thing",
+        "user": "U072C6BBE6",
+        "ts": "1783173382.562148",
+        "team": "T0LARK001",
+        "thread_ts": "1783157743.165888",
+        "parent_user_id": "U0A1E0068C",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

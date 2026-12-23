@@ -1,0 +1,133 @@
+{
+  "id": "call-0044",
+  "title": "Larkline <> Kestrel HQ: campaign running, no sends",
+  "date": "2026-11-04T11:20:25Z",
+  "duration_min": 8,
+  "participants": [
+    {
+      "name": "Meera Joshi",
+      "email": "meera@larkline.example"
+    },
+    {
+      "name": "Arjun Mehta",
+      "email": "arjun@kestrelhq.example"
+    },
+    {
+      "name": "Rohan Das",
+      "email": "rohan@larkline.example"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Meera Joshi",
+      "text": "hi Arjun, can you hear?"
+    },
+    {
+      "speaker": "Arjun Mehta",
+      "text": "yes hello. I hear"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "ok. so you wrote campaign is not sending?"
+    },
+    {
+      "speaker": "Arjun Mehta",
+      "text": "yes. campaign Series A CTOs. status Running, green. but zero send one week. nothing"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "ok. and you didnt change anything?"
+    },
+    {
+      "speaker": "Arjun Mehta",
+      "text": "no I did not change. nothing"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "working hours, are they set?"
+    },
+    {
+      "speaker": "Arjun Mehta",
+      "text": "monday friday nine five. same as always"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "ok. let me bring Rohan to check the logs. Rohan, Kestrel HQ, Series A CTOs"
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "hey. looking"
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "campaign-worker runs fine. senders connected, credits ok, working hours fine"
+    },
+    {
+      "speaker": "Arjun Mehta",
+      "text": "so what is the problem"
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "checking campaign events"
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "found it. daily limit on that campaign was changed from 50 to 0. event is from the 28th of october, 14:12 UTC, by nadia@kestrelhq.example"
+    },
+    {
+      "speaker": "Arjun Mehta",
+      "text": "Nadia? she is colleague, she also use workspace"
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "yeah. daily limit 0 means the campaign sends nothing. it still shows Running, that's why it looks fine"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "so no pause, no error. just zero allowed per day"
+    },
+    {
+      "speaker": "Arjun Mehta",
+      "text": "why she do this"
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "can't say. maybe she was editing something and typed 0. or testing"
+    },
+    {
+      "speaker": "Arjun Mehta",
+      "text": "I ask her. what I do"
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "set the daily limit back, 50 is the default. it's per sender per day"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "per sender, not per campaign total, so if you have two senders it's up to 50 each"
+    },
+    {
+      "speaker": "Arjun Mehta",
+      "text": "ok. I ask Nadia first, then I change it. her phone is +44 7700 900541 I call her after this"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "sure. Campaign > Settings > Daily limit. once it's 50 it starts again in the next working-hours window by itself"
+    },
+    {
+      "speaker": "Arjun Mehta",
+      "text": "ok good. thank you"
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "np"
+    }
+  ],
+  "summary": {
+    "overview": "Arjun's campaign 'Series A CTOs' showed Running with no sends for a week. Rohan found in the campaign events that the daily limit was changed from 50 to 0 on 28 October by his colleague Nadia. A limit of 0 sends nothing while the status stays Running.",
+    "action_items": [
+      "Arjun: check with Nadia, then set the daily limit back to 50 in Campaign > Settings",
+      "Meera: follow up if sends do not resume in the next working-hours window"
+    ]
+  }
+}

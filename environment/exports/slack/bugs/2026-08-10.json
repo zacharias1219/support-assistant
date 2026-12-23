@@ -1,0 +1,23 @@
+[
+    {
+        "client_msg_id": "682782134b722acfa0e5412716ff746c",
+        "type": "message",
+        "text": "Thank you Rohan, confirmed on a test campaign: single campaign_ended and email populated. Appreciate the quick turnaround.",
+        "user": "U0BF76A440",
+        "ts": "1786320678.283503",
+        "team": "T0LARK001",
+        "thread_ts": "1786109436.439665",
+        "parent_user_id": "U0BF76A440",
+        "user_profile": {
+            "avatar_hash": "2fb5c3941312",
+            "image_72": "https://avatars.larkline.example/U0BF76A440_72.png",
+            "first_name": "Daniel",
+            "real_name": "Daniel Nakamura",
+            "display_name": "daniel",
+            "team": "T0LARK001",
+            "name": "danielnakamura",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

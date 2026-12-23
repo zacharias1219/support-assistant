@@ -1,0 +1,165 @@
+[
+    {
+        "client_msg_id": "1c9c226af96c26aeeb99f1c29148d376",
+        "type": "message",
+        "text": "campaign paused by itself, red thing says bounce_rate_high. its not working??",
+        "user": "U0DBC76F12",
+        "ts": "1795162810.617316",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "81b196c32c7b",
+            "image_72": "https://avatars.larkline.example/U0DBC76F12_72.png",
+            "first_name": "Zainab",
+            "real_name": "Zainab Vasquez",
+            "display_name": "zainab",
+            "team": "T0LARK001",
+            "name": "zainab",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1795162810.617316",
+        "reply_count": 5,
+        "reply_users_count": 3,
+        "latest_reply": "1795449797.159005",
+        "reply_users": [
+            "U072C6BBE6",
+            "U0DBC76F12",
+            "U03D9BD474"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1795171850.890269"
+            },
+            {
+                "user": "U0DBC76F12",
+                "ts": "1795375879.062791"
+            },
+            {
+                "user": "U03D9BD474",
+                "ts": "1795393930.629840"
+            },
+            {
+                "user": "U072C6BBE6",
+                "ts": "1795395773.568445"
+            },
+            {
+                "user": "U0DBC76F12",
+                "ts": "1795449797.159005"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "787a215d4d8647f6ea715ef60fbf6919",
+        "type": "message",
+        "text": "hi Zainab, bounce thing, asking <@U03D9BD474> to confirm what to do",
+        "user": "U072C6BBE6",
+        "ts": "1795171850.890269",
+        "team": "T0LARK001",
+        "thread_ts": "1795162810.617316",
+        "parent_user_id": "U0DBC76F12",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "40420406c532bdf3a8e4420cdd62bb33",
+        "type": "message",
+        "text": "Hello team, I have a list of around 25,000 leads for Dunebridge. When I upload the file the progress bar turns red and says 'File too large'. What is the limit, and how should I proceed? Thank you",
+        "user": "U00E0C329A",
+        "ts": "1795172401.887402",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "92c2cfc1ff96",
+            "image_72": "https://avatars.larkline.example/U00E0C329A_72.png",
+            "first_name": "Vikram",
+            "real_name": "Vikram Mensah",
+            "display_name": "vikram",
+            "team": "T0LARK001",
+            "name": "vikrammensah",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1795172401.887402",
+        "reply_count": 3,
+        "reply_users_count": 3,
+        "latest_reply": "1795327296.784631",
+        "reply_users": [
+            "U072C6BBE6",
+            "U03D9BD474",
+            "U00E0C329A"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1795188030.494185"
+            },
+            {
+                "user": "U03D9BD474",
+                "ts": "1795320041.516283"
+            },
+            {
+                "user": "U00E0C329A",
+                "ts": "1795327296.784631"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "064d91c049c65059993f3608e4fddece",
+        "type": "message",
+        "text": "hi vikram, let me confirm the exact limits with <@U03D9BD474>",
+        "user": "U072C6BBE6",
+        "ts": "1795188030.494185",
+        "team": "T0LARK001",
+        "thread_ts": "1795172401.887402",
+        "parent_user_id": "U00E0C329A",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "21ca2c7402e8ed6282fae205892d1cea",
+        "type": "message",
+        "text": "any update on the leads? its about 12,400 rows, excel csv",
+        "user": "U07CA0FAA3",
+        "ts": "1795197685.641121",
+        "team": "T0LARK001",
+        "thread_ts": "1794990644.189289",
+        "parent_user_id": "U07CA0FAA3",
+        "user_profile": {
+            "avatar_hash": "0fcb6fd7c6a6",
+            "image_72": "https://avatars.larkline.example/U07CA0FAA3_72.png",
+            "first_name": "Nadia",
+            "real_name": "Nadia Kaur",
+            "display_name": "nadia",
+            "team": "T0LARK001",
+            "name": "nadiakaur",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

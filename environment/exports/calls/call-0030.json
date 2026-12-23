@@ -1,0 +1,129 @@
+{
+  "id": "call-0030",
+  "title": "Larkline <> Basalt Studio: discount question",
+  "date": "2026-10-05T10:10:34Z",
+  "duration_min": 9,
+  "participants": [
+    {
+      "name": "Meera Joshi",
+      "email": "meera@larkline.example"
+    },
+    {
+      "name": "Pablo Lund",
+      "email": "pablo.lund@basaltstudio.example"
+    },
+    {
+      "name": "Tara Lindqvist",
+      "email": "tara@larkline.example"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Meera Joshi",
+      "text": "hi Pablo. thanks for joining. who are we helping, is it for you?"
+    },
+    {
+      "speaker": "Pablo Lund",
+      "text": "hi Meera. sort of. its actually for my colleague Ingrid, she is the founder, ingrid@basaltstudio.example, she asked me to join because shes in a workshop all day, I hope thats ok"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "that's fine. what does she need?"
+    },
+    {
+      "speaker": "Pablo Lund",
+      "text": "she wants to know if theres a discount. we are a tiny studio, three people, cash is tight and she wants to go on the Growth plan but she thinks its pricey"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "ok. discounts aren't really mine to decide, Tara does that. she's here"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "hi Pablo"
+    },
+    {
+      "speaker": "Pablo Lund",
+      "text": "hi Tara"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "so I decide discounts, case by case. I can't promise anything on a call. what's the situation, three people, startup?"
+    },
+    {
+      "speaker": "Pablo Lund",
+      "text": "yes startup, less than a year. also Ingrid said a friend told her you have a referral thing, 20 percent off the first 3 months?"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "I can't confirm that, so please don't count on it. I'm not going to promise a referral discount I can't verify"
+    },
+    {
+      "speaker": "Pablo Lund",
+      "text": "ah ok. her friend said it was on the website"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "I don't see it in our pricing docs either, so best not to rely on it"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "what is already there is annual billing. you pay for 10 months and get 12, so two months free"
+    },
+    {
+      "speaker": "Pablo Lund",
+      "text": "oh. so if she pays annually its like 17 percent off roughly"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "about, yes"
+    },
+    {
+      "speaker": "Pablo Lund",
+      "text": "ok that's good to know. she might do that. but she wants to know if there is anything for startups beyond that"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "she can email help@larkline.example and tell me about the company, size, what you'd use it for. I'll look at it and reply. it's my call and I'm not committing to anything now"
+    },
+    {
+      "speaker": "Pablo Lund",
+      "text": "ok that's fair. should she say about the referral"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "she can mention who referred her, no harm"
+    },
+    {
+      "speaker": "Pablo Lund",
+      "text": "ok. I'll tell her to email today"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "and anything else Pablo?"
+    },
+    {
+      "speaker": "Pablo Lund",
+      "text": "just, can she start the trial first or does she need to decide"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "trial needs no card. 7 days"
+    },
+    {
+      "speaker": "Pablo Lund",
+      "text": "good. ok thank you both. thats clear"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "no problem"
+    }
+  ],
+  "summary": {
+    "overview": "Pablo asked on behalf of founder Ingrid about a startup discount. Tara explained discounts are her decision case by case, annual billing already gives 2 months free, and she cannot confirm or promise a referral discount; Ingrid should email details.",
+    "action_items": [
+      "Customer: Ingrid to email help@larkline.example with company details",
+      "Tara: review and reply on any discount"
+    ]
+  }
+}

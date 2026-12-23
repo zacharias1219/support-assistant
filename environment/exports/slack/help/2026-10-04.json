@@ -1,0 +1,107 @@
+[
+    {
+        "client_msg_id": "ac7130137b99a8baa4c2159042c311d1",
+        "type": "message",
+        "text": "updated card and resumed all 4, running again. thanks Rohan",
+        "user": "U09682F1B1",
+        "ts": "1791073913.086161",
+        "team": "T0LARK001",
+        "thread_ts": "1790843417.971266",
+        "parent_user_id": "U09682F1B1",
+        "user_profile": {
+            "avatar_hash": "62707fb25625",
+            "image_72": "https://avatars.larkline.example/U09682F1B1_72.png",
+            "first_name": "Maya",
+            "real_name": "Maya Demir",
+            "display_name": "maya",
+            "team": "T0LARK001",
+            "name": "mayademir",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "d0bccd2400524902620bbed4f6a5456d",
+        "type": "message",
+        "text": "thanks both, we'll set 50",
+        "user": "U01E7F63C5",
+        "ts": "1791073917.983684",
+        "team": "T0LARK001",
+        "thread_ts": "1790946613.445721",
+        "parent_user_id": "U01E7F63C5",
+        "user_profile": {
+            "avatar_hash": "e89d861b61a1",
+            "image_72": "https://avatars.larkline.example/U01E7F63C5_72.png",
+            "first_name": "Sofia",
+            "real_name": "Sofia Varga",
+            "display_name": "sofia",
+            "team": "T0LARK001",
+            "name": "sofia",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "0678c113870e5cfaeed995719ddf4ce7",
+        "type": "message",
+        "text": "hi mei. first monthly charge is refundable if it's within 7 days of the charge and fewer than 100 credits were used. checked: you're 4 days in and have used 18 credits, so you qualify. i've approved the refund. it takes 5 to 10 business days to show on your card",
+        "user": "U010FE57FF",
+        "ts": "1791130294.350918",
+        "team": "T0LARK001",
+        "thread_ts": "1791016844.500174",
+        "parent_user_id": "U0B5F287E6",
+        "user_profile": {
+            "avatar_hash": "304795ab3d46",
+            "image_72": "https://avatars.larkline.example/U010FE57FF_72.png",
+            "first_name": "Tara",
+            "real_name": "Tara Lindqvist",
+            "display_name": "Tara",
+            "team": "T0LARK001",
+            "name": "tara",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "4fdf78d424d072b27eae17c6de8e75ad",
+        "type": "message",
+        "text": "ok thank you, cancel too?",
+        "user": "U0B5F287E6",
+        "ts": "1791133900.336413",
+        "team": "T0LARK001",
+        "thread_ts": "1791016844.500174",
+        "parent_user_id": "U0B5F287E6",
+        "user_profile": {
+            "avatar_hash": "4b7a1832839f",
+            "image_72": "https://avatars.larkline.example/U0B5F287E6_72.png",
+            "first_name": "Mei",
+            "real_name": "Mei Mwangi",
+            "display_name": "mei",
+            "team": "T0LARK001",
+            "name": "mei",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "3884f866c03133cf38841ebb8b762562",
+        "type": "message",
+        "text": "yes: Settings > Billing > Cancel plan. it stays active until the end of the period but the refund covers it, so just cancel to stop future charges",
+        "user": "U010FE57FF",
+        "ts": "1791138440.459910",
+        "team": "T0LARK001",
+        "thread_ts": "1791016844.500174",
+        "parent_user_id": "U0B5F287E6",
+        "user_profile": {
+            "avatar_hash": "304795ab3d46",
+            "image_72": "https://avatars.larkline.example/U010FE57FF_72.png",
+            "first_name": "Tara",
+            "real_name": "Tara Lindqvist",
+            "display_name": "Tara",
+            "team": "T0LARK001",
+            "name": "tara",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

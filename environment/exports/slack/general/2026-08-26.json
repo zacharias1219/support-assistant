@@ -1,0 +1,52 @@
+[
+    {
+        "client_msg_id": "7776379fb82015904892d644ea970e5e",
+        "type": "message",
+        "text": "hello everyone, is anybody here who can tell me what growth costs and what the diffrences are to starter? thinking to upgrade",
+        "user": "U0C7C80146",
+        "ts": "1787751620.926357",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "9a26ef298798",
+            "image_72": "https://avatars.larkline.example/U0C7C80146_72.png",
+            "first_name": "Nadia",
+            "real_name": "Nadia Takahashi",
+            "display_name": "nadia",
+            "team": "T0LARK001",
+            "name": "nadiatakahashi",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1787751620.926357",
+        "reply_count": 4,
+        "reply_users_count": 3,
+        "latest_reply": "1788049936.058702",
+        "reply_users": [
+            "U0C7C80146",
+            "U072C6BBE6",
+            "U03D9BD474"
+        ],
+        "replies": [
+            {
+                "user": "U0C7C80146",
+                "ts": "1787913649.791628"
+            },
+            {
+                "user": "U072C6BBE6",
+                "ts": "1787920884.958108"
+            },
+            {
+                "user": "U03D9BD474",
+                "ts": "1788034933.531621"
+            },
+            {
+                "user": "U0C7C80146",
+                "ts": "1788049936.058702"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    }
+]

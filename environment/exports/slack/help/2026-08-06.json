@@ -1,0 +1,77 @@
+[
+    {
+        "client_msg_id": "fc127d17c8573173bc916741479f5866",
+        "type": "message",
+        "text": "tried to add a 3rd teammate on our Starter plan and it blocks me. can we buy an extra seat?",
+        "user": "U03ADFCCE9",
+        "ts": "1786021255.726753",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "cba813aa5a6a",
+            "image_72": "https://avatars.larkline.example/U03ADFCCE9_72.png",
+            "first_name": "Kofi",
+            "real_name": "Kofi Romero",
+            "display_name": "kofi",
+            "team": "T0LARK001",
+            "name": "kofi",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1786021255.726753",
+        "reply_count": 5,
+        "reply_users_count": 3,
+        "latest_reply": "1786232049.546708",
+        "reply_users": [
+            "U072C6BBE6",
+            "U03ADFCCE9",
+            "U03D9BD474"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1786033269.048256"
+            },
+            {
+                "user": "U03ADFCCE9",
+                "ts": "1786183325.481802"
+            },
+            {
+                "user": "U03D9BD474",
+                "ts": "1786207342.974917"
+            },
+            {
+                "user": "U03ADFCCE9",
+                "ts": "1786226597.827064"
+            },
+            {
+                "user": "U072C6BBE6",
+                "ts": "1786232049.546708"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "9d061711ce7cdd6c2fb4b510fcddd803",
+        "type": "message",
+        "text": "hi kofi, let me double check with <@U03D9BD474> before i say the wrong thing",
+        "user": "U072C6BBE6",
+        "ts": "1786033269.048256",
+        "team": "T0LARK001",
+        "thread_ts": "1786021255.726753",
+        "parent_user_id": "U03ADFCCE9",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

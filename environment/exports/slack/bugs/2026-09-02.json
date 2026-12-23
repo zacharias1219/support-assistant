@@ -1,0 +1,69 @@
+[
+    {
+        "client_msg_id": "f36309657deeecb81735fc438b5accad",
+        "type": "message",
+        "text": "<@U072C6BBE6> our CRM keeps getting the webhook wrong. posting for our dev Tomasz. two things since this morning: campaign_ended arrives TWICE for the same campaign and lead.email is empty for leads we pulled from LinkedIn only. this is breaking our pipeline automations and we're pretty annoyed, this wasn't happening in August",
+        "user": "U00C6D97C7",
+        "ts": "1788337842.066415",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "d1037bad42d5",
+            "image_72": "https://avatars.larkline.example/U00C6D97C7_72.png",
+            "first_name": "Elena",
+            "real_name": "Elena Demir",
+            "display_name": "elena",
+            "team": "T0LARK001",
+            "name": "elenademir",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1788337842.066415",
+        "reply_count": 3,
+        "reply_users_count": 3,
+        "latest_reply": "1788610293.006074",
+        "reply_users": [
+            "U072C6BBE6",
+            "U0ED8C00C7",
+            "U00C6D97C7"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1788346266.486635"
+            },
+            {
+                "user": "U0ED8C00C7",
+                "ts": "1788442285.699822"
+            },
+            {
+                "user": "U00C6D97C7",
+                "ts": "1788610293.006074"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "21fa9184f0ab8b498470dfccb972519c",
+        "type": "message",
+        "text": "hi Elena, sorry. tried it on my side with a LinkedIn only lead and a tiny campaign, both reproduced: duplicate campaign_ended and empty lead.email. sending to <@U0ED8C00C7>",
+        "user": "U072C6BBE6",
+        "ts": "1788346266.486635",
+        "team": "T0LARK001",
+        "thread_ts": "1788337842.066415",
+        "parent_user_id": "U00C6D97C7",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

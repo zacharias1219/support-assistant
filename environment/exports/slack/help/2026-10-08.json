@@ -1,0 +1,152 @@
+[
+    {
+        "client_msg_id": "3d12d6048bb700657b580b0493b75ba5",
+        "type": "message",
+        "text": "Hi, I added our VAT number under Billing a week ago but the invoice I just downloaded (INV-2041, the PDF) has no VAT line, the space under company name is just blank. I clicked save and it said \"Company details updated\". Where is it?? I need it on the invoice for my accountant",
+        "user": "U0D91B196F",
+        "ts": "1791450635.028220",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "f3966b9a136a",
+            "image_72": "https://avatars.larkline.example/U0D91B196F_72.png",
+            "first_name": "Maya",
+            "real_name": "Maya Petrov",
+            "display_name": "maya",
+            "team": "T0LARK001",
+            "name": "mayapet74",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1791450635.028220",
+        "reply_count": 2,
+        "reply_users_count": 2,
+        "latest_reply": "1791472310.655381",
+        "reply_users": [
+            "U072C6BBE6",
+            "U0D91B196F"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1791460273.852306"
+            },
+            {
+                "user": "U0D91B196F",
+                "ts": "1791472310.655381"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "4b600d5bac897f28491e3020bbbe5360",
+        "type": "message",
+        "text": "hi, asking for my colleague tunde, he says his campaign sent emails at 6am to the leads in dubai. he set 9 to 5. what timezone does it use?",
+        "user": "U0CF3681E5",
+        "ts": "1791457814.649796",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "7f0dfabab298",
+            "image_72": "https://avatars.larkline.example/U0CF3681E5_72.png",
+            "first_name": "Wanjiru",
+            "real_name": "Wanjiru Diallo",
+            "display_name": "wanjiru",
+            "team": "T0LARK001",
+            "name": "wanjiru",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1791457814.649796",
+        "reply_count": 3,
+        "reply_users_count": 3,
+        "latest_reply": "1791604882.216814",
+        "reply_users": [
+            "U072C6BBE6",
+            "U03D9BD474",
+            "U0CF3681E5"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1791475837.932516"
+            },
+            {
+                "user": "U03D9BD474",
+                "ts": "1791595878.871757"
+            },
+            {
+                "user": "U0CF3681E5",
+                "ts": "1791604882.216814"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "4057fb8a4aca69a23ed87d1c137625d2",
+        "type": "message",
+        "text": "hi Maya, that's about the timing: the VAT/tax ID only appears on invoices issued *after* you add it. INV-2041 was issued before you saved it, so it stays as it was. the next invoice will include it.\nfor reference: invoices are in Settings > Billing > Invoices (PDF download), the VAT/tax ID lives in Settings > Billing > Company details, and only Owner and Admin roles can see those pages.",
+        "user": "U072C6BBE6",
+        "ts": "1791460273.852306",
+        "team": "T0LARK001",
+        "thread_ts": "1791450635.028220",
+        "parent_user_id": "U0D91B196F",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "1c1fa8c4c4ab2be61bbedc5096afe07d",
+        "type": "message",
+        "text": "ok that makes sense then, i will wait for the next one. thanks",
+        "user": "U0D91B196F",
+        "ts": "1791472310.655381",
+        "team": "T0LARK001",
+        "thread_ts": "1791450635.028220",
+        "parent_user_id": "U0D91B196F",
+        "user_profile": {
+            "avatar_hash": "f3966b9a136a",
+            "image_72": "https://avatars.larkline.example/U0D91B196F_72.png",
+            "first_name": "Maya",
+            "real_name": "Maya Petrov",
+            "display_name": "maya",
+            "team": "T0LARK001",
+            "name": "mayapet74",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "a5084a184de2022c20374394fdbc2ba2",
+        "type": "message",
+        "text": "asking <@U03D9BD474> to be sure",
+        "user": "U072C6BBE6",
+        "ts": "1791475837.932516",
+        "team": "T0LARK001",
+        "thread_ts": "1791457814.649796",
+        "parent_user_id": "U0CF3681E5",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

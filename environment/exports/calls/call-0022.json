@@ -1,0 +1,133 @@
+{
+  "id": "call-0022",
+  "title": "Larkline <> Corvidbridge: garbled names in import",
+  "date": "2026-09-10T08:40:41Z",
+  "duration_min": 9,
+  "participants": [
+    {
+      "name": "Meera Joshi",
+      "email": "meera@larkline.example"
+    },
+    {
+      "name": "Isak Chukwu",
+      "email": "isak@corvidbridge.example"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Meera Joshi",
+      "text": "hi Isak. ok so you said accents look wrong after the import?"
+    },
+    {
+      "speaker": "Isak Chukwu",
+      "text": "yes!! its a disaster. we imported 800 leads and all the names with accents are broken. Zoe with the dots is \"ZoÃ«\", Soren is \"SÃ¸ren\". this is going out in an email that says Hi SÃ¸ren, how professional"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "ugh yeah that would be bad. luckily nothing's been sent right? the campaign is draft"
+    },
+    {
+      "speaker": "Isak Chukwu",
+      "text": "its draft yes. but this is the third time. we ask for help and nobody knows"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "I'm sorry about that. I'll be honest, I don't know the exact answer on how our import reads files, so let me ask Kabir right now and he'll know. give me a minute. can you tell me how you made the file"
+    },
+    {
+      "speaker": "Isak Chukwu",
+      "text": "a colleague, Mats, mats.holm@corvidbridge.example, exported from our CRM and opened in Excel to clean it, and then saved"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "and saved as what"
+    },
+    {
+      "speaker": "Isak Chukwu",
+      "text": "I dont know. csv. ask him? he is on holiday, his phone is +44 7700 900412 but dont call him"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "ha no. ok messaging Kabir"
+    },
+    {
+      "speaker": "Isak Chukwu",
+      "text": "ok"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "... still waiting"
+    },
+    {
+      "speaker": "Isak Chukwu",
+      "text": "I have a meeting in 20 mins"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "he's replied. ok reading it out. Kabir says"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "the import only reads UTF-8 files. what you're seeing is what happens when a file isn't saved as UTF-8. in Excel use Save As, then pick \"CSV UTF-8 (Comma delimited)\", not plain \"CSV\""
+    },
+    {
+      "speaker": "Isak Chukwu",
+      "text": "there are two csv options?"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "yes, there are a few. plain CSV is the old Windows encoding, that's your problem"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "and he says don't use \"Unicode Text\", that one is UTF-16 and the import fails on it completely"
+    },
+    {
+      "speaker": "Isak Chukwu",
+      "text": "ok ok. and the columns?"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "you need an email or linkedin_url column, first_name is recommended. you already have those obviously"
+    },
+    {
+      "speaker": "Isak Chukwu",
+      "text": "yes. ok let me try. I have his file saved on my computer, I open it"
+    },
+    {
+      "speaker": "Isak Chukwu",
+      "text": "opening... save as... ok I see \"CSV UTF-8\". saving"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "and then delete the broken leads from the draft campaign and import the new one. otherwise the same emails get skipped as duplicates"
+    },
+    {
+      "speaker": "Isak Chukwu",
+      "text": "oh!! good point. ok deleting. uploading"
+    },
+    {
+      "speaker": "Isak Chukwu",
+      "text": "... Zoë. Søren. ok it works. finally"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "yay"
+    },
+    {
+      "speaker": "Isak Chukwu",
+      "text": "ok thanks. sorry I was shouty"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "you're fine"
+    }
+  ],
+  "summary": {
+    "overview": "Isak's imported leads had garbled accented names. After checking with Kabir mid-call, Meera relayed that files must be UTF-8 (Excel: Save As > CSV UTF-8, not plain CSV or Unicode Text). He re-saved, re-imported, and names displayed correctly.",
+    "action_items": [
+      "Customer: delete broken leads before re-importing, since matching emails are skipped",
+      "Meera: add CSV UTF-8 tip to common answers"
+    ]
+  }
+}

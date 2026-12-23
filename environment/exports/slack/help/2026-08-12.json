@@ -1,0 +1,23 @@
+[
+    {
+        "client_msg_id": "c0aa0a4dd250fce822fed4f99ce1eb83",
+        "type": "message",
+        "text": "Hi Leila, Settings > Billing > Cancel plan. the plan stays active until the end of the current period so you keep working until then. export your leads and activity as CSV before it ends, that's available on every plan. no need to call, here is fine.",
+        "user": "U010FE57FF",
+        "ts": "1786540225.201967",
+        "team": "T0LARK001",
+        "thread_ts": "1786450219.174397",
+        "parent_user_id": "U05766F376",
+        "user_profile": {
+            "avatar_hash": "304795ab3d46",
+            "image_72": "https://avatars.larkline.example/U010FE57FF_72.png",
+            "first_name": "Tara",
+            "real_name": "Tara Lindqvist",
+            "display_name": "Tara",
+            "team": "T0LARK001",
+            "name": "tara",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

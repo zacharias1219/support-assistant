@@ -1,0 +1,23 @@
+[
+    {
+        "client_msg_id": "487462facd28f42e0924df69aaa50333",
+        "type": "message",
+        "text": "sorry for the wait Aisha. here you go:\n*Starter* $49/mo, 1,000 credits, 2 seats, 2 senders\n*Growth* $99/mo, 5,000 credits, 5 seats, 10 senders\n*Agency* $349/mo, 20,000 credits, 15 seats, 50 senders, up to 10 client workspaces\nfor a team of five, Growth's 5 seats fits exactly. annual billing is 2 months free.",
+        "user": "U072C6BBE6",
+        "ts": "1787451717.006861",
+        "team": "T0LARK001",
+        "thread_ts": "1787214619.067219",
+        "parent_user_id": "U0FE028E9B",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

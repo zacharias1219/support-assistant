@@ -1,0 +1,44 @@
+[
+    {
+        "client_msg_id": "b5607d83eae26b402964a4a31a8cf183",
+        "type": "message",
+        "text": "checked campaign-worker logs. step 2 is scheduled for Mon Jun 8 09:00 (campaign tz). delay on step 2 is set to 5 days not 2, and Jun 6 is a saturday so it waits for the next working window. not a bug, edit the delay if you want it sooner",
+        "user": "U0ED8C00C7",
+        "ts": "1780736780.861829",
+        "team": "T0LARK001",
+        "thread_ts": "1780569648.328155",
+        "parent_user_id": "U04E39FA11",
+        "user_profile": {
+            "avatar_hash": "44c123a289d0",
+            "image_72": "https://avatars.larkline.example/U0ED8C00C7_72.png",
+            "first_name": "Rohan",
+            "real_name": "Rohan Das",
+            "display_name": "Rohan",
+            "team": "T0LARK001",
+            "name": "rohan",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "5302d786bd16f9d10ad08855c06b7147",
+        "type": "message",
+        "text": "ahh i set 5 by mistake. changed it to 2, and reconnected the sender. thanks both",
+        "user": "U04E39FA11",
+        "ts": "1780754834.112605",
+        "team": "T0LARK001",
+        "thread_ts": "1780569648.328155",
+        "parent_user_id": "U04E39FA11",
+        "user_profile": {
+            "avatar_hash": "8b7f677081fe",
+            "image_72": "https://avatars.larkline.example/U04E39FA11_72.png",
+            "first_name": "Nadia",
+            "real_name": "Nadia Szabo",
+            "display_name": "nadia",
+            "team": "T0LARK001",
+            "name": "nadiaszabo",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

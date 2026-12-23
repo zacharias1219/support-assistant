@@ -1,0 +1,23 @@
+[
+    {
+        "client_msg_id": "58c07f38c1ac474cb3eb58c7270aaaa8",
+        "type": "message",
+        "text": "I checked the balance today and I don't see the extra credits back yet. also the sent count thing, still 212 vs 209",
+        "user": "U030E42839",
+        "ts": "1785213742.903128",
+        "team": "T0LARK001",
+        "thread_ts": "1784802005.000108",
+        "parent_user_id": "U030E42839",
+        "user_profile": {
+            "avatar_hash": "c0e2830531a8",
+            "image_72": "https://avatars.larkline.example/U030E42839_72.png",
+            "first_name": "Camille",
+            "real_name": "Camille Jansen",
+            "display_name": "camille",
+            "team": "T0LARK001",
+            "name": "camille",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

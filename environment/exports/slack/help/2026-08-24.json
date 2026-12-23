@@ -1,0 +1,73 @@
+[
+    {
+        "client_msg_id": "b67b4888efcfd144da79bdc550ecc80b",
+        "type": "message",
+        "text": "Hi i just got charged $129 for my Growth renewal. I signed up at $99 and nobody told me about increase. Also my colleague cant open billing page to see the invoice",
+        "user": "U0D91B196F",
+        "ts": "1787559353.802713",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "f3966b9a136a",
+            "image_72": "https://avatars.larkline.example/U0D91B196F_72.png",
+            "first_name": "Maya",
+            "real_name": "Maya Petrov",
+            "display_name": "maya",
+            "team": "T0LARK001",
+            "name": "mayapet74",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1787559353.802713",
+        "reply_count": 4,
+        "reply_users_count": 3,
+        "latest_reply": "1787789911.880197",
+        "reply_users": [
+            "U072C6BBE6",
+            "U0D91B196F",
+            "U010FE57FF"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1787567793.051294"
+            },
+            {
+                "user": "U0D91B196F",
+                "ts": "1787753839.714854"
+            },
+            {
+                "user": "U010FE57FF",
+                "ts": "1787777875.811188"
+            },
+            {
+                "user": "U0D91B196F",
+                "ts": "1787789911.880197"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "1c575599c88a0370edf2e9a00d08672a",
+        "type": "message",
+        "text": "hi Maya, that doesn't sound right, billing is <@U010FE57FF>'s area, looping her in. can you say which email the charge went to?",
+        "user": "U072C6BBE6",
+        "ts": "1787567793.051294",
+        "team": "T0LARK001",
+        "thread_ts": "1787559353.802713",
+        "parent_user_id": "U0D91B196F",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

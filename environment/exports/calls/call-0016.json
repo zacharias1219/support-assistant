@@ -1,0 +1,120 @@
+{
+  "id": "call-0016",
+  "title": "Larkline <> Graniteworks: extra seats",
+  "date": "2026-08-03T10:30:27Z",
+  "duration_min": 11,
+  "participants": [
+    {
+      "name": "Meera Joshi",
+      "email": "meera@larkline.example"
+    },
+    {
+      "name": "Tara Lindqvist",
+      "email": "tara@larkline.example"
+    },
+    {
+      "name": "Farah Bianchi",
+      "email": "farah@graniteworks.example"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Meera Joshi",
+      "text": "hi Farah, lovely to see you. I've asked Tara to join, she looks after plans and seats"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "hi Farah"
+    },
+    {
+      "speaker": "Farah Bianchi",
+      "text": "Hello both. Thank you so much for making time for this, I really appreciate it. I'll explain what we need, and please do stop me if I'm going on. We're on the Growth plan, there are currently five of us using Larkline, which I understand is what the plan includes, and we've just hired three more people on the sales side who will all need to be sending campaigns from their own logins, so we need to add three more seats, and I wasn't sure whether I could do that myself or whether it needs one of you"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "you can do either. extra seats on Growth are $25 per seat per month, so three is $75 a month"
+    },
+    {
+      "speaker": "Farah Bianchi",
+      "text": "That's very reasonable, thank you. Is that charged per person who actually logs in, or per seat that I buy?"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "per seat you add. each invited person takes one"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "and Owner, Admin and Member all take a seat the same"
+    },
+    {
+      "speaker": "Farah Bianchi",
+      "text": "Ah ok, that's helpful. And would I be able to make two of them Members and one an Admin?"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "sure. just remember Admins see billing"
+    },
+    {
+      "speaker": "Farah Bianchi",
+      "text": "Yes, I would like that, the third is our head of sales so that's fine."
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "ok so if you want to do it yourself, Settings > Billing, there's a seats section and you pick the number. or I can add them now"
+    },
+    {
+      "speaker": "Farah Bianchi",
+      "text": "I think I'd like to try it myself with you watching, if that's alright"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "of course. share your screen when you're ready"
+    },
+    {
+      "speaker": "Farah Bianchi",
+      "text": "One moment. Sharing now. Can you see it?"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "yes. go to Settings, Billing"
+    },
+    {
+      "speaker": "Farah Bianchi",
+      "text": "Billing. Ok I see Seats, it says 5 included, 0 extra"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "click add seats and put 3"
+    },
+    {
+      "speaker": "Farah Bianchi",
+      "text": "ok, it shows total $75 per month for extra seats. I confirm?"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "yes"
+    },
+    {
+      "speaker": "Farah Bianchi",
+      "text": "Done. It now says 5 included and 3 extra. Wonderful."
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "go invite them from Team now, the button should work"
+    },
+    {
+      "speaker": "Farah Bianchi",
+      "text": "Yes, I can invite. Thank you both so much, that was much easier than I expected."
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "any time Farah"
+    }
+  ],
+  "summary": {
+    "overview": "Farah needed three more seats on Growth. Tara explained extra seats are $25 per seat per month ($75 for three) and watched her add them herself in Settings > Billing.",
+    "action_items": [
+      "Customer: invite the three new users from Team"
+    ]
+  }
+}

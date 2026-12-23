@@ -1,0 +1,73 @@
+[
+    {
+        "client_msg_id": "8321aaac25996ce03ff51700705ece9c",
+        "type": "message",
+        "text": "Hello team, we are wrapping up a project and Tallow Digital needs to delete our workspace and all lead data under GDPR. I am the Owner of the workspace. Could you please tell us the process and the timeline? Thank you for your patience",
+        "user": "U075729C0D",
+        "ts": "1790154946.718972",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "5f80734c0abd",
+            "image_72": "https://avatars.larkline.example/U075729C0D_72.png",
+            "first_name": "Nora",
+            "real_name": "Nora Bianchi",
+            "display_name": "nora",
+            "team": "T0LARK001",
+            "name": "norabianchi",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1790154946.718972",
+        "reply_count": 4,
+        "reply_users_count": 3,
+        "latest_reply": "1790895442.016406",
+        "reply_users": [
+            "U072C6BBE6",
+            "U010FE57FF",
+            "U075729C0D"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1790169359.742403"
+            },
+            {
+                "user": "U010FE57FF",
+                "ts": "1790337386.984289"
+            },
+            {
+                "user": "U075729C0D",
+                "ts": "1790355412.014598"
+            },
+            {
+                "user": "U010FE57FF",
+                "ts": "1790895442.016406"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "c901357736125a84fd0568ad28822a60",
+        "type": "message",
+        "text": "hi nora, since you're the Owner that works: the Owner asks support and deletion is done within 30 days. looping <@U010FE57FF> who handles it. if you want a copy of your leads and activity, export the CSV first, every plan has it",
+        "user": "U072C6BBE6",
+        "ts": "1790169359.742403",
+        "team": "T0LARK001",
+        "thread_ts": "1790154946.718972",
+        "parent_user_id": "U075729C0D",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

@@ -1,0 +1,23 @@
+[
+    {
+        "client_msg_id": "d040fd22161dbcbf1e5b7a7dae64866e",
+        "type": "message",
+        "text": "Found it. Payload builder dropped lead.email for LinkedIn-sourced leads, and campaign_ended fired twice on the same status change. Both are bugs on our side from the last deploy. Fix is shipped. Events from now on are correct. Past duplicates need dedup on your end by campaign id.",
+        "user": "U0ED8C00C7",
+        "ts": "1788442285.699822",
+        "team": "T0LARK001",
+        "thread_ts": "1788337842.066415",
+        "parent_user_id": "U00C6D97C7",
+        "user_profile": {
+            "avatar_hash": "44c123a289d0",
+            "image_72": "https://avatars.larkline.example/U0ED8C00C7_72.png",
+            "first_name": "Rohan",
+            "real_name": "Rohan Das",
+            "display_name": "Rohan",
+            "team": "T0LARK001",
+            "name": "rohan",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

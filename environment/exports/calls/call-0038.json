@@ -1,0 +1,121 @@
+{
+  "id": "call-0038",
+  "title": "Larkline <> Willow Recruiting: bounce pause",
+  "date": "2026-10-24T08:20:52Z",
+  "duration_min": 8,
+  "participants": [
+    {
+      "name": "Naledi Okafor",
+      "email": "naledi.okafor@willowrecruiting.example"
+    },
+    {
+      "name": "Meera Joshi",
+      "email": "meera@larkline.example"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Naledi Okafor",
+      "text": "hi. I wrote to you on tuesday, and no answer, so any update? sorry to call like this but I need these campaigns going"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "hi Naledi. I'm sorry, I see your email now, it got buried. let's do it live. what's happening"
+    },
+    {
+      "speaker": "Naledi Okafor",
+      "text": "campaign Nurse Staffing Q4 is paused and theres a message that says bounce_rate_high"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "ok. I know that one. shall I explain what it means"
+    },
+    {
+      "speaker": "Naledi Okafor",
+      "text": "please"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "a campaign pauses by itself when more than 8 percent of its last 100 emails bounced. so roughly more than 8 out of the last 100 came back"
+    },
+    {
+      "speaker": "Naledi Okafor",
+      "text": "ok that's... we have about 14 bounces in the last 100 I think. so that is why"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "yeah. protecting your sender really, lots of bounces hurts the mailbox reputation"
+    },
+    {
+      "speaker": "Naledi Okafor",
+      "text": "how did this happen. the list was good, we found emails with enrichment"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "enrichment finds them but doesn't guarantee they're all live. also a list that's a bit old can do it"
+    },
+    {
+      "speaker": "Naledi Okafor",
+      "text": "some are from a LinkedIn scrape from last year"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "that'd do it"
+    },
+    {
+      "speaker": "Naledi Okafor",
+      "text": "so what do I do"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "clean or verify the list, take the bounced leads out, then press Resume. you can export the leads and activity as CSV to pull out the ones that bounced"
+    },
+    {
+      "speaker": "Naledi Okafor",
+      "text": "I can do the export. my colleague Hana usually checks lists, hana.osei@willowrecruiting.example. shall I ask her to verify"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "yes that's good. verify the rest of the list before you resume, or it'll just pause again"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "and check the sender's domain setup too. if your sending domain isn't set up properly more mail bounces or goes to junk"
+    },
+    {
+      "speaker": "Naledi Okafor",
+      "text": "I don't know about that, I'll ask Hana"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "she'll know. SPF and the like"
+    },
+    {
+      "speaker": "Naledi Okafor",
+      "text": "ok. I'll export now. ... ok downloaded"
+    },
+    {
+      "speaker": "Naledi Okafor",
+      "text": "I see the status column with bounced. 14 of them. I delete these from the campaign"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "good. then Resume when Hana's checked the rest"
+    },
+    {
+      "speaker": "Naledi Okafor",
+      "text": "ok. one more thing my number is +1-555-0119 if you reply late again haha"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "ha. fair. email please but I'll be faster, promise"
+    }
+  ],
+  "summary": {
+    "overview": "Naledi's campaign paused with bounce_rate_high. Meera explained campaigns pause when more than 8% of the last 100 emails bounced; she should clean or verify the list, remove bounced leads, check sender domain setup, then Resume. Naledi exported the activity and removed 14 bounced leads.",
+    "action_items": [
+      "Customer: Hana to verify the remaining list and domain setup before pressing Resume",
+      "Meera: reply faster on follow-ups"
+    ]
+  }
+}

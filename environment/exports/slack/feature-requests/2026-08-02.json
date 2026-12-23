@@ -1,0 +1,44 @@
+[
+    {
+        "client_msg_id": "cf95b65675ebc6eee9270ae47863151d",
+        "type": "message",
+        "text": "any update on this?",
+        "user": "U077655D73",
+        "ts": "1785694870.928654",
+        "team": "T0LARK001",
+        "thread_ts": "1785486003.424303",
+        "parent_user_id": "U077655D73",
+        "user_profile": {
+            "avatar_hash": "abfbf65c2d98",
+            "image_72": "https://avatars.larkline.example/U077655D73_72.png",
+            "first_name": "Naledi",
+            "real_name": "Naledi Pillai",
+            "display_name": "naledi",
+            "team": "T0LARK001",
+            "name": "naledipillai",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "ad861cc8423945d1a2ce2aa941074ae5",
+        "type": "message",
+        "text": "Hi Naledi. InMail isn't supported, so the API error is correct, there is no step type for it. What you can do: a connection invite step with a note, followed by LinkedIn message steps once they accept. I'll add your request to the list.",
+        "user": "U03D9BD474",
+        "ts": "1785712908.912868",
+        "team": "T0LARK001",
+        "thread_ts": "1785486003.424303",
+        "parent_user_id": "U077655D73",
+        "user_profile": {
+            "avatar_hash": "39a3ad9f376b",
+            "image_72": "https://avatars.larkline.example/U03D9BD474_72.png",
+            "first_name": "Kabir",
+            "real_name": "Kabir Sethi",
+            "display_name": "Kabir",
+            "team": "T0LARK001",
+            "name": "kabir",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

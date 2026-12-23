@@ -1,0 +1,85 @@
+[
+    {
+        "client_msg_id": "a0c049d042b816420d9ece91c19574fa",
+        "type": "message",
+        "text": "Hi, thanks in advance. I set the daily limit of my campaign to 100 but only 50 per day went out for 3 days. Why?",
+        "user": "U0150F989C",
+        "ts": "1788862836.806187",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "1a3ba5d3ef6b",
+            "image_72": "https://avatars.larkline.example/U0150F989C_72.png",
+            "first_name": "Mei",
+            "real_name": "Mei Novak",
+            "display_name": "mei",
+            "team": "T0LARK001",
+            "name": "meinovak",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1788862836.806187",
+        "reply_count": 2,
+        "reply_users_count": 2,
+        "latest_reply": "1788888098.746565",
+        "reply_users": [
+            "U072C6BBE6",
+            "U0150F989C"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1788882675.484677"
+            },
+            {
+                "user": "U0150F989C",
+                "ts": "1788888098.746565"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "04624f9afec30db246db00b7737ec99f",
+        "type": "message",
+        "text": "hi mei, new campaigns start at 50 per sender per day, so the 100 may not have saved. can you check the campaign settings say 100 and that the change was saved? also the limit is per sender and a mailbox tops out at 200 a day",
+        "user": "U072C6BBE6",
+        "ts": "1788882675.484677",
+        "team": "T0LARK001",
+        "thread_ts": "1788862836.806187",
+        "parent_user_id": "U0150F989C",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "a406e68cd56a9c6a16b2f30fd3854296",
+        "type": "message",
+        "text": "I did not press save. fixed, thank you",
+        "user": "U0150F989C",
+        "ts": "1788888098.746565",
+        "team": "T0LARK001",
+        "thread_ts": "1788862836.806187",
+        "parent_user_id": "U0150F989C",
+        "user_profile": {
+            "avatar_hash": "1a3ba5d3ef6b",
+            "image_72": "https://avatars.larkline.example/U0150F989C_72.png",
+            "first_name": "Mei",
+            "real_name": "Mei Novak",
+            "display_name": "mei",
+            "team": "T0LARK001",
+            "name": "meinovak",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

@@ -1,0 +1,61 @@
+[
+    {
+        "type": "message",
+        "subtype": "channel_join",
+        "user": "U0D96EE3FB",
+        "text": "<@U0D96EE3FB> has joined the channel",
+        "ts": "1780801861.652821"
+    },
+    {
+        "client_msg_id": "0e8ff03dbacadfdb6552fe2a095c1e31",
+        "type": "message",
+        "text": "hi all, whats the price for Growth and whats different from Starter? trying to invite a 3rd person and getting\n`Seat limit reached (2/2)`",
+        "user": "U0FE028E9B",
+        "ts": "1780824951.310750",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "2e581ee525a6",
+            "image_72": "https://avatars.larkline.example/U0FE028E9B_72.png",
+            "first_name": "Aisha",
+            "real_name": "Aisha Mwangi",
+            "display_name": "aisha",
+            "team": "T0LARK001",
+            "name": "aishamwangi",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1780824951.310750",
+        "reply_count": 3,
+        "reply_users_count": 2,
+        "latest_reply": "1781011646.137668",
+        "reply_users": [
+            "U0FE028E9B",
+            "U072C6BBE6"
+        ],
+        "replies": [
+            {
+                "user": "U0FE028E9B",
+                "ts": "1780980988.462122"
+            },
+            {
+                "user": "U072C6BBE6",
+                "ts": "1781006230.616699"
+            },
+            {
+                "user": "U0FE028E9B",
+                "ts": "1781011646.137668"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "type": "message",
+        "subtype": "channel_join",
+        "user": "U01E769054",
+        "text": "<@U01E769054> has joined the channel",
+        "ts": "1780851818.128809"
+    }
+]

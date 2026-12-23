@@ -1,0 +1,65 @@
+[
+    {
+        "client_msg_id": "8ff130f6b4eb704f41748d0dae6018c7",
+        "type": "message",
+        "text": "any update? Lena starts monday",
+        "user": "U07C779AC7",
+        "ts": "1789663883.943395",
+        "team": "T0LARK001",
+        "thread_ts": "1789461027.267511",
+        "parent_user_id": "U07C779AC7",
+        "user_profile": {
+            "avatar_hash": "94d7d8f71bcf",
+            "image_72": "https://avatars.larkline.example/U07C779AC7_72.png",
+            "first_name": "Pablo",
+            "real_name": "Pablo Lund",
+            "display_name": "pablo",
+            "team": "T0LARK001",
+            "name": "pablolund",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "3a09b03bcec92a214e6870545183c35a",
+        "type": "message",
+        "text": "Hi Pablo. Starter includes 2 seats and can't buy extra ones, so a third person isn't possible on Starter. Growth includes 5 seats ($129/month) and extra seats beyond that are $25 each per month. Upgrading applies immediately and you only pay the prorated difference for the current period. So: upgrade to Growth (Settings > Billing), then invite Lena.",
+        "user": "U03D9BD474",
+        "ts": "1789678903.325316",
+        "team": "T0LARK001",
+        "thread_ts": "1789461027.267511",
+        "parent_user_id": "U07C779AC7",
+        "user_profile": {
+            "avatar_hash": "39a3ad9f376b",
+            "image_72": "https://avatars.larkline.example/U03D9BD474_72.png",
+            "first_name": "Kabir",
+            "real_name": "Kabir Sethi",
+            "display_name": "Kabir",
+            "team": "T0LARK001",
+            "name": "kabir",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "a7ca94e93b575d8bf65e5deb4a47a77e",
+        "type": "message",
+        "text": "sorry for the delay Pablo. upgrade today and Lena can be in before monday.",
+        "user": "U072C6BBE6",
+        "ts": "1789680734.440187",
+        "team": "T0LARK001",
+        "thread_ts": "1789461027.267511",
+        "parent_user_id": "U07C779AC7",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

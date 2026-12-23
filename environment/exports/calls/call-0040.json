@@ -1,0 +1,136 @@
+{
+  "id": "call-0040",
+  "title": "Larkline <> Zephyr Labs: cannot resume campaigns",
+  "date": "2026-11-02T08:40:40Z",
+  "duration_min": 8,
+  "participants": [
+    {
+      "name": "Yara Halvorsen",
+      "email": "yara.halvorsen@zephyrlabs.example"
+    },
+    {
+      "name": "Meera Joshi",
+      "email": "meera@larkline.example"
+    },
+    {
+      "name": "Rohan Das",
+      "email": "rohan@larkline.example"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Yara Halvorsen",
+      "text": "hello?? is anyone there. my campaigns are dead and I cant resume. the resume button is grey. it was working last week"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "hi Yara, I'm here. ok deep breath, let's look. can you share your screen?"
+    },
+    {
+      "speaker": "Yara Halvorsen",
+      "text": "yes. sharing. see? campaign page, top says Paused in red and the Resume button is grey like disabled"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "yeah I see it. what's the reason it says under paused"
+    },
+    {
+      "speaker": "Yara Halvorsen",
+      "text": "subscription_inactive. whatever that means"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "ok. that's about the subscription. did you get any email about payment, or change your card lately"
+    },
+    {
+      "speaker": "Yara Halvorsen",
+      "text": "no? I dont read all billing emails. my card expired in october I think, its a new one coming"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "ok that might be it. Rohan, can you check Zephyr Labs billing"
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "yep. looking"
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "renewal charge on the 27th of October was declined. 3 days grace after a failed charge, then it went past_due on the 30th and every running campaign paused with reason subscription_inactive"
+    },
+    {
+      "speaker": "Yara Halvorsen",
+      "text": "but nobody told me. I just lost a week"
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "billing emails would have gone to the account owner. who's that"
+    },
+    {
+      "speaker": "Yara Halvorsen",
+      "text": "me. ok. maybe in spam"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "can you check"
+    },
+    {
+      "speaker": "Yara Halvorsen",
+      "text": "I can look later"
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "fix is to update the card in Settings > Billing, then the payment goes through and the subscription goes back to active. then you press Resume on the campaigns"
+    },
+    {
+      "speaker": "Yara Halvorsen",
+      "text": "ok. I have the new card here. updating. visa. ok saved"
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "payment went through just now. status active"
+    },
+    {
+      "speaker": "Yara Halvorsen",
+      "text": "resume is not grey anymore!"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "press it"
+    },
+    {
+      "speaker": "Yara Halvorsen",
+      "text": "ok one two three. all running. ok good"
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "confirmed"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "we accept Visa, Mastercard and Amex if you ever change again"
+    },
+    {
+      "speaker": "Yara Halvorsen",
+      "text": "ok. also one more thing, my phone number on the account is wrong, its +1-555-0183 not the old one"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "you can update that in your settings. it'd be good to have the right email on billing too"
+    },
+    {
+      "speaker": "Yara Halvorsen",
+      "text": "ok will do. sorry I was upset"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "totally fine"
+    }
+  ],
+  "summary": {
+    "overview": "Yara's campaigns paused with subscription_inactive. Rohan found the 27 October renewal charge was declined, grace expired on 30 October and the subscription went past_due; she updated her card in Billing, the payment went through, and she resumed her campaigns.",
+    "action_items": [
+      "Customer: check spam for the billing emails and keep contact details current"
+    ]
+  }
+}

@@ -1,0 +1,68 @@
+[
+    {
+        "client_msg_id": "9597bb6475686b7406bbd03de6dfcd1f",
+        "type": "message",
+        "text": "my credits dropped from 1000 to 640 in one day and i dont think i sent that many. the red text on the credits page says `Balance: 640`. whats costing what",
+        "user": "U0C7C80146",
+        "ts": "1788258639.949559",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "9a26ef298798",
+            "image_72": "https://avatars.larkline.example/U0C7C80146_72.png",
+            "first_name": "Nadia",
+            "real_name": "Nadia Takahashi",
+            "display_name": "nadia",
+            "team": "T0LARK001",
+            "name": "nadiatakahashi",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1788258639.949559",
+        "reply_count": 3,
+        "reply_users_count": 2,
+        "latest_reply": "1788385311.744754",
+        "reply_users": [
+            "U072C6BBE6",
+            "U0C7C80146"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1788276665.894242"
+            },
+            {
+                "user": "U072C6BBE6",
+                "ts": "1788378696.930912"
+            },
+            {
+                "user": "U0C7C80146",
+                "ts": "1788385311.744754"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "1832a08426e82ee2b6bb2ed2faa77a38",
+        "type": "message",
+        "text": "let me check with kabir so i give you exact numbers",
+        "user": "U072C6BBE6",
+        "ts": "1788276665.894242",
+        "team": "T0LARK001",
+        "thread_ts": "1788258639.949559",
+        "parent_user_id": "U0C7C80146",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

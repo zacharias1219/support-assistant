@@ -1,0 +1,9 @@
+[
+    {
+        "type": "message",
+        "subtype": "channel_join",
+        "user": "U094C23412",
+        "text": "<@U094C23412> has joined the channel",
+        "ts": "1783009537.807917"
+    }
+]

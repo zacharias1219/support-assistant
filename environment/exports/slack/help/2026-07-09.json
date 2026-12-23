@@ -1,0 +1,86 @@
+[
+    {
+        "client_msg_id": "dbec263aec65459c5e0c379d5f3d2e0b",
+        "type": "message",
+        "text": "checked campaign-worker logs and events: daily limit was changed to 0 on Jul 2 14:10 UTC by priya@larchpath.example. 0 means the campaign sends nothing. set it back to e.g. 50",
+        "user": "U0ED8C00C7",
+        "ts": "1783584099.858131",
+        "team": "T0LARK001",
+        "thread_ts": "1783422622.291408",
+        "parent_user_id": "U0B162C4C9",
+        "user_profile": {
+            "avatar_hash": "44c123a289d0",
+            "image_72": "https://avatars.larkline.example/U0ED8C00C7_72.png",
+            "first_name": "Rohan",
+            "real_name": "Rohan Das",
+            "display_name": "Rohan",
+            "team": "T0LARK001",
+            "name": "rohan",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "2b57ac30f9512a01da3c23c24d45bef1",
+        "type": "message",
+        "text": "ahh my colleague Priya was testing. I set 50 now and it start sending. thank you",
+        "user": "U0B162C4C9",
+        "ts": "1783591354.426560",
+        "team": "T0LARK001",
+        "thread_ts": "1783422622.291408",
+        "parent_user_id": "U0B162C4C9",
+        "user_profile": {
+            "avatar_hash": "3981c1d41823",
+            "image_72": "https://avatars.larkline.example/U0B162C4C9_72.png",
+            "first_name": "Rhea",
+            "real_name": "Rhea Kowalski",
+            "display_name": "rhea",
+            "team": "T0LARK001",
+            "name": "rhea",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "834d1c09bfb2bcbd47dc9593f88cfad8",
+        "type": "message",
+        "text": "any update?",
+        "user": "U05CE0FC76",
+        "ts": "1783601469.487473",
+        "team": "T0LARK001",
+        "thread_ts": "1783415440.737098",
+        "parent_user_id": "U05CE0FC76",
+        "user_profile": {
+            "avatar_hash": "c66b1c921dea",
+            "image_72": "https://avatars.larkline.example/U05CE0FC76_72.png",
+            "first_name": "Clara",
+            "real_name": "Clara Rossi",
+            "display_name": "clara",
+            "team": "T0LARK001",
+            "name": "clararossi",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "a2ae9be6359389be37d855cd91f17525",
+        "type": "message",
+        "text": "hi clara sorry for the delay. extra seats are $25 per seat per month on Growth. so 3 is $75 extra a month. owner or admin can add them in Settings > Billing, or i can add them for you, just confirm you want 3",
+        "user": "U010FE57FF",
+        "ts": "1783637518.137442",
+        "team": "T0LARK001",
+        "thread_ts": "1783415440.737098",
+        "parent_user_id": "U05CE0FC76",
+        "user_profile": {
+            "avatar_hash": "304795ab3d46",
+            "image_72": "https://avatars.larkline.example/U010FE57FF_72.png",
+            "first_name": "Tara",
+            "real_name": "Tara Lindqvist",
+            "display_name": "Tara",
+            "team": "T0LARK001",
+            "name": "tara",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

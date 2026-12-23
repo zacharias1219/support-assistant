@@ -1,0 +1,129 @@
+{
+  "id": "call-0024",
+  "title": "Larkline <> Quill Talent: credits out",
+  "date": "2026-09-15T16:40:26Z",
+  "duration_min": 11,
+  "participants": [
+    {
+      "name": "Anton Diallo",
+      "email": "anton@quilltalent.example"
+    },
+    {
+      "name": "Meera Joshi",
+      "email": "meera@larkline.example"
+    },
+    {
+      "name": "Rohan Das",
+      "email": "rohan@larkline.example"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Anton Diallo",
+      "text": "hello hello you hear me? my campain all stop again"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "hi Anton, yes I hear you. when you say stop, they show paused?"
+    },
+    {
+      "speaker": "Anton Diallo",
+      "text": "yes paused. nothing is send since yesterday. I pay every month and now nothing"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "ok. can you tell me which plan you're on and what the grey line on a campaign says?"
+    },
+    {
+      "speaker": "Anton Diallo",
+      "text": "growth. the line says out_of_credits"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "ok. that means the credits are used up. did you run something big, like a new list or enrichment?"
+    },
+    {
+      "speaker": "Anton Diallo",
+      "text": "yes we send much this week, 3 campaign and also I find emails for new list"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "that would do it. let me ask Rohan to check the real balance so we are sure. Rohan?"
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "hey. one sec"
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "Quill Talent. balance 0 since the 14th, around 11:20 UTC. campaigns paused out_of_credits then"
+    },
+    {
+      "speaker": "Anton Diallo",
+      "text": "but I have growth, 5000 credits!"
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "yes 5,000 a month. they're gone. the plan renews on the 24th and the balance resets to 5,000 then. unused don't roll over, but yours were used anyway"
+    },
+    {
+      "speaker": "Anton Diallo",
+      "text": "nine days? I cannot wait nine days"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "you can top up. it's $20 per 1,000 credits on any plan, then press Resume on each campaign"
+    },
+    {
+      "speaker": "Anton Diallo",
+      "text": "no no. I pay the plan already. why I pay again for credits. this is not good"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "I understand, but credits are monthly, the plan only includes 5,000"
+    },
+    {
+      "speaker": "Anton Diallo",
+      "text": "my competitor have no this problem"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "I'm sorry Anton, I don't have a way to give you extra credits from support. Tara decides on anything about billing, I can ask her"
+    },
+    {
+      "speaker": "Anton Diallo",
+      "text": "ask her. but I think she say the same"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "probably, but I'll ask"
+    },
+    {
+      "speaker": "Anton Diallo",
+      "text": "ok. so my campaigns are dead nine days. this don't solve my problem"
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "the quickest fix really is the top-up"
+    },
+    {
+      "speaker": "Anton Diallo",
+      "text": "no. I wait. I write if somebody give me better"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "ok. I'll email you after I speak to Tara"
+    },
+    {
+      "speaker": "Anton Diallo",
+      "text": "ok bye"
+    }
+  ],
+  "summary": {
+    "overview": "Anton on Growth had run out of credits and his campaigns were paused. Rohan confirmed the balance was 0 and renewal was nine days away; Meera and Rohan said to top up $20 per 1,000 credits and Resume, but Anton refused to pay extra and left with campaigns still paused.",
+    "action_items": [
+      "Meera: ask Tara whether anything can be done and email Anton",
+      "Customer: top up and press Resume if he decides to"
+    ]
+  }
+}

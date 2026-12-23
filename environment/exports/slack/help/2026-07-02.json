@@ -1,0 +1,148 @@
+[
+    {
+        "client_msg_id": "a0cd61ff902c135451f837c7611c3c5b",
+        "type": "message",
+        "text": "Hello. Why LinkedIn invites sending only 25 in day? I need send 100 per day for my campaign. Can you increase?",
+        "user": "U0D46C61EA",
+        "ts": "1782982244.326663",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "8b1fa9cc1c2d",
+            "image_72": "https://avatars.larkline.example/U0D46C61EA_72.png",
+            "first_name": "Niko",
+            "real_name": "Niko Lindqvist",
+            "display_name": "niko",
+            "team": "T0LARK001",
+            "name": "niko",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1782982244.326663",
+        "reply_count": 2,
+        "reply_users_count": 2,
+        "latest_reply": "1783001489.367282",
+        "reply_users": [
+            "U072C6BBE6",
+            "U0D46C61EA"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1782989462.418649"
+            },
+            {
+                "user": "U0D46C61EA",
+                "ts": "1783001489.367282"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "4e17aed117ce6a5f23b97457e3492808",
+        "type": "message",
+        "text": "Gabriel: Senders > Add sender > LinkedIn, then you log in inside the secure window (it asks for the 2FA code if your account has it). That window is a pop-up, so if it closes at once your browser is blocking it: allow pop-ups for app.larkline.example and retry. One LinkedIn profile per sender, and your plan allows 2 senders on Starter, 10 on Growth, 50 on Agency.",
+        "user": "U03D9BD474",
+        "ts": "1782984104.755710",
+        "team": "T0LARK001",
+        "thread_ts": "1782893420.114714",
+        "parent_user_id": "U07E8ADF1C",
+        "user_profile": {
+            "avatar_hash": "39a3ad9f376b",
+            "image_72": "https://avatars.larkline.example/U03D9BD474_72.png",
+            "first_name": "Kabir",
+            "real_name": "Kabir Sethi",
+            "display_name": "Kabir",
+            "team": "T0LARK001",
+            "name": "kabir",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "edd43cc7c0478d57d4f1922363549ab2",
+        "type": "message",
+        "text": "that's the answer. allow pop-ups for app.larkline.example in the address bar icon, then try again. the login happens inside Larkline's secure window, your password isn't shared in chat with anyone.",
+        "user": "U072C6BBE6",
+        "ts": "1782986221.556019",
+        "team": "T0LARK001",
+        "thread_ts": "1782893420.114714",
+        "parent_user_id": "U07E8ADF1C",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "7e4a7273411db213c79718bdb228ed18",
+        "type": "message",
+        "text": "hi niko. 25 invites per LinkedIn sender per day is a hard cap, we can't raise it. LinkedIn itself also limits to about 100 invites a week, and when a sender reaches that it shows rate_limited until the week resets. to send more you need to connect more LinkedIn senders and spread the leads",
+        "user": "U072C6BBE6",
+        "ts": "1782989462.418649",
+        "team": "T0LARK001",
+        "thread_ts": "1782982244.326663",
+        "parent_user_id": "U0D46C61EA",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "bc225b10f5de51bbce2a35112a14d789",
+        "type": "message",
+        "text": "pop up was blocked yes!! now it works, connected. thank you",
+        "user": "U07E8ADF1C",
+        "ts": "1782998264.026296",
+        "team": "T0LARK001",
+        "thread_ts": "1782893420.114714",
+        "parent_user_id": "U07E8ADF1C",
+        "user_profile": {
+            "avatar_hash": "4bcadc36b0ed",
+            "image_72": "https://avatars.larkline.example/U07E8ADF1C_72.png",
+            "first_name": "Gabriel",
+            "real_name": "Gabriel Sorensen",
+            "display_name": "gabriel",
+            "team": "T0LARK001",
+            "name": "gabrielsor94",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "dc925a0059bbd57393c1f9fa62872ce3",
+        "type": "message",
+        "text": "ok I understand. I will add two more profile from my team. Thank you",
+        "user": "U0D46C61EA",
+        "ts": "1783001489.367282",
+        "team": "T0LARK001",
+        "thread_ts": "1782982244.326663",
+        "parent_user_id": "U0D46C61EA",
+        "user_profile": {
+            "avatar_hash": "8b1fa9cc1c2d",
+            "image_72": "https://avatars.larkline.example/U0D46C61EA_72.png",
+            "first_name": "Niko",
+            "real_name": "Niko Lindqvist",
+            "display_name": "niko",
+            "team": "T0LARK001",
+            "name": "niko",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

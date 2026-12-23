@@ -1,0 +1,107 @@
+[
+    {
+        "client_msg_id": "d95299714bd6b13f8520888cfb87f49e",
+        "type": "message",
+        "text": "thank you!! ok will wait for the refund and i made her admin",
+        "user": "U0D91B196F",
+        "ts": "1787789911.880197",
+        "team": "T0LARK001",
+        "thread_ts": "1787559353.802713",
+        "parent_user_id": "U0D91B196F",
+        "user_profile": {
+            "avatar_hash": "f3966b9a136a",
+            "image_72": "https://avatars.larkline.example/U0D91B196F_72.png",
+            "first_name": "Maya",
+            "real_name": "Maya Petrov",
+            "display_name": "maya",
+            "team": "T0LARK001",
+            "name": "mayapet74",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "af4917081179f1cf74219972ce79a4a1",
+        "type": "message",
+        "text": "Hi Maya. Yes, I handle this. I'll verify your identity first, then reset the 2FA so you can set it up on the new phone. I'm writing to you by email from help@larkline.example with a few questions about the account. Please answer there.",
+        "user": "U010FE57FF",
+        "ts": "1787790965.461934",
+        "team": "T0LARK001",
+        "thread_ts": "1787732709.165674",
+        "parent_user_id": "U09682F1B1",
+        "user_profile": {
+            "avatar_hash": "304795ab3d46",
+            "image_72": "https://avatars.larkline.example/U010FE57FF_72.png",
+            "first_name": "Tara",
+            "real_name": "Tara Lindqvist",
+            "display_name": "Tara",
+            "team": "T0LARK001",
+            "name": "tara",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "d2f78c2b2988ee60e241509c403d60f9",
+        "type": "message",
+        "text": "ok i answered the questions by mail",
+        "user": "U09682F1B1",
+        "ts": "1787820983.056799",
+        "team": "T0LARK001",
+        "thread_ts": "1787732709.165674",
+        "parent_user_id": "U09682F1B1",
+        "user_profile": {
+            "avatar_hash": "62707fb25625",
+            "image_72": "https://avatars.larkline.example/U09682F1B1_72.png",
+            "first_name": "Maya",
+            "real_name": "Maya Demir",
+            "display_name": "maya",
+            "team": "T0LARK001",
+            "name": "mayademir",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "a1d2cd0ab25e32afb97858981e63b03c",
+        "type": "message",
+        "text": "Verified and done. Log in with your password, you'll be asked to set up 2FA again on the new phone. Check the email on the account is the new one under Settings > Profile once you're in.",
+        "user": "U010FE57FF",
+        "ts": "1787839008.401766",
+        "team": "T0LARK001",
+        "thread_ts": "1787732709.165674",
+        "parent_user_id": "U09682F1B1",
+        "user_profile": {
+            "avatar_hash": "304795ab3d46",
+            "image_72": "https://avatars.larkline.example/U010FE57FF_72.png",
+            "first_name": "Tara",
+            "real_name": "Tara Lindqvist",
+            "display_name": "Tara",
+            "team": "T0LARK001",
+            "name": "tara",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "ce4ff87a3783acb8c1edd00665250fda",
+        "type": "message",
+        "text": "I am in!! thank you Tara and Meera",
+        "user": "U09682F1B1",
+        "ts": "1787846222.595125",
+        "team": "T0LARK001",
+        "thread_ts": "1787732709.165674",
+        "parent_user_id": "U09682F1B1",
+        "user_profile": {
+            "avatar_hash": "62707fb25625",
+            "image_72": "https://avatars.larkline.example/U09682F1B1_72.png",
+            "first_name": "Maya",
+            "real_name": "Maya Demir",
+            "display_name": "maya",
+            "team": "T0LARK001",
+            "name": "mayademir",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

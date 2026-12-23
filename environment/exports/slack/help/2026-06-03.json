@@ -1,0 +1,157 @@
+[
+    {
+        "client_msg_id": "d2ef0c350276df536de04c79884a15a3",
+        "type": "message",
+        "text": "<@U072C6BBE6> no rollover. plan credits reset to the plan amount at renewal, so whatever is left on the day is gone. Top-up is $20 per 1,000 credits if you need more later.",
+        "user": "U03D9BD474",
+        "ts": "1780485345.915006",
+        "team": "T0LARK001",
+        "thread_ts": "1780389610.167954",
+        "parent_user_id": "U08C658C75",
+        "user_profile": {
+            "avatar_hash": "39a3ad9f376b",
+            "image_72": "https://avatars.larkline.example/U03D9BD474_72.png",
+            "first_name": "Kabir",
+            "real_name": "Kabir Sethi",
+            "display_name": "Kabir",
+            "team": "T0LARK001",
+            "name": "kabir",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "ca589b763a2a6b4a7674479fd4a9719e",
+        "type": "message",
+        "text": "its not working?? also how do i stop paying, we dont need this anymore. and the export thing is greyed i think",
+        "user": "U09CC3C4A3",
+        "ts": "1780485641.993927",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "303594c580a5",
+            "image_72": "https://avatars.larkline.example/U09CC3C4A3_72.png",
+            "first_name": "Elias",
+            "real_name": "Elias Mensah",
+            "display_name": "elias",
+            "team": "T0LARK001",
+            "name": "eliasmensah",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1780485641.993927",
+        "reply_count": 4,
+        "reply_users_count": 3,
+        "latest_reply": "1780610839.703662",
+        "reply_users": [
+            "U072C6BBE6",
+            "U09CC3C4A3",
+            "U010FE57FF"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1780489252.652800"
+            },
+            {
+                "user": "U09CC3C4A3",
+                "ts": "1780490782.894899"
+            },
+            {
+                "user": "U010FE57FF",
+                "ts": "1780592796.171430"
+            },
+            {
+                "user": "U09CC3C4A3",
+                "ts": "1780610839.703662"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "a15e2bd4fde4c282b459f379aac10776",
+        "type": "message",
+        "text": "hey Elias, a bit unclear what's not working, but if the main thing is you want to stop the subscription i'll get <@U010FE57FF> in here. can you tell me which workspace and whether you want to keep the data?",
+        "user": "U072C6BBE6",
+        "ts": "1780489252.652800",
+        "team": "T0LARK001",
+        "thread_ts": "1780485641.993927",
+        "parent_user_id": "U09CC3C4A3",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "6a64679cbd023a6da1edc7729fb9b25c",
+        "type": "message",
+        "text": "ivory talent. yes need the leads out first. then cancel",
+        "user": "U09CC3C4A3",
+        "ts": "1780490782.894899",
+        "team": "T0LARK001",
+        "thread_ts": "1780485641.993927",
+        "parent_user_id": "U09CC3C4A3",
+        "user_profile": {
+            "avatar_hash": "303594c580a5",
+            "image_72": "https://avatars.larkline.example/U09CC3C4A3_72.png",
+            "first_name": "Elias",
+            "real_name": "Elias Mensah",
+            "display_name": "elias",
+            "team": "T0LARK001",
+            "name": "eliasmensah",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "c83ef71296b3efffcd526ebc622c5254",
+        "type": "message",
+        "text": "ok so Rhea, short answer: no. unused credits do not roll over, the balance goes back to your plan amount (1,000 on Starter) when it renews. so if you can, use the 600 before renewal day, even a quick small campaign to your warmest leads. and if you run short next month a top-up is $20 per 1,000 credits.",
+        "user": "U072C6BBE6",
+        "ts": "1780492583.418459",
+        "team": "T0LARK001",
+        "thread_ts": "1780389610.167954",
+        "parent_user_id": "U08C658C75",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "8a1da6a0247593fc5e5a91a50cfabc04",
+        "type": "message",
+        "text": "ok understand, thank you. we will send to the old list before Friday then",
+        "user": "U08C658C75",
+        "ts": "1780494423.925753",
+        "team": "T0LARK001",
+        "thread_ts": "1780389610.167954",
+        "parent_user_id": "U08C658C75",
+        "user_profile": {
+            "avatar_hash": "7626e5fa40d5",
+            "image_72": "https://avatars.larkline.example/U08C658C75_72.png",
+            "first_name": "Rhea",
+            "real_name": "Rhea Nakamura",
+            "display_name": "rhea",
+            "team": "T0LARK001",
+            "name": "rhea",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

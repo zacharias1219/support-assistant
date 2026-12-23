@@ -1,0 +1,137 @@
+{
+  "id": "call-0033",
+  "title": "Larkline <> Vellum Analytics: locked out of account",
+  "date": "2026-10-12T08:15:33Z",
+  "duration_min": 8,
+  "participants": [
+    {
+      "name": "Jonas Engel",
+      "email": "jonas@vellumanalytics.example"
+    },
+    {
+      "name": "Meera Joshi",
+      "email": "meera@larkline.example"
+    },
+    {
+      "name": "Tara Lindqvist",
+      "email": "tara@larkline.example"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Jonas Engel",
+      "text": "hello? is this the right call? I'm Jonas"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "Hi Jonas, yes, it's Meera. I can hear you fine."
+    },
+    {
+      "speaker": "Jonas Engel",
+      "text": "ok good. so, I wrote Thursday and also Friday and I haven't heard anything, so any update? I still can't log in"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "sorry, Jonas, I saw them this morning, Thursday it got stuck under a different label. okay. tell me what's happening"
+    },
+    {
+      "speaker": "Jonas Engel",
+      "text": "I got a new phone. the old one broke, the screen, I dropped it. And my authenticator app was on it. So when I log in it asks for the 6 digit code and I don't have it. I have my password and my email fine"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "okay, yeah. Annoying. So just so you know where I'm at, I can't reset 2FA from chat or from the support side, that has to be done by our ops person after they verify it's really you. That's Tara. She's on, I'll get her."
+    },
+    {
+      "speaker": "Jonas Engel",
+      "text": "yeah ok. no problem, I'm just stuck, I have campaigns running and replies I should be answering"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "they keep running, nothing's stopped, they just need you to log in to manage them. Tara?"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "Hi, I'm here. Hi Jonas. Sorry about the wait on the emails."
+    },
+    {
+      "speaker": "Jonas Engel",
+      "text": "it's ok"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "So, I can reset your 2FA, but I have to verify you first. I'm going to ask you some account details and you tell me, is that okay? I won't ask for your password, please never tell anybody your password."
+    },
+    {
+      "speaker": "Jonas Engel",
+      "text": "sure"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "First, what's the workspace name, and the email on the account?"
+    },
+    {
+      "speaker": "Jonas Engel",
+      "text": "Vellum Analytics, and jonas@vellumanalytics.example"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "okay. And are you the Owner on the account?"
+    },
+    {
+      "speaker": "Jonas Engel",
+      "text": "yes I made the workspace"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "Right. Now the last four digits of the card that pays for it, and the date of the last invoice, roughly."
+    },
+    {
+      "speaker": "Jonas Engel",
+      "text": "card ends 4417. last invoice, around the 3rd of October"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "matches what I have. And one more, you sent your messages from jonas@vellumanalytics.example, can you confirm the phone number I should note on the account?"
+    },
+    {
+      "speaker": "Jonas Engel",
+      "text": "+44 7700 900126"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "good, that matches too. Okay, you're verified. I'm resetting your 2FA now. Next time you log in, it will ask you to set up the authenticator again, from scratch, on the new phone."
+    },
+    {
+      "speaker": "Jonas Engel",
+      "text": "ok so I just login with password and scan a new code"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "yes. do it now while we're here. and after that, save the backup codes somewhere safe so you aren't locked out again."
+    },
+    {
+      "speaker": "Jonas Engel",
+      "text": "ok... I logged in. It's showing me the QR. scanning. ... code accepted. I'm in!"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "nice."
+    },
+    {
+      "speaker": "Jonas Engel",
+      "text": "thank you so much, I was panicking a bit. I see my replies. Thank you both"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "great. take care."
+    }
+  ],
+  "summary": {
+    "overview": "Jonas was locked out after losing his authenticator phone. Meera explained support cannot reset 2FA, so Tara verified his identity using account details and reset his 2FA. Jonas logged in and set up the authenticator on his new phone.",
+    "action_items": [
+      "Jonas: Store the new backup codes safely",
+      "Tara: None, 2FA reset done"
+    ]
+  }
+}

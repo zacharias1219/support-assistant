@@ -1,0 +1,145 @@
+{
+  "id": "call-0012",
+  "title": "Larkline <> Kiln Growth: plan change",
+  "date": "2026-07-18T12:00:42Z",
+  "duration_min": 8,
+  "participants": [
+    {
+      "name": "Meera Joshi",
+      "email": "meera@larkline.example"
+    },
+    {
+      "name": "Marco Marchetti",
+      "email": "marco.marchetti@kilngrowth.example"
+    },
+    {
+      "name": "Tara Lindqvist",
+      "email": "tara@larkline.example"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Meera Joshi",
+      "text": "hey Marco. so what's happening"
+    },
+    {
+      "speaker": "Marco Marchetti",
+      "text": "hi. its not working??"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "ha ok. what's not working? the app?"
+    },
+    {
+      "speaker": "Marco Marchetti",
+      "text": "the downgrade. I want to go from Growth to Starter and I click something in billing and it wont let me"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "ok can you share your screen? I'll get Tara on, she does plan changes"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "hi Marco"
+    },
+    {
+      "speaker": "Marco Marchetti",
+      "text": "hi. ok sharing. so I go Settings Billing, click Change plan, pick Starter, and then at the bottom theres a red box that says something about too many senders"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "ok that's the reason. can you scroll so I see the whole red box"
+    },
+    {
+      "speaker": "Marco Marchetti",
+      "text": "\"Reduce to 2 senders and 2 team members to switch to Starter\""
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "right. Starter allows 2 senders and 2 seats. you're on Growth with more than that, so you need to bring it down first"
+    },
+    {
+      "speaker": "Marco Marchetti",
+      "text": "how many do I have?"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "go to Senders"
+    },
+    {
+      "speaker": "Marco Marchetti",
+      "text": "four. three gmail and a linkedin"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "and Team?"
+    },
+    {
+      "speaker": "Marco Marchetti",
+      "text": "three people. me, and Ines, and a freelancer"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "so you remove two senders and one team member, then the downgrade can go through"
+    },
+    {
+      "speaker": "Marco Marchetti",
+      "text": "ok. Ines is ines.pereira@kilnhq.example no wait, kilngrowth.example. I'll just ask her. can I drop the freelancer"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "that's up to you. he's Member?"
+    },
+    {
+      "speaker": "Marco Marchetti",
+      "text": "yes"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "then removing him is fine"
+    },
+    {
+      "speaker": "Marco Marchetti",
+      "text": "ok done, team is 2 now. senders, I remove the linkedin and one gmail"
+    },
+    {
+      "speaker": "Marco Marchetti",
+      "text": "done. 2 senders"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "try the downgrade again"
+    },
+    {
+      "speaker": "Marco Marchetti",
+      "text": "ok... now it lets me. it says confirm. when does it happen"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "downgrades apply at the end of your current billing period, not immediately. so you keep Growth until then, then you're on Starter. credits also drop to the Starter amount at that point"
+    },
+    {
+      "speaker": "Marco Marchetti",
+      "text": "ok when is that"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "I see the 2nd of August"
+    },
+    {
+      "speaker": "Marco Marchetti",
+      "text": "fine. confirm. ok it says scheduled. thanks. if there's a problem my phone is +1-555-0178"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "you should be good. we'll email if anything"
+    }
+  ],
+  "summary": {
+    "overview": "Marco could not downgrade because he had four senders and three seats. Tara explained Starter needs 2 senders and 2 seats; he removed the extras and scheduled the downgrade, which takes effect at the end of the billing period on 2 August.",
+    "action_items": [
+      "Customer: downgrade scheduled for end of period",
+      "Tara: watch for any confirmation issues"
+    ]
+  }
+}

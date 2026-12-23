@@ -1,0 +1,44 @@
+[
+    {
+        "client_msg_id": "f5fd9ed552ca499af70d4f65b04edeee",
+        "type": "message",
+        "text": "i dont see billing in my menu only team and senders",
+        "user": "U05CE0FC76",
+        "ts": "1783657927.974533",
+        "team": "T0LARK001",
+        "thread_ts": "1783415440.737098",
+        "parent_user_id": "U05CE0FC76",
+        "user_profile": {
+            "avatar_hash": "c66b1c921dea",
+            "image_72": "https://avatars.larkline.example/U05CE0FC76_72.png",
+            "first_name": "Clara",
+            "real_name": "Clara Rossi",
+            "display_name": "clara",
+            "team": "T0LARK001",
+            "name": "clararossi",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "de056710adba95fa2d699fe3a7f71f05",
+        "type": "message",
+        "text": "then you're a Member and only Owner and Admin see billing. who's your owner? they can add them or just reply here and i'll do it once they confirm",
+        "user": "U010FE57FF",
+        "ts": "1783675971.756721",
+        "team": "T0LARK001",
+        "thread_ts": "1783415440.737098",
+        "parent_user_id": "U05CE0FC76",
+        "user_profile": {
+            "avatar_hash": "304795ab3d46",
+            "image_72": "https://avatars.larkline.example/U010FE57FF_72.png",
+            "first_name": "Tara",
+            "real_name": "Tara Lindqvist",
+            "display_name": "Tara",
+            "team": "T0LARK001",
+            "name": "tara",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

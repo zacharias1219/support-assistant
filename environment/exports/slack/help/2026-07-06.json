@@ -1,0 +1,23 @@
+[
+    {
+        "client_msg_id": "0e6a1be25d4020f049999f76a113abca",
+        "type": "message",
+        "text": "Great, I forwarded everything to Dev. He'll start with the limit and tracking.",
+        "user": "U0A1E0068C",
+        "ts": "1783316241.454479",
+        "team": "T0LARK001",
+        "thread_ts": "1783157743.165888",
+        "parent_user_id": "U0A1E0068C",
+        "user_profile": {
+            "avatar_hash": "f042d8520e6b",
+            "image_72": "https://avatars.larkline.example/U0A1E0068C_72.png",
+            "first_name": "Hanna",
+            "real_name": "Hanna Rahman",
+            "display_name": "hanna",
+            "team": "T0LARK001",
+            "name": "hanna",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

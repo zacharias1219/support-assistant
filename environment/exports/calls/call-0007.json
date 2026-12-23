@@ -1,0 +1,110 @@
+{
+  "id": "call-0007",
+  "title": "Larkline <> Gable Digital: plan question",
+  "date": "2026-07-05T17:00:07Z",
+  "duration_min": 10,
+  "participants": [
+    {
+      "name": "Meera Joshi",
+      "email": "meera@larkline.example"
+    },
+    {
+      "name": "Ingrid Moreno",
+      "email": "ingrid.moreno@gabledigital.example"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Meera Joshi",
+      "text": "Hi Ingrid, can you hear me?"
+    },
+    {
+      "speaker": "Ingrid Moreno",
+      "text": "hi yes. sorry im a bit late my last meeting ran over"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "it's fine. so your note said \"its not working??\" about the plan, I wasn't sure what that meant. what's happening?"
+    },
+    {
+      "speaker": "Ingrid Moreno",
+      "text": "ya so basically we are on starter and its not working for us anymore. we have 3 people now and i need more senders. like more than 2"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "right, that makes sense. Starter is 2 senders and 2 seats. So you want to move up?"
+    },
+    {
+      "speaker": "Ingrid Moreno",
+      "text": "yes growth i think. and also my boss says can we do annual because cheaper"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "okay, two different things, good. Growth, so that's 10 senders and 5 seats, and 5,000 credits a month. It's $99 a month right now."
+    },
+    {
+      "speaker": "Ingrid Moreno",
+      "text": "ok 99. thats fine. and how do i do it"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "you can do it yourself. Settings, Billing, change plan, pick Growth. Upgrades apply straight away, and you pay the prorated difference for the rest of the month, so not a full month on top."
+    },
+    {
+      "speaker": "Ingrid Moreno",
+      "text": "oh ok and my sender limit goes up right away?"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "yes, as soon as it's applied."
+    },
+    {
+      "speaker": "Ingrid Moreno",
+      "text": "and the credits? do i lose the ones i have"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "um, good question. I believe you get the Growth amount, but I'm not sure if it adds on or replaces. let me check that with Tara and come back, I don't want to guess about your balance."
+    },
+    {
+      "speaker": "Ingrid Moreno",
+      "text": "ok. and the annual"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "annual's different, you can't switch that on yourself. Tara does it for you. And annual is 2 months free, so you pay for 10 and get 12. For Growth that's ten times 99, so 990 for the year."
+    },
+    {
+      "speaker": "Ingrid Moreno",
+      "text": "ohh nice. so should i go annual first or upgrade first"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "hm. I'd say upgrade first so you're not blocked on senders, then ask Tara about annual. Or you could ask her to do it at once, I'm not sure which is cleaner on proration. I'll ask."
+    },
+    {
+      "speaker": "Ingrid Moreno",
+      "text": "sorry, not sure i got that. so i press the upgrade today?"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "yeah, that's safe. And I'll email you after I talk to Tara about the credits and the annual switch. She's not around today."
+    },
+    {
+      "speaker": "Ingrid Moreno",
+      "text": "ok thank you. i have to go sorry"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "no worries Ingrid. bye"
+    }
+  ],
+  "summary": {
+    "overview": "Ingrid's team has outgrown Starter's 2 senders. Meera explained the self-serve upgrade to Growth ($99/month, prorated, immediate) and that annual is handled by Tara with 2 months free. Open question on how credits and proration combine; Meera will check with Tara and email.",
+    "action_items": [
+      "Meera: Ask Tara how credits carry over on upgrade and whether to switch to annual at the same time",
+      "Meera: Email Ingrid with the answer",
+      "Ingrid: Upgrade to Growth in Settings > Billing"
+    ]
+  }
+}

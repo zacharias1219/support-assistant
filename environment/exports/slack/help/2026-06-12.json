@@ -1,0 +1,153 @@
+[
+    {
+        "client_msg_id": "3b2c573b7cdf6510079c25f5fe1a672a",
+        "type": "message",
+        "text": "ok. bit disappointing but ill talk to my director",
+        "user": "U09682F1B1",
+        "ts": "1781232706.877141",
+        "team": "T0LARK001",
+        "thread_ts": "1781005830.270822",
+        "parent_user_id": "U09682F1B1",
+        "user_profile": {
+            "avatar_hash": "62707fb25625",
+            "image_72": "https://avatars.larkline.example/U09682F1B1_72.png",
+            "first_name": "Maya",
+            "real_name": "Maya Demir",
+            "display_name": "maya",
+            "team": "T0LARK001",
+            "name": "mayademir",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "6a10d3ac8598f6af4e476527ee061713",
+        "type": "message",
+        "text": "Hello, I have question. I look at my campaign in Quill Talent and I see one lead with green tag 'Replied' but in the list step 3 still shows 'scheduled' for him. Will he receive step 3 also? I afraid to send to person who answered already",
+        "user": "U09C257F33",
+        "ts": "1781263516.664892",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "63a4a9fc3f3b",
+            "image_72": "https://avatars.larkline.example/U09C257F33_72.png",
+            "first_name": "Anton",
+            "real_name": "Anton Diallo",
+            "display_name": "anton",
+            "team": "T0LARK001",
+            "name": "anton",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1781263516.664892",
+        "reply_count": 3,
+        "reply_users_count": 3,
+        "latest_reply": "1781417766.423471",
+        "reply_users": [
+            "U072C6BBE6",
+            "U03D9BD474",
+            "U09C257F33"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1781282128.775584"
+            },
+            {
+                "user": "U03D9BD474",
+                "ts": "1781408162.793410"
+            },
+            {
+                "user": "U09C257F33",
+                "ts": "1781417766.423471"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "4a03bb6cc7eb3f201d7b600e8c8cfed1",
+        "type": "message",
+        "text": "priya, there are two limits stacking. larkline hard-caps at 25 connection invites per LinkedIn sender per day, we can't raise that. and LinkedIn itself caps around 100 invites per week. when a sender hits that the status goes rate_limited (the orange tag) until the week resets. so 100 a day isn't possible on one profile. to scale, add more LinkedIn senders and spread the leads across them.",
+        "user": "U03D9BD474",
+        "ts": "1781265727.229158",
+        "team": "T0LARK001",
+        "thread_ts": "1781166636.760499",
+        "parent_user_id": "U0037E79DB",
+        "user_profile": {
+            "avatar_hash": "39a3ad9f376b",
+            "image_72": "https://avatars.larkline.example/U03D9BD474_72.png",
+            "first_name": "Kabir",
+            "real_name": "Kabir Sethi",
+            "display_name": "Kabir",
+            "team": "T0LARK001",
+            "name": "kabir",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "27f44dca2e9be633a8e46f1c37af0f06",
+        "type": "message",
+        "text": "ok makes sense. so 4 profiles would be 100 a day? bc of the weekly thing too",
+        "user": "U0037E79DB",
+        "ts": "1781272974.254023",
+        "team": "T0LARK001",
+        "thread_ts": "1781166636.760499",
+        "parent_user_id": "U0037E79DB",
+        "user_profile": {
+            "avatar_hash": "e965a0a9bcee",
+            "image_72": "https://avatars.larkline.example/U0037E79DB_72.png",
+            "first_name": "Priya",
+            "real_name": "Priya Quinn",
+            "display_name": "priya",
+            "team": "T0LARK001",
+            "name": "priyaquinn",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "a8ed787ea3b31ad072a45481e7689c32",
+        "type": "message",
+        "text": "per sender it's 25 a day and about 100 a week from LinkedIn's side, so each profile realistically tops out near 100 a week. 4 senders = roughly 400 a week. daily you'd be at up to 25 each.",
+        "user": "U03D9BD474",
+        "ts": "1781278381.517862",
+        "team": "T0LARK001",
+        "thread_ts": "1781166636.760499",
+        "parent_user_id": "U0037E79DB",
+        "user_profile": {
+            "avatar_hash": "39a3ad9f376b",
+            "image_72": "https://avatars.larkline.example/U03D9BD474_72.png",
+            "first_name": "Kabir",
+            "real_name": "Kabir Sethi",
+            "display_name": "Kabir",
+            "team": "T0LARK001",
+            "name": "kabir",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "33b357abd6ebe8a8e8dd70b1b804880e",
+        "type": "message",
+        "text": "hi anton, good that you check. i believe replied leads leave the sequence but let me confirm with <@U03D9BD474> so i dont tell you wrong",
+        "user": "U072C6BBE6",
+        "ts": "1781282128.775584",
+        "team": "T0LARK001",
+        "thread_ts": "1781263516.664892",
+        "parent_user_id": "U09C257F33",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

@@ -1,0 +1,23 @@
+[
+    {
+        "client_msg_id": "54edccd1ec09187096076549d723fa41",
+        "type": "message",
+        "text": "ok thank you, I make 3 campaigns. the weekend thing is clear now",
+        "user": "U0D96EE3FB",
+        "ts": "1782530223.922200",
+        "team": "T0LARK001",
+        "thread_ts": "1782377101.370514",
+        "parent_user_id": "U0D96EE3FB",
+        "user_profile": {
+            "avatar_hash": "7b6f8ef0dc2d",
+            "image_72": "https://avatars.larkline.example/U0D96EE3FB_72.png",
+            "first_name": "Lina",
+            "real_name": "Lina Achebe",
+            "display_name": "lina",
+            "team": "T0LARK001",
+            "name": "lina",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

@@ -1,0 +1,121 @@
+{
+  "id": "call-0041",
+  "title": "Larkline <> Quill Talent: credit usage",
+  "date": "2026-11-02T09:20:25Z",
+  "duration_min": 8,
+  "participants": [
+    {
+      "name": "Meera Joshi",
+      "email": "meera@larkline.example"
+    },
+    {
+      "name": "Anton Diallo",
+      "email": "anton@quilltalent.example"
+    },
+    {
+      "name": "Kabir Sethi",
+      "email": "kabir@larkline.example"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Meera Joshi",
+      "text": "Hi Anton, can you hear me okay?"
+    },
+    {
+      "speaker": "Anton Diallo",
+      "text": "yeah hi. can you see my screen, let me share. ok so, its not working, that's what I wrote, but really I'm just confused by the numbers"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "okay, show me the numbers"
+    },
+    {
+      "speaker": "Anton Diallo",
+      "text": "so you see top right, the credits number. Yesterday morning it said 640. Now it says 495. So 145 gone. And there's a green pill next to it, it says \"LinkedIn\", and under it the campaign has 20 invites sent and 31 messages. I don't get how that's 145"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "hm. 20 invites, 31 messages, that's not obviously 145. Was there anything else, enrichment or email?"
+    },
+    {
+      "speaker": "Anton Diallo",
+      "text": "I did a find emails thing yesterday for a few leads, I don't remember"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "right. I want to give you the exact costs and not mix them up, let me check with Kabir. He owns the credits docs. Can you hold on?"
+    },
+    {
+      "speaker": "Anton Diallo",
+      "text": "sure"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "... he says give him a couple minutes. How's your day otherwise?"
+    },
+    {
+      "speaker": "Anton Diallo",
+      "text": "busy. hiring season, everyone wants recruiters"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "ha, yeah"
+    },
+    {
+      "speaker": "Kabir Sethi",
+      "text": "hey, Kabir. Meera showed me your screen in the doc. so the costs, an email is 1 credit. a LinkedIn connection invite is 2 credits. a LinkedIn message is 1. and enrichment, finding an email for a lead, is 3 credits per email found, and nothing if it doesn't find one."
+    },
+    {
+      "speaker": "Anton Diallo",
+      "text": "ok so 20 invites is 40. 31 messages is 31. that's 71"
+    },
+    {
+      "speaker": "Kabir Sethi",
+      "text": "yes 71. if the other 74 is enrichment, that's about 25 emails found at 3 credits. so that'd make it 145."
+    },
+    {
+      "speaker": "Anton Diallo",
+      "text": "oh. I did run on 30 leads, I think. some didn't have an email found"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "the numbers fit. 5 not found, 25 found, 75. close enough, it'd be 74 or 75."
+    },
+    {
+      "speaker": "Anton Diallo",
+      "text": "ok! so that's it. I thought the LinkedIn was free"
+    },
+    {
+      "speaker": "Kabir Sethi",
+      "text": "no, invites cost the most among the sending actions. just 2 though."
+    },
+    {
+      "speaker": "Anton Diallo",
+      "text": "ok. and the monthly 1000 is Starter?"
+    },
+    {
+      "speaker": "Kabir Sethi",
+      "text": "1,000 on Starter, yeah, 5,000 on Growth. and they reset on renewal, they don't carry over."
+    },
+    {
+      "speaker": "Anton Diallo",
+      "text": "ok thanks. I know now. The screenshot looked like it was broken, sorry"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "no, fair, the page doesn't break it down by action, I'll mention that to the team"
+    },
+    {
+      "speaker": "Anton Diallo",
+      "text": "cool thanks. bye"
+    }
+  ],
+  "summary": {
+    "overview": "Anton was surprised by a 145-credit drop. After checking with Kabir, Meera and Kabir gave the costs: 1 credit per email, 2 per LinkedIn invite, 1 per LinkedIn message and 3 per email found by enrichment (nothing when not found). Anton's usage matched 71 credits of LinkedIn activity plus about 25 enriched emails.",
+    "action_items": [
+      "Meera: Mention to the team that the credits page does not break down usage by action",
+      "Anton: Watch enrichment usage"
+    ]
+  }
+}

@@ -1,0 +1,236 @@
+[
+    {
+        "client_msg_id": "b8134d8bf7878ad7cde7380fadbca665",
+        "type": "message",
+        "text": "we did not receive any DPA yet, our legal team is waiting. please",
+        "user": "U07CDFE42A",
+        "ts": "1784014949.438419",
+        "team": "T0LARK001",
+        "thread_ts": "1783504857.495128",
+        "parent_user_id": "U07CDFE42A",
+        "user_profile": {
+            "avatar_hash": "326724581b38",
+            "image_72": "https://avatars.larkline.example/U07CDFE42A_72.png",
+            "first_name": "Priya",
+            "real_name": "Priya Szabo",
+            "display_name": "priya",
+            "team": "T0LARK001",
+            "name": "priyasza74",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "8e1f86e751ecc6059ec1c0accf193de7",
+        "type": "message",
+        "text": "our trial ends tomorrow and my colleague (hes the one who signed up) has barely started because the client onboarding ate his whole 2 weeks. this is really annoying, 14 days is nothing. can we get more time",
+        "user": "U07CDFE42A",
+        "ts": "1784026239.456236",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "326724581b38",
+            "image_72": "https://avatars.larkline.example/U07CDFE42A_72.png",
+            "first_name": "Priya",
+            "real_name": "Priya Szabo",
+            "display_name": "priya",
+            "team": "T0LARK001",
+            "name": "priyasza74",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1784026239.456236",
+        "reply_count": 3,
+        "reply_users_count": 3,
+        "latest_reply": "1784146375.466008",
+        "reply_users": [
+            "U072C6BBE6",
+            "U010FE57FF",
+            "U07CDFE42A"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1784040672.897788"
+            },
+            {
+                "user": "U010FE57FF",
+                "ts": "1784142727.734456"
+            },
+            {
+                "user": "U07CDFE42A",
+                "ts": "1784146375.466008"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "d852d6db0e02b74141955fb65ee8416e",
+        "type": "message",
+        "text": "where are my replies?? 3 people told me they replied and inbox shows nothing. `Inbox · 0 conversations` this is the 2nd time",
+        "user": "U01E769054",
+        "ts": "1784034634.030136",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "d83fadd0351a",
+            "image_72": "https://avatars.larkline.example/U01E769054_72.png",
+            "first_name": "Niko",
+            "real_name": "Niko Marchetti",
+            "display_name": "niko",
+            "team": "T0LARK001",
+            "name": "niko",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1784034634.030136",
+        "reply_count": 2,
+        "reply_users_count": 2,
+        "latest_reply": "1784038559.150176",
+        "reply_users": [
+            "U072C6BBE6",
+            "U01E769054"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1784036151.089529"
+            },
+            {
+                "user": "U01E769054",
+                "ts": "1784038559.150176"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "d6d9d66736f6177e198fae847114b696",
+        "type": "message",
+        "text": "hey niko, sorry about that. all replies from all senders land in Inbox (LinkedIn ones too) and mailboxes sync every 5 minutes, so a few min delay is normal but not hours. check the filters at the top, if a campaign or sender filter is set it will show 0",
+        "user": "U072C6BBE6",
+        "ts": "1784036151.089529",
+        "team": "T0LARK001",
+        "thread_ts": "1784034634.030136",
+        "parent_user_id": "U01E769054",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "28a81e1d1ee9d6ab6584e0efab29d958",
+        "type": "message",
+        "text": "ugh yes there was a sender filter on. my bad",
+        "user": "U01E769054",
+        "ts": "1784038559.150176",
+        "team": "T0LARK001",
+        "thread_ts": "1784034634.030136",
+        "parent_user_id": "U01E769054",
+        "user_profile": {
+            "avatar_hash": "d83fadd0351a",
+            "image_72": "https://avatars.larkline.example/U01E769054_72.png",
+            "first_name": "Niko",
+            "real_name": "Niko Marchetti",
+            "display_name": "niko",
+            "team": "T0LARK001",
+            "name": "niko",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "be56fc22728a69d6c6e31ff0d3bbc5f0",
+        "type": "message",
+        "text": "Yes, steps of a running campaign are editable, no pause needed. The change applies to leads that haven't reached that step yet; anyone who already got step 2 keeps what was sent.",
+        "user": "U03D9BD474",
+        "ts": "1784040452.650406",
+        "team": "T0LARK001",
+        "thread_ts": "1783947654.971489",
+        "parent_user_id": "U07C779AC7",
+        "user_profile": {
+            "avatar_hash": "39a3ad9f376b",
+            "image_72": "https://avatars.larkline.example/U03D9BD474_72.png",
+            "first_name": "Kabir",
+            "real_name": "Kabir Sethi",
+            "display_name": "Kabir",
+            "team": "T0LARK001",
+            "name": "kabir",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "23bbf0439a81b808b6e784bbd87e35e0",
+        "type": "message",
+        "text": "hi priya, sorry, that's a squeeze. extensions are handled by ops, <@U010FE57FF> can you look at this one? workspace is Indigo Partners",
+        "user": "U072C6BBE6",
+        "ts": "1784040672.897788",
+        "team": "T0LARK001",
+        "thread_ts": "1784026239.456236",
+        "parent_user_id": "U07CDFE42A",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "9691be6b0ad0439318a26ef0fbc9c39b",
+        "type": "message",
+        "text": "^ that. edit step 2, save, done. the ones who already received the typo version won't change, sorry, but everyone still waiting for step 2 gets the fixed one.",
+        "user": "U072C6BBE6",
+        "ts": "1784041690.202246",
+        "team": "T0LARK001",
+        "thread_ts": "1783947654.971489",
+        "parent_user_id": "U07C779AC7",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "44e30898fe820ad3af22f2554b802cb2",
+        "type": "message",
+        "text": "great thanks, Jonas fixed it",
+        "user": "U07C779AC7",
+        "ts": "1784047144.722632",
+        "team": "T0LARK001",
+        "thread_ts": "1783947654.971489",
+        "parent_user_id": "U07C779AC7",
+        "user_profile": {
+            "avatar_hash": "94d7d8f71bcf",
+            "image_72": "https://avatars.larkline.example/U07C779AC7_72.png",
+            "first_name": "Pablo",
+            "real_name": "Pablo Lund",
+            "display_name": "pablo",
+            "team": "T0LARK001",
+            "name": "pablolund",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

@@ -1,0 +1,219 @@
+[
+    {
+        "client_msg_id": "637fc050ee111202ea3022506fb28c60",
+        "type": "message",
+        "text": "cant connect our gmail mailbox it keeps saying authentication failed but the password is right i checked like 5 times",
+        "user": "U0FFF1B886",
+        "ts": "1781165881.954983",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "aa95564c48e2",
+            "image_72": "https://avatars.larkline.example/U0FFF1B886_72.png",
+            "first_name": "Bruno",
+            "real_name": "Bruno Novak",
+            "display_name": "bruno",
+            "team": "T0LARK001",
+            "name": "bruno",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1781165881.954983",
+        "reply_count": 2,
+        "reply_users_count": 2,
+        "latest_reply": "1781342344.906149",
+        "reply_users": [
+            "U072C6BBE6",
+            "U03D9BD474"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1781168307.368516"
+            },
+            {
+                "user": "U03D9BD474",
+                "ts": "1781342344.906149"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "a18b309a4d6110e9ebf8574d552424d1",
+        "type": "message",
+        "text": "hey can u raise my linkedin limit to 100 invites a day?? we have 3 weeks to hit a quota. the senders page shows my profile with a little orange tag saying rate limited and invites just stop around 25",
+        "user": "U0037E79DB",
+        "ts": "1781166636.760499",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "e965a0a9bcee",
+            "image_72": "https://avatars.larkline.example/U0037E79DB_72.png",
+            "first_name": "Priya",
+            "real_name": "Priya Quinn",
+            "display_name": "priya",
+            "team": "T0LARK001",
+            "name": "priyaquinn",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1781166636.760499",
+        "reply_count": 4,
+        "reply_users_count": 3,
+        "latest_reply": "1781278381.517862",
+        "reply_users": [
+            "U072C6BBE6",
+            "U03D9BD474",
+            "U0037E79DB"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1781175679.683931"
+            },
+            {
+                "user": "U03D9BD474",
+                "ts": "1781265727.229158"
+            },
+            {
+                "user": "U0037E79DB",
+                "ts": "1781272974.254023"
+            },
+            {
+                "user": "U03D9BD474",
+                "ts": "1781278381.517862"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "26ccc05ada855c1d0aec9de85d04e59a",
+        "type": "message",
+        "text": "hmm checking with <@U03D9BD474>",
+        "user": "U072C6BBE6",
+        "ts": "1781168307.368516",
+        "team": "T0LARK001",
+        "thread_ts": "1781165881.954983",
+        "parent_user_id": "U0FFF1B886",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "4d23c29b7102f264ac64433d319542c8",
+        "type": "message",
+        "text": "hmm let me check with kabir on the details before i say anything wrong",
+        "user": "U072C6BBE6",
+        "ts": "1781175679.683931",
+        "team": "T0LARK001",
+        "thread_ts": "1781166636.760499",
+        "parent_user_id": "U0037E79DB",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "0cc2711982493243a8e528ace9f2dc06",
+        "type": "message",
+        "text": "Two reasons rows get skipped: (1) the email already exists in the workspace, same email = treated as duplicate and skipped, (2) row has neither an email nor a linkedin_url. The import summary (click the banner / 'View summary') lists the skipped rows and why.",
+        "user": "U03D9BD474",
+        "ts": "1781187170.233183",
+        "team": "T0LARK001",
+        "thread_ts": "1781082657.948614",
+        "parent_user_id": "U030E42839",
+        "user_profile": {
+            "avatar_hash": "39a3ad9f376b",
+            "image_72": "https://avatars.larkline.example/U03D9BD474_72.png",
+            "first_name": "Kabir",
+            "real_name": "Kabir Sethi",
+            "display_name": "Kabir",
+            "team": "T0LARK001",
+            "name": "kabir",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "236e7d01524be5ec9fbd1465cc792adb",
+        "type": "message",
+        "text": "yep, that. so i'd open the summary from the green banner, my guess is lots are duplicates from a previous import. if the number doesn't add up to 188 after that, send me the file name and i'll look.",
+        "user": "U072C6BBE6",
+        "ts": "1781192588.467900",
+        "team": "T0LARK001",
+        "thread_ts": "1781082657.948614",
+        "parent_user_id": "U030E42839",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "6e3ebce4d5c9d489a97316b462380cbc",
+        "type": "message",
+        "text": "found it, 171 duplicates and 17 without email. makes sense, thanks",
+        "user": "U030E42839",
+        "ts": "1781207610.989523",
+        "team": "T0LARK001",
+        "thread_ts": "1781082657.948614",
+        "parent_user_id": "U030E42839",
+        "user_profile": {
+            "avatar_hash": "c0e2830531a8",
+            "image_72": "https://avatars.larkline.example/U030E42839_72.png",
+            "first_name": "Camille",
+            "real_name": "Camille Jansen",
+            "display_name": "camille",
+            "team": "T0LARK001",
+            "name": "camille",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "11c51e043a415441889b44f581b2934c",
+        "type": "message",
+        "text": "hi maya, i cant add a discount on top for monthly plans right now. annual is the cheapest route, you pay for 10 months and get 12. i also cant confirm any referral discount so please dont count on one.",
+        "user": "U010FE57FF",
+        "ts": "1781208680.478231",
+        "team": "T0LARK001",
+        "thread_ts": "1781005830.270822",
+        "parent_user_id": "U09682F1B1",
+        "user_profile": {
+            "avatar_hash": "304795ab3d46",
+            "image_72": "https://avatars.larkline.example/U010FE57FF_72.png",
+            "first_name": "Tara",
+            "real_name": "Tara Lindqvist",
+            "display_name": "Tara",
+            "team": "T0LARK001",
+            "name": "tara",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

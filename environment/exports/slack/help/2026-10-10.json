@@ -1,0 +1,44 @@
+[
+    {
+        "client_msg_id": "50cc7e1d73535be3d5458b7f27aa6cc2",
+        "type": "message",
+        "text": "working hours use the campaign's own timezone (Campaign > Settings > Working hours), not the lead's and not the browser's. default is Mon to Fri 09:00 to 17:00. if tunde's campaign is set to a timezone ahead or behind dubai the sends land at odd times for them. per-lead timezone isn't available today, so set the campaign timezone to dubai for those leads.",
+        "user": "U03D9BD474",
+        "ts": "1791595878.871757",
+        "team": "T0LARK001",
+        "thread_ts": "1791457814.649796",
+        "parent_user_id": "U0CF3681E5",
+        "user_profile": {
+            "avatar_hash": "39a3ad9f376b",
+            "image_72": "https://avatars.larkline.example/U03D9BD474_72.png",
+            "first_name": "Kabir",
+            "real_name": "Kabir Sethi",
+            "display_name": "Kabir",
+            "team": "T0LARK001",
+            "name": "kabir",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "9cd91cbc9c78467b96978b66c7cccd1f",
+        "type": "message",
+        "text": "ah the campaign was on europe/london. will tell him, thanks",
+        "user": "U0CF3681E5",
+        "ts": "1791604882.216814",
+        "team": "T0LARK001",
+        "thread_ts": "1791457814.649796",
+        "parent_user_id": "U0CF3681E5",
+        "user_profile": {
+            "avatar_hash": "7f0dfabab298",
+            "image_72": "https://avatars.larkline.example/U0CF3681E5_72.png",
+            "first_name": "Wanjiru",
+            "real_name": "Wanjiru Diallo",
+            "display_name": "wanjiru",
+            "team": "T0LARK001",
+            "name": "wanjiru",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

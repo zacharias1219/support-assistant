@@ -1,0 +1,123 @@
+[
+    {
+        "client_msg_id": "ab2163fb88c6132f5148d2106b7b2460",
+        "type": "message",
+        "text": "Feature request: is it possible to send emails in the timezone of the lead? Our leads are in 3 different countrys, and the working hours now sends 9am our time, so for Australia is the night. Also the follow up i set 2 days delay but sometimes it come after 3 days, is this normal?",
+        "user": "U0D96EE3FB",
+        "ts": "1782377101.370514",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "7b6f8ef0dc2d",
+            "image_72": "https://avatars.larkline.example/U0D96EE3FB_72.png",
+            "first_name": "Lina",
+            "real_name": "Lina Achebe",
+            "display_name": "lina",
+            "team": "T0LARK001",
+            "name": "lina",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1782377101.370514",
+        "reply_count": 4,
+        "reply_users_count": 3,
+        "latest_reply": "1782530223.922200",
+        "reply_users": [
+            "U072C6BBE6",
+            "U03D9BD474",
+            "U0D96EE3FB"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1782390932.049383"
+            },
+            {
+                "user": "U03D9BD474",
+                "ts": "1782504942.162436"
+            },
+            {
+                "user": "U072C6BBE6",
+                "ts": "1782510988.525519"
+            },
+            {
+                "user": "U0D96EE3FB",
+                "ts": "1782530223.922200"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "d68a12b6ab17caf9bcb0f5ec6cff9675",
+        "type": "message",
+        "text": "hi Lina, thanks for the request. let me ask <@U03D9BD474> about both so i don't guess",
+        "user": "U072C6BBE6",
+        "ts": "1782390932.049383",
+        "team": "T0LARK001",
+        "thread_ts": "1782377101.370514",
+        "parent_user_id": "U0D96EE3FB",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "25c74eb95eb33d347e3ae7b6f77aadd9",
+        "type": "message",
+        "text": "hey is there any way to send emails in the leads own timezone?? we have leads in 6 countries and the campaign just goes in ours. it be great to have",
+        "user": "U01D1824B4",
+        "ts": "1782399611.248605",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "bb56b4ea5652",
+            "image_72": "https://avatars.larkline.example/U01D1824B4_72.png",
+            "first_name": "Priya",
+            "real_name": "Priya Petrov",
+            "display_name": "priya",
+            "team": "T0LARK001",
+            "name": "priyapetrov",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1782399611.248605",
+        "reply_count": 4,
+        "reply_users_count": 3,
+        "latest_reply": "1782633700.773512",
+        "reply_users": [
+            "U072C6BBE6",
+            "U03D9BD474",
+            "U01D1824B4"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1782435645.595339"
+            },
+            {
+                "user": "U03D9BD474",
+                "ts": "1782615663.240569"
+            },
+            {
+                "user": "U01D1824B4",
+                "ts": "1782631266.535969"
+            },
+            {
+                "user": "U072C6BBE6",
+                "ts": "1782633700.773512"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    }
+]

@@ -1,0 +1,133 @@
+{
+  "id": "call-0010",
+  "title": "Larkline <> Basaltleaf: all campaigns paused",
+  "date": "2026-07-13T09:35:30Z",
+  "duration_min": 9,
+  "participants": [
+    {
+      "name": "Meera Joshi",
+      "email": "meera@larkline.example"
+    },
+    {
+      "name": "Lina Lindgren",
+      "email": "lina@basaltleaf.example"
+    },
+    {
+      "name": "Rohan Das",
+      "email": "rohan@larkline.example"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Meera Joshi",
+      "text": "hi Lina. you there?"
+    },
+    {
+      "speaker": "Lina Lindgren",
+      "text": "hi yes. ok, so this morning I opened the app and every single campaign was paused. all five. I didn't touch them"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "ok that's odd. what does it say on one of them?"
+    },
+    {
+      "speaker": "Lina Lindgren",
+      "text": "theres a yellow bar at the top of each one. let me read it. \"Campaign paused: out_of_credits\""
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "ah ok. that's a pretty specific reason. let me get Rohan to check the billing log so we're not guessing"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "Rohan, can you look at Basaltleaf, balance and pause events"
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "yep. one sec"
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "ok. credit balance hit 0 yesterday at 16:40 UTC. all running campaigns got paused right after with reason out_of_credits. nothing else weird"
+    },
+    {
+      "speaker": "Lina Lindgren",
+      "text": "but I still have days left on the plan, renewal is the 19th"
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "yeah plan credits are monthly and they're all used. unused ones don't roll over and the balance resets at renewal, so the next refill is on the 19th"
+    },
+    {
+      "speaker": "Lina Lindgren",
+      "text": "but how did I burn them so fast, we did like 2,000 emails I thought"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "what are you running mostly, linkedin steps too?"
+    },
+    {
+      "speaker": "Lina Lindgren",
+      "text": "yes the main one is invite then message then email"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "that explains it. an email is 1 credit, a linkedin message is 1, but each connection invite is 2 credits. and if you use enrichment it's 3 credits per email found"
+    },
+    {
+      "speaker": "Lina Lindgren",
+      "text": "ahh ok I didn't know invites are 2"
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "so you have two options. wait for the 19th, or top up. top-ups are $20 per 1,000 credits on any plan"
+    },
+    {
+      "speaker": "Lina Lindgren",
+      "text": "I need to send this week. ok do the top up. where"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "Settings > Billing, there's a top-up button"
+    },
+    {
+      "speaker": "Lina Lindgren",
+      "text": "ok... bought 1,000. it says balance 1,000"
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "confirmed on my side, balance 1,000"
+    },
+    {
+      "speaker": "Lina Lindgren",
+      "text": "but they're still paused"
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "right, they don't restart by themselves. you have to press Resume on each campaign"
+    },
+    {
+      "speaker": "Lina Lindgren",
+      "text": "oh ok. one... two... all five resumed, banner is gone"
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "good, I see them running"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "ok great Lina, anything else?"
+    },
+    {
+      "speaker": "Lina Lindgren",
+      "text": "no, thank you both"
+    }
+  ],
+  "summary": {
+    "overview": "Every campaign at Basaltleaf paused with out_of_credits. Rohan confirmed the balance hit 0 the day before; Lina topped up 1,000 credits and pressed Resume on all five campaigns.",
+    "action_items": [
+      "Customer: watch credit use; invites cost 2 credits each",
+      "Customer: next plan refill on the 19th"
+    ]
+  }
+}

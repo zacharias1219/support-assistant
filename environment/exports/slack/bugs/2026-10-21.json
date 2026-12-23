@@ -1,0 +1,90 @@
+[
+    {
+        "client_msg_id": "b3d65eff3bc25de4a660a62717ceed34",
+        "type": "message",
+        "text": "my credits dropped twice for one email? sent 1 email to a test lead, balance went 1000 -> 998. no idea why. events show smtp error `451 temporary failure`",
+        "user": "U0C7C80146",
+        "ts": "1792580422.207353",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "9a26ef298798",
+            "image_72": "https://avatars.larkline.example/U0C7C80146_72.png",
+            "first_name": "Nadia",
+            "real_name": "Nadia Takahashi",
+            "display_name": "nadia",
+            "team": "T0LARK001",
+            "name": "nadiatakahashi",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1792580422.207353",
+        "reply_count": 3,
+        "reply_users_count": 3,
+        "latest_reply": "1792853485.537430",
+        "reply_users": [
+            "U072C6BBE6",
+            "U0ED8C00C7",
+            "U0C7C80146"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1792583470.076539"
+            },
+            {
+                "user": "U0ED8C00C7",
+                "ts": "1792733474.881604"
+            },
+            {
+                "user": "U0C7C80146",
+                "ts": "1792853485.537430"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "3d05445d01592c6e7b54d218e452b8e0",
+        "type": "message",
+        "text": "reproduced with a test send and a temp smtp error. <@U0ED8C00C7>",
+        "user": "U072C6BBE6",
+        "ts": "1792583470.076539",
+        "team": "T0LARK001",
+        "thread_ts": "1792580422.207353",
+        "parent_user_id": "U0C7C80146",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "ee84e9af5c21669ed6a453573b156eac",
+        "type": "message",
+        "text": "Confirmed bug: importer didn't strip the byte-order mark Excel adds, so the first header reads as '\\ufeffemail'. Shipped a fix. Re-import should work, or use the other-column-first workaround.",
+        "user": "U0ED8C00C7",
+        "ts": "1792599712.675930",
+        "team": "T0LARK001",
+        "thread_ts": "1792485609.481332",
+        "parent_user_id": "U0C7C80146",
+        "user_profile": {
+            "avatar_hash": "44c123a289d0",
+            "image_72": "https://avatars.larkline.example/U0ED8C00C7_72.png",
+            "first_name": "Rohan",
+            "real_name": "Rohan Das",
+            "display_name": "Rohan",
+            "team": "T0LARK001",
+            "name": "rohan",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

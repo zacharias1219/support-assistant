@@ -1,0 +1,137 @@
+{
+  "id": "call-0048",
+  "title": "Larkline <> Cobalt Digital: garbled characters in CSV",
+  "date": "2026-11-12T13:30:36Z",
+  "duration_min": 8,
+  "participants": [
+    {
+      "name": "Meera Joshi",
+      "email": "meera@larkline.example"
+    },
+    {
+      "name": "Niko Lindqvist",
+      "email": "niko@cobaltdigital.example"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Meera Joshi",
+      "text": "hi Niko"
+    },
+    {
+      "speaker": "Niko Lindqvist",
+      "text": "hi. so I'm writing for my colleague Sofia, she is out today but asked me to call because she is stuck with the import"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "ok. what's the problem?"
+    },
+    {
+      "speaker": "Niko Lindqvist",
+      "text": "she imports a csv and names with accents look wrong. like weird symbols"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "ok I think I know this one but I want to double check with Kabir since I'm not 100 percent. can I come back to you"
+    },
+    {
+      "speaker": "Niko Lindqvist",
+      "text": "yes sure"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "I'll message him now. while we wait, do you know how she made the file?"
+    },
+    {
+      "speaker": "Niko Lindqvist",
+      "text": "from excel I think"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "ok"
+    },
+    {
+      "speaker": "Niko Lindqvist",
+      "text": "its some german names and some polish names"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "ok. ... he's answered. so Kabir says"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "the import only reads UTF-8. in Excel you do Save As and pick \"CSV UTF-8\", not the plain \"CSV\" option"
+    },
+    {
+      "speaker": "Niko Lindqvist",
+      "text": "there are different ones? she said she did csv"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "yes. and not \"Unicode Text\", that one is UTF-16 and the import fails on it"
+    },
+    {
+      "speaker": "Niko Lindqvist",
+      "text": "ok. she might have done that one"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "does it show any error or does it import with the wrong letters?"
+    },
+    {
+      "speaker": "Niko Lindqvist",
+      "text": "I don't know. she told me weird symbols. I didn't see it myself"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "ok. then it's probably plain CSV. and the file needs an email or linkedin_url column, first_name is recommended"
+    },
+    {
+      "speaker": "Niko Lindqvist",
+      "text": "yes those are there I think"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "can you ask her to send me the file? I'll open it. help@larkline.example"
+    },
+    {
+      "speaker": "Niko Lindqvist",
+      "text": "she is away until Monday. and she said she already used UTF-8 option"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "hm. then I'd want to see the file. I can't tell from here"
+    },
+    {
+      "speaker": "Niko Lindqvist",
+      "text": "yes. ok I tell her. but if she did it already then..."
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "yes. send it and I'll look, or Kabir will"
+    },
+    {
+      "speaker": "Niko Lindqvist",
+      "text": "ok. I'll tell her but it might not be before monday"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "ok no problem"
+    },
+    {
+      "speaker": "Niko Lindqvist",
+      "text": "ok thanks anyway. sorry I'm not much help"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "no, you're fine"
+    }
+  ],
+  "summary": {
+    "overview": "Niko called on behalf of Sofia, whose imported names show garbled accents. After checking with Kabir, Meera said the file must be UTF-8 (Excel: Save As > CSV UTF-8, not Unicode Text) with an email or linkedin_url column; Niko says Sofia already tried UTF-8, so it remains unfixed pending the file.",
+    "action_items": [
+      "Customer: Sofia to send the CSV to help@larkline.example",
+      "Meera/Kabir: inspect the file once received"
+    ]
+  }
+}

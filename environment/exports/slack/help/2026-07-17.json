@@ -1,0 +1,153 @@
+[
+    {
+        "client_msg_id": "7989f549d6fd4b6fe5cacbfa7c7f7dc3",
+        "type": "message",
+        "text": "hi, used the Google button and it connected straight away. thanks!",
+        "user": "U03E15A6BD",
+        "ts": "1784246576.139879",
+        "team": "T0LARK001",
+        "thread_ts": "1783938016.109784",
+        "parent_user_id": "U09BC84084",
+        "user_profile": {
+            "avatar_hash": "6551acc92bd1",
+            "image_72": "https://avatars.larkline.example/U03E15A6BD_72.png",
+            "first_name": "Dara",
+            "real_name": "Dara Nwosu",
+            "display_name": "dara",
+            "team": "T0LARK001",
+            "name": "dara",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "38b35bc4386e1d1c9d7c22355d789a15",
+        "type": "message",
+        "text": "Hey all, asking for a colleague (Ewa, she's out today). she's trying to upload a list of about 25k leads and the upload just fails with no explanation. is there a limit?",
+        "user": "U0658118B1",
+        "ts": "1784276722.157256",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "dac0c19fad8c",
+            "image_72": "https://avatars.larkline.example/U0658118B1_72.png",
+            "first_name": "Zoe",
+            "real_name": "Zoe Rossi",
+            "display_name": "zoe",
+            "team": "T0LARK001",
+            "name": "zoe",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1784276722.157256",
+        "reply_count": 3,
+        "reply_users_count": 3,
+        "latest_reply": "1784392006.207417",
+        "reply_users": [
+            "U072C6BBE6",
+            "U03D9BD474",
+            "U0658118B1"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1784288723.029626"
+            },
+            {
+                "user": "U03D9BD474",
+                "ts": "1784384774.238696"
+            },
+            {
+                "user": "U0658118B1",
+                "ts": "1784392006.207417"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "b30f4fd1bee96b99bfa9e2d74e81c917",
+        "type": "message",
+        "text": "any update?? its been 2 days",
+        "user": "U08EF35F89",
+        "ts": "1784285148.787662",
+        "team": "T0LARK001",
+        "thread_ts": "1784103909.113013",
+        "parent_user_id": "U08EF35F89",
+        "user_profile": {
+            "avatar_hash": "077acc07ff2f",
+            "image_72": "https://avatars.larkline.example/U08EF35F89_72.png",
+            "first_name": "Isak",
+            "real_name": "Isak Chukwu",
+            "display_name": "isak",
+            "team": "T0LARK001",
+            "name": "isak",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "d9f75f583f739f6701adc440c2aaf4ad",
+        "type": "message",
+        "text": "hi zoe. there is a limit i think but let me get the exact numbers from <@U03D9BD474>",
+        "user": "U072C6BBE6",
+        "ts": "1784288723.029626",
+        "team": "T0LARK001",
+        "thread_ts": "1784276722.157256",
+        "parent_user_id": "U0658118B1",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "84a2bee54750f444327cab1db8706ceb",
+        "type": "message",
+        "text": "sorry Isak, that's on me. trial is 14 days, 200 credits to use in the trial, and no card is needed to start so nothing gets charged unless you pick a plan. if you need more time ops can extend the trial once by 7 days, just ask here.",
+        "user": "U072C6BBE6",
+        "ts": "1784290588.406417",
+        "team": "T0LARK001",
+        "thread_ts": "1784103909.113013",
+        "parent_user_id": "U08EF35F89",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "2bc57456ea1eda82d4da338a7152aea1",
+        "type": "message",
+        "text": "ok good thanks. i will ask for extension later maybe",
+        "user": "U08EF35F89",
+        "ts": "1784292992.787200",
+        "team": "T0LARK001",
+        "thread_ts": "1784103909.113013",
+        "parent_user_id": "U08EF35F89",
+        "user_profile": {
+            "avatar_hash": "077acc07ff2f",
+            "image_72": "https://avatars.larkline.example/U08EF35F89_72.png",
+            "first_name": "Isak",
+            "real_name": "Isak Chukwu",
+            "display_name": "isak",
+            "team": "T0LARK001",
+            "name": "isak",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

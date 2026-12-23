@@ -1,0 +1,117 @@
+{
+  "id": "call-0027",
+  "title": "Larkline <> Cobalt Digital: charged twice",
+  "date": "2026-09-24T18:00:27Z",
+  "duration_min": 8,
+  "participants": [
+    {
+      "name": "Meera Joshi",
+      "email": "meera@larkline.example"
+    },
+    {
+      "name": "Niko Lindqvist",
+      "email": "niko@cobaltdigital.example"
+    },
+    {
+      "name": "Tara Lindqvist",
+      "email": "tara@larkline.example"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Meera Joshi",
+      "text": "Hi Niko, hello, you there?"
+    },
+    {
+      "speaker": "Niko Lindqvist",
+      "text": "hi yes. um sorry my mic. can you hear"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "yes I can. So the ticket just said \"its not working??\", I think there's more to it?"
+    },
+    {
+      "speaker": "Niko Lindqvist",
+      "text": "ya it is about billing. i got charged two times. on my card there is two same charges from larkline same day. same amount"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "okay got it. When was that?"
+    },
+    {
+      "speaker": "Niko Lindqvist",
+      "text": "the 21 i think. both on 21 sept. 49 each"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "okay, billing is Tara's department, I'll get her. Tara, you around?"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "Hi. Yes. Hi Niko. I opened your billing history while Meera was talking. Let me look. Yes. Two Growth charges, $49 each, 21 September, about a minute apart. One was the monthly renewal and the second one doesn't match any subscription event."
+    },
+    {
+      "speaker": "Niko Lindqvist",
+      "text": "so its a mistake"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "Looks like a duplicate charge. Probably the first payment attempt showed as failed on the card side, and it retried. Either way you should only have one. I'm refunding the duplicate $49."
+    },
+    {
+      "speaker": "Niko Lindqvist",
+      "text": "oh ok. great. how long"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "5 to 10 business days to show on your card, after I approve it, and I'm approving it now."
+    },
+    {
+      "speaker": "Niko Lindqvist",
+      "text": "ok. and the plan, is it fine? my campaigns were running, no problem?"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "plan's active, nothing paused. Just the one extra charge."
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "and Niko, if the money's not back after 10 business days, tell us and Tara will check it."
+    },
+    {
+      "speaker": "Niko Lindqvist",
+      "text": "ok thanks. should i do something? like a dispute with the bank? my bank said i can dispute"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "I'd say wait for the refund, it's already coming. If you dispute it as well then it can get messy, two refunds hmm."
+    },
+    {
+      "speaker": "Niko Lindqvist",
+      "text": "ah ok ok. i wait then"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "I'll email you a confirmation with the amount and the date I approved it. You can keep it for your records."
+    },
+    {
+      "speaker": "Niko Lindqvist",
+      "text": "good. thanks Tara. thanks Meera. sorry about the typos in my first message"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "ha, no worries. it was clear enough in the end."
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "I'll write you shortly."
+    }
+  ],
+  "summary": {
+    "overview": "Niko saw two identical $49 charges on 21 September. Tara confirmed one was a duplicate and approved a refund of the extra charge, to show on his card in 5 to 10 business days, and advised him not to file a bank dispute in parallel.",
+    "action_items": [
+      "Tara: Email Niko a confirmation of the duplicate refund",
+      "Niko: Contact support if the refund has not shown after 10 business days"
+    ]
+  }
+}

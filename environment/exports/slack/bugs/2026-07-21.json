@@ -1,0 +1,23 @@
+[
+    {
+        "client_msg_id": "d4e8e8f8f0697ccb9202271afef43e7d",
+        "type": "message",
+        "text": "Confirmed. Race condition: emails already queued for the current window aren't cancelled on pause, only new scheduling stops. Fix = pause cancels the queue. In review, not deployed yet. Workaround until then: after pausing, check the sent counter for a few minutes; no way to pull back already queued ones.",
+        "user": "U0ED8C00C7",
+        "ts": "1784649642.051991",
+        "team": "T0LARK001",
+        "thread_ts": "1784457606.417414",
+        "parent_user_id": "U04F8D1D11",
+        "user_profile": {
+            "avatar_hash": "44c123a289d0",
+            "image_72": "https://avatars.larkline.example/U0ED8C00C7_72.png",
+            "first_name": "Rohan",
+            "real_name": "Rohan Das",
+            "display_name": "Rohan",
+            "team": "T0LARK001",
+            "name": "rohan",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

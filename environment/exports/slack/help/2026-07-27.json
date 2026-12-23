@@ -1,0 +1,73 @@
+[
+    {
+        "client_msg_id": "ec820977357ecca76fe651ffedc6ce07",
+        "type": "message",
+        "text": "hi, created trial account. at the top there's a yellow banner that says \"Trial: add a payment method to avoid interruption\" with a blue button Add card. does that mean i must put my card? and how many days do i have, the banner doesnt say",
+        "user": "U070B4E704",
+        "ts": "1785141322.723665",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "fe0f0d7c78da",
+            "image_72": "https://avatars.larkline.example/U070B4E704_72.png",
+            "first_name": "Mikkel",
+            "real_name": "Mikkel Quinn",
+            "display_name": "mikkel",
+            "team": "T0LARK001",
+            "name": "mikkelquinn",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1785141322.723665",
+        "reply_count": 4,
+        "reply_users_count": 3,
+        "latest_reply": "1785281220.091528",
+        "reply_users": [
+            "U072C6BBE6",
+            "U03D9BD474",
+            "U070B4E704"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1785150358.982693"
+            },
+            {
+                "user": "U03D9BD474",
+                "ts": "1785252386.816148"
+            },
+            {
+                "user": "U072C6BBE6",
+                "ts": "1785256013.959989"
+            },
+            {
+                "user": "U070B4E704",
+                "ts": "1785281220.091528"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "ade51b2f7000790ec0bfe47c5874931f",
+        "type": "message",
+        "text": "hi Mikkel, checking with <@U03D9BD474> so i give you the right thing",
+        "user": "U072C6BBE6",
+        "ts": "1785150358.982693",
+        "team": "T0LARK001",
+        "thread_ts": "1785141322.723665",
+        "parent_user_id": "U070B4E704",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

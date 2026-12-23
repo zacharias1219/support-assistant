@@ -1,0 +1,137 @@
+{
+  "id": "call-0034",
+  "title": "Larkline <> Tandemfold: refund and extra seat",
+  "date": "2026-10-14T15:00:00Z",
+  "duration_min": 8,
+  "participants": [
+    {
+      "name": "Meera Joshi",
+      "email": "meera@larkline.example"
+    },
+    {
+      "name": "Tara Lindqvist",
+      "email": "tara@larkline.example"
+    },
+    {
+      "name": "Mira Rowe",
+      "email": "mira@tandemfold.example"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Meera Joshi",
+      "text": "hi Mira, I've got Tara here too"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "hi Mira"
+    },
+    {
+      "speaker": "Mira Rowe",
+      "text": "hi, thanks. so two things. first I signed up last week and honestly it's not what I thought, I thought it would find leads for us and it only sends, so I want my money back. and second my cofounder cant join the team, it says something about seats"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "ok. let's do the refund first. which plan"
+    },
+    {
+      "speaker": "Mira Rowe",
+      "text": "Starter, 49"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "what date did you pay?"
+    },
+    {
+      "speaker": "Mira Rowe",
+      "text": "the 9th, so five days ago"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "ok that's inside the 7 days. the first monthly charge is refundable within 7 days if fewer than 100 credits were used. let me look at your usage"
+    },
+    {
+      "speaker": "Mira Rowe",
+      "text": "I sent some test emails"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "you've used 62 credits"
+    },
+    {
+      "speaker": "Mira Rowe",
+      "text": "is that ok"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "yes, under 100. I approve refunds, support can't promise them, but this one qualifies. I'm approving it now"
+    },
+    {
+      "speaker": "Mira Rowe",
+      "text": "oh great. when do I get it"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "5 to 10 business days to show on your card"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "and after the refund, do you want to cancel the plan too, or keep it"
+    },
+    {
+      "speaker": "Mira Rowe",
+      "text": "cancel I think. how"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "Settings > Billing > Cancel plan. it stays active till the period ends though, so you can still use it"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "and since you're being refunded the first charge, once it's approved just cancel so it doesn't renew"
+    },
+    {
+      "speaker": "Mira Rowe",
+      "text": "ok I'll do it after"
+    },
+    {
+      "speaker": "Mira Rowe",
+      "text": "now the seat thing. my cofounder, Jonas, jonas@tandemfold.example, I try to invite and it says I'm out of seats"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "you're on Starter, that has 2 seats and Starter can't add extra ones. extra seats are only on Growth and Agency"
+    },
+    {
+      "speaker": "Mira Rowe",
+      "text": "ah. but I'm cancelling anyway so doesn't matter"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "right"
+    },
+    {
+      "speaker": "Mira Rowe",
+      "text": "ok. if I get no email about the refund I can call you? my number +44 7700 900226"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "email help@larkline.example. I'll confirm the refund by email anyway"
+    },
+    {
+      "speaker": "Mira Rowe",
+      "text": "ok thanks, sorry for the hassle"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "no problem"
+    }
+  ],
+  "summary": {
+    "overview": "Mira asked for a refund five days after her first Starter charge. Tara checked she had used 62 credits (under 100), approved the refund (5-10 business days), and explained Starter cannot add seats; Mira will cancel via Settings > Billing.",
+    "action_items": [
+      "Tara: approve refund and email confirmation",
+      "Customer: cancel plan in Settings > Billing"
+    ]
+  }
+}

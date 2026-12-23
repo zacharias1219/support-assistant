@@ -1,0 +1,119 @@
+[
+    {
+        "client_msg_id": "5b76656ce034ed4090754fa164be0644",
+        "type": "message",
+        "text": "Hi Kofi, added 300 courtesy credits to your balance for the lost day. nothing you need to do.",
+        "user": "U010FE57FF",
+        "ts": "1793757043.594275",
+        "team": "T0LARK001",
+        "thread_ts": "1793611802.646947",
+        "parent_user_id": "U0393A41FD",
+        "user_profile": {
+            "avatar_hash": "304795ab3d46",
+            "image_72": "https://avatars.larkline.example/U010FE57FF_72.png",
+            "first_name": "Tara",
+            "real_name": "Tara Lindqvist",
+            "display_name": "Tara",
+            "team": "T0LARK001",
+            "name": "tara",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "0185775c0c0e3bd11e8fb6b22c55bd7b",
+        "type": "message",
+        "text": "great, thanks",
+        "user": "U0393A41FD",
+        "ts": "1793762768.942617",
+        "team": "T0LARK001",
+        "thread_ts": "1793611802.646947",
+        "parent_user_id": "U0393A41FD",
+        "user_profile": {
+            "avatar_hash": "261e5e359a85",
+            "image_72": "https://avatars.larkline.example/U0393A41FD_72.png",
+            "first_name": "Kofi",
+            "real_name": "Kofi Castillo",
+            "display_name": "kofi",
+            "team": "T0LARK001",
+            "name": "koficastillo",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "a0b010293baa236c330334c52a8a5931",
+        "type": "message",
+        "text": "trial ends in 2 days (banner: `Trial: 2 days left`). how long is trial in total, card needed? want more time",
+        "user": "U05766F376",
+        "ts": "1793781036.307801",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "76205269e662",
+            "image_72": "https://avatars.larkline.example/U05766F376_72.png",
+            "first_name": "Leila",
+            "real_name": "Leila Jansen",
+            "display_name": "leila",
+            "team": "T0LARK001",
+            "name": "leila",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1793781036.307801",
+        "reply_count": 5,
+        "reply_users_count": 3,
+        "latest_reply": "1793910409.468448",
+        "reply_users": [
+            "U072C6BBE6",
+            "U03D9BD474",
+            "U05766F376"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1793788257.994634"
+            },
+            {
+                "user": "U03D9BD474",
+                "ts": "1793884287.944930"
+            },
+            {
+                "user": "U072C6BBE6",
+                "ts": "1793886993.315232"
+            },
+            {
+                "user": "U05766F376",
+                "ts": "1793892404.688877"
+            },
+            {
+                "user": "U072C6BBE6",
+                "ts": "1793910409.468448"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "ac55f2700f53225f3892e05be96885dd",
+        "type": "message",
+        "text": "hi Leila, let me confirm with <@U03D9BD474>",
+        "user": "U072C6BBE6",
+        "ts": "1793788257.994634",
+        "team": "T0LARK001",
+        "thread_ts": "1793781036.307801",
+        "parent_user_id": "U05766F376",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

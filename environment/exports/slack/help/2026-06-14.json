@@ -1,0 +1,44 @@
+[
+    {
+        "client_msg_id": "f8a85c7711d558b3d4d136f86076646a",
+        "type": "message",
+        "text": "Yes. When a lead replies by email or LinkedIn he leaves the sequence, so if he's marked Replied the next step will not go to him. One rare edge: replies sync every 5 minutes, so a reply that lands right before a send can race it.",
+        "user": "U03D9BD474",
+        "ts": "1781408162.793410",
+        "team": "T0LARK001",
+        "thread_ts": "1781263516.664892",
+        "parent_user_id": "U09C257F33",
+        "user_profile": {
+            "avatar_hash": "39a3ad9f376b",
+            "image_72": "https://avatars.larkline.example/U03D9BD474_72.png",
+            "first_name": "Kabir",
+            "real_name": "Kabir Sethi",
+            "display_name": "Kabir",
+            "team": "T0LARK001",
+            "name": "kabir",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "a40126af31a2c58b9a3a30855c4de75b",
+        "type": "message",
+        "text": "ok thank you this is clear",
+        "user": "U09C257F33",
+        "ts": "1781417766.423471",
+        "team": "T0LARK001",
+        "thread_ts": "1781263516.664892",
+        "parent_user_id": "U09C257F33",
+        "user_profile": {
+            "avatar_hash": "63a4a9fc3f3b",
+            "image_72": "https://avatars.larkline.example/U09C257F33_72.png",
+            "first_name": "Anton",
+            "real_name": "Anton Diallo",
+            "display_name": "anton",
+            "team": "T0LARK001",
+            "name": "anton",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

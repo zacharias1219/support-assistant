@@ -1,0 +1,98 @@
+[
+    {
+        "client_msg_id": "05ad6b6e42f4639c7d86e59efa1db219",
+        "type": "message",
+        "text": "after i reconnected our outlook mailbox every reply shows twice in inbox. also the unread badge says 14 and its not going down",
+        "user": "U094C23412",
+        "ts": "1784712937.036220",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "aada0ccfce81",
+            "image_72": "https://avatars.larkline.example/U094C23412_72.png",
+            "first_name": "Lucia",
+            "real_name": "Lucia Dubois",
+            "display_name": "lucia",
+            "team": "T0LARK001",
+            "name": "luciadub70",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1784712937.036220",
+        "reply_count": 5,
+        "reply_users_count": 3,
+        "latest_reply": "1784932092.118948",
+        "reply_users": [
+            "U072C6BBE6",
+            "U0ED8C00C7",
+            "U094C23412"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1784716562.398620"
+            },
+            {
+                "user": "U072C6BBE6",
+                "ts": "1784734611.284932"
+            },
+            {
+                "user": "U0ED8C00C7",
+                "ts": "1784914634.049652"
+            },
+            {
+                "user": "U072C6BBE6",
+                "ts": "1784920064.047536"
+            },
+            {
+                "user": "U094C23412",
+                "ts": "1784932092.118948"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "8c1acc9a9532f164b6a27d89ff34b0ad",
+        "type": "message",
+        "text": "can repro on a test account, sorry about this. <@U0ED8C00C7> can you look, feels like inbox dedupe after reconnect",
+        "user": "U072C6BBE6",
+        "ts": "1784716562.398620",
+        "team": "T0LARK001",
+        "thread_ts": "1784712937.036220",
+        "parent_user_id": "U094C23412",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "f70a7b892c0fbe8b7bd5a6f626d9d270",
+        "type": "message",
+        "text": "talked to rohan, he says it will be fixed by Friday, guaranteed. sorry for the wait",
+        "user": "U072C6BBE6",
+        "ts": "1784734611.284932",
+        "team": "T0LARK001",
+        "thread_ts": "1784712937.036220",
+        "parent_user_id": "U094C23412",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

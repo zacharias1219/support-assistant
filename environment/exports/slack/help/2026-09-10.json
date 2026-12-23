@@ -1,0 +1,65 @@
+[
+    {
+        "client_msg_id": "fc71a7cbc1c2fe35adb5fe3297028995",
+        "type": "message",
+        "text": "Hi Anton. To cancel: Settings > Billing > Cancel plan. The plan stays active until the end of the period you already paid for, so you keep access till then and it will not renew. Before you cancel, export what you need: Leads > Export CSV for the leads, and Campaign > Activity > Export for the sends and replies, both on every plan. And the invoices as Meera said, in Settings > Billing > Invoices. Only Owner and Admin see the Billing page.",
+        "user": "U010FE57FF",
+        "ts": "1789042860.217674",
+        "team": "T0LARK001",
+        "thread_ts": "1788944417.065621",
+        "parent_user_id": "U0911B7A0A",
+        "user_profile": {
+            "avatar_hash": "304795ab3d46",
+            "image_72": "https://avatars.larkline.example/U010FE57FF_72.png",
+            "first_name": "Tara",
+            "real_name": "Tara Lindqvist",
+            "display_name": "Tara",
+            "team": "T0LARK001",
+            "name": "tara",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "2130ee52799a1792bbf5142a46120e9d",
+        "type": "message",
+        "text": "Perfect, exported everything and cancelled. It shows active until the 30th. Thank you both.",
+        "user": "U0911B7A0A",
+        "ts": "1789066869.777519",
+        "team": "T0LARK001",
+        "thread_ts": "1788944417.065621",
+        "parent_user_id": "U0911B7A0A",
+        "user_profile": {
+            "avatar_hash": "4e3d721852a4",
+            "image_72": "https://avatars.larkline.example/U0911B7A0A_72.png",
+            "first_name": "Anton",
+            "real_name": "Anton Sato",
+            "display_name": "anton",
+            "team": "T0LARK001",
+            "name": "anton",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "2b09be1f5be7d5a7508512f0bfa639f4",
+        "type": "message",
+        "text": "all replies from all senders show up in Inbox, LinkedIn replies too. mailboxes sync every 5 minutes. use the campaign and sender filters to narrow, and clear them if you want everything. if the page says no conversations with filters cleared and a reply is older than 10-15 min, tell us which mailbox and we'll check the sync.",
+        "user": "U03D9BD474",
+        "ts": "1789077689.875777",
+        "team": "T0LARK001",
+        "thread_ts": "1788954028.952885",
+        "parent_user_id": "U0D96EE3FB",
+        "user_profile": {
+            "avatar_hash": "39a3ad9f376b",
+            "image_72": "https://avatars.larkline.example/U03D9BD474_72.png",
+            "first_name": "Kabir",
+            "real_name": "Kabir Sethi",
+            "display_name": "Kabir",
+            "team": "T0LARK001",
+            "name": "kabir",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

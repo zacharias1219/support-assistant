@@ -1,0 +1,23 @@
+[
+    {
+        "client_msg_id": "0ab03e059f0f145767e088fb11b58974",
+        "type": "message",
+        "text": "any update? yes i changed my google password thursday. label says disconnected",
+        "user": "U0B96762D5",
+        "ts": "1793229669.010001",
+        "team": "T0LARK001",
+        "thread_ts": "1793002853.488849",
+        "parent_user_id": "U0B96762D5",
+        "user_profile": {
+            "avatar_hash": "79fe6e0d7e93",
+            "image_72": "https://avatars.larkline.example/U0B96762D5_72.png",
+            "first_name": "Julien",
+            "real_name": "Julien Lindqvist",
+            "display_name": "julien",
+            "team": "T0LARK001",
+            "name": "julien",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

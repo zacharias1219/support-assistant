@@ -1,0 +1,73 @@
+[
+    {
+        "client_msg_id": "6f8bfb88c4435ceb26e7548a4d0dc29b",
+        "type": "message",
+        "text": "quick one for the roadmap, my colleague Ife in sales ops keeps asking me to ask: is there a Salesforce sync? we live in Salesforce all day and copy pasting replies is killing her. would love a native one",
+        "user": "U01E769054",
+        "ts": "1780999238.089569",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "d83fadd0351a",
+            "image_72": "https://avatars.larkline.example/U01E769054_72.png",
+            "first_name": "Niko",
+            "real_name": "Niko Marchetti",
+            "display_name": "niko",
+            "team": "T0LARK001",
+            "name": "niko",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1780999238.089569",
+        "reply_count": 4,
+        "reply_users_count": 3,
+        "latest_reply": "1781170393.237085",
+        "reply_users": [
+            "U072C6BBE6",
+            "U03D9BD474",
+            "U01E769054"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1781010090.267019"
+            },
+            {
+                "user": "U03D9BD474",
+                "ts": "1781142101.011529"
+            },
+            {
+                "user": "U072C6BBE6",
+                "ts": "1781146354.280834"
+            },
+            {
+                "user": "U01E769054",
+                "ts": "1781170393.237085"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "a7842510dbe97ed848290764660edbce",
+        "type": "message",
+        "text": "thanks Niko, noting it down as a request. let me check with <@U03D9BD474> what the current options are",
+        "user": "U072C6BBE6",
+        "ts": "1781010090.267019",
+        "team": "T0LARK001",
+        "thread_ts": "1780999238.089569",
+        "parent_user_id": "U01E769054",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

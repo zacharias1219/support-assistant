@@ -1,0 +1,44 @@
+[
+    {
+        "client_msg_id": "80777e373a03872a18d570c04aa30db1",
+        "type": "message",
+        "text": "ok from kabir: email = 1 credit, LinkedIn invite = 2, LinkedIn message = 1, enrichment = 3 per email found (nothing charged if no email is found). so invites and enrichment add up faster than the email count",
+        "user": "U072C6BBE6",
+        "ts": "1788378696.930912",
+        "team": "T0LARK001",
+        "thread_ts": "1788258639.949559",
+        "parent_user_id": "U0C7C80146",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "af0de15cbab285d8b72b996f8e7369f1",
+        "type": "message",
+        "text": "ah the enrichment, i ran it on a few dozen leads. makes sense",
+        "user": "U0C7C80146",
+        "ts": "1788385311.744754",
+        "team": "T0LARK001",
+        "thread_ts": "1788258639.949559",
+        "parent_user_id": "U0C7C80146",
+        "user_profile": {
+            "avatar_hash": "9a26ef298798",
+            "image_72": "https://avatars.larkline.example/U0C7C80146_72.png",
+            "first_name": "Nadia",
+            "real_name": "Nadia Takahashi",
+            "display_name": "nadia",
+            "team": "T0LARK001",
+            "name": "nadiatakahashi",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

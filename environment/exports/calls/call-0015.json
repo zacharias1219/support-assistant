@@ -1,0 +1,117 @@
+{
+  "id": "call-0015",
+  "title": "Larkline <> Larchpath: trial ending",
+  "date": "2026-07-31T09:15:59Z",
+  "duration_min": 9,
+  "participants": [
+    {
+      "name": "Meera Joshi",
+      "email": "meera@larkline.example"
+    },
+    {
+      "name": "Rhea Kowalski",
+      "email": "rhea@larchpath.example"
+    },
+    {
+      "name": "Tara Lindqvist",
+      "email": "tara@larkline.example"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Meera Joshi",
+      "text": "Hi Rhea! Can you hear me?"
+    },
+    {
+      "speaker": "Rhea Kowalski",
+      "text": "Hi yes, hello. I hear you. Thanks for taking my call, sorry my english"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "no worries at all. So you said trial is ending and you need more time. When does it end?"
+    },
+    {
+      "speaker": "Rhea Kowalski",
+      "text": "tomorrow. I start 14 days before. And I did not have time, I was travelling for the first week, so I only send little. I want to test properly before I pay"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "makes sense. Okay, I can't extend it myself, that's an ops thing. Tara's on the team for that. Tara, can you pop in?"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "Hi, here. Hi Rhea. I looked at the workspace. Trial ends tomorrow, you've used about 60 of the 200 trial credits."
+    },
+    {
+      "speaker": "Rhea Kowalski",
+      "text": "yes, yes, little"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "We can extend a trial once, by 7 days. That's the rule, one extension. If I do it now you'd have the rest of tomorrow plus 7 days."
+    },
+    {
+      "speaker": "Rhea Kowalski",
+      "text": "oh that is perfect. Yes please."
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "Done, I've applied it. You should see the new end date in Billing. Can you refresh?"
+    },
+    {
+      "speaker": "Rhea Kowalski",
+      "text": "yes... I see it. Thank you!"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "and you keep the credits you've got left, you don't get another 200."
+    },
+    {
+      "speaker": "Rhea Kowalski",
+      "text": "ok no problem. And I have other problem same time, sorry. My Gmail, I add it as sender and it say password wrong. But password is right, I log in every day"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "okay. Are you adding it with Google sign in or with SMTP details?"
+    },
+    {
+      "speaker": "Rhea Kowalski",
+      "text": "smtp. Because the sign in button, I don't know, my company mail is not on google I think. It is Gmail for work? I don't know"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "ah. If it's a Google Workspace mailbox, use \"Connect with Google\", that's the normal way, OAuth. SMTP is for other providers."
+    },
+    {
+      "speaker": "Rhea Kowalski",
+      "text": "ok I try sign in. ... yes it worked! Green connected"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "nice. And if you ever do SMTP with Gmail, with 2-step verification on, it needs an app password, not your normal one. That's why it said wrong."
+    },
+    {
+      "speaker": "Rhea Kowalski",
+      "text": "ahh ok I understand now. Thank you"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "great. so extension's done, sender's connected. Anything else?"
+    },
+    {
+      "speaker": "Rhea Kowalski",
+      "text": "no, good. I start the campaign tomorrow. Thank you both!"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "good luck Rhea."
+    }
+  ],
+  "summary": {
+    "overview": "Rhea's 14-day trial was ending the next day with most credits unused. Tara extended it once by 7 days. Meera also fixed a second issue: Rhea should connect her Google Workspace mailbox with Google sign-in rather than SMTP, which would have needed an app password.",
+    "action_items": [
+      "Rhea: Launch her first campaign tomorrow",
+      "Rhea: Use Connect with Google for Gmail senders"
+    ]
+  }
+}

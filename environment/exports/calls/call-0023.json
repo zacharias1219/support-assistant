@@ -1,0 +1,117 @@
+{
+  "id": "call-0023",
+  "title": "Larkline <> Cobaltstack: annual plan refund",
+  "date": "2026-09-14T09:35:46Z",
+  "duration_min": 10,
+  "participants": [
+    {
+      "name": "Meera Joshi",
+      "email": "meera@larkline.example"
+    },
+    {
+      "name": "Beatriz Novak",
+      "email": "beatriz.novak@cobaltstack.example"
+    },
+    {
+      "name": "Tara Lindqvist",
+      "email": "tara@larkline.example"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Meera Joshi",
+      "text": "Hi Beatriz. Thanks for coming on. Can you hear me?"
+    },
+    {
+      "speaker": "Beatriz Novak",
+      "text": "Yes hi. Thank you. So, I'm calling for my boss, Henrik, he asked me to sort it out because he's travelling, is that ok? I'm on the account as admin"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "sure, if you're admin that's fine. what are we sorting?"
+    },
+    {
+      "speaker": "Beatriz Novak",
+      "text": "We paid for the annual plan. Henrik thought it would work for us but actually we are going back to doing outreach by hand, our tool decision changed, so he wants to cancel and get the money back, if possible"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "okay. When was the charge, do you know?"
+    },
+    {
+      "speaker": "Beatriz Novak",
+      "text": "I have a screenshot open, I'll describe it. It's the billing page, there's a line, grey box, \"Annual plan, Growth\", date is 28 August, and the amount next to it, in bold, is nine hundred and ninety dollars"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "okay, 28 August. And today's the 14th of September, so that's 17 days. For annual plans, the refund window is 30 days from the charge, and it's prorated."
+    },
+    {
+      "speaker": "Beatriz Novak",
+      "text": "prorated means what, exactly?"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "we'd refund the unused part. Tara works that out, she's the one who approves refunds and does it. I'll bring her in. Tara?"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "Hi both. Hi Beatriz. I'm here, I read the ticket."
+    },
+    {
+      "speaker": "Beatriz Novak",
+      "text": "Hi Tara"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "So, you're within 30 days, 17 days in. For annual plans we do a prorated refund if you ask within 30 days of the charge. I take the days used out and refund the rest."
+    },
+    {
+      "speaker": "Beatriz Novak",
+      "text": "and how much is that about?"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "I'll calculate the exact amount before I send it. I'd rather not say a number off the top of my head. You'll get it in the confirmation email."
+    },
+    {
+      "speaker": "Beatriz Novak",
+      "text": "that's fine. And do I need to cancel something myself?"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "I'll cancel the plan as part of the refund. Beatriz, do you want to export anything first? Leads and activity export as CSV."
+    },
+    {
+      "speaker": "Beatriz Novak",
+      "text": "yes I'll do that now while we talk. Henrik will want the replies, I'll export everything"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "it's in Settings and then there's the export in the leads page and in activity"
+    },
+    {
+      "speaker": "Beatriz Novak",
+      "text": "ok doing it. ... done. downloads are fine"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "Good. I'm processing the refund now. It goes back to the card the charge came from, and it shows up 5 to 10 business days after I approve. I'll email the amount today."
+    },
+    {
+      "speaker": "Beatriz Novak",
+      "text": "ok great, I'll tell Henrik 5 to 10 days. Thank you Tara. Thank you Meera"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "take care."
+    }
+  ],
+  "summary": {
+    "overview": "Beatriz called for her boss to cancel an annual plan charged 17 days earlier. Tara confirmed a prorated refund is available within 30 days, will cancel the plan and process it, and will email the exact amount. Beatriz exported leads and activity first.",
+    "action_items": [
+      "Tara: Calculate and process the prorated refund, cancel the plan, email the amount today",
+      "Beatriz: Tell Henrik the refund takes 5 to 10 business days"
+    ]
+  }
+}

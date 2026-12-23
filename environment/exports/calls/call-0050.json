@@ -1,0 +1,156 @@
+{
+  "id": "call-0050",
+  "title": "Larkline <> Gableworks: LinkedIn not working",
+  "date": "2026-11-26T08:15:28Z",
+  "duration_min": 10,
+  "participants": [
+    {
+      "name": "Wanjiru Silva",
+      "email": "wanjirusil97@mailbox.example"
+    },
+    {
+      "name": "Meera Joshi",
+      "email": "meera@larkline.example"
+    },
+    {
+      "name": "Rohan Das",
+      "email": "rohan@larkline.example"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Wanjiru Silva",
+      "text": "hi? hello? can you hear me"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "hi Wanjiru, yes. can you hear me?"
+    },
+    {
+      "speaker": "Wanjiru Silva",
+      "text": "yes ok. so its not working"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "ok. what's not working? the app, a campaign?"
+    },
+    {
+      "speaker": "Wanjiru Silva",
+      "text": "my linkedin. the thing. it stopped"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "ok let's find it. can you share your screen or tell me what you see"
+    },
+    {
+      "speaker": "Wanjiru Silva",
+      "text": "um. I dont know how. I see campaigns. one says paused"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "what's it called"
+    },
+    {
+      "speaker": "Wanjiru Silva",
+      "text": "Founders outreach. and under it a thing, sender... un... something"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "sender_unavailable?"
+    },
+    {
+      "speaker": "Wanjiru Silva",
+      "text": "yes that"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "ok that's helpful. and on the Senders page, what does your LinkedIn one say"
+    },
+    {
+      "speaker": "Wanjiru Silva",
+      "text": "connected. green. so its fine?"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "hm. not necessarily. I want Rohan to look at the logs. Rohan, can you check Gableworks"
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "yep"
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "sender-worker log for the LinkedIn sender, latest health line is needs_reauth, 24th of November. the app says connected but that field hasn't updated since the 1st of October, so don't trust it"
+    },
+    {
+      "speaker": "Wanjiru Silva",
+      "text": "so its not connected"
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "the log says LinkedIn session expired, needs re-auth. reconnect it in Senders then Resume the campaign"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "LinkedIn sessions expire about every 30 days, or if you log in from a new device"
+    },
+    {
+      "speaker": "Wanjiru Silva",
+      "text": "oh I logged in on my new laptop last week"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "that's probably it"
+    },
+    {
+      "speaker": "Wanjiru Silva",
+      "text": "ok. how do I reconnect"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "Senders, find your LinkedIn profile, click Reconnect"
+    },
+    {
+      "speaker": "Wanjiru Silva",
+      "text": "ok I click. it asks linkedin login. ok I do it"
+    },
+    {
+      "speaker": "Wanjiru Silva",
+      "text": "it says connected again"
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "log shows a fresh healthy line now"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "now go to the campaign and press Resume"
+    },
+    {
+      "speaker": "Wanjiru Silva",
+      "text": "ok. resume. its running!"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "nice. and don't worry about the 25 invites a day, that's the cap per LinkedIn sender, so it'll go slowly"
+    },
+    {
+      "speaker": "Wanjiru Silva",
+      "text": "ok fine. my number is +1-555-0147 if you need"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "email's fine. thanks Wanjiru"
+    },
+    {
+      "speaker": "Wanjiru Silva",
+      "text": "thank you!!"
+    }
+  ],
+  "summary": {
+    "overview": "Wanjiru's LinkedIn campaign paused with sender_unavailable while the Senders page said connected. Rohan found the latest log line showing needs_reauth after a new-laptop login; she reconnected the sender in Senders and pressed Resume.",
+    "action_items": [
+      "Customer: remember LinkedIn sessions need reconnecting periodically"
+    ]
+  }
+}

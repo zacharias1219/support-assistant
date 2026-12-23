@@ -1,0 +1,111 @@
+[
+    {
+        "client_msg_id": "917e04306f0e6266eab1496b6316720b",
+        "type": "message",
+        "text": "Hello, my finance team ask for invoices from larkline and also they need our VAT number on it. where I can find this please",
+        "user": "U02741C1E7",
+        "ts": "1787138415.482396",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "2103a0e6eb06",
+            "image_72": "https://avatars.larkline.example/U02741C1E7_72.png",
+            "first_name": "Mira",
+            "real_name": "Mira Rowe",
+            "display_name": "mira",
+            "team": "T0LARK001",
+            "name": "mira",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1787138415.482396",
+        "reply_count": 3,
+        "reply_users_count": 3,
+        "latest_reply": "1787289077.952182",
+        "reply_users": [
+            "U072C6BBE6",
+            "U03D9BD474",
+            "U02741C1E7"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1787158235.325880"
+            },
+            {
+                "user": "U03D9BD474",
+                "ts": "1787278259.203412"
+            },
+            {
+                "user": "U02741C1E7",
+                "ts": "1787289077.952182"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "92a4f336e933f0cf0fe97c83d2af4402",
+        "type": "message",
+        "text": "you can edit a running campaign, no pause needed. changes apply to leads that haven't reached that step yet. so leads who already got step 2 keep the typo version, everyone else gets the fix. for who got step 2, open the campaign's activity/leads view and filter by step.",
+        "user": "U03D9BD474",
+        "ts": "1787153774.927048",
+        "team": "T0LARK001",
+        "thread_ts": "1787043012.480428",
+        "parent_user_id": "U00EC0A80C",
+        "user_profile": {
+            "avatar_hash": "39a3ad9f376b",
+            "image_72": "https://avatars.larkline.example/U03D9BD474_72.png",
+            "first_name": "Kabir",
+            "real_name": "Kabir Sethi",
+            "display_name": "Kabir",
+            "team": "T0LARK001",
+            "name": "kabir",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "0c61cf47a9e5011e826d0f333d543eda",
+        "type": "message",
+        "text": "hi mira, checking exact steps with kabir",
+        "user": "U072C6BBE6",
+        "ts": "1787158235.325880",
+        "team": "T0LARK001",
+        "thread_ts": "1787138415.482396",
+        "parent_user_id": "U02741C1E7",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "e3265b1cd706b909b2593ce5e5f240c1",
+        "type": "message",
+        "text": "ok fixed it, thanks",
+        "user": "U00EC0A80C",
+        "ts": "1787165801.902667",
+        "team": "T0LARK001",
+        "thread_ts": "1787043012.480428",
+        "parent_user_id": "U00EC0A80C",
+        "user_profile": {
+            "avatar_hash": "89cc26f97270",
+            "image_72": "https://avatars.larkline.example/U00EC0A80C_72.png",
+            "first_name": "Pablo",
+            "real_name": "Pablo Brennan",
+            "display_name": "pablo",
+            "team": "T0LARK001",
+            "name": "pablo",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

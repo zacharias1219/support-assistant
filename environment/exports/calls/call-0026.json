@@ -1,0 +1,121 @@
+{
+  "id": "call-0026",
+  "title": "Larkline <> Verdantpath: InMail",
+  "date": "2026-09-17T11:30:34Z",
+  "duration_min": 10,
+  "participants": [
+    {
+      "name": "Meera Joshi",
+      "email": "meera@larkline.example"
+    },
+    {
+      "name": "Mei Novak",
+      "email": "mei.novak@verdantpath.example"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Meera Joshi",
+      "text": "hi Mei"
+    },
+    {
+      "speaker": "Mei Novak",
+      "text": "hi. so I have been trying to find this for an hour. where do I add InMail as a step. our whole strategy is InMail"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "ah ok. let me look at your sequence. are you sharing? I see your campaign Heads of Product"
+    },
+    {
+      "speaker": "Mei Novak",
+      "text": "yes. so I click add step, I get email, linkedin invite, linkedin message, wait. no InMail. we pay for Sales Navigator, we have the credits. why is it not there"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "right. I'm sorry, InMail isn't supported. it's not hidden somewhere, we just don't send it"
+    },
+    {
+      "speaker": "Mei Novak",
+      "text": "what?? you advertise LinkedIn outreach"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "yes, connection invites and messages. but not InMail"
+    },
+    {
+      "speaker": "Mei Novak",
+      "text": "so I cant message someone I'm not connected to. that's the whole point of InMail"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "I know, that's annoying and I get why you expected it. what you can do instead is a connection invite with a note, and then once they accept, a LinkedIn message step"
+    },
+    {
+      "speaker": "Mei Novak",
+      "text": "and if they dont accept"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "then the sequence can't message them on LinkedIn, no. but you can add an email step as a fallback if you have their email"
+    },
+    {
+      "speaker": "Mei Novak",
+      "text": "hm. I do have emails for about 60 percent"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "so invite first, then wait a few days, message, and email for the others. want to build it now"
+    },
+    {
+      "speaker": "Mei Novak",
+      "text": "fine. show me"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "add step, LinkedIn connection invite, with a note. then a delay, minimum one day, calendar days. then a LinkedIn message step. the lead leaves the sequence if they reply, so you won't spam people who answer"
+    },
+    {
+      "speaker": "Mei Novak",
+      "text": "ok, invite, wait 3 days, message. ok"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "and a few numbers, an invite costs 2 credits, a message is 1. max 25 invites per LinkedIn sender per day"
+    },
+    {
+      "speaker": "Mei Novak",
+      "text": "25 only?"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "yes per sender per day. you can have more than one sender, depending on plan"
+    },
+    {
+      "speaker": "Mei Novak",
+      "text": "ok so slow. fine"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "then add an email step after 5 days. sequence can be up to 12 steps"
+    },
+    {
+      "speaker": "Mei Novak",
+      "text": "ok added. ok its not InMail, but I can work with this"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "good. test it with a small batch first"
+    },
+    {
+      "speaker": "Mei Novak",
+      "text": "will do. thanks"
+    }
+  ],
+  "summary": {
+    "overview": "Mei expected to send LinkedIn InMail. Meera explained InMail is not supported and built an alternative sequence with her: connection invite with a note, a delay, a LinkedIn message and an email fallback.",
+    "action_items": [
+      "Customer: test the new sequence with a small batch",
+      "Customer: note the 25 invites per sender per day limit"
+    ]
+  }
+}

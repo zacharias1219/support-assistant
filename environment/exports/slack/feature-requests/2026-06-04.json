@@ -1,0 +1,73 @@
+[
+    {
+        "client_msg_id": "ac3fd7ed0df2ba78ac093c9eca2c3947",
+        "type": "message",
+        "text": "Hello team,\n\nFirst of all, thank you for building Larkline, we have been using it for a few weeks and it has genuinely improved our process. I wanted to raise a feature request that matters a great deal for us: we sell into the US, UK and Singapore, and at the moment all emails appear to go out within the working hours of one campaign timezone. Would it be possible to have each email delivered in the local working hours of the recipient instead? Our reply rates seem noticeably better when messages arrive at 9 or 10 in the morning local time. Is this on the roadmap, or is there any way to approximate it today? Thank you very much for your time.",
+        "user": "U0483039D2",
+        "ts": "1780568403.346927",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "048567d5afd8",
+            "image_72": "https://avatars.larkline.example/U0483039D2_72.png",
+            "first_name": "Malik",
+            "real_name": "Malik Lindgren",
+            "display_name": "malik",
+            "team": "T0LARK001",
+            "name": "malik",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1780568403.346927",
+        "reply_count": 4,
+        "reply_users_count": 3,
+        "latest_reply": "1780777058.642171",
+        "reply_users": [
+            "U072C6BBE6",
+            "U03D9BD474",
+            "U0483039D2"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1780574157.839255"
+            },
+            {
+                "user": "U03D9BD474",
+                "ts": "1780748207.725079"
+            },
+            {
+                "user": "U072C6BBE6",
+                "ts": "1780751818.624686"
+            },
+            {
+                "user": "U0483039D2",
+                "ts": "1780777058.642171"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "d17f6278ea6ce506c83b57dfb01a9f3b",
+        "type": "message",
+        "text": "hi malik, thanks for the detailed write up. let me check with kabir exactly what we can do today so i don't guess",
+        "user": "U072C6BBE6",
+        "ts": "1780574157.839255",
+        "team": "T0LARK001",
+        "thread_ts": "1780568403.346927",
+        "parent_user_id": "U0483039D2",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

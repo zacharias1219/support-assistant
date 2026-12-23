@@ -1,0 +1,44 @@
+[
+    {
+        "client_msg_id": "2f99ebf633b7f14d07546a040a293e9c",
+        "type": "message",
+        "text": "any update on this?",
+        "user": "U026111C19",
+        "ts": "1791896430.669555",
+        "team": "T0LARK001",
+        "thread_ts": "1791728419.201887",
+        "parent_user_id": "U026111C19",
+        "user_profile": {
+            "avatar_hash": "8e3138d14607",
+            "image_72": "https://avatars.larkline.example/U026111C19_72.png",
+            "first_name": "Lucia",
+            "real_name": "Lucia Weber",
+            "display_name": "lucia",
+            "team": "T0LARK001",
+            "name": "luciaweber",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "062721ba88240886d54aa65f289f5d98",
+        "type": "message",
+        "text": "sorry lucia, missed this. theres no native Salesforce integration. what you can do today: the CRM webhook (Settings > Integrations > Webhook, posts JSON on reply_received, lead_interested and campaign_ended) or Zapier, which works on all plans, to push into Salesforce. HubSpot has a native sync on Growth and Agency but nothing native for Salesforce. i'll note it as a request",
+        "user": "U072C6BBE6",
+        "ts": "1791932438.113003",
+        "team": "T0LARK001",
+        "thread_ts": "1791728419.201887",
+        "parent_user_id": "U026111C19",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

@@ -1,0 +1,153 @@
+[
+    {
+        "client_msg_id": "ecdb5c7b56eeb8f468a374ce35ce5d95",
+        "type": "message",
+        "text": "not a bug. delays are calendar days (min 1), so step 1 on thursday + 2 days = due saturday. a due step still waits for the next working-hours window though. if weekends are off in the campaign (default is mon to fri 9 to 5) it goes monday morning, which is what your log shows.",
+        "user": "U03D9BD474",
+        "ts": "1780557046.225734",
+        "team": "T0LARK001",
+        "thread_ts": "1780399801.861160",
+        "parent_user_id": "U0DBC76F12",
+        "user_profile": {
+            "avatar_hash": "39a3ad9f376b",
+            "image_72": "https://avatars.larkline.example/U03D9BD474_72.png",
+            "first_name": "Kabir",
+            "real_name": "Kabir Sethi",
+            "display_name": "Kabir",
+            "team": "T0LARK001",
+            "name": "kabir",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "81e930d44b0bf43be12eb470119380fd",
+        "type": "message",
+        "text": "^ that. if you want saturday sends you'd have to add saturday to the working hours in campaign settings",
+        "user": "U072C6BBE6",
+        "ts": "1780559801.829391",
+        "team": "T0LARK001",
+        "thread_ts": "1780399801.861160",
+        "parent_user_id": "U0DBC76F12",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "9db94accd8311fb797d5c409d1c79748",
+        "type": "message",
+        "text": "hey, two things. 1) my step 2 follow up in the Tandemgate outreach campaign never went out, was supposed to be 2 days after the first email. 2) one of my senders says disconnected since monday, i changed my gmail password last week",
+        "user": "U04E39FA11",
+        "ts": "1780569648.328155",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "8b7f677081fe",
+            "image_72": "https://avatars.larkline.example/U04E39FA11_72.png",
+            "first_name": "Nadia",
+            "real_name": "Nadia Szabo",
+            "display_name": "nadia",
+            "team": "T0LARK001",
+            "name": "nadiaszabo",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1780569648.328155",
+        "reply_count": 3,
+        "reply_users_count": 3,
+        "latest_reply": "1780754834.112605",
+        "reply_users": [
+            "U072C6BBE6",
+            "U0ED8C00C7",
+            "U04E39FA11"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1780574757.591439"
+            },
+            {
+                "user": "U0ED8C00C7",
+                "ts": "1780736780.861829"
+            },
+            {
+                "user": "U04E39FA11",
+                "ts": "1780754834.112605"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "4b5818cd4a83ee703d51d2e375ffdcbb",
+        "type": "message",
+        "text": "hi nadia. second one is quick: changing the mailbox password disconnects the sender, go to Senders and reconnect it. for the step <@U0ED8C00C7> can you look at campaign-worker for her campaign?",
+        "user": "U072C6BBE6",
+        "ts": "1780574757.591439",
+        "team": "T0LARK001",
+        "thread_ts": "1780569648.328155",
+        "parent_user_id": "U04E39FA11",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "c66dc83fa6c10ce925a11965f93ba92b",
+        "type": "message",
+        "text": "Hi Elias. Order is: first export your leads (Leads > Export CSV, and Campaign > Activity > Export for the activity), then Settings > Billing > Cancel plan. Cancelling does not cut you off, the plan stays active until the end of the period you already paid for. If the Billing page is not visible to you, you are probably not Owner/Admin, tell me and I'll check.",
+        "user": "U010FE57FF",
+        "ts": "1780592796.171430",
+        "team": "T0LARK001",
+        "thread_ts": "1780485641.993927",
+        "parent_user_id": "U09CC3C4A3",
+        "user_profile": {
+            "avatar_hash": "304795ab3d46",
+            "image_72": "https://avatars.larkline.example/U010FE57FF_72.png",
+            "first_name": "Tara",
+            "real_name": "Tara Lindqvist",
+            "display_name": "Tara",
+            "team": "T0LARK001",
+            "name": "tara",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "7786adf60b1dd9f9c55c6df1522855dc",
+        "type": "message",
+        "text": "found it, exported and cancelled. it says active till the 28th. thx",
+        "user": "U09CC3C4A3",
+        "ts": "1780610839.703662",
+        "team": "T0LARK001",
+        "thread_ts": "1780485641.993927",
+        "parent_user_id": "U09CC3C4A3",
+        "user_profile": {
+            "avatar_hash": "303594c580a5",
+            "image_72": "https://avatars.larkline.example/U09CC3C4A3_72.png",
+            "first_name": "Elias",
+            "real_name": "Elias Mensah",
+            "display_name": "elias",
+            "team": "T0LARK001",
+            "name": "eliasmensah",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

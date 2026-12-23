@@ -1,0 +1,44 @@
+[
+    {
+        "client_msg_id": "1acb86185f64e995da6553b4ba27e109",
+        "type": "message",
+        "text": "real bug. Excel's CSV UTF-8 adds a BOM and the importer didn't strip it, so the first header was read as \\ufeffemail. shipped a fix just now. workaround if you hit it again before the fix reaches you: put another column first (e.g. first_name before email). re-upload and it should import",
+        "user": "U0ED8C00C7",
+        "ts": "1782201122.310187",
+        "team": "T0LARK001",
+        "thread_ts": "1782030316.262867",
+        "parent_user_id": "U03A281BE2",
+        "user_profile": {
+            "avatar_hash": "44c123a289d0",
+            "image_72": "https://avatars.larkline.example/U0ED8C00C7_72.png",
+            "first_name": "Rohan",
+            "real_name": "Rohan Das",
+            "display_name": "Rohan",
+            "team": "T0LARK001",
+            "name": "rohan",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "1d20cd9019864a5b7e53f2ff30e9387b",
+        "type": "message",
+        "text": "works now thx",
+        "user": "U03A281BE2",
+        "ts": "1782213129.918413",
+        "team": "T0LARK001",
+        "thread_ts": "1782030316.262867",
+        "parent_user_id": "U03A281BE2",
+        "user_profile": {
+            "avatar_hash": "08030cd5361f",
+            "image_72": "https://avatars.larkline.example/U03A281BE2_72.png",
+            "first_name": "Laura",
+            "real_name": "Laura Holm",
+            "display_name": "laura",
+            "team": "T0LARK001",
+            "name": "lauraholm",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

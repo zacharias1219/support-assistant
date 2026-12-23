@@ -1,0 +1,76 @@
+[
+    {
+        "type": "message",
+        "subtype": "channel_join",
+        "user": "U000681481",
+        "text": "<@U000681481> has joined the channel",
+        "ts": "1790736600.585864"
+    },
+    {
+        "client_msg_id": "b57a58e8d9c397faf753dda0c93b57c3",
+        "type": "message",
+        "text": "Hello everyone, I'm new here. I joined Copperbridge last week and was asked to run our outreach. When I log in I see an empty dashboard with a big blue button saying Create campaign and a menu on the left with Campaigns, Senders, Leads and Inbox. I clicked Create campaign and it asks for a name and then a sequence, but I have nothing connected yet. What is the right order to do things in? Thank you in advance",
+        "user": "U04E88FEF3",
+        "ts": "1790766606.831860",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "08558ee65b2d",
+            "image_72": "https://avatars.larkline.example/U04E88FEF3_72.png",
+            "first_name": "Sofia",
+            "real_name": "Sofia Dubois",
+            "display_name": "sofia",
+            "team": "T0LARK001",
+            "name": "sofiadubois",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1790766606.831860",
+        "reply_count": 3,
+        "reply_users_count": 3,
+        "latest_reply": "1790922385.156286",
+        "reply_users": [
+            "U072C6BBE6",
+            "U03D9BD474",
+            "U04E88FEF3"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1790808662.704842"
+            },
+            {
+                "user": "U03D9BD474",
+                "ts": "1790916677.605231"
+            },
+            {
+                "user": "U04E88FEF3",
+                "ts": "1790922385.156286"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "d9176ef03d8f25ff5c6027c1118eb268",
+        "type": "message",
+        "text": "hi sofia, welcome. order matters here, let me get <@U03D9BD474> to confirm",
+        "user": "U072C6BBE6",
+        "ts": "1790808662.704842",
+        "team": "T0LARK001",
+        "thread_ts": "1790766606.831860",
+        "parent_user_id": "U04E88FEF3",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

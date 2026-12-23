@@ -1,0 +1,272 @@
+[
+    {
+        "client_msg_id": "f8bb44cfdaef9830bfebcb68f9f8ddd2",
+        "type": "message",
+        "text": "its not working?? i uploaded the csv and the names look weird",
+        "user": "U0CD2D1D57",
+        "ts": "1780387974.222163",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "d509cc220252",
+            "image_72": "https://avatars.larkline.example/U0CD2D1D57_72.png",
+            "first_name": "Nadia",
+            "real_name": "Nadia Banerjee",
+            "display_name": "nadia",
+            "team": "T0LARK001",
+            "name": "nadia",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1780387974.222163",
+        "reply_count": 4,
+        "reply_users_count": 2,
+        "latest_reply": "1780405794.933662",
+        "reply_users": [
+            "U072C6BBE6",
+            "U0CD2D1D57"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1780392498.882819"
+            },
+            {
+                "user": "U0CD2D1D57",
+                "ts": "1780394345.677444"
+            },
+            {
+                "user": "U072C6BBE6",
+                "ts": "1780397381.870277"
+            },
+            {
+                "user": "U0CD2D1D57",
+                "ts": "1780405794.933662"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "956ce78a76a5195eb665d14d01dff71a",
+        "type": "message",
+        "text": "Hello team, I have a question about the credits. We are renew in 4 days and I still have around 600 credits not used. Is it possible that these credits go to next month? Because this month we was slow, the leads list came late from client.",
+        "user": "U08C658C75",
+        "ts": "1780389610.167954",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "7626e5fa40d5",
+            "image_72": "https://avatars.larkline.example/U08C658C75_72.png",
+            "first_name": "Rhea",
+            "real_name": "Rhea Nakamura",
+            "display_name": "rhea",
+            "team": "T0LARK001",
+            "name": "rhea",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1780389610.167954",
+        "reply_count": 4,
+        "reply_users_count": 3,
+        "latest_reply": "1780494423.925753",
+        "reply_users": [
+            "U072C6BBE6",
+            "U03D9BD474",
+            "U08C658C75"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1780395334.070050"
+            },
+            {
+                "user": "U03D9BD474",
+                "ts": "1780485345.915006"
+            },
+            {
+                "user": "U072C6BBE6",
+                "ts": "1780492583.418459"
+            },
+            {
+                "user": "U08C658C75",
+                "ts": "1780494423.925753"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "7c29ac8d417c7e357f8b7a62156754c8",
+        "type": "message",
+        "text": "hey nadia, weird how? like accents turning into symbols? and how did you save the file",
+        "user": "U072C6BBE6",
+        "ts": "1780392498.882819",
+        "team": "T0LARK001",
+        "thread_ts": "1780387974.222163",
+        "parent_user_id": "U0CD2D1D57",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "04753afb347a07a58b62a5be950dbaff",
+        "type": "message",
+        "text": "yeah Zoë became ZoÃ«. saved from excel as csv",
+        "user": "U0CD2D1D57",
+        "ts": "1780394345.677444",
+        "team": "T0LARK001",
+        "thread_ts": "1780387974.222163",
+        "parent_user_id": "U0CD2D1D57",
+        "user_profile": {
+            "avatar_hash": "d509cc220252",
+            "image_72": "https://avatars.larkline.example/U0CD2D1D57_72.png",
+            "first_name": "Nadia",
+            "real_name": "Nadia Banerjee",
+            "display_name": "nadia",
+            "team": "T0LARK001",
+            "name": "nadia",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "28ec0da827ad2047999cd6a8db6f21c1",
+        "type": "message",
+        "text": "hi Rhea, good q. let me double check with <@U03D9BD474> before i say something wrong, one sec",
+        "user": "U072C6BBE6",
+        "ts": "1780395334.070050",
+        "team": "T0LARK001",
+        "thread_ts": "1780389610.167954",
+        "parent_user_id": "U08C658C75",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "f02462e6aa42d188609dbfa98d0b835b",
+        "type": "message",
+        "text": "thats encoding. in Excel use Save As and pick *CSV UTF-8* (plain CSV or \"Unicode Text\" wont work, Unicode Text is UTF-16 and the import fails). also the file needs an email or linkedin_url column, first_name is recommended. re-upload after that",
+        "user": "U072C6BBE6",
+        "ts": "1780397381.870277",
+        "team": "T0LARK001",
+        "thread_ts": "1780387974.222163",
+        "parent_user_id": "U0CD2D1D57",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "1b45ec690b9e91fe61429d950fd1c1cb",
+        "type": "message",
+        "text": "quick q about delays. i set step 2 to 'wait 2 days' after step 1 and it went out on a monday instead of saturday. is that a bug? the step log says:\n`step_2 due=2026-05-30 sent=2026-06-01 09:04 (window)`",
+        "user": "U0DBC76F12",
+        "ts": "1780399801.861160",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "81b196c32c7b",
+            "image_72": "https://avatars.larkline.example/U0DBC76F12_72.png",
+            "first_name": "Zainab",
+            "real_name": "Zainab Vasquez",
+            "display_name": "zainab",
+            "team": "T0LARK001",
+            "name": "zainab",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1780399801.861160",
+        "reply_count": 3,
+        "reply_users_count": 2,
+        "latest_reply": "1780559801.829391",
+        "reply_users": [
+            "U072C6BBE6",
+            "U03D9BD474"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1780419014.492942"
+            },
+            {
+                "user": "U03D9BD474",
+                "ts": "1780557046.225734"
+            },
+            {
+                "user": "U072C6BBE6",
+                "ts": "1780559801.829391"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "1e11153ebe9e2cb2c27df6182ebcc13f",
+        "type": "message",
+        "text": "ok did that and names are fine now thx",
+        "user": "U0CD2D1D57",
+        "ts": "1780405794.933662",
+        "team": "T0LARK001",
+        "thread_ts": "1780387974.222163",
+        "parent_user_id": "U0CD2D1D57",
+        "user_profile": {
+            "avatar_hash": "d509cc220252",
+            "image_72": "https://avatars.larkline.example/U0CD2D1D57_72.png",
+            "first_name": "Nadia",
+            "real_name": "Nadia Banerjee",
+            "display_name": "nadia",
+            "team": "T0LARK001",
+            "name": "nadia",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "d78232f9cc10262e29d5d651261db540",
+        "type": "message",
+        "text": "hm not sure it's a bug, let me ask <@U03D9BD474> to confirm how we count it",
+        "user": "U072C6BBE6",
+        "ts": "1780419014.492942",
+        "team": "T0LARK001",
+        "thread_ts": "1780399801.861160",
+        "parent_user_id": "U0DBC76F12",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

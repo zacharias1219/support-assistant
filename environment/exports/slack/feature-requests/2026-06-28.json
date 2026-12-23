@@ -1,0 +1,65 @@
+[
+    {
+        "client_msg_id": "c7a8b19719e68edf50529ed8b959b38a",
+        "type": "message",
+        "text": "not available right now: working hours use the campaign's timezone. workaround is to split leads by region into separate campaigns, each with its own timezone. no date to share for per-lead timezones.",
+        "user": "U03D9BD474",
+        "ts": "1782615663.240569",
+        "team": "T0LARK001",
+        "thread_ts": "1782399611.248605",
+        "parent_user_id": "U01D1824B4",
+        "user_profile": {
+            "avatar_hash": "39a3ad9f376b",
+            "image_72": "https://avatars.larkline.example/U03D9BD474_72.png",
+            "first_name": "Kabir",
+            "real_name": "Kabir Sethi",
+            "display_name": "Kabir",
+            "team": "T0LARK001",
+            "name": "kabir",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "bac0dcaff7c9b83488b7304181a083e6",
+        "type": "message",
+        "text": "ok thanks, a bit of a pain with 6 countries but will do it for the 3 big ones",
+        "user": "U01D1824B4",
+        "ts": "1782631266.535969",
+        "team": "T0LARK001",
+        "thread_ts": "1782399611.248605",
+        "parent_user_id": "U01D1824B4",
+        "user_profile": {
+            "avatar_hash": "bb56b4ea5652",
+            "image_72": "https://avatars.larkline.example/U01D1824B4_72.png",
+            "first_name": "Priya",
+            "real_name": "Priya Petrov",
+            "display_name": "priya",
+            "team": "T0LARK001",
+            "name": "priyapetrov",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "5bd5e623f21bf161b74e5e1d710ab81d",
+        "type": "message",
+        "text": "i'll add it to the requests list. thanks priya",
+        "user": "U072C6BBE6",
+        "ts": "1782633700.773512",
+        "team": "T0LARK001",
+        "thread_ts": "1782399611.248605",
+        "parent_user_id": "U01D1824B4",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

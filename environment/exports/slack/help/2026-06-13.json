@@ -1,0 +1,23 @@
+[
+    {
+        "client_msg_id": "c8c9bc18bbff6601d411507be3c3c5fb",
+        "type": "message",
+        "text": "Bruno: if it's Google Workspace or Microsoft 365 use the OAuth button (Senders > Add sender), not SMTP. If you do need SMTP and 2-step verification is on, you need an app password from the provider, your normal password will always fail. Also enable IMAP on the mailbox or replies won't sync.",
+        "user": "U03D9BD474",
+        "ts": "1781342344.906149",
+        "team": "T0LARK001",
+        "thread_ts": "1781165881.954983",
+        "parent_user_id": "U0FFF1B886",
+        "user_profile": {
+            "avatar_hash": "39a3ad9f376b",
+            "image_72": "https://avatars.larkline.example/U03D9BD474_72.png",
+            "first_name": "Kabir",
+            "real_name": "Kabir Sethi",
+            "display_name": "Kabir",
+            "team": "T0LARK001",
+            "name": "kabir",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

@@ -1,0 +1,23 @@
+[
+    {
+        "client_msg_id": "ce8f8ac74bfe39b95d27fc0f001836a6",
+        "type": "message",
+        "text": "hi marta. i see both charges in billing, yes a duplicate. i've refunded the second $49. it takes 5 to 10 business days to appear on the card",
+        "user": "U010FE57FF",
+        "ts": "1793722266.651541",
+        "team": "T0LARK001",
+        "thread_ts": "1793617217.484515",
+        "parent_user_id": "U01059CFAF",
+        "user_profile": {
+            "avatar_hash": "304795ab3d46",
+            "image_72": "https://avatars.larkline.example/U010FE57FF_72.png",
+            "first_name": "Tara",
+            "real_name": "Tara Lindqvist",
+            "display_name": "Tara",
+            "team": "T0LARK001",
+            "name": "tara",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

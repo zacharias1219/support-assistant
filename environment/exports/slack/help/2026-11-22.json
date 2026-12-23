@@ -1,0 +1,170 @@
+[
+    {
+        "client_msg_id": "5c4651cb8707ec6488ac0e7c839b5d81",
+        "type": "message",
+        "text": "Max 10,000 rows and 5 MB per import. Split the file into several imports, for 25k leads that's three files. Leads already in the workspace with the same email are skipped, so overlaps are harmless.",
+        "user": "U03D9BD474",
+        "ts": "1795320041.516283",
+        "team": "T0LARK001",
+        "thread_ts": "1795172401.887402",
+        "parent_user_id": "U00E0C329A",
+        "user_profile": {
+            "avatar_hash": "39a3ad9f376b",
+            "image_72": "https://avatars.larkline.example/U03D9BD474_72.png",
+            "first_name": "Kabir",
+            "real_name": "Kabir Sethi",
+            "display_name": "Kabir",
+            "team": "T0LARK001",
+            "name": "kabir",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "fb9af547d4f9d18d45f443678d1251ad",
+        "type": "message",
+        "text": "split it in 2 and both imported. thanks. reconnected the sender too",
+        "user": "U07CA0FAA3",
+        "ts": "1795324971.932732",
+        "team": "T0LARK001",
+        "thread_ts": "1794990644.189289",
+        "parent_user_id": "U07CA0FAA3",
+        "user_profile": {
+            "avatar_hash": "0fcb6fd7c6a6",
+            "image_72": "https://avatars.larkline.example/U07CA0FAA3_72.png",
+            "first_name": "Nadia",
+            "real_name": "Nadia Kaur",
+            "display_name": "nadia",
+            "team": "T0LARK001",
+            "name": "nadiakaur",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "4f910add44e86c5ab72a4adf47def6dd",
+        "type": "message",
+        "text": "great, splitting now. thank you",
+        "user": "U00E0C329A",
+        "ts": "1795327296.784631",
+        "team": "T0LARK001",
+        "thread_ts": "1795172401.887402",
+        "parent_user_id": "U00E0C329A",
+        "user_profile": {
+            "avatar_hash": "92c2cfc1ff96",
+            "image_72": "https://avatars.larkline.example/U00E0C329A_72.png",
+            "first_name": "Vikram",
+            "real_name": "Vikram Mensah",
+            "display_name": "vikram",
+            "team": "T0LARK001",
+            "name": "vikrammensah",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "6421784e3b4ffca33b9dc33008d40422",
+        "type": "message",
+        "text": "Hi Ingrid. By policy only the first monthly charge is refundable (within 7 days, under 100 credits used), later monthly charges aren't. A renewal you forgot to cancel falls outside that. I look at cases like yours individually though, and since you haven't used the plan, I've approved a refund of the $129 as a one-off. It takes 5 to 10 business days to show on the card. Please cancel now in Settings > Billing > Cancel plan so it doesn't renew again. It stays active until the end of the period.",
+        "user": "U010FE57FF",
+        "ts": "1795346236.426373",
+        "team": "T0LARK001",
+        "thread_ts": "1795249542.708687",
+        "parent_user_id": "U03B81F7CA",
+        "user_profile": {
+            "avatar_hash": "304795ab3d46",
+            "image_72": "https://avatars.larkline.example/U010FE57FF_72.png",
+            "first_name": "Tara",
+            "real_name": "Tara Lindqvist",
+            "display_name": "Tara",
+            "team": "T0LARK001",
+            "name": "tara",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "a05f5bc0706e1698f4fda1d3a379a2b3",
+        "type": "message",
+        "text": "thank you Tara, cancelled. appreciated",
+        "user": "U03B81F7CA",
+        "ts": "1795358245.434596",
+        "team": "T0LARK001",
+        "thread_ts": "1795249542.708687",
+        "parent_user_id": "U03B81F7CA",
+        "user_profile": {
+            "avatar_hash": "1f8be40ad40a",
+            "image_72": "https://avatars.larkline.example/U03B81F7CA_72.png",
+            "first_name": "Ingrid",
+            "real_name": "Ingrid Ortiz",
+            "display_name": "ingrid",
+            "team": "T0LARK001",
+            "name": "ingridortiz",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "4b7bb6a6515dc4cf1c87d8d54a993ee7",
+        "type": "message",
+        "text": "you're on Starter, 2 senders max. plans: Starter $49/month: 1,000 credits, 2 seats, 2 senders. Growth $129/month: 5,000 credits, 5 seats, 10 senders. Agency $349/month: 20,000 credits, 15 seats, 50 senders, up to 10 client workspaces. annual billing is 2 months free (pay for 10, get 12). for a 3rd mailbox you need Growth. upgrades apply right away and you pay the prorated difference.",
+        "user": "U03D9BD474",
+        "ts": "1795365034.244930",
+        "team": "T0LARK001",
+        "thread_ts": "1795257623.548808",
+        "parent_user_id": "U019FAA350",
+        "user_profile": {
+            "avatar_hash": "39a3ad9f376b",
+            "image_72": "https://avatars.larkline.example/U03D9BD474_72.png",
+            "first_name": "Kabir",
+            "real_name": "Kabir Sethi",
+            "display_name": "Kabir",
+            "team": "T0LARK001",
+            "name": "kabir",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "077d8fc11b99cdae8f6d321cca5ec343",
+        "type": "message",
+        "text": "thanks, we'll go growth",
+        "user": "U019FAA350",
+        "ts": "1795372240.271597",
+        "team": "T0LARK001",
+        "thread_ts": "1795257623.548808",
+        "parent_user_id": "U019FAA350",
+        "user_profile": {
+            "avatar_hash": "3ceba668369a",
+            "image_72": "https://avatars.larkline.example/U019FAA350_72.png",
+            "first_name": "Theo",
+            "real_name": "Theo Pillai",
+            "display_name": "theo",
+            "team": "T0LARK001",
+            "name": "theopillai",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "7cec85946b2e4df2963cbd7ded893367",
+        "type": "message",
+        "text": "any update",
+        "user": "U0DBC76F12",
+        "ts": "1795375879.062791",
+        "team": "T0LARK001",
+        "thread_ts": "1795162810.617316",
+        "parent_user_id": "U0DBC76F12",
+        "user_profile": {
+            "avatar_hash": "81b196c32c7b",
+            "image_72": "https://avatars.larkline.example/U0DBC76F12_72.png",
+            "first_name": "Zainab",
+            "real_name": "Zainab Vasquez",
+            "display_name": "zainab",
+            "team": "T0LARK001",
+            "name": "zainab",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

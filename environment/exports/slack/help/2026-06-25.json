@@ -1,0 +1,114 @@
+[
+    {
+        "client_msg_id": "72ec7f7ce7380dad95927d8a9c7eeedd",
+        "type": "message",
+        "text": "ok thank you!! will watch for it",
+        "user": "U034A9F7DB",
+        "ts": "1782350216.972802",
+        "team": "T0LARK001",
+        "thread_ts": "1782208253.286195",
+        "parent_user_id": "U034A9F7DB",
+        "user_profile": {
+            "avatar_hash": "3341938ae483",
+            "image_72": "https://avatars.larkline.example/U034A9F7DB_72.png",
+            "first_name": "Grace",
+            "real_name": "Grace Takahashi",
+            "display_name": "grace",
+            "team": "T0LARK001",
+            "name": "grace",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "eb6ad63e082e3ea4007f5f94fd4b2967",
+        "type": "message",
+        "text": "Thank you Tara. The workspace is called \"Pinecrest Logistics\" and the owner is Marcus Bell, marcus@pinecrestlogistics.example. Thank you!",
+        "user": "U0A1E0068C",
+        "ts": "1782360100.977433",
+        "team": "T0LARK001",
+        "thread_ts": "1782126001.922442",
+        "parent_user_id": "U0A1E0068C",
+        "user_profile": {
+            "avatar_hash": "f042d8520e6b",
+            "image_72": "https://avatars.larkline.example/U0A1E0068C_72.png",
+            "first_name": "Hanna",
+            "real_name": "Hanna Rahman",
+            "display_name": "hanna",
+            "team": "T0LARK001",
+            "name": "hanna",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "8b354f11bba6cfcbc446949ad8ec30fd",
+        "type": "message",
+        "text": "hello again. its not working, i cant open billing page. our boss Karim he leave the company. how i fix",
+        "user": "U0CD2D1D57",
+        "ts": "1782378911.922941",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "d509cc220252",
+            "image_72": "https://avatars.larkline.example/U0CD2D1D57_72.png",
+            "first_name": "Nadia",
+            "real_name": "Nadia Banerjee",
+            "display_name": "nadia",
+            "team": "T0LARK001",
+            "name": "nadia",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1782378911.922941",
+        "reply_count": 4,
+        "reply_users_count": 2,
+        "latest_reply": "1782585136.417046",
+        "reply_users": [
+            "U010FE57FF",
+            "U0CD2D1D57"
+        ],
+        "replies": [
+            {
+                "user": "U010FE57FF",
+                "ts": "1782468935.694229"
+            },
+            {
+                "user": "U0CD2D1D57",
+                "ts": "1782480374.763375"
+            },
+            {
+                "user": "U010FE57FF",
+                "ts": "1782582403.244342"
+            },
+            {
+                "user": "U0CD2D1D57",
+                "ts": "1782585136.417046"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "79e28c1a7e0ba74c194deeb5c89de829",
+        "type": "message",
+        "text": "ok so: Settings > Integrations > Webhook, add the URL your dev wants to receive on. events are reply_received, lead_interested and campaign_ended. it posts JSON and retries 3 times with backoff",
+        "user": "U072C6BBE6",
+        "ts": "1782398614.914152",
+        "team": "T0LARK001",
+        "thread_ts": "1782203588.267696",
+        "parent_user_id": "U075729C0D",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

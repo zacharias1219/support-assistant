@@ -1,0 +1,23 @@
+[
+    {
+        "client_msg_id": "1929c11ec2064ab25d3a6f670d99b4b4",
+        "type": "message",
+        "text": "Hello, just following up on my message from the other day, any update? My manager is waiting for the numbers.",
+        "user": "U0FE028E9B",
+        "ts": "1787442685.033156",
+        "team": "T0LARK001",
+        "thread_ts": "1787214619.067219",
+        "parent_user_id": "U0FE028E9B",
+        "user_profile": {
+            "avatar_hash": "2e581ee525a6",
+            "image_72": "https://avatars.larkline.example/U0FE028E9B_72.png",
+            "first_name": "Aisha",
+            "real_name": "Aisha Mwangi",
+            "display_name": "aisha",
+            "team": "T0LARK001",
+            "name": "aishamwangi",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

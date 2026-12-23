@@ -1,0 +1,47 @@
+[
+    {
+        "client_msg_id": "ec9f8a69db074e9e6164e854986ead11",
+        "type": "message",
+        "text": "Hello everyone,\n\nWe are running a LinkedIn heavy campaign for a conference next month and I noticed that each of our LinkedIn senders is limited to 25 connection invites per day. We would like to send around 100 a day from the one account that has Sales Navigator, since the leads are very warm. Would it be possible for you to raise the limit for us? We are happy to be on whichever plan is required.\n\nThanks in advance,\nRavi",
+        "user": "U0C058D3E6",
+        "ts": "1792657803.271580",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "01e2fb41c3be",
+            "image_72": "https://avatars.larkline.example/U0C058D3E6_72.png",
+            "first_name": "Ravi",
+            "real_name": "Ravi Diallo",
+            "display_name": "ravi",
+            "team": "T0LARK001",
+            "name": "ravi",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1792657803.271580",
+        "reply_count": 3,
+        "reply_users_count": 2,
+        "latest_reply": "1792895478.829250",
+        "reply_users": [
+            "U0C058D3E6",
+            "U072C6BBE6"
+        ],
+        "replies": [
+            {
+                "user": "U0C058D3E6",
+                "ts": "1792861805.781258"
+            },
+            {
+                "user": "U072C6BBE6",
+                "ts": "1792877438.848487"
+            },
+            {
+                "user": "U0C058D3E6",
+                "ts": "1792895478.829250"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    }
+]

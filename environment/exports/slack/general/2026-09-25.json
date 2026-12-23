@@ -1,0 +1,16 @@
+[
+    {
+        "type": "message",
+        "subtype": "channel_join",
+        "user": "U0CF3681E5",
+        "text": "<@U0CF3681E5> has joined the channel",
+        "ts": "1790352194.127932"
+    },
+    {
+        "type": "message",
+        "subtype": "channel_join",
+        "user": "U0772F0E74",
+        "text": "<@U0772F0E74> has joined the channel",
+        "ts": "1790356919.092111"
+    }
+]

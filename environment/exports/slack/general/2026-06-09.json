@@ -1,0 +1,72 @@
+[
+    {
+        "type": "message",
+        "subtype": "channel_join",
+        "user": "U0B96762D5",
+        "text": "<@U0B96762D5> has joined the channel",
+        "ts": "1780975377.448179"
+    },
+    {
+        "client_msg_id": "4cae753f47cfade8452d831de37fd890",
+        "type": "message",
+        "text": "any update? :)",
+        "user": "U0FE028E9B",
+        "ts": "1780980988.462122",
+        "team": "T0LARK001",
+        "thread_ts": "1780824951.310750",
+        "parent_user_id": "U0FE028E9B",
+        "user_profile": {
+            "avatar_hash": "2e581ee525a6",
+            "image_72": "https://avatars.larkline.example/U0FE028E9B_72.png",
+            "first_name": "Aisha",
+            "real_name": "Aisha Mwangi",
+            "display_name": "aisha",
+            "team": "T0LARK001",
+            "name": "aishamwangi",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "9b781be477f5288ffcb8b4bc4f24ad34",
+        "type": "message",
+        "text": "sorry aisha, missed this one. Starter is $49/mo: 1,000 credits, 2 seats, 2 senders. Growth is $99/mo right now: 5,000 credits, 5 seats, 10 senders. Agency is $349/mo: 20,000 credits, 15 seats, 50 senders and up to 10 client workspaces. annual billing is 2 months free. that seat message is the 2 seat limit on Starter, it cant add extra seats, Growth can",
+        "user": "U072C6BBE6",
+        "ts": "1781006230.616699",
+        "team": "T0LARK001",
+        "thread_ts": "1780824951.310750",
+        "parent_user_id": "U0FE028E9B",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "b82cafbe21b0f4e2ee5059557c950f15",
+        "type": "message",
+        "text": "thanks, going Growth annual then",
+        "user": "U0FE028E9B",
+        "ts": "1781011646.137668",
+        "team": "T0LARK001",
+        "thread_ts": "1780824951.310750",
+        "parent_user_id": "U0FE028E9B",
+        "user_profile": {
+            "avatar_hash": "2e581ee525a6",
+            "image_72": "https://avatars.larkline.example/U0FE028E9B_72.png",
+            "first_name": "Aisha",
+            "real_name": "Aisha Mwangi",
+            "display_name": "aisha",
+            "team": "T0LARK001",
+            "name": "aishamwangi",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

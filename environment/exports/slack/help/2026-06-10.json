@@ -1,0 +1,73 @@
+[
+    {
+        "client_msg_id": "6a8870919173e5f27dc80d654ee22e9f",
+        "type": "message",
+        "text": "Hi. I uploaded my csv with 800 rows. After the upload the green banner on top says \"Import complete\" and the leads page shows 612 leads only. Where did 188 go?? Nothing in red, no error.",
+        "user": "U030E42839",
+        "ts": "1781082657.948614",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "c0e2830531a8",
+            "image_72": "https://avatars.larkline.example/U030E42839_72.png",
+            "first_name": "Camille",
+            "real_name": "Camille Jansen",
+            "display_name": "camille",
+            "team": "T0LARK001",
+            "name": "camille",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1781082657.948614",
+        "reply_count": 4,
+        "reply_users_count": 3,
+        "latest_reply": "1781207610.989523",
+        "reply_users": [
+            "U072C6BBE6",
+            "U03D9BD474",
+            "U030E42839"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1781091115.662292"
+            },
+            {
+                "user": "U03D9BD474",
+                "ts": "1781187170.233183"
+            },
+            {
+                "user": "U072C6BBE6",
+                "ts": "1781192588.467900"
+            },
+            {
+                "user": "U030E42839",
+                "ts": "1781207610.989523"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "c74614ed8263ac7f4fbd178de805d533",
+        "type": "message",
+        "text": "hey Camille, probably skipped rows but let me confirm with <@U03D9BD474> so i give you the exact reasons",
+        "user": "U072C6BBE6",
+        "ts": "1781091115.662292",
+        "team": "T0LARK001",
+        "thread_ts": "1781082657.948614",
+        "parent_user_id": "U030E42839",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

@@ -1,0 +1,254 @@
+[
+    {
+        "client_msg_id": "f3ddb34ace7cc73032caadae67033ff5",
+        "type": "message",
+        "text": "Hello i make mistake. I subscribe 3 day ago for monthly plan but the tool is not good for us, not fit. I used very little. can i have the money back?",
+        "user": "U07AB27DB6",
+        "ts": "1795509640.739604",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "ec52fabe4c00",
+            "image_72": "https://avatars.larkline.example/U07AB27DB6_72.png",
+            "first_name": "Keiko",
+            "real_name": "Keiko Iyer",
+            "display_name": "keiko",
+            "team": "T0LARK001",
+            "name": "keikoiyer",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1795509640.739604",
+        "reply_count": 4,
+        "reply_users_count": 3,
+        "latest_reply": "1795752714.546464",
+        "reply_users": [
+            "U072C6BBE6",
+            "U07AB27DB6",
+            "U010FE57FF"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1795521656.102185"
+            },
+            {
+                "user": "U07AB27DB6",
+                "ts": "1795719710.939037"
+            },
+            {
+                "user": "U010FE57FF",
+                "ts": "1795743712.001431"
+            },
+            {
+                "user": "U07AB27DB6",
+                "ts": "1795752714.546464"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "1e2272e4a83c5a357fb2af9c84526dd2",
+        "type": "message",
+        "text": "Hi, writing for my colleague Rene Vogel (rene.vogel@umberfold.example) who is out this week. he created 2 workspaces by accident, Umberfold and Umberfold EU, with campaigns in both. can we merge them?",
+        "user": "U059A3AA8B",
+        "ts": "1795515000.714876",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "8156d706e4d1",
+            "image_72": "https://avatars.larkline.example/U059A3AA8B_72.png",
+            "first_name": "Thandi",
+            "real_name": "Thandi Fischer",
+            "display_name": "thandi",
+            "team": "T0LARK001",
+            "name": "thandifischer",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1795515000.714876",
+        "reply_count": 5,
+        "reply_users_count": 2,
+        "latest_reply": "1795918336.240290",
+        "reply_users": [
+            "U010FE57FF",
+            "U059A3AA8B"
+        ],
+        "replies": [
+            {
+                "user": "U010FE57FF",
+                "ts": "1795605057.542370"
+            },
+            {
+                "user": "U059A3AA8B",
+                "ts": "1795617065.658668"
+            },
+            {
+                "user": "U059A3AA8B",
+                "ts": "1795797109.401055"
+            },
+            {
+                "user": "U010FE57FF",
+                "ts": "1795911119.523357"
+            },
+            {
+                "user": "U059A3AA8B",
+                "ts": "1795918336.240290"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "52aa18d9f8ff3968ae6759b05057b913",
+        "type": "message",
+        "text": "Hello I want to send 100 linkedin invite every day, but I see only 25 maximum. can you make it higher for me pls?",
+        "user": "U0021BC286",
+        "ts": "1795516523.709784",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "c702ffb07f55",
+            "image_72": "https://avatars.larkline.example/U0021BC286_72.png",
+            "first_name": "Nora",
+            "real_name": "Nora Halvorsen",
+            "display_name": "nora",
+            "team": "T0LARK001",
+            "name": "norahal85",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1795516523.709784",
+        "reply_count": 2,
+        "reply_users_count": 2,
+        "latest_reply": "1795532187.214714",
+        "reply_users": [
+            "U072C6BBE6",
+            "U0021BC286"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1795528570.358741"
+            },
+            {
+                "user": "U0021BC286",
+                "ts": "1795532187.214714"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "b5e88dd7f6a83bb7c993a4b7849cd596",
+        "type": "message",
+        "text": "hi Keiko, sorry it wasn't a fit. the first monthly charge can be refunded if it's within 7 days and under 100 credits used, so you may qualify. <@U010FE57FF> approves refunds. if she approves you'll have the refund back within 3 days, promise.",
+        "user": "U072C6BBE6",
+        "ts": "1795521656.102185",
+        "team": "T0LARK001",
+        "thread_ts": "1795509640.739604",
+        "parent_user_id": "U07AB27DB6",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "4df90fe9c5af7cf68016e8175998187f",
+        "type": "message",
+        "text": "hi nora, the cap is 25 invites per LinkedIn sender per day and we cant raise it. LinkedIn itself also limits to about 100 a week, when a sender hits that it shows rate_limited until the week resets. to send more, add more LinkedIn senders (one profile each)",
+        "user": "U072C6BBE6",
+        "ts": "1795528570.358741",
+        "team": "T0LARK001",
+        "thread_ts": "1795516523.709784",
+        "parent_user_id": "U0021BC286",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "5048fa8e44596ea3140a20b0df535b2d",
+        "type": "message",
+        "text": "ok i understand thank you",
+        "user": "U0021BC286",
+        "ts": "1795532187.214714",
+        "team": "T0LARK001",
+        "thread_ts": "1795516523.709784",
+        "parent_user_id": "U0021BC286",
+        "user_profile": {
+            "avatar_hash": "c702ffb07f55",
+            "image_72": "https://avatars.larkline.example/U0021BC286_72.png",
+            "first_name": "Nora",
+            "real_name": "Nora Halvorsen",
+            "display_name": "nora",
+            "team": "T0LARK001",
+            "name": "norahal85",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "7b63322486322cf5dc13b0ea3bd9cadf",
+        "type": "message",
+        "text": "Hi, imported a csv and names like José and Zoë show as weird symbols (JosÃ©). what columns do i need btw",
+        "user": "U0A4178CBF",
+        "ts": "1795532430.570716",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "37f66c7018d3",
+            "image_72": "https://avatars.larkline.example/U0A4178CBF_72.png",
+            "first_name": "Lars",
+            "real_name": "Lars Duarte",
+            "display_name": "lars",
+            "team": "T0LARK001",
+            "name": "larsduarte",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1795532430.570716",
+        "reply_count": 3,
+        "reply_users_count": 2,
+        "latest_reply": "1795749710.803974",
+        "reply_users": [
+            "U0A4178CBF",
+            "U072C6BBE6"
+        ],
+        "replies": [
+            {
+                "user": "U0A4178CBF",
+                "ts": "1795718484.583991"
+            },
+            {
+                "user": "U072C6BBE6",
+                "ts": "1795738884.866527"
+            },
+            {
+                "user": "U0A4178CBF",
+                "ts": "1795749710.803974"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    }
+]

@@ -1,0 +1,23 @@
+[
+    {
+        "client_msg_id": "b186b266f6e81c28f3667e28e242060d",
+        "type": "message",
+        "text": "hi nadia. Starter $49/month: 1,000 credits, 2 seats, 2 senders. Growth $99/month: 5,000 credits, 5 seats, 10 senders, plus native HubSpot sync and the public API. Agency $349/month: 20,000 credits, 15 seats, 50 senders and up to 10 client workspaces. annual billing is 2 months free (pay for 10, get 12). upgrades apply immediately and you pay the prorated difference.",
+        "user": "U03D9BD474",
+        "ts": "1788034933.531621",
+        "team": "T0LARK001",
+        "thread_ts": "1787751620.926357",
+        "parent_user_id": "U0C7C80146",
+        "user_profile": {
+            "avatar_hash": "39a3ad9f376b",
+            "image_72": "https://avatars.larkline.example/U03D9BD474_72.png",
+            "first_name": "Kabir",
+            "real_name": "Kabir Sethi",
+            "display_name": "Kabir",
+            "team": "T0LARK001",
+            "name": "kabir",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

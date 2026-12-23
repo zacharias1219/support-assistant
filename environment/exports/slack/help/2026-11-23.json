@@ -1,0 +1,65 @@
+[
+    {
+        "client_msg_id": "984addac25a0740413ea961b7cb16b7f",
+        "type": "message",
+        "text": "A campaign pauses automatically when more than 8% of its last 100 emails bounced. To fix: clean or verify the list, remove the bounced leads from the campaign, check the sender domain setup (SPF/DKIM/DMARC), then press Resume. The campaign doesn't restart by itself.",
+        "user": "U03D9BD474",
+        "ts": "1795393930.629840",
+        "team": "T0LARK001",
+        "thread_ts": "1795162810.617316",
+        "parent_user_id": "U0DBC76F12",
+        "user_profile": {
+            "avatar_hash": "39a3ad9f376b",
+            "image_72": "https://avatars.larkline.example/U03D9BD474_72.png",
+            "first_name": "Kabir",
+            "real_name": "Kabir Sethi",
+            "display_name": "Kabir",
+            "team": "T0LARK001",
+            "name": "kabir",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "8827f067f2acd83da70e1bec3fa2f6ad",
+        "type": "message",
+        "text": "sorry for the wait Zainab. so: verify the list first, remove the bounced leads, check the domain records, then hit Resume. if you resume before cleaning it'll just pause again.",
+        "user": "U072C6BBE6",
+        "ts": "1795395773.568445",
+        "team": "T0LARK001",
+        "thread_ts": "1795162810.617316",
+        "parent_user_id": "U0DBC76F12",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "56b714a93160fedadbd7f53dc47f2979",
+        "type": "message",
+        "text": "ok cleaned list, removed 31 bounced, resumed",
+        "user": "U0DBC76F12",
+        "ts": "1795449797.159005",
+        "team": "T0LARK001",
+        "thread_ts": "1795162810.617316",
+        "parent_user_id": "U0DBC76F12",
+        "user_profile": {
+            "avatar_hash": "81b196c32c7b",
+            "image_72": "https://avatars.larkline.example/U0DBC76F12_72.png",
+            "first_name": "Zainab",
+            "real_name": "Zainab Vasquez",
+            "display_name": "zainab",
+            "team": "T0LARK001",
+            "name": "zainab",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

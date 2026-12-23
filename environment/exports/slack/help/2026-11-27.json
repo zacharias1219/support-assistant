@@ -1,0 +1,128 @@
+[
+    {
+        "client_msg_id": "82a23b617f4c5605f0f50fd5e29a5dde",
+        "type": "message",
+        "text": "sorry lars, missed it. the weird symbols mean the file isn't UTF-8. in excel use Save As > CSV UTF-8. 'Unicode Text' (UTF-16) fails completely. columns: you need an email or a linkedin_url column, first_name is recommended",
+        "user": "U072C6BBE6",
+        "ts": "1795738884.866527",
+        "team": "T0LARK001",
+        "thread_ts": "1795532430.570716",
+        "parent_user_id": "U0A4178CBF",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "8c7ff41cfc20ff5fc7b0ea99f0712dcb",
+        "type": "message",
+        "text": "ok makes sense, ill tell her",
+        "user": "U0393A41FD",
+        "ts": "1795741276.062483",
+        "team": "T0LARK001",
+        "thread_ts": "1795601432.786842",
+        "parent_user_id": "U0393A41FD",
+        "user_profile": {
+            "avatar_hash": "261e5e359a85",
+            "image_72": "https://avatars.larkline.example/U0393A41FD_72.png",
+            "first_name": "Kofi",
+            "real_name": "Kofi Castillo",
+            "display_name": "kofi",
+            "team": "T0LARK001",
+            "name": "koficastillo",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "49aa20d0b29a30cfdd81368811e9580b",
+        "type": "message",
+        "text": "Hi Keiko. I checked your account: the charge is 3 days old and you used fewer than 100 credits, so it qualifies. I've approved the refund. It takes 5 to 10 business days to appear on your card after approval. Please also cancel the plan in Settings > Billing > Cancel plan so it doesn't renew.",
+        "user": "U010FE57FF",
+        "ts": "1795743712.001431",
+        "team": "T0LARK001",
+        "thread_ts": "1795509640.739604",
+        "parent_user_id": "U07AB27DB6",
+        "user_profile": {
+            "avatar_hash": "304795ab3d46",
+            "image_72": "https://avatars.larkline.example/U010FE57FF_72.png",
+            "first_name": "Tara",
+            "real_name": "Tara Lindqvist",
+            "display_name": "Tara",
+            "team": "T0LARK001",
+            "name": "tara",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "875b6dbfc64cffb71e4880c69e566f07",
+        "type": "message",
+        "text": "resaved as csv utf-8, looks good now",
+        "user": "U0A4178CBF",
+        "ts": "1795749710.803974",
+        "team": "T0LARK001",
+        "thread_ts": "1795532430.570716",
+        "parent_user_id": "U0A4178CBF",
+        "user_profile": {
+            "avatar_hash": "37f66c7018d3",
+            "image_72": "https://avatars.larkline.example/U0A4178CBF_72.png",
+            "first_name": "Lars",
+            "real_name": "Lars Duarte",
+            "display_name": "lars",
+            "team": "T0LARK001",
+            "name": "larsduarte",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "97316a3294275dc96cee79b54414a6ca",
+        "type": "message",
+        "text": "thank you Tara. i cancel now. i wait for the money",
+        "user": "U07AB27DB6",
+        "ts": "1795752714.546464",
+        "team": "T0LARK001",
+        "thread_ts": "1795509640.739604",
+        "parent_user_id": "U07AB27DB6",
+        "user_profile": {
+            "avatar_hash": "ec52fabe4c00",
+            "image_72": "https://avatars.larkline.example/U07AB27DB6_72.png",
+            "first_name": "Keiko",
+            "real_name": "Keiko Iyer",
+            "display_name": "keiko",
+            "team": "T0LARK001",
+            "name": "keikoiyer",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "a033b50d9c1d50824405899879120f67",
+        "type": "message",
+        "text": "any update?",
+        "user": "U059A3AA8B",
+        "ts": "1795797109.401055",
+        "team": "T0LARK001",
+        "thread_ts": "1795515000.714876",
+        "parent_user_id": "U059A3AA8B",
+        "user_profile": {
+            "avatar_hash": "8156d706e4d1",
+            "image_72": "https://avatars.larkline.example/U059A3AA8B_72.png",
+            "first_name": "Thandi",
+            "real_name": "Thandi Fischer",
+            "display_name": "thandi",
+            "team": "T0LARK001",
+            "name": "thandifischer",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

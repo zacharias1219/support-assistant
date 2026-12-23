@@ -1,0 +1,161 @@
+{
+  "id": "call-0042",
+  "title": "Larkline <> Kilnwell: cancel subscription",
+  "date": "2026-11-03T09:50:54Z",
+  "duration_min": 8,
+  "participants": [
+    {
+      "name": "Meera Joshi",
+      "email": "meera@larkline.example"
+    },
+    {
+      "name": "Grace Takahashi",
+      "email": "grace@kilnwell.example"
+    },
+    {
+      "name": "Tara Lindqvist",
+      "email": "tara@larkline.example"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Meera Joshi",
+      "text": "hi Grace"
+    },
+    {
+      "speaker": "Grace Takahashi",
+      "text": "hi"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "you wrote you want to cancel?"
+    },
+    {
+      "speaker": "Grace Takahashi",
+      "text": "yes"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "ok. can you show me where you're stuck"
+    },
+    {
+      "speaker": "Grace Takahashi",
+      "text": "sharing. settings, billing. error"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "what does it say"
+    },
+    {
+      "speaker": "Grace Takahashi",
+      "text": "\"You don't have access to billing. Ask your workspace owner.\""
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "ah. so you're probably a Member. only Owner and Admin see billing"
+    },
+    {
+      "speaker": "Grace Takahashi",
+      "text": "yes member"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "who's the Owner? do you know"
+    },
+    {
+      "speaker": "Grace Takahashi",
+      "text": "dan. dan@kilnwell.example"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "ok. then Dan needs to cancel, or he can make you an Admin. let me get Tara to confirm"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "hi Grace. yes, what Meera says. only Owner and Admin see billing and the cancel button"
+    },
+    {
+      "speaker": "Grace Takahashi",
+      "text": "ok"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "if Dan is the Owner he goes to Settings > Billing > Cancel plan. the plan stays active until the period ends, so nothing stops straight away"
+    },
+    {
+      "speaker": "Grace Takahashi",
+      "text": "ok"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "and before that, export your data. CSV export of leads and activity is on every plan"
+    },
+    {
+      "speaker": "Grace Takahashi",
+      "text": "where"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "Settings, in the data section. or from the campaign"
+    },
+    {
+      "speaker": "Grace Takahashi",
+      "text": "ok"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "are you cancelling on behalf of the company?"
+    },
+    {
+      "speaker": "Grace Takahashi",
+      "text": "yes. boss said"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "ok. then Dan can do it today"
+    },
+    {
+      "speaker": "Grace Takahashi",
+      "text": "he is travelling"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "ok. no rush on our side, it just means the renewal date matters. do you know when it renews?"
+    },
+    {
+      "speaker": "Grace Takahashi",
+      "text": "no"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "Dan would see it in Billing"
+    },
+    {
+      "speaker": "Grace Takahashi",
+      "text": "ok I ask him"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "sound good?"
+    },
+    {
+      "speaker": "Grace Takahashi",
+      "text": "ok. thx"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "if he'd rather email us we can help, but he needs to be the one asking"
+    },
+    {
+      "speaker": "Grace Takahashi",
+      "text": "ok bye"
+    }
+  ],
+  "summary": {
+    "overview": "Grace is a Member and could not reach Billing. Tara explained only Owner and Admin see billing, so Owner Dan must cancel via Settings > Billing > Cancel plan (active until period end) and the data should be exported first. Dan is travelling and nothing has been cancelled yet.",
+    "action_items": [
+      "Customer: ask Dan to cancel or make her Admin",
+      "Customer: export leads and activity to CSV first"
+    ]
+  }
+}

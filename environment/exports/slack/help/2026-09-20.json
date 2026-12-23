@@ -1,0 +1,23 @@
+[
+    {
+        "client_msg_id": "67e722f9084aa8890ebcc8935238be5c",
+        "type": "message",
+        "text": "ok done both, he is admin and owner now. thanks",
+        "user": "U070B4E704",
+        "ts": "1789873938.316427",
+        "team": "T0LARK001",
+        "thread_ts": "1789732828.280386",
+        "parent_user_id": "U070B4E704",
+        "user_profile": {
+            "avatar_hash": "fe0f0d7c78da",
+            "image_72": "https://avatars.larkline.example/U070B4E704_72.png",
+            "first_name": "Mikkel",
+            "real_name": "Mikkel Quinn",
+            "display_name": "mikkel",
+            "team": "T0LARK001",
+            "name": "mikkelquinn",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

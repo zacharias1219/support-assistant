@@ -1,0 +1,145 @@
+{
+  "id": "call-0029",
+  "title": "Larkline <> Dune Talent: campaign not sending",
+  "date": "2026-10-05T11:05:12Z",
+  "duration_min": 11,
+  "participants": [
+    {
+      "name": "Meera Joshi",
+      "email": "meera@larkline.example"
+    },
+    {
+      "name": "Luca Szabo",
+      "email": "luca.szabo@dunetalent.example"
+    },
+    {
+      "name": "Rohan Das",
+      "email": "rohan@larkline.example"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Meera Joshi",
+      "text": "Hi Luca, can you hear me?"
+    },
+    {
+      "speaker": "Luca Szabo",
+      "text": "yes"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "great. so your ticket says the campaign is paused and the LinkedIn sender looks fine. is that right?"
+    },
+    {
+      "speaker": "Luca Szabo",
+      "text": "yes. sender says connected"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "okay. and campaign status?"
+    },
+    {
+      "speaker": "Luca Szabo",
+      "text": "paused"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "is there a reason next to it? like manual, or out of credits"
+    },
+    {
+      "speaker": "Luca Szabo",
+      "text": "sender unavailable"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "right. so that's contradicting. The campaign says the sender's unavailable, and the Senders page says connected. Rohan's got access to the worker logs, let me get him. Rohan?"
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "here. which sender"
+    },
+    {
+      "speaker": "Luca Szabo",
+      "text": "Luca Szabo's linkedin"
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "ok pulling sender-worker logs for dune talent. ... right. latest sender health line for that profile says needs_reauth. LinkedIn session is expired."
+    },
+    {
+      "speaker": "Luca Szabo",
+      "text": "but table says connected"
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "yeah, the status column on the Senders page stopped updating on Oct 1, so it's stale. it's showing the last value it had. the log is the real state. needs_reauth."
+    },
+    {
+      "speaker": "Luca Szabo",
+      "text": "ok. so"
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "reconnect the sender. Senders, the LinkedIn sender, Reconnect, log in in the secure window. then Resume the campaign, it won't unpause by itself."
+    },
+    {
+      "speaker": "Luca Szabo",
+      "text": "ok trying"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "take your time"
+    },
+    {
+      "speaker": "Luca Szabo",
+      "text": "popup opened. login. I put password"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "fine"
+    },
+    {
+      "speaker": "Luca Szabo",
+      "text": "it ask a code. it send to email. not my email. it's Dune Talent shared one, the recruiting@ one. I don't have access"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "hm. who has it?"
+    },
+    {
+      "speaker": "Luca Szabo",
+      "text": "the founder. Imre. he's out. my number if you need +44 7700 900254"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "thanks Luca. That code is LinkedIn's checkpoint, so we can't get around it from here. The founder will need to read it out, or log in from your side."
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "can't bypass it, no. sorry. once you've got the code it's only a minute."
+    },
+    {
+      "speaker": "Luca Szabo",
+      "text": "ok. I'll try later"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "and once you've reconnected, Resume the campaign. And Rohan, the stale status column, is that known?"
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "yeah noted, I'll write it up. status table not updating since the first."
+    },
+    {
+      "speaker": "Luca Szabo",
+      "text": "ok bye"
+    }
+  ],
+  "summary": {
+    "overview": "Luca's campaign was paused with reason sender_unavailable while the Senders page showed connected. Rohan found the sender-worker log reports needs_reauth and the status column had stopped updating on Oct 1. Reconnecting hit a LinkedIn verification code sent to a shared mailbox Luca cannot access, so it stayed unresolved.",
+    "action_items": [
+      "Luca: Get the verification code from the founder, reconnect the sender and press Resume",
+      "Rohan: File the stale sender status issue"
+    ]
+  }
+}

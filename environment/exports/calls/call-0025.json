@@ -1,0 +1,101 @@
+{
+  "id": "call-0025",
+  "title": "Larkline <> Halcyonpath: sends after pause",
+  "date": "2026-09-15T08:20:20Z",
+  "duration_min": 12,
+  "participants": [
+    {
+      "name": "Meera Joshi",
+      "email": "meera@larkline.example"
+    },
+    {
+      "name": "Maya Petrov",
+      "email": "mayapet74@mailbox.example"
+    },
+    {
+      "name": "Rohan Das",
+      "email": "rohan@larkline.example"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Meera Joshi",
+      "text": "Hi Maya, can you hear me?"
+    },
+    {
+      "speaker": "Maya Petrov",
+      "text": "yes, hi. finally. I wrote to you last Tuesday and then again on Friday and nothing, so, any update on this?"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "sorry about that, that's on us, it was in the queue. I've read both emails now, so let's go through it live. What happened?"
+    },
+    {
+      "speaker": "Maya Petrov",
+      "text": "ok so I'll share my screen. Do you see? This is the campaign, there's a green dot that says Running, and I pressed Pause, then the dot went grey, orange actually, and it says Paused with the little pause icon. But then I look at the activity feed on the right, and there's a list with timestamps and under it, a few lines saying \"email sent\" to people. After I paused"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "yeah I see them. Pause pressed at 10:41, and then email sent at 10:42, 10:43, 10:44. How many in total?"
+    },
+    {
+      "speaker": "Maya Petrov",
+      "text": "6. six emails went after pause. and one was to a client contact I really did not want to email, I paused because I noticed I'd put the wrong name in the template"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "ah, ugh. okay. Let me reproduce so we know exactly. I'll start a test campaign with a few test leads... running... pause. Hm, and let me watch the activity. ...okay, yes. two more went out after I paused. Right. That's reproducible. Rohan, can you take a look?"
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "yup, was reading along. so, what's happening, when a campaign enters a working-hours window the sender queues the batch of sends for that window. pause flipped the status but didn't touch the already queued sends, so they went out."
+    },
+    {
+      "speaker": "Maya Petrov",
+      "text": "so it's a bug"
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "yeah, race between pause and the queue. emails already queued for the current window still went. i've made pause cancel the queue and that's deployed, so from now pausing stops sends immediately."
+    },
+    {
+      "speaker": "Maya Petrov",
+      "text": "ok. can I test it?"
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "go for it. start your campaign, wait for a send, pause."
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "use a small test list, Maya, don't use real clients, haha"
+    },
+    {
+      "speaker": "Maya Petrov",
+      "text": "yes yes. ok I set a test campaign to me and my other email. ... running... pause. Now I look at the activity... nothing after the pause. good"
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "yep, i see the queue cancelled in the log."
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "and for the six that went, I'm sorry, we can't pull emails back. Does the client know?"
+    },
+    {
+      "speaker": "Maya Petrov",
+      "text": "I wrote to her, it's fine. ok. then thank you. Sorry for my tone at the beginning"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "no, totally fair. you waited a week."
+    }
+  ],
+  "summary": {
+    "overview": "Maya's campaign sent six more emails after she paused it. Meera reproduced it and Rohan explained that emails already queued for the current window still went out, a race between pause and the send queue. He fixed it so pause now cancels the queue, and Maya verified with a test campaign.",
+    "action_items": [
+      "Maya: Re-run the corrected template with the right name",
+      "Meera: None, fix verified on the call"
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+[
+    {
+        "type": "message",
+        "text": "We did a database migration on 1 Oct. If anything on the Senders page looks off, tell us here.",
+        "user": "U072C6BBE6",
+        "ts": "1790934120.861214",
+        "team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

@@ -1,0 +1,134 @@
+{
+  "id": "call-0017",
+  "title": "Larkline <> Tallow Studio: LinkedIn sender disconnected",
+  "date": "2026-08-13T10:30:22Z",
+  "duration_min": 9,
+  "participants": [
+    {
+      "name": "Meera Joshi",
+      "email": "meera@larkline.example"
+    },
+    {
+      "name": "Theo Pillai",
+      "email": "theo.pillai@tallowstudio.example"
+    },
+    {
+      "name": "Kabir Sethi",
+      "email": "kabir@larkline.example"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Meera Joshi",
+      "text": "Hi Theo, thanks for hopping on. Can you hear me?"
+    },
+    {
+      "speaker": "Theo Pillai",
+      "text": "yes hello. I hear you. I am Theo, but today I write for my colleague, Priya, because it is her LinkedIn that is the problem. She is on holiday"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "okay. so what happened exactly?"
+    },
+    {
+      "speaker": "Theo Pillai",
+      "text": "she get one email from Larkline, I forward to me. It say LinkedIn is disconnected. And now in the app, the sender, it has red thing, \"needs re-auth\". And campaign is not sending, I think"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "right, that red badge is the needs_reauth status. Let me look at the campaign... yeah, it's paused too. Hm. I want to give you the right steps for the LinkedIn part and I don't want to half-answer, so let me check with Kabir. He knows the LinkedIn sessions best. One sec, I'll ping him."
+    },
+    {
+      "speaker": "Theo Pillai",
+      "text": "ok no problem. I wait"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "he's in a meeting, he'll be a few mins. In the meantime, did anything change on her LinkedIn? New laptop, new phone, anything like that?"
+    },
+    {
+      "speaker": "Theo Pillai",
+      "text": "hmm. I don't know. I think she travel, so maybe other computer"
+    },
+    {
+      "speaker": "Kabir Sethi",
+      "text": "Hi, Kabir here. Caught up on Slack from Meera. Hi Theo."
+    },
+    {
+      "speaker": "Theo Pillai",
+      "text": "Hello Kabir"
+    },
+    {
+      "speaker": "Kabir Sethi",
+      "text": "Okay so, LinkedIn sessions expire about every 30 days anyway, and also whenever the account logs in from a new device. Travelling lines up exactly. That's what the needs_reauth means, the session we hold is no longer valid."
+    },
+    {
+      "speaker": "Theo Pillai",
+      "text": "ok. and what I do"
+    },
+    {
+      "speaker": "Kabir Sethi",
+      "text": "Go to Senders, click Priya's sender, and press Reconnect. A secure window opens, she logs in to LinkedIn inside it. If LinkedIn asks for a 2FA code, she enters it there. And one more thing, after you reconnect, the paused campaign doesn't restart by itself. You have to press Resume."
+    },
+    {
+      "speaker": "Theo Pillai",
+      "text": "ok so it is Priya who must login. Not me?"
+    },
+    {
+      "speaker": "Kabir Sethi",
+      "text": "it has to be the LinkedIn account owner, yeah. it's her profile."
+    },
+    {
+      "speaker": "Theo Pillai",
+      "text": "she is on holiday in, um, Portugal and her phone is... she said she don't want to work. Can I use her password? She send it to me before"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "hm, I'd be careful with that. Reconnect asks for the code on her phone anyway, if 2FA is on."
+    },
+    {
+      "speaker": "Theo Pillai",
+      "text": "yes it is on. so no. I try only the Reconnect to see"
+    },
+    {
+      "speaker": "Kabir Sethi",
+      "text": "sure, try it. we'll see what screen comes."
+    },
+    {
+      "speaker": "Theo Pillai",
+      "text": "I click Senders, Priya, Reconnect. The window opened. It asks for email and password... and then, \"Enter the 6 digit code sent to your phone\""
+    },
+    {
+      "speaker": "Kabir Sethi",
+      "text": "yep that's the 2FA. you can't get past that without her phone."
+    },
+    {
+      "speaker": "Theo Pillai",
+      "text": "ok. so I wait until she come back. 10 days. my campaign is stopped 10 days"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "yeah, that's unfortunate. If you want, there might be another way, you could move the leads to a campaign with a different LinkedIn sender. I'm not sure how that goes for sequences already started though."
+    },
+    {
+      "speaker": "Theo Pillai",
+      "text": "no I think not good. ok. I ask her to do it from beach maybe, she is nice. I write you if it is not working"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "okay Theo. sorry I can't do more here. once she's reconnected, Resume the campaign."
+    },
+    {
+      "speaker": "Theo Pillai",
+      "text": "yes. thank you. bye"
+    }
+  ],
+  "summary": {
+    "overview": "Theo called on behalf of a colleague whose LinkedIn sender showed needs_reauth. Kabir explained that sessions expire about every 30 days or on a new device and the fix is Senders > Reconnect, then Resume. The reconnect needs the owner's 2FA code and she is abroad, so nothing was fixed on the call.",
+    "action_items": [
+      "Theo: Ask Priya to reconnect the LinkedIn sender once she can receive the 2FA code",
+      "Theo: Press Resume on the paused campaign after reconnecting",
+      "Meera: None"
+    ]
+  }
+}

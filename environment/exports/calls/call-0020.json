@@ -1,0 +1,149 @@
+{
+  "id": "call-0020",
+  "title": "Larkline <> Cinderfield: campaigns paused",
+  "date": "2026-09-07T08:15:53Z",
+  "duration_min": 11,
+  "participants": [
+    {
+      "name": "Emeka Laurent",
+      "email": "emekalau95@mailbox.example"
+    },
+    {
+      "name": "Meera Joshi",
+      "email": "meera@larkline.example"
+    },
+    {
+      "name": "Rohan Das",
+      "email": "rohan@larkline.example"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Emeka Laurent",
+      "text": "hi is this on? my campaigns are ALL stopped again and I have a launch tomorrow"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "hey Emeka, yes I can hear you. sorry about the stress. what do you see exactly"
+    },
+    {
+      "speaker": "Emeka Laurent",
+      "text": "every campaign says paused. three of them. I didnt pause anything"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "ok. which plan are you on, do you know?"
+    },
+    {
+      "speaker": "Emeka Laurent",
+      "text": "Starter I think"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "and does the paused banner give a reason, a short word in grey or red at the top"
+    },
+    {
+      "speaker": "Emeka Laurent",
+      "text": "um. out_of_credits. is that credits?"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "yes. ok. so before I jump to conclusions I want Rohan to look, so we see the real number. one sec"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "Rohan, workspace Cinderfield, billing log pls"
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "hey. looking"
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "ok. balance is 0 since yesterday evening. all three campaigns paused out_of_credits at that moment"
+    },
+    {
+      "speaker": "Emeka Laurent",
+      "text": "but I just paid for the month"
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "plan gives 1,000 credits a month on Starter. looking at the ledger, 912 of them went on enrichment. 3 credits per email found, so about 300 emails found"
+    },
+    {
+      "speaker": "Emeka Laurent",
+      "text": "enrichment?? I only clicked find emails once on the big list"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "that's probably it, 300 leads at 3 credits each is 900. nothing is charged if an email isn't found though"
+    },
+    {
+      "speaker": "Emeka Laurent",
+      "text": "nobody told me it was that much. this is annoying. there was no warning"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "I hear you. I'll pass it to Kabir that people get surprised there. for now, let's get you sending"
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "options: top up at $20 per 1,000 credits, any plan, or wait for renewal and it resets to the plan amount. unused credits don't roll over"
+    },
+    {
+      "speaker": "Emeka Laurent",
+      "text": "I cant wait til renewal. launch is tomorrow"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "then top up. Settings > Billing"
+    },
+    {
+      "speaker": "Emeka Laurent",
+      "text": "ok. 1,000 credits, $20. ok done"
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "balance 1,000 showing"
+    },
+    {
+      "speaker": "Emeka Laurent",
+      "text": "they are still paused"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "yeah they don't restart on their own. you press Resume on each one"
+    },
+    {
+      "speaker": "Emeka Laurent",
+      "text": "ok. resume, resume, resume. ok all running"
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "confirmed running"
+    },
+    {
+      "speaker": "Emeka Laurent",
+      "text": "ok. so for tomorrow, 1,000 credits is enough for like how many emails"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "one credit per email. so around 1,000 emails, less if you use linkedin invites at 2 each"
+    },
+    {
+      "speaker": "Emeka Laurent",
+      "text": "ok thats fine. thanks. sorry I was rude at the start"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "no worries at all"
+    }
+  ],
+  "summary": {
+    "overview": "Emeka's three campaigns paused with out_of_credits. Rohan found 912 of his 1,000 Starter credits went on enrichment; Emeka topped up $20 for 1,000 credits and pressed Resume on each campaign.",
+    "action_items": [
+      "Meera: pass on feedback about enrichment credit visibility",
+      "Customer: monitor credit usage ahead of tomorrow's launch"
+    ]
+  }
+}

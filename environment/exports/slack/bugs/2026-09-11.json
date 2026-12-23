@@ -1,0 +1,90 @@
+[
+    {
+        "client_msg_id": "998d4328d12e7346130807d6f800a47b",
+        "type": "message",
+        "text": "crm got campaign_ended TWICE and the leads from linkedin come with empty email. this breaks our zap. fix it",
+        "user": "U0339E8505",
+        "ts": "1789116645.152553",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "288f3407a746",
+            "image_72": "https://avatars.larkline.example/U0339E8505_72.png",
+            "first_name": "Daniel",
+            "real_name": "Daniel Kariuki",
+            "display_name": "daniel",
+            "team": "T0LARK001",
+            "name": "daniel",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1789116645.152553",
+        "reply_count": 3,
+        "reply_users_count": 3,
+        "latest_reply": "1789316541.840596",
+        "reply_users": [
+            "U072C6BBE6",
+            "U0ED8C00C7",
+            "U0339E8505"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1789118499.131613"
+            },
+            {
+                "user": "U0ED8C00C7",
+                "ts": "1789292528.830649"
+            },
+            {
+                "user": "U0339E8505",
+                "ts": "1789316541.840596"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "ea5575af80ef09d5e05e73390e5649b0",
+        "type": "message",
+        "text": "hey daniel, can reproduce on your workspace: campaign_ended fired twice and lead.email is empty for linkedin sourced leads. <@U0ED8C00C7>",
+        "user": "U072C6BBE6",
+        "ts": "1789118499.131613",
+        "team": "T0LARK001",
+        "thread_ts": "1789116645.152553",
+        "parent_user_id": "U0339E8505",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "506f334c958c2347e4fc17de6b383052",
+        "type": "message",
+        "text": "Bug in the working-hours picker for half-hour offset timezones (IST is +05:30), it was saving the window 30 min off. Fixed. Open the campaign, re-save the working hours so the correct window is stored, the old value stays until you do.",
+        "user": "U0ED8C00C7",
+        "ts": "1789155113.391049",
+        "team": "T0LARK001",
+        "thread_ts": "1788855656.218141",
+        "parent_user_id": "U01D64F0BB",
+        "user_profile": {
+            "avatar_hash": "44c123a289d0",
+            "image_72": "https://avatars.larkline.example/U0ED8C00C7_72.png",
+            "first_name": "Rohan",
+            "real_name": "Rohan Das",
+            "display_name": "Rohan",
+            "team": "T0LARK001",
+            "name": "rohan",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

@@ -1,0 +1,23 @@
+[
+    {
+        "client_msg_id": "ff2660a07c1377e321e581e0ab146d14",
+        "type": "message",
+        "text": "zapier works for now thanks",
+        "user": "U026111C19",
+        "ts": "1791946893.367624",
+        "team": "T0LARK001",
+        "thread_ts": "1791728419.201887",
+        "parent_user_id": "U026111C19",
+        "user_profile": {
+            "avatar_hash": "8e3138d14607",
+            "image_72": "https://avatars.larkline.example/U026111C19_72.png",
+            "first_name": "Lucia",
+            "real_name": "Lucia Weber",
+            "display_name": "lucia",
+            "team": "T0LARK001",
+            "name": "luciaweber",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

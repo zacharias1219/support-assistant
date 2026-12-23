@@ -1,0 +1,44 @@
+[
+    {
+        "client_msg_id": "29f86e4d91cfefb18cb9038d7d1b6c5c",
+        "type": "message",
+        "text": "Hi Marco, checked: the charge was 3 days ago but the workspace shows 340 credits used, so it's outside the refund rule (under 100). I can't approve this one. you can cancel in Settings > Billing > Cancel plan, it stays active until the period ends.",
+        "user": "U010FE57FF",
+        "ts": "1785621685.270197",
+        "team": "T0LARK001",
+        "thread_ts": "1785497411.986505",
+        "parent_user_id": "U0238D29DE",
+        "user_profile": {
+            "avatar_hash": "304795ab3d46",
+            "image_72": "https://avatars.larkline.example/U010FE57FF_72.png",
+            "first_name": "Tara",
+            "real_name": "Tara Lindqvist",
+            "display_name": "Tara",
+            "team": "T0LARK001",
+            "name": "tara",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "9887620faed2e10e6f3908f59f799e9f",
+        "type": "message",
+        "text": "340?? that was test sends your onboarding told me to do. this is not ok",
+        "user": "U0238D29DE",
+        "ts": "1785626819.287808",
+        "team": "T0LARK001",
+        "thread_ts": "1785497411.986505",
+        "parent_user_id": "U0238D29DE",
+        "user_profile": {
+            "avatar_hash": "b2ebc2b4ff25",
+            "image_72": "https://avatars.larkline.example/U0238D29DE_72.png",
+            "first_name": "Marco",
+            "real_name": "Marco Marchetti",
+            "display_name": "marco",
+            "team": "T0LARK001",
+            "name": "marcomarchetti",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

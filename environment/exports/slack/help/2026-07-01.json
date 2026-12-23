@@ -1,0 +1,156 @@
+[
+    {
+        "client_msg_id": "d06a77a9af0b566c85bddbe957b23231",
+        "type": "message",
+        "text": "I click add linkedin sender and the window open and close immediatly. 3 times now. I give my linkedin password to a window of a third party?? is this safe. I need working today",
+        "user": "U07E8ADF1C",
+        "ts": "1782893420.114714",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "4bcadc36b0ed",
+            "image_72": "https://avatars.larkline.example/U07E8ADF1C_72.png",
+            "first_name": "Gabriel",
+            "real_name": "Gabriel Sorensen",
+            "display_name": "gabriel",
+            "team": "T0LARK001",
+            "name": "gabrielsor94",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1782893420.114714",
+        "reply_count": 4,
+        "reply_users_count": 3,
+        "latest_reply": "1782998264.026296",
+        "reply_users": [
+            "U072C6BBE6",
+            "U03D9BD474",
+            "U07E8ADF1C"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1782897055.090820"
+            },
+            {
+                "user": "U03D9BD474",
+                "ts": "1782984104.755710"
+            },
+            {
+                "user": "U072C6BBE6",
+                "ts": "1782986221.556019"
+            },
+            {
+                "user": "U07E8ADF1C",
+                "ts": "1782998264.026296"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "4c2b5bc58eb7bdd9177a89769df63573",
+        "type": "message",
+        "text": "hi Gabriel, understood. let me ask <@U03D9BD474> to double check the steps",
+        "user": "U072C6BBE6",
+        "ts": "1782897055.090820",
+        "team": "T0LARK001",
+        "thread_ts": "1782893420.114714",
+        "parent_user_id": "U07E8ADF1C",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "74d1904e4875675bf78853f19be11951",
+        "type": "message",
+        "text": "two things: leads in london are getting my emails at like 3am. and some of the followups went out on saturday?? we are in nyc",
+        "user": "U09682F1B1",
+        "ts": "1782908413.163511",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "62707fb25625",
+            "image_72": "https://avatars.larkline.example/U09682F1B1_72.png",
+            "first_name": "Maya",
+            "real_name": "Maya Demir",
+            "display_name": "maya",
+            "team": "T0LARK001",
+            "name": "mayademir",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1782908413.163511",
+        "reply_count": 2,
+        "reply_users_count": 2,
+        "latest_reply": "1782948100.765274",
+        "reply_users": [
+            "U072C6BBE6",
+            "U09682F1B1"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1782939641.170548"
+            },
+            {
+                "user": "U09682F1B1",
+                "ts": "1782948100.765274"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "4ba277e32ba3798e96aa7df4e35fb89a",
+        "type": "message",
+        "text": "hi maya. working hours follow the campaign's own timezone, not the lead's and not your browser's. check Campaign > Settings > Working hours: the timezone there is probably not NYC. default is Mon to Fri 09:00 to 17:00 so a saturday send means saturday got ticked. sending in each lead's own timezone isnt available today",
+        "user": "U072C6BBE6",
+        "ts": "1782939641.170548",
+        "team": "T0LARK001",
+        "thread_ts": "1782908413.163511",
+        "parent_user_id": "U09682F1B1",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "83dfdf018cef0b67650f012939923228",
+        "type": "message",
+        "text": "found it, tz was set to something in asia and saturday was ticked. fixed both",
+        "user": "U09682F1B1",
+        "ts": "1782948100.765274",
+        "team": "T0LARK001",
+        "thread_ts": "1782908413.163511",
+        "parent_user_id": "U09682F1B1",
+        "user_profile": {
+            "avatar_hash": "62707fb25625",
+            "image_72": "https://avatars.larkline.example/U09682F1B1_72.png",
+            "first_name": "Maya",
+            "real_name": "Maya Demir",
+            "display_name": "maya",
+            "team": "T0LARK001",
+            "name": "mayademir",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

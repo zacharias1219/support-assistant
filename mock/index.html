@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Support Assistant mock</title>
+<meta name="claude:search" content="Clickable mock of a support assistant screen with made-up data and no backend. A support person pastes a customer message and sees progress steps, a drafted reply with clickable citations, a label, a confidence and feedback buttons.">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#161614);--side:light-dark(#f3f2ed,#1e1e1b);--ink:light-dark(#171715,#efeee9);--mute:light-dark(#66655f,#a5a39b);--line:light-dark(#dddbd3,#3a3933);--red:light-dark(#b3260c,#ff9a82);--redbg:light-dark(#fff0eb,#43201a);--green:light-dark(#176b3a,#7fd6a1);--greenbg:light-dark(#e7f5ec,#173524);--blue:light-dark(#1d4fb8,#9dbcff);--mark:light-dark(#ffe89a,#6b5510)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+button,textarea,input{font:inherit;color:inherit;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 14px;min-height:44px}
+button{cursor:pointer}button:focus-visible,textarea:focus-visible,input:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.pri{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+header{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;padding:12px 20px;border-bottom:1px solid var(--line)}
+header b{flex:1}small,.m{color:var(--mute);font-size:14px}
+#app{display:grid;grid-template-columns:240px minmax(0,1fr) 330px;min-height:calc(100vh - 69px)}
+nav{background:var(--side);padding:16px;display:flex;flex-direction:column;gap:8px}nav button{text-align:left}nav button[aria-current=true]{border-color:var(--ink);font-weight:600}
+main{padding:24px;max-width:900px;width:100%}aside{background:var(--side);padding:20px}
+.msg{background:var(--side);border-radius:10px;padding:14px 18px;margin:0 0 12px;white-space:pre-wrap}
+.card{border:1px solid var(--line);border-radius:12px;margin:16px 0}.card>div{padding:14px 18px;border-top:1px solid var(--line)}.card>div:first-child{border:0}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.sp{flex:1}
+.tag{border-radius:6px;padding:3px 9px;font-weight:600;font-size:14px;background:var(--redbg);color:var(--red)}.tag.g{background:var(--greenbg);color:var(--green)}
+.c{min-height:0;padding:0 7px;border-radius:5px;font-size:13px;font-weight:700;color:var(--blue)}
+.ban{background:var(--redbg);color:var(--red);border-radius:8px;padding:12px 16px;margin:12px 0}
+textarea{width:100%;min-height:130px}h2{font-size:17px;margin:0 0 8px}ol{list-style:none;padding:0;margin:0}li{padding:9px 0;border-top:1px solid var(--line);display:flex;gap:10px}li span:first-child{flex:1}
+mark{background:var(--mark);color:inherit}#pass{max-width:340px;margin:16vh auto;padding:20px;display:grid;gap:12px}
+@media(max-width:1000px){#app{grid-template-columns:minmax(0,1fr)}nav{flex-direction:row;flex-wrap:wrap}}
+</style></head><body>
+<form id="pass"><h1 style="margin:0;font-size:28px">Larkline Support</h1><label for="pc">Passcode</label><input id="pc" type="password" autocomplete="off"><button class="pri">Open</button><p id="perr" role="alert" style="margin:0;color:var(--red)"></p><small>Mock: type anything. Typing "wrong" shows the error.</small></form>
+<div id="shell" hidden>
+<header><b>Larkline Support / Assistant</b><small>Drafts only, you send every reply</small><small>Mock with made-up data</small></header>
+<div id="app"><nav id="nav" aria-label="Conversations"></nav><main id="main"></main><aside id="why"></aside></div></div>
+<script>
+{
+const $=i=>document.getElementById(i);
+const S={
+F1:['Fact: plan.growth.price','$129 per month (was $99 until 2026-09-01)','$129 per month'],
+F2:['Fact: plan.annual_discount','Annual billing = 2 months free (pay for 10, get 12)','2 months free'],
+F3:['Fact: refund.who_approves','Only Ops (Tara) approves refunds; support cannot promise one','Only Ops (Tara) approves refunds'],
+D1:['docs/troubleshooting-campaign-not-sending.md','Senders. Are the campaign\'s senders connected? Open Senders and look at the status badge.','Open Senders and look at the status badge'],
+D2:['docs/senders.md, Sender status','disconnected: We lost access: password changed, access revoked, OAuth token expired. Senders > Reconnect','password changed']};
+const T=[
+{n:'Nothing went out today',q:'its not working?? none of my emails went out today',lab:'needs: check account',conf:'not sure',
+ r:'Hi, sorry about this. Could you open Senders and look at the status badge on the mailbox this campaign uses? {D1} If it says disconnected, it is often because the mailbox password changed. {D2} Reconnect it there, then press Resume on the campaign.',
+ note:'The docs give the usual causes, but only this account\'s data can show the real one.',s:[['Understand','0.6 s','"emails not sending, sender disconnected"'],['Search','1.4 s','8 pieces'],['Write','4.2 s','draft with 2 citations'],['Checks','0.0 s','all five passed']],cost:'6.2 s, $0.015',p:['D1','D2']},
+{n:'Is Growth still $99?',q:'Thinking of moving to Growth next week. A friend says it is $99 a month, can you confirm?',lab:'needs: nothing else',conf:'high',
+ r:'Hi, Growth is $129 per month for new subscriptions. {F1} If you pay yearly you get 2 months free. {F2}',
+ note:'New customer. The $99 price is only for people who subscribed before 1 September.',s:[['Understand','0.5 s','"growth plan monthly price"'],['Search','1.2 s','8 pieces'],['Write','3.9 s','draft with 2 citations'],['Checks','0.0 s','all five passed']],cost:'5.6 s, $0.014',p:['F1','F2']},
+{n:'Refund please',q:'hi, i want my money back for this month, not using it',lab:'needs: Tara (ops)',conf:'not sure',
+ r:'Hi, thanks for telling us. Refunds are decided by our operations team, so I am passing this to Tara now. {F3} She will reply to you here.',
+ note:'Needs Tara. Do not promise a refund or a date.',s:[['Understand','0.6 s','"refund monthly charge"'],['Search','1.3 s','8 pieces'],['Write','3.7 s','draft with 1 citation'],['Checks','0.0 s','all five passed']],cost:'5.6 s, $0.014',p:['F3']},
+{n:'Checks failed example',q:'when will the duplicate replies be fixed?',lab:'needs: Rohan (bug)',conf:'not sure',fail:'Checks failed after one retry: the draft said "by Friday", which is a promise. Do not send this as it is.',
+ r:'Hi, our tech team is looking at the duplicate replies and it will be fixed by Friday.',
+ note:'No source supports a date. Ask Rohan first.',s:[['Understand','0.6 s','"duplicate replies in inbox"'],['Search','1.3 s','8 pieces'],['Write, twice','8.1 s','one retry'],['Checks','0.0 s','promise words: failed']],cost:'10.0 s, $0.029',p:[]},
+{n:'Service down example',q:'how do i export my leads?',err:'The writing model did not answer. Nothing was drafted. Your message is saved, so you can try again.'}];
+let run=0;
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+function nav(k){$('nav').replaceChildren();const b=el('button','pri','New conversation');b.onclick=paste;$('nav').append(b);
+ T.forEach((t,i)=>{const b=el('button','',t.n);b.setAttribute('aria-current',i===k);b.onclick=()=>show(i);$('nav').append(b)})}
+function why(steps,done){const w=$('why');w.replaceChildren(el('h2','','Why this answer'));if(!steps){w.append(el('p','m','The steps, the pieces found and the cost appear here.'));return}
+ const o=el('ol');steps.forEach((s,i)=>{const l=el('li'),a=el('span','',s[0]);if(i<done){a.append(el('br'),el('small','',s[2]))}l.append(a,el('small','',i<done?s[1]:i===done?'working':'waiting'));o.append(l)});w.append(o)}
+function paste(){run++;nav(-1);why();const m=$('main');const t=el('textarea');t.id='msg';t.placeholder='Paste the customer message';t.setAttribute('aria-label','Customer message');
+ const b=el('button','pri','Draft a reply'),e=el('p','m','The mock always answers with the first example.');b.onclick=()=>{if(!t.value.trim()){e.textContent='Paste a message first.';return}T[0].q=t.value;play(0)};m.replaceChildren(el('h2','','New conversation'),t,el('p'),b,e)}
+function play(k){const id=++run,t=T[k];nav(k);$('main').replaceChildren(el('p','msg',t.q),el('p','m','Drafting a reply'));let d=0;(function f(){if(id!==run)return;if(d>=t.s.length)return show(k);why(t.s,d++);setTimeout(f,700)})()}
+function src(k,box){const [n,x,q]=S[k],i=x.indexOf(q),p=el('p');p.append(x.slice(0,i),el('mark','',q),x.slice(i+q.length));box.replaceChildren(el('b','',n),p);box.hidden=false}
+function show(k){run++;nav(k);const t=T[k],m=$('main');m.replaceChildren(el('p','msg',t.q));
+ if(t.err){why();const b=el('div','ban',t.err);b.setAttribute('role','alert');const r=el('button','','Try again');r.onclick=()=>show(k);m.append(b,r);return}
+ why(t.s,9);const w=$('why');w.append(el('h2','','Pieces found'));const box=el('div','msg');box.hidden=true;
+ t.p.forEach(p=>{const b=el('button','',S[p][0]);b.style.cssText='width:100%;text-align:left;margin-bottom:6px;font-size:14px';b.onclick=()=>src(p,box);w.append(b)});if(!t.p.length)w.append(el('p','m','Nothing that supports a date.'));w.append(el('p','m','Total '+t.cost));
+ if(t.fail)m.append(el('div','ban',t.fail));
+ const c=el('div','card'),h=el('div','row');h.append(el('span','tag'+(t.conf==='high'?' g':''),t.lab),el('span','tag'+(t.conf==='high'?' g':''),'confidence: '+t.conf),el('span','sp'));
+ const cp=el('button','pri','Copy reply');cp.onclick=()=>navigator.clipboard?.writeText(t.r.replace(/ ?\{\w+\}/g,'')).then(()=>cp.textContent='Copied',()=>cp.textContent='Copy blocked');h.append(cp);
+ const r=el('div');t.r.split(/(\{\w+\})/).forEach(x=>{if(/^\{/.test(x)){const id=x.slice(1,-1),b=el('button','c',id);b.setAttribute('aria-label','Open source '+id);b.onclick=()=>src(id,box);r.append(b)}else r.append(x)});
+ const f=el('div'),fr=el('div','row'),st=el('small','','Stored with the trace'),ex=el('div');ex.hidden=true;
+ ['Good draft','Bad draft','I sent something else'].forEach((x,i)=>{const b=el('button','',x);b.onclick=()=>{ex.hidden=i===0;st.textContent=i===0?'Saved':'Add a reason or what you sent'};fr.append(b)});fr.append(st);
+ const re=el('input');re.placeholder='Reason';re.setAttribute('aria-label','Reason');re.style.width='100%';const ta=el('textarea');ta.value=t.r.replace(/ ?\{\w+\}/g,'');ta.setAttribute('aria-label','What you sent');const sv=el('button','pri','Save feedback');sv.onclick=()=>{st.textContent='Saved';ex.hidden=true};ex.append(el('p'),re,el('p'),ta,el('p'),sv);f.append(fr,ex);
+ c.append(h,r,el('div','m','For Meera: '+t.note),f);m.append(c,box)}
+$('pass').onsubmit=e=>{e.preventDefault();if(!$('pc').value||$('pc').value==='wrong'){$('perr').textContent='Wrong passcode';return}$('pass').hidden=true;$('shell').hidden=false;paste()};
+}
+</script></body></html>

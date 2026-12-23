@@ -1,0 +1,59 @@
+[
+    {
+        "client_msg_id": "ef7df5d4d5731101a734eeef3a53132f",
+        "type": "message",
+        "text": "need our replies to go into our internal tool how",
+        "user": "U01D1824B4",
+        "ts": "1791369640.479225",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "bb56b4ea5652",
+            "image_72": "https://avatars.larkline.example/U01D1824B4_72.png",
+            "first_name": "Priya",
+            "real_name": "Priya Petrov",
+            "display_name": "priya",
+            "team": "T0LARK001",
+            "name": "priyapetrov",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1791369640.479225",
+        "reply_count": 1,
+        "reply_users_count": 1,
+        "latest_reply": "1791387656.515767",
+        "reply_users": [
+            "U072C6BBE6"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1791387656.515767"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "3f0a7e81900a1f0131ff414589d57d08",
+        "type": "message",
+        "text": "hi priya, think you want the webhook, asking <@U03D9BD474> to double check the events",
+        "user": "U072C6BBE6",
+        "ts": "1791387656.515767",
+        "team": "T0LARK001",
+        "thread_ts": "1791369640.479225",
+        "parent_user_id": "U01D1824B4",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

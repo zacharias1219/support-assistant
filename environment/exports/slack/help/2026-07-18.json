@@ -1,0 +1,44 @@
+[
+    {
+        "client_msg_id": "957c914e82ea23c477fc01a66e22d15e",
+        "type": "message",
+        "text": "zoe: max 10,000 rows and 5 MB per file per import. 25k rows won't go in one go. split the file into 3 chunks (about 8-9k rows each) and import them one after the other. rows with an email already in the workspace get skipped, so overlaps are harmless.",
+        "user": "U03D9BD474",
+        "ts": "1784384774.238696",
+        "team": "T0LARK001",
+        "thread_ts": "1784276722.157256",
+        "parent_user_id": "U0658118B1",
+        "user_profile": {
+            "avatar_hash": "39a3ad9f376b",
+            "image_72": "https://avatars.larkline.example/U03D9BD474_72.png",
+            "first_name": "Kabir",
+            "real_name": "Kabir Sethi",
+            "display_name": "Kabir",
+            "team": "T0LARK001",
+            "name": "kabir",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "eb4ca3ce5672074476792f3ceb8b22d3",
+        "type": "message",
+        "text": "perfect, I'll pass it on to her. thx",
+        "user": "U0658118B1",
+        "ts": "1784392006.207417",
+        "team": "T0LARK001",
+        "thread_ts": "1784276722.157256",
+        "parent_user_id": "U0658118B1",
+        "user_profile": {
+            "avatar_hash": "dac0c19fad8c",
+            "image_72": "https://avatars.larkline.example/U0658118B1_72.png",
+            "first_name": "Zoe",
+            "real_name": "Zoe Rossi",
+            "display_name": "zoe",
+            "team": "T0LARK001",
+            "name": "zoe",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

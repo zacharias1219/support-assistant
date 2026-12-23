@@ -1,0 +1,122 @@
+{
+  "id": "call-0006",
+  "title": "Larkline <> Halcyonbridge: delete account and data",
+  "date": "2026-07-03T13:10:06Z",
+  "duration_min": 10,
+  "participants": [
+    {
+      "name": "Meera Joshi",
+      "email": "meera@larkline.example"
+    },
+    {
+      "name": "Niko Marchetti",
+      "email": "niko@halcyonbridge.example"
+    },
+    {
+      "name": "Tara Lindqvist",
+      "email": "tara@larkline.example"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Meera Joshi",
+      "text": "hello Niko, can you hear me?"
+    },
+    {
+      "speaker": "Niko Marchetti",
+      "text": "yes hello, I hear you good. my english is not so perfect, sorry"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "no worries at all. so you wrote about deleting your data?"
+    },
+    {
+      "speaker": "Niko Marchetti",
+      "text": "yes. we stop using the tool and for GDPR we want all data deleted. I try in the settings and I get this error, I read it: \"Error 403, you do not have permission to delete this workspace\""
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "ok. are you the Owner of the Halcyonbridge workspace? or a Member or Admin?"
+    },
+    {
+      "speaker": "Niko Marchetti",
+      "text": "I think I am admin. the person who created is my colleague, she left the company"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "ah ok. that matters. only the Owner can ask us for deletion. let me check the team page on my side"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "yes you're Admin, the Owner is the person who left. hm. let me bring in Tara, she handles this"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "hi Niko, Tara here"
+    },
+    {
+      "speaker": "Niko Marchetti",
+      "text": "hello Tara"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "so the rule is the Owner asks support for deletion, then we do it within 30 days. since your Owner left, the first step is transferring ownership. only the current Owner can do that though"
+    },
+    {
+      "speaker": "Niko Marchetti",
+      "text": "but she is not here, she don't answer emails"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "can her email be reached? or does she still have access to the app"
+    },
+    {
+      "speaker": "Niko Marchetti",
+      "text": "her email is closed, company closed it"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "ok. in that case you send us a written request from your company email, saying you are authorised, and I will verify it on my side. then I can set it up"
+    },
+    {
+      "speaker": "Niko Marchetti",
+      "text": "ok I can do this. my boss can also write"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "good, the boss writing is better. once I have that, I will do the deletion within 30 days and I confirm by email when it is finished"
+    },
+    {
+      "speaker": "Niko Marchetti",
+      "text": "ok. and before this, should I take my data? the leads"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "yes, do an export first, CSV export of leads and activity works on every plan. after deletion we can't give it back"
+    },
+    {
+      "speaker": "Niko Marchetti",
+      "text": "ok I do the export today"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "great. one more thing, send the request to help@larkline.example and put \"deletion request\" in the subject"
+    },
+    {
+      "speaker": "Niko Marchetti",
+      "text": "ok. thank you both, this is good"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "thanks Niko, speak soon"
+    }
+  ],
+  "summary": {
+    "overview": "Niko is an Admin and the original Owner has left. Tara said the Owner normally requests deletion; she will verify a written request from the company and complete deletion within 30 days with email confirmation.",
+    "action_items": [
+      "Customer: export leads and activity to CSV first",
+      "Customer: email written request from company address to help@larkline.example",
+      "Tara: verify the request and delete within 30 days, confirm by email"
+    ]
+  }
+}

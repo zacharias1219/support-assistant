@@ -1,0 +1,86 @@
+[
+    {
+        "client_msg_id": "aeffc8ded6153f2fcfb7b66b9f555d5d",
+        "type": "message",
+        "text": "checked inbox-sync logs: dedupe key broke after a mailbox reconnect. fix is out in today's release. the badge was counting the dupes too, it will drop after the next sync",
+        "user": "U0ED8C00C7",
+        "ts": "1784914634.049652",
+        "team": "T0LARK001",
+        "thread_ts": "1784712937.036220",
+        "parent_user_id": "U094C23412",
+        "user_profile": {
+            "avatar_hash": "44c123a289d0",
+            "image_72": "https://avatars.larkline.example/U0ED8C00C7_72.png",
+            "first_name": "Rohan",
+            "real_name": "Rohan Das",
+            "display_name": "Rohan",
+            "team": "T0LARK001",
+            "name": "rohan",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "e494ac56ae19d221346a0a13758183b3",
+        "type": "message",
+        "text": "confirmed on my side, duplicates are gone on your workspace",
+        "user": "U072C6BBE6",
+        "ts": "1784920064.047536",
+        "team": "T0LARK001",
+        "thread_ts": "1784712937.036220",
+        "parent_user_id": "U094C23412",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "c410bbde2e8f525d366fbd101be88a80",
+        "type": "message",
+        "text": "reproduced. bug: retry after a temporary SMTP error charged again instead of reusing the first charge. patched. <@U010FE57FF> needs to credit back the extra ones on copperbridge",
+        "user": "U0ED8C00C7",
+        "ts": "1784925639.103713",
+        "team": "T0LARK001",
+        "thread_ts": "1784802005.000108",
+        "parent_user_id": "U030E42839",
+        "user_profile": {
+            "avatar_hash": "44c123a289d0",
+            "image_72": "https://avatars.larkline.example/U0ED8C00C7_72.png",
+            "first_name": "Rohan",
+            "real_name": "Rohan Das",
+            "display_name": "Rohan",
+            "team": "T0LARK001",
+            "name": "rohan",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "fed8fd92cf233de2668124b5ed8bbaf3",
+        "type": "message",
+        "text": "yes gone, thx",
+        "user": "U094C23412",
+        "ts": "1784932092.118948",
+        "team": "T0LARK001",
+        "thread_ts": "1784712937.036220",
+        "parent_user_id": "U094C23412",
+        "user_profile": {
+            "avatar_hash": "aada0ccfce81",
+            "image_72": "https://avatars.larkline.example/U094C23412_72.png",
+            "first_name": "Lucia",
+            "real_name": "Lucia Dubois",
+            "display_name": "lucia",
+            "team": "T0LARK001",
+            "name": "luciadub70",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

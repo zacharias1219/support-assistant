@@ -1,0 +1,161 @@
+[
+    {
+        "client_msg_id": "361f1e16dc4ed0deee439eacf6d15e01",
+        "type": "message",
+        "text": "hello, my lead say he is replied to my mail but in inbox is nothing. any update? is 2 days",
+        "user": "U030E42839",
+        "ts": "1790642401.383871",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "c0e2830531a8",
+            "image_72": "https://avatars.larkline.example/U030E42839_72.png",
+            "first_name": "Camille",
+            "real_name": "Camille Jansen",
+            "display_name": "camille",
+            "team": "T0LARK001",
+            "name": "camille",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1790642401.383871",
+        "reply_count": 4,
+        "reply_users_count": 3,
+        "latest_reply": "1790828473.823652",
+        "reply_users": [
+            "U072C6BBE6",
+            "U030E42839",
+            "U0ED8C00C7"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1790656227.261862"
+            },
+            {
+                "user": "U030E42839",
+                "ts": "1790665253.293851"
+            },
+            {
+                "user": "U0ED8C00C7",
+                "ts": "1790803270.165176"
+            },
+            {
+                "user": "U030E42839",
+                "ts": "1790828473.823652"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "4f0dba34da69b9dc1f4303e9fe0610c9",
+        "type": "message",
+        "text": "hi camille, sorry. which mailbox did the email go out from, and roughly when did he reply? i'll have rohan check it",
+        "user": "U072C6BBE6",
+        "ts": "1790656227.261862",
+        "team": "T0LARK001",
+        "thread_ts": "1790642401.383871",
+        "parent_user_id": "U030E42839",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "3003c692c54b3bf6fe9ef6478ee5c4e7",
+        "type": "message",
+        "text": "from camille@copperbridge.example. he reply yesterday morning",
+        "user": "U030E42839",
+        "ts": "1790665253.293851",
+        "team": "T0LARK001",
+        "thread_ts": "1790642401.383871",
+        "parent_user_id": "U030E42839",
+        "user_profile": {
+            "avatar_hash": "c0e2830531a8",
+            "image_72": "https://avatars.larkline.example/U030E42839_72.png",
+            "first_name": "Camille",
+            "real_name": "Camille Jansen",
+            "display_name": "camille",
+            "team": "T0LARK001",
+            "name": "camille",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "35e468b985751368750132c04d43cf41",
+        "type": "message",
+        "text": "Hi team, replies aren't showing up in our CRM anymore. in your webhook settings page the last delivery row has a red dot and says Failed (3 attempts). we got nothing since Tuesday. second thing: do replies from our LinkedIn senders show up in the Inbox too or only emails?",
+        "user": "U0B16970AF",
+        "ts": "1790671203.047807",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "2d22b89ef367",
+            "image_72": "https://avatars.larkline.example/U0B16970AF_72.png",
+            "first_name": "Ayesha",
+            "real_name": "Ayesha Fischer",
+            "display_name": "ayesha",
+            "team": "T0LARK001",
+            "name": "ayesha",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1790671203.047807",
+        "reply_count": 3,
+        "reply_users_count": 3,
+        "latest_reply": "1790873486.691242",
+        "reply_users": [
+            "U072C6BBE6",
+            "U0ED8C00C7",
+            "U0B16970AF"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1790678408.535234"
+            },
+            {
+                "user": "U0ED8C00C7",
+                "ts": "1790771449.565057"
+            },
+            {
+                "user": "U0B16970AF",
+                "ts": "1790873486.691242"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "47d19b2b343f9c0e53a7f50f9d98e62a",
+        "type": "message",
+        "text": "hi Ayesha, let me have <@U0ED8C00C7> look at the delivery log for your webhook. on the inbox part: replies from all your senders appear in Inbox, emails and LinkedIn, and mailboxes sync every 5 minutes.",
+        "user": "U072C6BBE6",
+        "ts": "1790678408.535234",
+        "team": "T0LARK001",
+        "thread_ts": "1790671203.047807",
+        "parent_user_id": "U0B16970AF",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

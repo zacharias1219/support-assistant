@@ -1,0 +1,23 @@
+[
+    {
+        "client_msg_id": "25dc29c84762a7339dae44267f75c054",
+        "type": "message",
+        "text": "Hello, just checking, the client workspace is still on its own invoice on our side, any news please?",
+        "user": "U0A1E0068C",
+        "ts": "1782630128.589993",
+        "team": "T0LARK001",
+        "thread_ts": "1782126001.922442",
+        "parent_user_id": "U0A1E0068C",
+        "user_profile": {
+            "avatar_hash": "f042d8520e6b",
+            "image_72": "https://avatars.larkline.example/U0A1E0068C_72.png",
+            "first_name": "Hanna",
+            "real_name": "Hanna Rahman",
+            "display_name": "hanna",
+            "team": "T0LARK001",
+            "name": "hanna",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

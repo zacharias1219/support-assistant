@@ -1,0 +1,77 @@
+[
+    {
+        "client_msg_id": "66a56036d92f4cda633574ab57fdaa3a",
+        "type": "message",
+        "text": "hi from halcyonbridge, our growth account is not working?? my cofounder is trying to add his teammate and the invite wont go through, says something about limit. we need 3 more people on it",
+        "user": "U01E769054",
+        "ts": "1785322843.901518",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "d83fadd0351a",
+            "image_72": "https://avatars.larkline.example/U01E769054_72.png",
+            "first_name": "Niko",
+            "real_name": "Niko Marchetti",
+            "display_name": "niko",
+            "team": "T0LARK001",
+            "name": "niko",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1785322843.901518",
+        "reply_count": 5,
+        "reply_users_count": 3,
+        "latest_reply": "1785444826.176887",
+        "reply_users": [
+            "U072C6BBE6",
+            "U010FE57FF",
+            "U01E769054"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1785330057.019016"
+            },
+            {
+                "user": "U010FE57FF",
+                "ts": "1785423112.421802"
+            },
+            {
+                "user": "U01E769054",
+                "ts": "1785428533.779571"
+            },
+            {
+                "user": "U010FE57FF",
+                "ts": "1785442972.825230"
+            },
+            {
+                "user": "U01E769054",
+                "ts": "1785444826.176887"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "c3640f34dd6bbb7f6409f29a6015d0bf",
+        "type": "message",
+        "text": "hi niko. sounds like you hit the 5 seats included in Growth. <@U010FE57FF> can tell you the extras",
+        "user": "U072C6BBE6",
+        "ts": "1785330057.019016",
+        "team": "T0LARK001",
+        "thread_ts": "1785322843.901518",
+        "parent_user_id": "U01E769054",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

@@ -1,0 +1,23 @@
+[
+    {
+        "client_msg_id": "649b6ead02784c3d3b149d15579b6338",
+        "type": "message",
+        "text": "ok understood, thanks for the clear answer. will test the invite with note",
+        "user": "U077655D73",
+        "ts": "1785724960.957160",
+        "team": "T0LARK001",
+        "thread_ts": "1785486003.424303",
+        "parent_user_id": "U077655D73",
+        "user_profile": {
+            "avatar_hash": "abfbf65c2d98",
+            "image_72": "https://avatars.larkline.example/U077655D73_72.png",
+            "first_name": "Naledi",
+            "real_name": "Naledi Pillai",
+            "display_name": "naledi",
+            "team": "T0LARK001",
+            "name": "naledipillai",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

@@ -1,0 +1,89 @@
+[
+    {
+        "client_msg_id": "b74b6edd289d854d82f4b4e3b02def34",
+        "type": "message",
+        "text": "hi cant invite ana.osei@corvidbridge.example to the workspace says seat limit 2/2, we are starter. how many seats we get?? also where do i change the company name on the invoce its old name, call me if easier +1-555-0142",
+        "user": "U08EF35F89",
+        "ts": "1786092053.702853",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "077acc07ff2f",
+            "image_72": "https://avatars.larkline.example/U08EF35F89_72.png",
+            "first_name": "Isak",
+            "real_name": "Isak Chukwu",
+            "display_name": "isak",
+            "team": "T0LARK001",
+            "name": "isak",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1786092053.702853",
+        "reply_count": 3,
+        "reply_users_count": 2,
+        "latest_reply": "1786232558.845329",
+        "reply_users": [
+            "U072C6BBE6",
+            "U08EF35F89"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1786098710.396648"
+            },
+            {
+                "user": "U072C6BBE6",
+                "ts": "1786118516.155485"
+            },
+            {
+                "user": "U08EF35F89",
+                "ts": "1786232558.845329"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "9d10b4b6c787d454373ddd2d95c25652",
+        "type": "message",
+        "text": "hi Isak, let me ask <@U03D9BD474> about the seats, will be back",
+        "user": "U072C6BBE6",
+        "ts": "1786098710.396648",
+        "team": "T0LARK001",
+        "thread_ts": "1786092053.702853",
+        "parent_user_id": "U08EF35F89",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "bf0f91a92a75ca5b6493667fdd4eb18b",
+        "type": "message",
+        "text": "ok checked the plan page, Starter includes 3 seats so you should be able to add Ana. try removing the pending invite and sending it again, sometimes the counter is stale. and company name is Settings > Billing > Company details.",
+        "user": "U072C6BBE6",
+        "ts": "1786118516.155485",
+        "team": "T0LARK001",
+        "thread_ts": "1786092053.702853",
+        "parent_user_id": "U08EF35F89",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

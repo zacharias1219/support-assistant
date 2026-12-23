@@ -1,0 +1,118 @@
+[
+    {
+        "client_msg_id": "e3a3a6971a2caac3f7ca2939ba95feab",
+        "type": "message",
+        "text": "hi we need 3 more seats on growth, pls",
+        "user": "U05CE0FC76",
+        "ts": "1783415440.737098",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "c66b1c921dea",
+            "image_72": "https://avatars.larkline.example/U05CE0FC76_72.png",
+            "first_name": "Clara",
+            "real_name": "Clara Rossi",
+            "display_name": "clara",
+            "team": "T0LARK001",
+            "name": "clararossi",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1783415440.737098",
+        "reply_count": 4,
+        "reply_users_count": 2,
+        "latest_reply": "1783675971.756721",
+        "reply_users": [
+            "U05CE0FC76",
+            "U010FE57FF"
+        ],
+        "replies": [
+            {
+                "user": "U05CE0FC76",
+                "ts": "1783601469.487473"
+            },
+            {
+                "user": "U010FE57FF",
+                "ts": "1783637518.137442"
+            },
+            {
+                "user": "U05CE0FC76",
+                "ts": "1783657927.974533"
+            },
+            {
+                "user": "U010FE57FF",
+                "ts": "1783675971.756721"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "0774621fd2323813b0b1f0a733c86830",
+        "type": "message",
+        "text": "Hello, my campaign Larchpath Q3 is status Running since 5 days but no email is going. I dont understand why. Please help",
+        "user": "U0B162C4C9",
+        "ts": "1783422622.291408",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "3981c1d41823",
+            "image_72": "https://avatars.larkline.example/U0B162C4C9_72.png",
+            "first_name": "Rhea",
+            "real_name": "Rhea Kowalski",
+            "display_name": "rhea",
+            "team": "T0LARK001",
+            "name": "rhea",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1783422622.291408",
+        "reply_count": 3,
+        "reply_users_count": 3,
+        "latest_reply": "1783591354.426560",
+        "reply_users": [
+            "U072C6BBE6",
+            "U0ED8C00C7",
+            "U0B162C4C9"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1783428073.812629"
+            },
+            {
+                "user": "U0ED8C00C7",
+                "ts": "1783584099.858131"
+            },
+            {
+                "user": "U0B162C4C9",
+                "ts": "1783591354.426560"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "e92378926c6e80cba2088351b361136a",
+        "type": "message",
+        "text": "hi rhea, running but nothing sent is usually a limit or a sender thing. <@U0ED8C00C7> can you check the campaign events?",
+        "user": "U072C6BBE6",
+        "ts": "1783428073.812629",
+        "team": "T0LARK001",
+        "thread_ts": "1783422622.291408",
+        "parent_user_id": "U0B162C4C9",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

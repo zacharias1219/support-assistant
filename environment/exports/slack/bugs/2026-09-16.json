@@ -1,0 +1,23 @@
+[
+    {
+        "client_msg_id": "f266ee02a9060b9f12e1da950c7abbc8",
+        "type": "message",
+        "text": "still 404 when i tried the one in the test email i sent yesterday",
+        "user": "U054753B43",
+        "ts": "1789597648.547184",
+        "team": "T0LARK001",
+        "thread_ts": "1789377030.676446",
+        "parent_user_id": "U054753B43",
+        "user_profile": {
+            "avatar_hash": "d7720750364e",
+            "image_72": "https://avatars.larkline.example/U054753B43_72.png",
+            "first_name": "Clara",
+            "real_name": "Clara Obi",
+            "display_name": "clara",
+            "team": "T0LARK001",
+            "name": "clara",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]
