@@ -9,7 +9,7 @@
     "non_goals": [],
     "trust_boundary": "local repository",
     "created_at": "2026-12-23T11:09:52.201Z",
-    "updated_at": "2026-12-23T14:16:01.043Z"
+    "updated_at": "2026-12-23T14:25:33.965Z"
   },
   "policy": {
     "ponytail": "full",
@@ -25,9 +25,9 @@
   "lifecycle": {
     "phase": "build",
     "status": "active",
-    "active_task": "V1-T9b",
+    "active_task": "V1-T7b",
     "blocker": null,
-    "next_action": "See it: a table of right, partly, not sure, wrong and harmful, with every harmful answer in full"
+    "next_action": "See it: open the trace in Langfuse; a pasted email and phone show as [email] and [phone]"
   },
   "commands": {},
   "workflow": {
@@ -5084,7 +5084,7 @@
     {
       "id": "V1-T7b",
       "outcome": "Every draft has a masked trace with time, tokens, cost and cards for each stage",
-      "state": "queued",
+      "state": "active",
       "risk": "medium",
       "owner": null,
       "scope": [
@@ -5118,11 +5118,11 @@
           "mandatory": true,
           "status": "pass",
           "evidence": {
-            "path": ".genesis/evidence/V1-T7b-trace-a4d95b13-80ee-46cc-a048-6ef51ed5f0ea.json",
-            "hash": "985936a6bb46c7f71c4c1b363d33e12899e4b5377988230bba860b0c66904bfc",
-            "source_hash": "79ee2d1055adbd1a83a02262d1cc1f0c9239e00d698759baa31bdca5f31d774f",
+            "path": ".genesis/evidence/V1-T7b-trace-200842e8-8789-442b-9517-7b77d3f7a179.json",
+            "hash": "dc9f14b9a8b92b996d2e48b6c1997ed22c6026037beaefb80043fca760e2538d",
+            "source_hash": "0221bc763d755cade00e13a6d4eb69f30fdcbab66b4e25e724e4488549173f2c",
             "config_hash": "1283d6a03a4a5a881e6a854adbb058ce468f6d0698a5abdfda7f362c6356caf1",
-            "observed_at": "2026-12-23T14:10:28.229Z"
+            "observed_at": "2026-12-23T14:25:31.383Z"
           }
         },
         {
@@ -5130,8 +5130,14 @@
           "kind": "review",
           "command": "",
           "mandatory": true,
-          "status": "pending",
-          "evidence": null
+          "status": "pass",
+          "evidence": {
+            "path": ".genesis/evidence/V1-T7b-independent-review-f1b79d46-9c8d-4123-8897-443112e9b0ec.json",
+            "hash": "81076fa77c7be26532320aca6e968c578481a92d58dfd79859a28aa77f248848",
+            "source_hash": "0221bc763d755cade00e13a6d4eb69f30fdcbab66b4e25e724e4488549173f2c",
+            "config_hash": "1283d6a03a4a5a881e6a854adbb058ce468f6d0698a5abdfda7f362c6356caf1",
+            "observed_at": "2026-12-23T14:25:33.756Z"
+          }
         }
       ],
       "next_action": "See it: open the trace in Langfuse; a pasted email and phone show as [email] and [phone]",
@@ -6050,7 +6056,7 @@
     {
       "id": "V1-T9b",
       "outcome": "One command scores the app on the held-out 50, plain checks first and then a judge, and can resume after a daily limit",
-      "state": "active",
+      "state": "queued",
       "risk": "medium",
       "owner": null,
       "scope": [
@@ -7240,6 +7246,33 @@
       "human": null,
       "reason": null,
       "revision": null
+    },
+    {
+      "id": "2524be3e-7f41-4118-890d-825bf82de652",
+      "at": "2026-12-23T14:25:18.310Z",
+      "action": "requeue",
+      "task": "V1-T9b",
+      "human": null,
+      "reason": "Waits for Richard's permission to use the held-out messages",
+      "revision": null
+    },
+    {
+      "id": "9b0c29a7-6cf9-4780-b901-284f1877f52c",
+      "at": "2026-12-23T14:25:20.375Z",
+      "action": "resume",
+      "task": "V1-T7b",
+      "human": null,
+      "reason": null,
+      "revision": null
+    },
+    {
+      "id": "f1b79d46-9c8d-4123-8897-443112e9b0ec",
+      "at": "2026-12-23T14:25:33.756Z",
+      "action": "approve",
+      "task": "V1-T7b",
+      "human": "Richard",
+      "reason": "Chose \"Approve task 7\" on the card \"Approve task 7, once you have seen a trace in Langfuse?\" (2026-12-23)",
+      "revision": null
     }
   ],
   "attempts": [
@@ -7662,6 +7695,34 @@
       "cost": null,
       "stop_reason": null,
       "ended_at": "2026-12-23T14:15:36.865Z"
+    },
+    {
+      "id": "200842e8-8789-442b-9517-7b77d3f7a179",
+      "task": "V1-T7b",
+      "kind": "gate",
+      "command": "python -m pytest -q tests/test_trace.py",
+      "timeout": 120000,
+      "authorization": null,
+      "pid": 22191,
+      "child_pid": 22955,
+      "started_at": "2026-12-23T14:25:22.640Z",
+      "status": "passed",
+      "before_hash": "0221bc763d755cade00e13a6d4eb69f30fdcbab66b4e25e724e4488549173f2c",
+      "config_hash": "1283d6a03a4a5a881e6a854adbb058ce468f6d0698a5abdfda7f362c6356caf1",
+      "environment": {
+        "node": "v22.24.0",
+        "platform": "linux",
+        "arch": "x64",
+        "verifier": "1adde5ccac938552d9c999ec62ea00f0277b3842bc4a48f005fb9424b6e6a40e",
+        "variables": {
+          "LANGFUSE_SECRET_KEY": "5a42f60a790863f8c06e57327bf7116900a94dc23154b1e785a0b734d7afaf74",
+          "LANGFUSE_PUBLIC_KEY": "5a42f60a790863f8c06e57327bf7116900a94dc23154b1e785a0b734d7afaf74",
+          "LANGFUSE_BASE_URL": "5a42f60a790863f8c06e57327bf7116900a94dc23154b1e785a0b734d7afaf74"
+        }
+      },
+      "cost": null,
+      "stop_reason": null,
+      "ended_at": "2026-12-23T14:25:31.383Z"
     }
   ],
   "authorizations": [],

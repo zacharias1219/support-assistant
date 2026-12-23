@@ -150,3 +150,6 @@ I rejected:    counting a right but "not sure" draft as answered. The goal is a 
 Still unsure:  one practice draft that compared the plans failed twice, because $349 had no citation. The rule is
                working as written, but it may cost right answers. The 50 will tell.
 Waits for:     Richard's permission to use heldout.jsonl in full.
+
+## 2026-12-23 · V1-T7 · review
+Decision:      Richard approved task 7 on the card that asked them to look at a trace in Langfuse first.

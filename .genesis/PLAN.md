@@ -194,10 +194,10 @@
 
 ### V1-T7b — Every draft has a masked trace with time, tokens, cost and cards for each stage
 
-- state/risk: queued / medium
+- state/risk: active / medium
 - requirements: NFR-3, NFR-4, AC-7
 - scope: app, tests, README.md, requirements.txt, requirements-dev.txt, build-log.md
-- gates: trace: python -m pytest -q tests/test_trace.py, independent-review: pending
+- gates: trace: python -m pytest -q tests/test_trace.py, independent-review: pass
 - next: See it: open the trace in Langfuse; a pasted email and phone show as [email] and [phone]
 
 ### V1-T8b — Conversations and feedback are saved, and a follow-up uses the earlier messages
@@ -210,7 +210,7 @@
 
 ### V1-T9b — One command scores the app on the held-out 50, plain checks first and then a judge, and can resume after a daily limit
 
-- state/risk: active / medium
+- state/risk: queued / medium
 - requirements: AC-10
 - scope: evals, tests, README.md, requirements.txt, requirements-dev.txt, build-log.md
 - gates: eval: python -m evals.run --require-complete, independent-review: pending
