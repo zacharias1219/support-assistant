@@ -55,3 +55,9 @@ Decision:      one shared passcode; the login cookie is derived from it, so chan
 Why:           no user accounts in V1, and nothing extra to store.
 I rejected:    a session store and a second secret.
 Still unsure:  memory. The app used 286 MB here with the model loaded; Railway's free plan gives 512 MB.
+
+## 2026-12-23 · V1-T1, V1-T2 · plan change and container
+Decision:      Richard let every task change the README, package lists and build log. V1-1 to V1-9 became V1-T1 to V1-T9.
+Why:           Genesis has no way to edit a task, so the old ones are marked rejected; outcomes and checks are the same.
+I rejected:    editing Genesis's own state file by hand.
+Still unsure:  nothing.

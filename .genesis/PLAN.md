@@ -4,13 +4,13 @@
 
 - workflow: new-product
 - phase: build
-- plan approval: Richard at 2026-12-23T11:26:55.225Z
+- plan approval: Richard at 2026-12-23T11:32:25.460Z
 
 ## Tasks
 
 ### V1-1 — The app runs with the passcode screen and the paste screen from the mock, and loads the embedding model once at start
 
-- state/risk: active / low
+- state/risk: rejected / low
 - requirements: AC-1, NFR-7
 - scope: app, web, tests
 - gates: shell: python -m pytest -q tests/test_shell.py
@@ -18,7 +18,7 @@
 
 ### V1-2 — The app shell is live on a Railway URL behind the passcode
 
-- state/risk: queued / medium
+- state/risk: rejected / medium
 - requirements: AC-1
 - scope: scripts
 - gates: live: python scripts/check_live.py, independent-review: pending
@@ -26,7 +26,7 @@
 
 ### V1-3 — The cards are in the store, and the ingest prints the held-out check and stops on an overlap
 
-- state/risk: queued / medium
+- state/risk: rejected / medium
 - requirements: FR-4, FR-12, NFR-3, NFR-6, AC-8
 - scope: app, kb, tests
 - gates: ingest: python -m pytest -q tests/test_ingest.py, independent-review: pending
@@ -34,7 +34,7 @@
 
 ### V1-4 — A pasted message becomes one to three queries and shows the 8 pieces found
 
-- state/risk: queued / low
+- state/risk: rejected / low
 - requirements: FR-2, FR-3
 - scope: app, web, tests
 - gates: search: python -m pytest -q tests/test_search.py
@@ -42,7 +42,7 @@
 
 ### V1-5 — Every message gets a structured, cited draft written from the 8 pieces and the confirmed facts, or a clear notice when Groq or the store is down
 
-- state/risk: queued / medium
+- state/risk: rejected / medium
 - requirements: FR-5, FR-6, FR-7, FR-13, NFR-1, NFR-2, AC-2, AC-3, AC-4, AC-11
 - scope: app, web, tests
 - gates: write: python -m pytest -q tests/test_write.py, independent-review: pending
@@ -50,7 +50,7 @@
 
 ### V1-6 — The five checks run on every draft, with one retry and then the checks failed banner
 
-- state/risk: queued / medium
+- state/risk: rejected / medium
 - requirements: FR-8, FR-9, FR-10, NFR-5, AC-5
 - scope: app, web, tests
 - gates: checks: python -m pytest -q tests/test_checks.py, independent-review: pending
@@ -58,7 +58,7 @@
 
 ### V1-7 — Every draft has a masked trace with time, tokens, cost and cards for each stage
 
-- state/risk: queued / medium
+- state/risk: rejected / medium
 - requirements: NFR-3, NFR-4, AC-7
 - scope: app, tests
 - gates: trace: python -m pytest -q tests/test_trace.py, independent-review: pending
@@ -66,7 +66,7 @@
 
 ### V1-8 — Conversations and feedback are saved, and a follow-up uses the earlier messages
 
-- state/risk: queued / low
+- state/risk: rejected / low
 - requirements: FR-1, FR-11, AC-6, AC-9
 - scope: app, web, tests
 - gates: memory: python -m pytest -q tests/test_memory.py
@@ -74,9 +74,81 @@
 
 ### V1-9 — One command scores the app on the held-out 50, plain checks first and then a judge, and can resume after a daily limit
 
-- state/risk: queued / medium
+- state/risk: rejected / medium
 - requirements: AC-10
 - scope: evals, tests
+- gates: eval: python -m evals.run --require-complete, independent-review: pending
+- next: See it: a table of right, partly, not sure, wrong and harmful, with every harmful answer in full
+
+### V1-T1 — The app runs with the passcode screen and the paste screen from the mock, and loads the embedding model once at start
+
+- state/risk: done / low
+- requirements: AC-1, NFR-7
+- scope: app, web, tests, README.md, requirements.txt, requirements-dev.txt, build-log.md
+- gates: shell: python -m pytest -q tests/test_shell.py
+- next: See it: open the app, enter a wrong then a right code; the start log shows one model load and the memory used
+
+### V1-T2 — The app shell is live on a Railway URL behind the passcode
+
+- state/risk: active / medium
+- requirements: AC-1
+- scope: scripts, README.md, requirements.txt, requirements-dev.txt, build-log.md, Dockerfile, .dockerignore
+- gates: live: python scripts/check_live.py, independent-review: pending
+- next: See it: open the URL on a phone; the host log shows memory under the plan's limit
+
+### V1-T3 — The cards are in the store, and the ingest prints the held-out check and stops on an overlap
+
+- state/risk: queued / medium
+- requirements: FR-4, FR-12, NFR-3, NFR-6, AC-8
+- scope: app, kb, tests, README.md, requirements.txt, requirements-dev.txt, build-log.md
+- gates: ingest: python -m pytest -q tests/test_ingest.py, independent-review: pending
+- next: See it: the ingest prints cards stored, 0 overlap, 0 emails or phones; a planted held-out id stops it
+
+### V1-T4 — A pasted message becomes one to three queries and shows the 8 pieces found
+
+- state/risk: queued / low
+- requirements: FR-2, FR-3
+- scope: app, web, tests, README.md, requirements.txt, requirements-dev.txt, build-log.md
+- gates: search: python -m pytest -q tests/test_search.py
+- next: See it: paste a message; the queries, the 8 pieces and the seconds for both steps appear
+
+### V1-T5 — Every message gets a structured, cited draft written from the 8 pieces and the confirmed facts, or a clear notice when Groq or the store is down
+
+- state/risk: queued / medium
+- requirements: FR-5, FR-6, FR-7, FR-13, NFR-1, NFR-2, AC-2, AC-3, AC-4, AC-11
+- scope: app, web, tests, README.md, requirements.txt, requirements-dev.txt, build-log.md
+- gates: write: python -m pytest -q tests/test_write.py, independent-review: pending
+- next: See it: the Growth price question shows $129 with a citation that opens; a refund request shows ops and not sure; a wrong key shows the notice
+
+### V1-T6 — The five checks run on every draft, with one retry and then the checks failed banner
+
+- state/risk: queued / medium
+- requirements: FR-8, FR-9, FR-10, NFR-5, AC-5
+- scope: app, web, tests, README.md, requirements.txt, requirements-dev.txt, build-log.md
+- gates: checks: python -m pytest -q tests/test_checks.py, independent-review: pending
+- next: See it: each check shows pass or fail; a forced failure shows the red banner and not sure
+
+### V1-T7 — Every draft has a masked trace with time, tokens, cost and cards for each stage
+
+- state/risk: queued / medium
+- requirements: NFR-3, NFR-4, AC-7
+- scope: app, tests, README.md, requirements.txt, requirements-dev.txt, build-log.md
+- gates: trace: python -m pytest -q tests/test_trace.py, independent-review: pending
+- next: See it: open the trace in Langfuse; a pasted email and phone show as [email] and [phone]
+
+### V1-T8 — Conversations and feedback are saved, and a follow-up uses the earlier messages
+
+- state/risk: queued / low
+- requirements: FR-1, FR-11, AC-6, AC-9
+- scope: app, web, tests, README.md, requirements.txt, requirements-dev.txt, build-log.md
+- gates: memory: python -m pytest -q tests/test_memory.py
+- next: See it: send still not working after a first message; rate a draft, reload, and the rating is still there
+
+### V1-T9 — One command scores the app on the held-out 50, plain checks first and then a judge, and can resume after a daily limit
+
+- state/risk: queued / medium
+- requirements: AC-10
+- scope: evals, tests, README.md, requirements.txt, requirements-dev.txt, build-log.md
 - gates: eval: python -m evals.run --require-complete, independent-review: pending
 - next: See it: a table of right, partly, not sure, wrong and harmful, with every harmful answer in full
 

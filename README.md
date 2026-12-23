@@ -21,3 +21,8 @@ Put a long passcode of your own in `.env` as `APP_PASSCODE=...`; the file is nev
 
 Open http://localhost:8000. The first start downloads the embedding model, about 67 MB.
 To run the tests, build `web` first, then `.venv/bin/python -m pytest`.
+
+## Put it online
+
+Railway builds the Dockerfile in this folder. Set `APP_PASSCODE` in the service's Variables, never in the code.
+Then check the live site: `LIVE_URL=https://... .venv/bin/python scripts/check_live.py`
