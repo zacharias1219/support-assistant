@@ -1,24 +1,28 @@
-import { useRef, useState } from 'react'
-import { Pieces, type Found } from '@/components/pieces'
+import { useEffect, useRef, useState } from 'react'
+import { DraftCard } from '@/components/draft-card'
+import { Pieces } from '@/components/pieces'
 import { Button } from '@/components/ui/button'
 import { Textarea } from '@/components/ui/textarea'
+import { requestDraft, type Result } from '@/lib'
 
-const NO_ANSWER = 'The app did not answer. Your message is still here, so try again.'
+const MINUTE_LIMIT = 120 // Groq's minute limit clears within this many seconds; a longer wait is the day limit
 
 export function PasteScreen({ onClosed }: { onClosed: () => void }) {
   const [message, setMessage] = useState('')
   const [notice, setNotice] = useState('')
   const [error, setError] = useState('')
   const [busy, setBusy] = useState(false)
-  const [found, setFound] = useState<Found | null>(null)
+  const [result, setResult] = useState<Result | null>(null)
   const latest = useRef(0) // an answer that arrives after "New conversation" is dropped
+
+  useEffect(() => () => void latest.current++, [])
 
   function reset() {
     latest.current++
     setNotice('')
     setError('')
     setBusy(false)
-    setFound(null)
+    setResult(null)
   }
 
   async function send() {
@@ -26,27 +30,29 @@ export function PasteScreen({ onClosed }: { onClosed: () => void }) {
     if (!message.trim()) return setNotice('Paste a message first.')
     const run = latest.current
     setBusy(true)
-    let result: Found | null = null
-    let problem = ''
-    try {
-      const r = await fetch('/api/pieces', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ message }),
-      })
-      if (r.status === 401) return onClosed()
-      if (r.ok) result = await r.json()
-      else if (r.status === 503) problem = (await r.json()).detail
-      else if (r.status === 422) problem = 'This message is too long. Paste at most 10,000 characters.'
-      else problem = NO_ANSWER
-    } catch {
-      problem = NO_ANSWER
-    }
+    setNotice('Drafting a reply.')
+    let answer = await requestDraft(message)
     if (run !== latest.current) return
+    if (answer !== 'closed' && 'wait' in answer && answer.wait <= MINUTE_LIMIT) {
+      for (let left = answer.wait; left > 0; left--) {
+        setNotice(`Waiting for Groq's limit, ${left} s. Then it tries once more.`)
+        await new Promise((done) => setTimeout(done, 1000))
+        if (run !== latest.current) return
+      }
+      setNotice('Drafting a reply.')
+      answer = await requestDraft(message)
+      if (run !== latest.current) return
+    }
     setBusy(false)
-    setFound(result)
-    setError(problem)
-    if (result) setNotice('Writing the draft is not built yet. The pieces found are listed under “Why this answer”.')
+    setNotice('')
+    if (answer === 'closed') onClosed()
+    else if ('result' in answer) setResult(answer.result)
+    else if ('problem' in answer) setError(answer.problem)
+    else if (answer.wait <= MINUTE_LIMIT) setError('Groq is still at its limit. Your message is still here, so try again in a minute.')
+    else {
+      const back = new Date(Date.now() + answer.wait * 1000).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })
+      setError(`Today's drafts are used up. They return at about ${back}. Your message is still here.`)
+    }
   }
 
   return (
@@ -82,6 +88,7 @@ export function PasteScreen({ onClosed }: { onClosed: () => void }) {
           <p role="status" className="text-muted-foreground">
             {notice}
           </p>
+          {result && <DraftCard result={result} />}
           {error && (
             <p role="alert" className="rounded-md border border-destructive px-4 py-3 text-destructive">
               {error}
@@ -90,7 +97,7 @@ export function PasteScreen({ onClosed }: { onClosed: () => void }) {
         </main>
         <aside className="min-w-0 bg-secondary p-5">
           <h2 className="mb-2 font-semibold">Why this answer</h2>
-          <Pieces found={found} busy={busy} />
+          <Pieces result={result} busy={busy} />
         </aside>
       </div>
     </div>

@@ -17,6 +17,11 @@
   --destructive: light-dark(#b3260c, #ff9a82);
   --border: light-dark(#dddbd3, #3a3933);
   --input: var(--border);
+  --good: light-dark(#e7f5ec, #173524);
+  --good-foreground: light-dark(#176b3a, #7fd6a1);
+  --warn: light-dark(#fff0eb, #43201a);
+  --warn-foreground: light-dark(#b3260c, #ff9a82);
+  --highlight: light-dark(#ffe89a, #6b5510);
   --ring: light-dark(#1d4fb8, #9dbcff);
 }
 
@@ -36,6 +41,11 @@
   --color-destructive: var(--destructive);
   --color-border: var(--border);
   --color-input: var(--input);
+  --color-good: var(--good);
+  --color-good-foreground: var(--good-foreground);
+  --color-warn: var(--warn);
+  --color-warn-foreground: var(--warn-foreground);
+  --color-highlight: var(--highlight);
   --color-ring: var(--ring);
 }
 

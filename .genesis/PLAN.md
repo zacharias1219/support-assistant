@@ -162,10 +162,10 @@
 
 ### V1-T3b — The cards are in the store, and the ingest prints the held-out check and stops on an overlap
 
-- state/risk: active / medium
+- state/risk: done / medium
 - requirements: FR-4, FR-12, NFR-3, NFR-6, AC-8
 - scope: app, kb, tests, README.md, requirements.txt, requirements-dev.txt, build-log.md
-- gates: ingest: python -m pytest -q tests/test_ingest.py, independent-review: pending
+- gates: ingest: python -m pytest -q tests/test_ingest.py, independent-review: pass
 - next: Richard: load the cards into Tiger Data with python -m app.ingest, then review
 
 ### V1-T4b — A pasted message becomes one to three queries and shows the 8 pieces found
@@ -178,7 +178,7 @@
 
 ### V1-T5b — Every message gets a structured, cited draft written from the 8 pieces and the confirmed facts, or a clear notice when Groq or the store is down
 
-- state/risk: queued / medium
+- state/risk: active / medium
 - requirements: FR-5, FR-6, FR-7, FR-13, NFR-1, NFR-2, AC-2, AC-3, AC-4, AC-11
 - scope: app, web, tests, README.md, requirements.txt, requirements-dev.txt, build-log.md
 - gates: write: python -m pytest -q tests/test_write.py, independent-review: pending

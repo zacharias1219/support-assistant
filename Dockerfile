@@ -12,6 +12,7 @@ ENV FASTEMBED_CACHE_PATH=/srv/models PYTHONUNBUFFERED=1
 COPY requirements.txt ./
 RUN pip install --no-cache-dir -r requirements.txt
 COPY app/ app/
+COPY kb/facts.md kb/
 # Download the model while building, so a restart does not wait for it.
 RUN python -c "from app import embedding; embedding.load()"
 COPY --from=web /web/dist web/dist

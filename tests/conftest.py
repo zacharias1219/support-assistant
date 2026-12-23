@@ -1,0 +1,102 @@
+"""Shared fakes. conn needs DATABASE_URL and works in a schema of its own, so real cards are never touched."""
+
+import json
+
+import httpx
+import numpy as np
+import pytest
+from fastapi.testclient import TestClient
+
+from app import db, embedding, ingest, llm, main
+
+
+class FakeModel:
+    """Two directions: texts about billing, and everything else."""
+
+    def __init__(self, *_):
+        pass
+
+    def passage_embed(self, texts):
+        vectors = np.zeros((len(texts), embedding.DIMENSION), dtype=np.float32)
+        for vector, text in zip(vectors, texts):
+            vector[0 if "invoice" in text or "charged" in text else 1] = 1
+        return list(vectors)
+
+    query_embed = passage_embed
+
+
+def card(id, text, **changes):
+    return {"id": id, "kind": "doc", "source": f"docs/{id}.md", "date": None, "text": text, "stale": [], **changes}
+
+
+CARDS = [
+    card("invoice", "Your invoice is emailed on the first of the month."),
+    card("spf", "Error 550 5.7.26 means SPF is missing.", date="2026-06-01"),
+    *[card(f"other-{n}", f"Filler page number {n} on campaigns.") for n in range(12)],
+]
+
+
+@pytest.fixture
+def conn(monkeypatch):
+    db.create_extension()
+    real_connect = db.connect
+
+    def connect():
+        c = real_connect()
+        c.execute("SET search_path TO search_test, public")
+        c.commit()
+        return c
+
+    with real_connect() as c:
+        c.execute("DROP SCHEMA IF EXISTS search_test CASCADE")
+        c.execute("CREATE SCHEMA search_test")
+    with connect() as c:
+        ingest.ingest(CARDS, c, FakeModel())
+    monkeypatch.setattr(db, "connect", connect)
+    with connect() as c:
+        yield c
+    with real_connect() as c:
+        c.execute("DROP SCHEMA search_test CASCADE")
+
+
+@pytest.fixture
+def groq(monkeypatch):
+    """Answers like Groq. Set reply (understand) or draft (write) to a dict, a string or a status code."""
+
+    class Groq:
+        reply = {"queries": ["a query"]}
+        draft = {
+            "reply": "SPF is missing.",
+            "note": "Check the domain.",
+            "needs": "kb",
+            "confidence": "high",
+            "citations": [{"id": "spf", "quote": "SPF is missing"}],
+        }
+        retry_after = "20"
+        sent = None
+
+    def post(url, **kwargs):
+        Groq.sent = kwargs["json"]
+        answer = Groq.draft if Groq.sent["model"] == llm.WRITE_MODEL else Groq.reply
+        if isinstance(answer, int):
+            headers = {"retry-after": Groq.retry_after} if answer == 429 else {}
+            return httpx.Response(answer, headers=headers, request=httpx.Request("POST", url))
+        content = answer if isinstance(answer, str) else json.dumps(answer)
+        body = {
+            "choices": [{"message": {"content": content}}],
+            "usage": {"prompt_tokens": 160, "completion_tokens": 40},
+        }
+        return httpx.Response(200, json=body, request=httpx.Request("POST", url))
+
+    monkeypatch.setattr(llm.httpx, "post", post)
+    monkeypatch.setenv("GROQ_API_KEY", "test")
+    return Groq
+
+
+@pytest.fixture
+def client(monkeypatch):
+    monkeypatch.setattr(embedding, "TextEmbedding", FakeModel)
+    monkeypatch.setenv("APP_PASSCODE", "code")
+    with TestClient(main.app) as c:
+        c.post("/api/login", json={"passcode": "code"})
+        yield c

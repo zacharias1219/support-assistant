@@ -1,14 +1,31 @@
 import json
+import math
 import os
 
 import httpx
 
 URL = "https://api.groq.com/openai/v1/chat/completions"
 UNDERSTAND_MODEL = "openai/gpt-oss-20b"
+WRITE_MODEL = "openai/gpt-oss-120b"
+# Dollars per million tokens, in and out. https://console.groq.com/docs/models, 2026-12-23
+PRICES = {UNDERSTAND_MODEL: (0.17, 0.36), WRITE_MODEL: (0.33, 0.71)}
 
 
 class Unavailable(Exception):
     """The model did not give a usable answer."""
+
+
+class RateLimited(Unavailable):
+    """Groq's minute or day limit is used up."""
+
+    def __init__(self, seconds: int):
+        super().__init__(f"HTTP 429, free again in {seconds} s")
+        self.seconds = seconds
+
+
+def cost(model: str, usage: dict) -> float:
+    price_in, price_out = PRICES[model]
+    return (usage["in"] * price_in + usage["out"] * price_out) / 1_000_000
 
 
 def complete_json(model: str, system: str, user: str, max_tokens: int) -> tuple[dict, dict]:
@@ -30,6 +47,8 @@ def complete_json(model: str, system: str, user: str, max_tokens: int) -> tuple[
             },
             timeout=20,
         )
+        if response.status_code == 429:
+            raise RateLimited(math.ceil(float(response.headers.get("retry-after", 60))))
         response.raise_for_status()
         body = response.json()
         answer = json.loads(body["choices"][0]["message"]["content"])

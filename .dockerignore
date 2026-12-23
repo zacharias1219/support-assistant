@@ -1,6 +1,7 @@
 *
 !requirements.txt
 !app/
+!kb/facts.md
 !web/
 **/__pycache__/
 web/node_modules/

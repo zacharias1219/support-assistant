@@ -12,9 +12,10 @@ from fastapi.responses import JSONResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 
-from app import db, embedding
+from app import db, embedding, facts, llm
 from app.search import search
 from app.understand import understand
+from app.write import write
 
 WEB = Path(__file__).parent.parent / "web" / "dist"
 
@@ -34,6 +35,7 @@ def session_token() -> str:
 async def lifespan(app: FastAPI):
     if not passcode():
         raise RuntimeError("Set APP_PASSCODE before starting the app")
+    app.state.facts, app.state.unconfirmed = facts.load()
     app.state.embedder = embedding.load()
     yield
 
@@ -73,22 +75,39 @@ class Message(BaseModel):
     message: str = Field(min_length=1, max_length=10_000, pattern=r"\S")
 
 
-@app.post("/api/pieces")
-def pieces(body: Message, request: Request):
+@app.post("/api/draft")
+def draft(body: Message, request: Request):
+    state = request.app.state
     started = time.perf_counter()
-    queries, tokens = understand(body.message)
+    queries, understand_tokens = understand(body.message)
     understood = time.perf_counter()
     try:
         with db.connect() as conn:
-            found = search(conn, request.app.state.embedder, queries)
+            pieces = search(conn, state.embedder, queries)
     except psycopg.Error as error:
         log.error("search failed: %s", type(error).__name__)
-        raise HTTPException(503, "The knowledge base is unavailable. Your message is still here, so try again.")
+        raise HTTPException(503, "The knowledge base is unavailable, so nothing was drafted. Your message is still here.")
+    searched = time.perf_counter()
+    try:
+        written, write_tokens = write(body.message, pieces, state.facts, state.unconfirmed)
+    except llm.RateLimited as error:
+        log.warning("write failed: %s", error)
+        raise HTTPException(429, "Groq's limit is used up.", headers={"Retry-After": str(error.seconds)})
+    except llm.Unavailable as error:
+        log.error("write failed: %s", error)
+        raise HTTPException(503, "Drafting is unavailable, so nothing was drafted. Your message is still here.")
     return {
         "queries": queries,
-        "pieces": found,
-        "seconds": {"understand": understood - started, "search": time.perf_counter() - understood},
-        "tokens": tokens,
+        "pieces": pieces,
+        "draft": written,
+        "facts": {c["id"]: state.facts[c["id"]] for c in written["citations"] if c["id"] in state.facts},
+        "seconds": {
+            "understand": understood - started,
+            "search": searched - understood,
+            "write": time.perf_counter() - searched,
+        },
+        "tokens": {"understand": understand_tokens, "write": write_tokens},
+        "cost": llm.cost(llm.UNDERSTAND_MODEL, understand_tokens) + llm.cost(llm.WRITE_MODEL, write_tokens),
     }
 
 

@@ -1,45 +1,41 @@
-export type Piece = { id: string; kind: string; source: string; date: string | null; text: string }
+import { pieceName, type Result } from '@/lib'
 
-export type Found = {
-  queries: string[]
-  pieces: Piece[]
-  seconds: { understand: number; search: number }
-}
-
-function Step({ name, detail, seconds }: { name: string; detail: string; seconds: string }) {
+function Step({ name, detail, seconds }: { name: string; detail: string; seconds: number }) {
   return (
     <li className="flex gap-3 border-t py-2">
       <span className="min-w-0 flex-1">
         {name}
         <small className="block break-words text-muted-foreground">{detail}</small>
       </span>
-      <small className="text-muted-foreground">{seconds}</small>
+      <small className="text-muted-foreground">{seconds.toFixed(1)} s</small>
     </li>
   )
 }
 
-export function Pieces({ found, busy }: { found: Found | null; busy: boolean }) {
-  if (busy) return <p className="text-muted-foreground">Reading the message and searching.</p>
-  if (!found) return <p className="text-muted-foreground">The steps, the pieces found and the cost appear here.</p>
+export function Pieces({ result, busy }: { result: Result | null; busy: boolean }) {
+  if (busy) return <p className="text-muted-foreground">Reading the message, searching and writing.</p>
+  if (!result) return <p className="text-muted-foreground">The steps, the pieces found and the cost appear here.</p>
 
-  const { queries, pieces, seconds } = found
+  const { queries, pieces, seconds, tokens, cost } = result
+  const total = seconds.understand + seconds.search + seconds.write
+  const written = tokens.write.in + tokens.write.out
   return (
     <>
-      <ol className="mb-6">
-        <Step
-          name="Understand"
-          detail={queries.map((q) => `“${q}”`).join(', ')}
-          seconds={`${seconds.understand.toFixed(1)} s`}
-        />
-        <Step name="Search" detail={`${pieces.length} pieces`} seconds={`${seconds.search.toFixed(1)} s`} />
+      <ol>
+        <Step name="Understand" detail={queries.map((q) => `“${q}”`).join(', ')} seconds={seconds.understand} />
+        <Step name="Search" detail={`${pieces.length} pieces`} seconds={seconds.search} />
+        <Step name="Write" detail={`${written.toLocaleString('en')} tokens`} seconds={seconds.write} />
       </ol>
+      <p className="mb-6 border-t py-2 text-sm">
+        Total {total.toFixed(1)} s, ${cost.toFixed(4)}
+      </p>
       <h2 className="mb-2 font-semibold">Pieces found</h2>
       <ul className="space-y-2">
         {pieces.map((p) => (
           <li key={p.id}>
             <details className="rounded-md border bg-background text-sm">
               <summary className="cursor-pointer break-words px-3 py-3">
-                {p.kind === 'doc' ? p.source : `Past conversation ${p.id}`}
+                {pieceName(p)}
                 {p.date && <span className="text-muted-foreground"> · {p.date}</span>}
               </summary>
               <p className="whitespace-pre-wrap break-words border-t px-3 py-2">{p.text}</p>

@@ -96,3 +96,13 @@ Decision:      Richard chose Neon's free plan. Keyword search now uses Postgres'
 Why:           free, no wait until January 4, and it needs only the vector extension.
 I rejected:    lakebase_text, Neon's own keyword search: it cannot be tested on a local Postgres, and ties us to Neon.
 Still unsure:  how long the first search takes after Neon has slept for 5 idle minutes. Measure it on the live app.
+
+## 2026-12-23 · V1-T5 · the writer
+Decision:      the 81 confirmed facts go in every prompt. Of the 9 unconfirmed ones only the name goes, never the value,
+               so the writer knows which topics to answer "not sure" on. Any label but "kb" forces "not sure" in code.
+Why:           SPEC.md says an unconfirmed fact never reaches the writer. A name alone gives nothing away.
+I rejected:    trusting the model's own confidence on refunds and account questions.
+Still unsure:  in the first 7 practice messages, 3 of 19 quotes were not word for word in their source. Some only
+               differed by a line break, which the page now ignores; others were stitched together, and the page says
+               so in red. Task 6 checks quotes before Meera sees the draft. Two drafts wrote "$129 x 10" for the yearly
+               price, a sum the spec forbids, so the prompt now says to write "2 months free" instead.
