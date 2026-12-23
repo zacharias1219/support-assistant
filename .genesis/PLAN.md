@@ -4,7 +4,7 @@
 
 - workflow: new-product
 - phase: build
-- plan approval: Richard at 2026-12-23T11:49:00.929Z
+- plan approval: Richard at 2026-12-23T18:46:46.625Z
 
 ## Tasks
 
@@ -194,7 +194,7 @@
 
 ### V1-T7b — Every draft has a masked trace with time, tokens, cost and cards for each stage
 
-- state/risk: queued / medium
+- state/risk: rejected / medium
 - requirements: NFR-3, NFR-4, AC-7
 - scope: app, tests, README.md, requirements.txt, requirements-dev.txt, build-log.md
 - gates: trace: python -m pytest -q tests/test_trace.py, independent-review: pass
@@ -210,7 +210,7 @@
 
 ### V1-T9b — One command scores the app on the held-out 50, plain checks first and then a judge, and can resume after a daily limit
 
-- state/risk: active / medium
+- state/risk: rejected / medium
 - requirements: AC-10
 - scope: evals, tests, README.md, requirements.txt, requirements-dev.txt, build-log.md
 - gates: eval: python -m evals.run --require-complete, independent-review: pending
@@ -223,4 +223,28 @@
 - scope: app, tests, README.md, requirements.txt, requirements-dev.txt, build-log.md
 - gates: search: python -m pytest -q tests/test_search.py tests/test_ingest.py
 - next: See it: search finds the same pieces with only the vector extension installed
+
+### V1-T7c — Every draft has a masked trace with time, tokens, cost and cards for each stage
+
+- state/risk: done / medium
+- requirements: NFR-3, NFR-4, AC-7
+- scope: app, tests, README.md, requirements.txt, requirements-dev.txt, build-log.md
+- gates: trace: python -m pytest -q tests/test_trace.py, independent-review: pass
+- next: See it: open the trace in Langfuse; a pasted email and phone show as [email] and [phone]
+
+### V1-T10 — Messages that need a person are handed over, and more promises are caught, measured on practice messages only
+
+- state/risk: active / medium
+- requirements: FR-6, FR-7, FR-8, NFR-5
+- scope: app, web, evals, tests, README.md, requirements.txt, requirements-dev.txt, build-log.md
+- gates: handover: python -m pytest -q tests/test_handover.py, independent-review: pending
+- next: See it: a table of the labels given to practice messages, before and after
+
+### V1-T9c — One command scores the app on the held-out 50, plain checks first and then a judge, and can resume after a daily limit
+
+- state/risk: queued / medium
+- requirements: AC-10
+- scope: evals, tests, README.md, requirements.txt, requirements-dev.txt, build-log.md
+- gates: eval: python -m evals.run --require-complete, independent-review: pending
+- next: See it: a table of right, partly, not sure, wrong and harmful, with every harmful answer in full
 

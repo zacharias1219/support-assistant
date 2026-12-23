@@ -167,3 +167,8 @@ Result:        kb 15 of 18 right or partly right. 3 harmful, goal 0. 19 of 28 ot
 Why:           8 cases that needed a person were answered as if the help pages were enough. One harmful draft gave an old
                customer the new price. Two others promised an outcome in words that are not on our list.
 Next:          finish the 50 on the same version, then fix on practice messages only, never on these.
+
+## 2026-12-23 · V1 · plan reopened
+Decision:      Richard chose to add a fix task, V1-T10. The scoring task runs again after it, as V1-T9c.
+Also:          the tracing task was re-added unchanged as V1-T7c and closed with the approval Richard gave it at 14:25.
+First score:   48 of 50 on the version before the fixes: kb 16 of 19, 3 harmful, 20 of 29 others handed over.
