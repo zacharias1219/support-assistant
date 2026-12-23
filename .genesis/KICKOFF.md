@@ -4,11 +4,11 @@
 
 - objective: Meera pastes a customer message and gets a cited, checked draft she can edit and send
 - phase/status: build/active
-- active task: V1-T10 — Messages that need a person are handed over, and more promises are caught, measured on practice messages only
+- active task: V2-T1 — Every message passes a gate that allows or refuses an account check, and refuses when it cannot decide
 - blocker: none
-- next action: See it: a table of the labels given to practice messages, before and after
+- next action: See it: paste an injected message and read why the account was not checked
 - phase instruction: Implement only the active task and prove it against current sources. Check `genesis query . impact PATH` before editing shared code.
-- gates: handover:pending, independent-review:pending
+- gates: gate:pending, independent-review:pending
 - recent failures: none
 
 ## Resume
@@ -19,7 +19,7 @@ Fetch full records with `genesis context . --id ID` only when needed. Do not loa
 Ask the index before reading code: `genesis query . search|scope|callers|callees|impact|path` (`--json` for parsing). Run `genesis query . impact PATH` before editing shared code. Answers are advisory static analysis; `ambiguous` means candidates were not ruled out, so confirm in source.
 Run `genesis serve .` for a live map of the repository when structure is unclear; it reindexes on save and is read-only. Run `genesis index .` if the index is stale and nothing is watching.
 When a command, documented flag or instruction does not behave as documented, record it before working around it: `genesis trace . --event papercut --message "tried ...; expected ...; got ...; fix ..."`.
-Context fingerprint: 717c7b92126b938e277605acc6f6fd986d1268149d19e92f8922430f1d4f4006. Use --since only after receiving that full packet; kickoff is not the packet.
+Context fingerprint: 31a1ad64b6055b8d24aa7a8b12facd2a2e3da6b499e21648af3be0a8af4fe500. Use --since only after receiving that full packet; kickoff is not the packet.
 Applicable invariants, active rules, authorization and proof references are in the packet. Truncated summaries are retrieval pointers, not the full evidence.
 Keep going on authorized work: stop only for a Genesis gate, an unauthorized irreversible or outward action, or a real blocker. Look before asking the human for a fact. A build task ends at an opened pull request unless pushing is restricted.
 Reuse fresh gates with --reuse. Reconcile interrupted attempts before replaying commands. Report state → evidence → blocker → next action; checkpoint before stopping.

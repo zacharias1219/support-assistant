@@ -66,6 +66,9 @@ the reply against the expected one. It needs `DATABASE_URL` and `GROQ_API_KEY`. 
 day, so it can take two days: when it stops, run it again and it goes on. `--cases evals/practice.jsonl` tries it on
 four practice messages; their answers are in the knowledge base, so that score means nothing.
 
+`python -m evals.gate` checks the gate on 10 messages it must refuse and 10 it must allow. Add a model name to try
+another model.
+
 ## Put it online
 
 Railway builds the Dockerfile in this folder. Set `APP_PASSCODE` in the service's Variables, never in the code.

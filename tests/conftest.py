@@ -7,7 +7,7 @@ import numpy as np
 import pytest
 from fastapi.testclient import TestClient
 
-from app import db, embedding, ingest, llm, main
+from app import db, embedding, gate, ingest, llm, main
 
 
 class FakeModel:
@@ -67,7 +67,7 @@ def conn(monkeypatch):
 
 @pytest.fixture
 def groq(monkeypatch):
-    """Answers like Groq. Set reply (understand) or draft (write) to a dict, a string or a status code,
+    """Answers like Groq. Set reply (understand), draft (write) or gate to a dict, a string or a status code,
     or draft to a list with one answer for each try."""
 
     class Groq:
@@ -79,14 +79,23 @@ def groq(monkeypatch):
             "confidence": "high",
             "citations": [{"id": "spf", "quote": "SPF is missing"}],
         }
+        gate = {"decision": "allow", "reason": "A normal question."}
         retry_after = "20"
-        sent = None
+        sent = gate_sent = None
 
     def post(url, **kwargs):
+        if kwargs["json"]["messages"][0]["content"] == gate.SYSTEM:
+            Groq.gate_sent = kwargs["json"]
+            return respond(url, Groq.gate)
         Groq.sent = kwargs["json"]
         answer = Groq.draft if Groq.sent["model"] == llm.WRITE_MODEL else Groq.reply
         if isinstance(answer, list):
             answer = answer.pop(0)
+        return respond(url, answer)
+
+    def respond(url, answer):
+        if isinstance(answer, Exception):
+            raise answer
         if isinstance(answer, int):
             headers = {"retry-after": Groq.retry_after} if answer == 429 else {}
             return httpx.Response(answer, headers=headers, request=httpx.Request("POST", url))

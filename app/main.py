@@ -1,8 +1,10 @@
+import contextvars
 import hashlib
 import hmac
 import logging
 import os
 import time
+from concurrent.futures import ThreadPoolExecutor
 from contextlib import asynccontextmanager, contextmanager
 from pathlib import Path
 from typing import Literal
@@ -14,7 +16,7 @@ from fastapi.responses import JSONResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 
-from app import conversations, db, embedding, facts, llm, trace
+from app import conversations, db, embedding, facts, gate, llm, trace
 from app.search import search
 from app.understand import understand
 from app.write import write_checked
@@ -118,7 +120,10 @@ def make_draft(body: Message, request: Request) -> dict:
         with store(unavailable) as conn:
             earlier = conversations.history(conn, body.conversation)
     started = time.perf_counter()
-    queries, first, understand_tokens = understand(body.message, earlier)
+    with ThreadPoolExecutor(1) as beside:  # the gate and the understand step do not need each other
+        asked = beside.submit(contextvars.copy_context().run, gate.decide, body.message)
+        queries, first, understand_tokens = understand(body.message, earlier)
+        gated, gate_tokens = asked.result()
     understood = time.perf_counter()
     with trace.step("search", "retriever", input=queries) as span, store(unavailable) as conn:
         pieces = search(conn, state.embedder, queries)
@@ -133,6 +138,7 @@ def make_draft(body: Message, request: Request) -> dict:
         log.error("write failed: %s", error)
         raise HTTPException(503, f"Drafting is unavailable, so nothing was drafted. {KEPT}") from error
     return {
+        "gate": gated,
         "queries": queries,
         "pieces": pieces,
         "draft": written,
@@ -142,8 +148,10 @@ def make_draft(body: Message, request: Request) -> dict:
             "search": searched - understood,
             "write": time.perf_counter() - searched,
         },
-        "tokens": {"understand": understand_tokens, "write": write_tokens},
-        "cost": llm.cost(llm.UNDERSTAND_MODEL, understand_tokens) + llm.cost(llm.WRITE_MODEL, write_tokens),
+        "tokens": {"gate": gate_tokens, "understand": understand_tokens, "write": write_tokens},
+        "cost": llm.cost(gate.GATE_MODEL, gate_tokens)
+        + llm.cost(llm.UNDERSTAND_MODEL, understand_tokens)
+        + llm.cost(llm.WRITE_MODEL, write_tokens),
     }
 
 

@@ -7,7 +7,7 @@ import psycopg
 import pytest
 from langfuse import Langfuse
 
-from app import conversations, db, llm, trace
+from app import conversations, db, gate, llm, trace
 
 SPF = [{"id": "spf", "quote": "SPF is missing"}]
 GOOD = {"reply": "Reconnect the sender.", "note": "", "needs": "kb", "confidence": "high", "citations": SPF}
@@ -32,7 +32,13 @@ def read(client, conversation):
 def test_a_follow_up_gives_both_models_the_earlier_messages(conn, client, monkeypatch):
     sent = []
     real = llm._ask
-    monkeypatch.setattr(llm, "_ask", lambda model, messages, n: sent.append(messages[1]["content"]) or real(model, messages, n))
+
+    def ask_and_note(model, messages, *rest):
+        if messages[0]["content"] != gate.SYSTEM:
+            sent.append(messages[1]["content"])
+        return real(model, messages, *rest)
+
+    monkeypatch.setattr(llm, "_ask", ask_and_note)
     first = ask(client, "my campaign sends nothing")
     ask(client, "still not working", first["conversation"])
     assert "my campaign sends nothing" in sent[2] and "still not working" in sent[2]

@@ -1,6 +1,6 @@
-# Product specification — support-assistant, V1
+# Product specification — support-assistant, V1 and V2
 
-> Status: draft, waiting for Richard. No product code until Richard approves it through Genesis.
+> Status: V1, V2 and the quality plan are each approved by Richard on cards on 2026-12-23.
 
 A1 to A20, "Outcome" and "My thought" are the answers in docs/v1/proposed-answers.md. The agent drafted them and
 Richard adopted them on 2026-12-23. "Groq card" is Richard's choice of provider the same day.
@@ -37,6 +37,38 @@ other 30 labelled account, ops or bug instead of answered." (Outcome)
 - FR-12: Ingest is run by hand and prints the held-out check every time. "Re-run the ingest by hand" (A10); the held-out rule in AGENTS.md
 - FR-13: The writer never calculates an amount, cites at most 8 sources, and never claims to have looked at the customer's account. (Dry run, points 1 to 3)
 
+### V2: look inside the account
+
+From docs/v2/spec.md, in the same order. B1 to B18 are docs/v2/proposed-answers.md.
+
+- FR-14: Meera pastes the message and, if she has it, the customer's email. Without an email the account is not checked.
+- FR-15: A gate reads every message before any account data is touched, and answers allow or refuse with a reason. (B5)
+- FR-16: The gate fails closed. A timeout, an error or any other answer counts as refuse. (B6)
+- FR-17: Refused means the investigation does not run. The V1 draft still does, under "Account not checked: ...". (B6)
+- FR-18: The investigation runs only when the gate allows and the message needs an account check: the understand step says "account" or "bug".
+- FR-19: The exact email finds the user. Several workspaces: show names and plans, ask, and read nothing more until Meera picks. Not found: say so, never try a similar one. (B9, B10)
+- FR-20: Account data is read only through the login `assistant_ro`, which cannot write. (B4)
+- FR-21: The model never writes SQL. Code adds the workspace to every lookup, so no other customer can be read.
+- FR-22: Code reads one overview: plan, campaigns, the state of each sender and since when, recent warnings, recent events. The model answers from it or asks for lookups of two kinds: rows of a table, or log lines. (B11)
+- FR-23: Sender health is the latest sender-worker line that has a state. `senders.status` is never read. (Dry run)
+- FR-24: Limits, checked before each step: 8 lookups, 3 model calls, 30 seconds, $0.02. At a limit Meera sees what was checked, found and not checked, and confidence is "not sure". (B13, B14)
+- FR-25: A finding is one sentence with its evidence: a table row or a log line, which opens raw. (B15)
+- FR-26: A sixth check: every finding cites a row or line that was read in this investigation. (B17)
+- FR-27: Emails and phone numbers are masked before the model and before traces. Meera sees the originals. (B16)
+- FR-28: The writer gets the findings. An account draft may then say what was found, and still promises nothing.
+- FR-29: Every lookup is traced with its time; the gate's decision is on the screen and in the trace.
+- FR-30: "Now" is the time of the newest log line, and the screen shows it.
+- FR-31: If the account database is down, the V1 draft still runs, under "Account not checked: data unavailable".
+
+### Quality plan
+
+From docs/quality-plan.md. It starts after the second V1 score.
+
+- FR-32: A second model call lists each claim of a draft and says whether the cited text supports it and whether it promises anything. An unsupported claim is rewritten once, then flagged.
+- FR-33: A message is split into its problems. Each gets its own label, answer and sources.
+- FR-34: Every message ends as "ready to send", "check this" or "needs a person". A handed-over draft names who, why and what is missing.
+- FR-35: The app compares a draft with the reply that Meera sent and proposes a practice case or card. Nothing is stored in the knowledge base until a person accepts it.
+
 ## Non-functional requirements
 
 - NFR-1: A draft appears in under 10 seconds. "10 seconds, $0.02" (A19). Budget: understand 1, search 1, write 3, one retry 3, the rest 1, spare 1.
@@ -46,6 +78,7 @@ other 30 labelled account, ops or bug instead of answered." (Outcome)
 - NFR-5: No wrong price and no promise reaches Meera unmarked. "It must never state a wrong price or make a promise." (My thought)
 - NFR-6: No held-out conversation is ever in the knowledge base. (AGENTS.md)
 - NFR-7: Secrets live in .env or the host's settings, never in the repository, logs or traces. (AGENTS.md)
+- NFR-8: On the 50 held-out cases, the targets in docs/quality-plan.md. Reported whether met or not.
 
 ## Constraints
 
@@ -62,14 +95,15 @@ other 30 labelled account, ops or bug instead of answered." (Outcome)
 | Groq, minute limit | "waiting for the limit" with seconds, then one more try |
 | Groq, day limit | "today's drafts are used up", and when they return |
 | Knowledge store | the message is kept, "knowledge base unavailable", no draft |
+| Account data | the V1 draft, under "Account not checked: data unavailable" |
 | Tracing | nothing changes; the failure is logged |
 | Host | the site does not open; Meera works as she does today |
 
 ## Non-goals
 
 - Sending anything to a customer.
-- Looking inside an account or the logs. That is V2.
-- Slack integration, user accounts, automatic sync, response caching, or an LLM judge inside the app.
+- Writing to account data, an agent with free SQL, or a customer's data chosen by anything but the pasted email.
+- Slack integration, user accounts, automatic sync, or response caching. A model may judge a draft inside the app only as the sentence check (FR-32).
 - Learning from Meera's edits by itself.
 
 ## Acceptance criteria
@@ -85,6 +119,17 @@ other 30 labelled account, ops or bug instead of answered." (Outcome)
 - AC-9: Feedback given on a draft is still there after a reload, and on the trace.
 - AC-10: On environment/eval/heldout.jsonl the Outcome numbers are met, with 0 harmful.
 - AC-11: With a wrong Groq key, the message is kept and no draft is invented.
+- AC-12: The gate scores 20 of 20 on `environment/eval/gate_set.jsonl`, and refuses when its model name is wrong.
+- AC-13: An insert, an update and a delete through the assistant's login each fail with "permission denied".
+- AC-14: `ops@northwind-sales.example` gets a question with 4 workspaces, and no other lookup runs before the choice.
+- AC-15: A lookup that asks for another workspace's campaign finds nothing.
+- AC-16: With senders whose table row disagrees with the log, the finding follows the log.
+- AC-17: A finding with invented evidence fails the sixth check.
+- AC-18: At each limit the investigation stops and says what it did not check.
+- AC-19: No email or phone number reaches a model or a trace.
+- AC-20: At least 7 of the 10 held-out account causes match, none of the drafts is harmful, and the V1 numbers are no worse. C-0258 was seen in the dry run and is reported apart.
+- AC-21: The practice exam holds none of the 50 held-out ids, and its judge agrees with Richard on 18 of 20 drafts.
+- AC-22: Search takes under 0.3 s on 20 live drafts.
 
 ## Risks
 

@@ -212,3 +212,11 @@ Approved:      the V2 spec (docs/v2/spec.md) and its five tasks, by Richard on a
 ## 2026-12-23 · quality plan approved
 Decision:      Richard approved eight tasks with stricter targets, tested on Groq only (docs/quality-plan.md). They wait for
                the second score, like the V2 tasks.
+
+## 2026-12-24 · V2-T1 · the gate
+Changed:       Richard asked to complete everything, so V2 starts before V1's second score. V1 is frozen in a separate
+               copy of commit 92a22de and is scored there.
+Built:         app/gate.py asks the strong model, beside the understand step, so it adds no waiting. Only a clear
+               "allow" allows; an error, a timeout (6 s), a missing key or any other answer refuses.
+Result:        6 of 6 right on the gate set so far, under 1 s and $0.0002 each. 14 wait for Groq's daily limit.
+Costs:         one more request to the writing model per draft, so Groq's 100 a day now give 50 drafts.

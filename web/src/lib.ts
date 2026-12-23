@@ -1,6 +1,7 @@
 export type Piece = { id: string; kind: string; source: string; date: string | null; text: string }
 
 export type Result = {
+  gate?: { allow: boolean; reason: string } // drafts from before the gate have none
   queries: string[]
   pieces: Piece[]
   draft: {

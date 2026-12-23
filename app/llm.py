@@ -34,11 +34,11 @@ def cost(model: str, usage: dict) -> float:
     return (usage["in"] * price_in + usage["out"] * price_out) / 1_000_000
 
 
-def complete_json(name: str, model: str, system: str, user: str, max_tokens: int) -> tuple[dict, dict]:
+def complete_json(name: str, model: str, system: str, user: str, max_tokens: int, timeout: float = 20) -> tuple[dict, dict]:
     """One JSON answer, and the tokens it used as {"in": ..., "out": ...}. Traced under the name."""
     messages = [{"role": "system", "content": system}, {"role": "user", "content": user}]
     with trace.step(name, "generation", model=model, input=messages) as span:
-        answer, usage = _ask(model, messages, max_tokens)
+        answer, usage = _ask(model, messages, max_tokens, timeout)
         span.update(
             output=answer,
             usage_details={"input": usage["in"], "output": usage["out"]},
@@ -47,7 +47,7 @@ def complete_json(name: str, model: str, system: str, user: str, max_tokens: int
     return answer, usage
 
 
-def _ask(model: str, messages: list[dict], max_tokens: int) -> tuple[dict, dict]:
+def _ask(model: str, messages: list[dict], max_tokens: int, timeout: float = 20) -> tuple[dict, dict]:
     key = os.environ.get("GROQ_API_KEY")
     if not key:
         raise Unavailable("GROQ_API_KEY is not set")
@@ -60,10 +60,10 @@ def _ask(model: str, messages: list[dict], max_tokens: int) -> tuple[dict, dict]
         "temperature": 0,
     }
     try:
-        response = httpx.post(URL, headers={"Authorization": f"Bearer {key}"}, json=body, timeout=20)
+        response = httpx.post(URL, headers={"Authorization": f"Bearer {key}"}, json=body, timeout=timeout)
         if response.status_code == 400 and "json_validate_failed" in response.text:
             # The model wrote broken JSON. Asked again, it mostly does not.
-            response = httpx.post(URL, headers={"Authorization": f"Bearer {key}"}, json=body, timeout=20)
+            response = httpx.post(URL, headers={"Authorization": f"Bearer {key}"}, json=body, timeout=timeout)
         if response.status_code == 429:
             raise RateLimited(math.ceil(float(response.headers.get("retry-after", 60))))
         response.raise_for_status()

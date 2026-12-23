@@ -1,13 +1,13 @@
 import { pieceName, type Result } from '@/lib'
 
-function Step({ name, detail, seconds }: { name: string; detail: string; seconds: number }) {
+function Step({ name, detail, seconds }: { name: string; detail: string; seconds?: number }) {
   return (
     <li className="flex gap-3 border-t py-2">
       <span className="min-w-0 flex-1">
         {name}
         <small className="block break-words text-muted-foreground">{detail}</small>
       </span>
-      <small className="text-muted-foreground">{seconds.toFixed(1)} s</small>
+      {seconds !== undefined && <small className="text-muted-foreground">{seconds.toFixed(1)} s</small>}
     </li>
   )
 }
@@ -16,12 +16,13 @@ export function Pieces({ result, busy }: { result: Result | null; busy: boolean 
   if (busy) return <p className="text-muted-foreground">Reading the message, searching and writing.</p>
   if (!result) return <p className="text-muted-foreground">The steps, the pieces found and the cost appear here.</p>
 
-  const { queries, pieces, draft, seconds, tokens, cost } = result
+  const { gate, queries, pieces, draft, seconds, tokens, cost } = result
   const total = seconds.understand + seconds.search + seconds.write
   const written = tokens.write.in + tokens.write.out
   return (
     <>
       <ol>
+        {gate && <Step name={gate.allow ? 'Gate: allowed' : 'Gate: refused'} detail={gate.reason} />}
         <Step name="Understand" detail={queries.map((q) => `“${q}”`).join(', ')} seconds={seconds.understand} />
         <Step name="Search" detail={`${pieces.length} pieces`} seconds={seconds.search} />
         <Step name={draft.retry === 'done' ? 'Write, twice' : 'Write'} detail={`${written.toLocaleString('en')} tokens`} seconds={seconds.write} />

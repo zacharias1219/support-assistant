@@ -57,6 +57,11 @@ export function DraftCard({ turn }: { turn: Turn }) {
           </ul>
         </div>
       )}
+      {result.gate?.allow === false && (
+        <div role="note" className="bg-warn px-5 py-3 text-warn-foreground first:rounded-t-xl">
+          <b>Account not checked.</b> The gate refused this message: <span className="break-words">{result.gate.reason}</span>
+        </div>
+      )}
       <div className="flex flex-wrap items-center gap-2 px-5 py-3">
         <Badge className={tone}>needs: {NEEDS[needs ?? 'unknown']}</Badge>
         <Badge className={tone}>confidence: {confidence}</Badge>

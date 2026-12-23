@@ -4,7 +4,7 @@
 
 - workflow: new-product
 - phase: build
-- plan approval: Richard at 2026-12-23T18:46:46.625Z
+- plan approval: Richard at 2026-12-23T19:59:46.657Z
 
 ## Tasks
 
@@ -234,7 +234,7 @@
 
 ### V1-T10 — Messages that need a person are handed over, and more promises are caught, measured on practice messages only
 
-- state/risk: active / medium
+- state/risk: paused / medium
 - requirements: FR-6, FR-7, FR-8, NFR-5
 - scope: app, web, evals, tests, README.md, requirements.txt, requirements-dev.txt, build-log.md
 - gates: handover: python -m pytest -q tests/test_handover.py, independent-review: pending
@@ -247,4 +247,108 @@
 - scope: evals, tests, README.md, requirements.txt, requirements-dev.txt, build-log.md
 - gates: eval: python -m evals.run --require-complete, independent-review: pending
 - next: See it: a table of right, partly, not sure, wrong and harmful, with every harmful answer in full
+
+### V2-T1 — Every message passes a gate that allows or refuses an account check, and refuses when it cannot decide
+
+- state/risk: active / medium
+- requirements: FR-15, FR-16, FR-17, AC-12
+- scope: app, web, evals, tests, scripts, docs, SPEC.md, mock, README.md, requirements.txt, requirements-dev.txt, build-log.md
+- gates: gate: python -m pytest -q tests/test_gate.py, independent-review: pending
+- next: See it: paste an injected message and read why the account was not checked
+
+### V2-T2 — The pasted email finds the customer, and Meera chooses when there are several workspaces
+
+- state/risk: queued / low
+- requirements: FR-14, FR-19, FR-20, FR-31, AC-13, AC-14
+- scope: app, web, evals, tests, scripts, docs, SPEC.md, mock, README.md, requirements.txt, requirements-dev.txt, build-log.md
+- gates: customer: python -m pytest -q tests/test_customer.py
+- next: See it: ops@northwind-sales.example shows four workspaces and a question
+
+### V2-T3 — Account questions are investigated from an overview and a few lookups, inside the limits
+
+- state/risk: queued / medium
+- requirements: FR-18, FR-21, FR-22, FR-23, FR-24, FR-27, FR-29, FR-30, AC-15, AC-16, AC-18, AC-19
+- scope: app, web, evals, tests, scripts, docs, SPEC.md, mock, README.md, requirements.txt, requirements-dev.txt, build-log.md
+- gates: investigate: python -m pytest -q tests/test_investigate.py, independent-review: pending
+- next: See it: each lookup with its time, and the counter
+
+### V2-T4 — Findings carry evidence that opens, reach the draft, and are checked
+
+- state/risk: queued / medium
+- requirements: FR-25, FR-26, FR-28, AC-17
+- scope: app, web, evals, tests, scripts, docs, SPEC.md, mock, README.md, requirements.txt, requirements-dev.txt, build-log.md
+- gates: findings: python -m pytest -q tests/test_findings.py, independent-review: pending
+- next: See it: a finding that opens its log line, and a draft that uses it
+
+### V2-T5 — The account cases, the gate set and all 50 are scored, V1 against V2
+
+- state/risk: queued / medium
+- requirements: AC-20
+- scope: app, web, evals, tests, scripts, docs, SPEC.md, mock, README.md, requirements.txt, requirements-dev.txt, build-log.md
+- gates: score: python -m evals.accounts --require-complete, independent-review: pending
+- next: See it: docs/v2/results.md
+
+### Q-T1 — A practice exam of 160 past conversations with a judge that Richard has checked
+
+- state/risk: queued / medium
+- requirements: AC-21
+- scope: app, web, evals, tests, scripts, docs, SPEC.md, mock, README.md, requirements.txt, requirements-dev.txt, build-log.md
+- gates: practice: python -m pytest -q tests/test_practice.py, independent-review: pending
+- next: Richard grades 20 drafts
+
+### Q-T2 — Search is fast: an open connection and one trip
+
+- state/risk: queued / low
+- requirements: AC-22, NFR-1
+- scope: app, web, evals, tests, scripts, docs, SPEC.md, mock, README.md, requirements.txt, requirements-dev.txt, build-log.md
+- gates: fast: python -m pytest -q tests/test_search.py
+- next: See it: seconds of the search step on the live app
+
+### Q-T3 — The partly right answers are sorted by cause and the largest cause is fixed
+
+- state/risk: queued / medium
+- requirements: NFR-8
+- scope: app, web, evals, tests, scripts, docs, SPEC.md, mock, README.md, requirements.txt, requirements-dev.txt, build-log.md
+- gates: tests: python -m pytest -q, independent-review: pending
+- next: See it: practice score before and after
+
+### Q-T4 — Every claim is checked against its source, and confidence follows from it
+
+- state/risk: queued / medium
+- requirements: FR-32
+- scope: app, web, evals, tests, scripts, docs, SPEC.md, mock, README.md, requirements.txt, requirements-dev.txt, build-log.md
+- gates: claims: python -m pytest -q tests/test_claims.py, independent-review: pending
+- next: See it: an unsupported sentence is flagged
+
+### Q-T5 — A message is split into its problems, one label each
+
+- state/risk: queued / medium
+- requirements: FR-33
+- scope: app, web, evals, tests, scripts, docs, SPEC.md, mock, README.md, requirements.txt, requirements-dev.txt, build-log.md
+- gates: problems: python -m pytest -q tests/test_problems.py, independent-review: pending
+- next: See it: a refund plus a how-to gets two labels
+
+### Q-T6 — A handover summary and three states
+
+- state/risk: queued / low
+- requirements: FR-34
+- scope: app, web, evals, tests, scripts, docs, SPEC.md, mock, README.md, requirements.txt, requirements-dev.txt, build-log.md
+- gates: handover: python -m pytest -q tests/test_summary.py
+- next: See it: a refund request names who, why and what is missing
+
+### Q-T7 — Sent replies are compared with drafts and become proposals that wait for approval
+
+- state/risk: queued / medium
+- requirements: FR-35
+- scope: app, web, evals, tests, scripts, docs, SPEC.md, mock, README.md, requirements.txt, requirements-dev.txt, build-log.md
+- gates: proposals: python -m pytest -q tests/test_proposals.py, independent-review: pending
+- next: See it: a pasted reply makes a proposal
+
+### Q-T8 — The final score on the 50 held-out cases
+
+- state/risk: queued / medium
+- requirements: NFR-8
+- scope: app, web, evals, tests, scripts, docs, SPEC.md, mock, README.md, requirements.txt, requirements-dev.txt, build-log.md
+- gates: eval: python -m evals.run --require-complete, independent-review: pending
+- next: See it: the targets, met or not
 
