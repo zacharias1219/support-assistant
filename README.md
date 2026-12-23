@@ -2,8 +2,9 @@
 
 Meera pastes a customer message and gets a cited, checked draft she can edit and send. The spec is in SPEC.md
 and the plan in .genesis/PLAN.md. Built so far: pasting a message
-gives a draft with its label, confidence and sources, and shows the pieces found, the time and the cost. The draft's
-quotes and amounts are not checked yet, so read the sources before you use one.
+gives a draft with its label, confidence and sources, and shows the pieces found, the time and the cost. Five
+plain-code checks run on every draft (`app/checks.py`). A draft that fails is written once more, and if it fails again
+the page says "Checks failed".
 
 ## Run it
 

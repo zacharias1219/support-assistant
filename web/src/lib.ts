@@ -9,6 +9,9 @@ export type Result = {
     needs: 'kb' | 'account' | 'ops' | 'bug' | null
     confidence: 'high' | 'medium' | 'not sure'
     citations: { id: string; quote: string }[]
+    checks: { name: string; problems: string[] }[]
+    retry: 'done' | 'unavailable' | null
+    first_problems: string[]
   }
   facts: Record<string, string>
   seconds: { understand: number; search: number; write: number }

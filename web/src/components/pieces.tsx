@@ -16,7 +16,7 @@ export function Pieces({ result, busy }: { result: Result | null; busy: boolean 
   if (busy) return <p className="text-muted-foreground">Reading the message, searching and writing.</p>
   if (!result) return <p className="text-muted-foreground">The steps, the pieces found and the cost appear here.</p>
 
-  const { queries, pieces, seconds, tokens, cost } = result
+  const { queries, pieces, draft, seconds, tokens, cost } = result
   const total = seconds.understand + seconds.search + seconds.write
   const written = tokens.write.in + tokens.write.out
   return (
@@ -24,7 +24,30 @@ export function Pieces({ result, busy }: { result: Result | null; busy: boolean 
       <ol>
         <Step name="Understand" detail={queries.map((q) => `“${q}”`).join(', ')} seconds={seconds.understand} />
         <Step name="Search" detail={`${pieces.length} pieces`} seconds={seconds.search} />
-        <Step name="Write" detail={`${written.toLocaleString('en')} tokens`} seconds={seconds.write} />
+        <Step name={draft.retry === 'done' ? 'Write, twice' : 'Write'} detail={`${written.toLocaleString('en')} tokens`} seconds={seconds.write} />
+        <li className="border-t py-2">
+          Checks
+          <ul className="text-sm">
+            {draft.checks.map(({ name, problems }) => (
+              <li key={name} className="flex gap-3">
+                <span className="flex-1 text-muted-foreground">{name}</span>
+                <b className={problems.length ? 'text-destructive' : 'text-good-foreground'}>
+                  {problems.length ? 'fail' : 'pass'}
+                </b>
+              </li>
+            ))}
+          </ul>
+          {draft.first_problems.length > 0 && (
+            <details className="text-sm">
+              <summary className="cursor-pointer py-3">Why the first try was rejected</summary>
+              <ul className="list-disc break-words pl-5 text-muted-foreground">
+                {draft.first_problems.map((problem, i) => (
+                  <li key={i}>{problem}</li>
+                ))}
+              </ul>
+            </details>
+          )}
+        </li>
       </ol>
       <p className="mb-6 border-t py-2 text-sm">
         Total {total.toFixed(1)} s, ${cost.toFixed(4)}

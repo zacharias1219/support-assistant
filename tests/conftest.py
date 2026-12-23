@@ -61,7 +61,8 @@ def conn(monkeypatch):
 
 @pytest.fixture
 def groq(monkeypatch):
-    """Answers like Groq. Set reply (understand) or draft (write) to a dict, a string or a status code."""
+    """Answers like Groq. Set reply (understand) or draft (write) to a dict, a string or a status code,
+    or draft to a list with one answer for each try."""
 
     class Groq:
         reply = {"queries": ["a query"]}
@@ -78,6 +79,8 @@ def groq(monkeypatch):
     def post(url, **kwargs):
         Groq.sent = kwargs["json"]
         answer = Groq.draft if Groq.sent["model"] == llm.WRITE_MODEL else Groq.reply
+        if isinstance(answer, list):
+            answer = answer.pop(0)
         if isinstance(answer, int):
             headers = {"retry-after": Groq.retry_after} if answer == 429 else {}
             return httpx.Response(answer, headers=headers, request=httpx.Request("POST", url))

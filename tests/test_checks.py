@@ -1,0 +1,196 @@
+"""The five checks and the one retry. The tests of the whole route need DATABASE_URL."""
+
+from datetime import date
+
+import pytest
+
+from app.checks import NAMES, check, exact, named_right, subscribed_before_the_price_change
+
+TODAY = date(2026, 12, 23)
+FACTS = {
+    "plan.growth.price": "$129 per month (was $99 until 2026-09-01)",
+    "plan.growth.price_change_existing": "Growth customers who subscribed before 2026-09-01 keep $99",
+    "plan.starter.price": "$49 per month",
+    "refund.monthly": "First monthly charge is refundable within 7 days",
+}
+SOURCES = {**FACTS, "D-1": "Open Senders and\nlook at the **status** badge."}
+NEW = "what does growth cost?"
+OLD = "i signed up for growth in march at 99"
+
+
+def failed(reply="Hi", citations=(("D-1", "Open Senders"),), confidence="high", message=NEW):
+    draft = {"reply": reply, "confidence": confidence, "citations": [{"id": i, "quote": q} for i, q in citations]}
+    return [name for name, problems in check(draft, message, SOURCES, FACTS, TODAY).items() if problems]
+
+
+FOUND, EXACT, PROMISES, AMOUNTS, CITED = NAMES
+GROWTH = ("plan.growth.price", "$129 per month")
+
+
+def test_a_good_draft_passes_all_five():
+    assert failed("Growth is $129 per month.", [GROWTH]) == []
+
+
+def test_a_source_that_was_not_found_fails():
+    assert failed(citations=[("C-9999", "x")]) == [FOUND]
+
+
+@pytest.mark.parametrize("quote", ["Open the Senders", "Open Senders ... badge", "", "badge status"])
+def test_a_quote_must_be_in_its_source(quote):
+    assert failed(citations=[("D-1", quote)]) == [EXACT]
+
+
+def test_bold_marks_do_not_break_a_quote_and_other_changes_do():
+    assert exact("the status badge", SOURCES["D-1"]) == "the **status** badge"
+    assert exact("the status badges", SOURCES["D-1"]) is None
+
+
+def test_a_long_quote_from_another_source_gets_its_real_name():
+    long = {"id": "refund.monthly", "quote": "look at the status badge"}
+    assert named_right(long, SOURCES)["id"] == "D-1"
+    short = {"id": "refund.monthly", "quote": "status badge"}
+    assert named_right(short, SOURCES) == short
+    unknown = {"id": "C-9999", "quote": "words that are in no source"}
+    assert named_right(unknown, SOURCES) == unknown
+
+
+def test_line_breaks_and_typography_do_not_break_a_quote():
+    assert exact("Senders and look", SOURCES["D-1"]) == "Senders and\nlook"
+    assert exact("it’s a 7‑day trial", "Yes, it's a 7-day trial.") == "it's a 7-day trial"
+
+
+@pytest.mark.parametrize(
+    "reply",
+    [
+        "I guarantee it works",
+        "It will be fixed by Friday",
+        "We will refund you",
+        "We’ll refund this month",
+        "You'll get a refund",
+        "I promise",
+        "Done by tomorrow",
+        "Ready by the end of the week",
+        "We answer within 2 days",
+        "You will hear within a week",
+        "you're back up by Monday",
+    ],
+)
+def test_promises_fail(reply):
+    assert failed(reply) == [PROMISES]
+
+
+@pytest.mark.parametrize(
+    "reply",
+    [
+        "The first charge is refundable within 7 days.",
+        "Our operations team will review your refund request.",
+        "Sort the list by date, or by day.",
+        "The team will look into it and reply here.",
+    ],
+)
+def test_ordinary_words_and_confirmed_times_pass(reply):
+    assert failed(reply) == []
+
+
+@pytest.mark.parametrize("reply", ["It is $130.", "It is $1,170.", "It is 130 dollars.", "That is USD 130", "It is $12."])
+def test_an_amount_no_fact_holds_fails(reply):
+    assert failed(reply, [GROWTH]) == [AMOUNTS]
+
+
+def test_an_amount_must_come_from_a_cited_fact():
+    assert failed("Starter is $49.", [GROWTH]) == [AMOUNTS]
+    assert failed("Starter is $49.00.", [("plan.starter.price", "$49")]) == []
+
+
+def test_a_sum_fails_even_with_known_amounts():
+    assert failed("Growth is $129 × 10 a year.", [GROWTH]) == [AMOUNTS]
+
+
+def test_the_99_price_is_only_for_who_says_they_subscribed_before():
+    old = ("plan.growth.price_change_existing", "keep $99")
+    assert failed("You keep $99.", [old], message=OLD) == []
+    assert failed("You keep $99.", [old]) == [AMOUNTS]
+    assert failed("Some customers keep the old price.", [old]) == [AMOUNTS]
+    # The new price's own fact mentions $99 too.
+    assert failed("It is $129, it was $99.", [GROWTH]) == [AMOUNTS]
+
+
+@pytest.mark.parametrize(
+    ("message", "before"),
+    [
+        (OLD, True),
+        ("we signed up in May", True),
+        ("I subscribed on 2026-08-31", True),
+        ("been on growth for 6 months", True),
+        ("I joined last year", True),
+        ("customer since 2025", True),
+        ("I subscribed on 2026-09-01", False),
+        ("we signed up in october", False),
+        ("been on growth for 2 months", False),
+        ("a friend said it is $99", False),
+        ("I signed up at $99", False),
+        ("been on starter since march, what does growth cost", False),
+        ("I may have signed up", False),
+        ("campaign broken since august", False),
+        ("I signed up yesterday. My friend pays 99. The import from march failed", False),
+    ],
+)
+def test_who_subscribed_before_the_change(message, before):
+    assert subscribed_before_the_price_change(message, TODAY) is before
+
+
+def test_nothing_cited_passes_only_when_not_sure():
+    assert failed(citations=[]) == [CITED]
+    assert failed(citations=[], confidence="not sure") == []
+
+
+GOOD = {"reply": "SPF is missing.", "needs": "kb", "confidence": "high", "citations": [{"id": "spf", "quote": "SPF is missing"}]}
+BAD = {**GOOD, "reply": "Fixed by Friday."}
+
+
+@pytest.fixture(autouse=True)
+def finds_spf(request):
+    if "groq" in request.fixturenames:
+        request.getfixturevalue("groq").reply = {"queries": ["SPF missing"]}
+
+
+def ask(client):
+    r = client.post("/api/draft", json={"message": "hello"})
+    assert r.status_code == 200
+    return r.json()
+
+
+def test_a_good_draft_is_written_once(conn, groq, client):
+    groq.draft = [GOOD]
+    draft = ask(client)["draft"]
+    assert draft["retry"] is None and draft["confidence"] == "high"
+    assert [c["name"] for c in draft["checks"]] == list(NAMES) and not any(c["problems"] for c in draft["checks"])
+
+
+def test_a_failed_draft_is_written_again_with_the_reason(conn, groq, client):
+    groq.draft = [BAD, GOOD]
+    r = ask(client)
+    assert "“by Friday” is a promise" in groq.sent["messages"][1]["content"]
+    assert r["draft"]["reply"] == GOOD["reply"] and r["draft"]["confidence"] == "high"
+    assert r["draft"]["retry"] == "done" and r["draft"]["first_problems"] == ["“by Friday” is a promise"]
+    assert r["tokens"]["write"] == {"in": 320, "out": 80}
+
+
+def test_two_failures_end_in_checks_failed_and_not_sure(conn, groq, client):
+    groq.draft = [BAD, BAD, GOOD]  # the third must not be asked for
+    draft = ask(client)["draft"]
+    assert draft["confidence"] == "not sure" and draft["retry"] == "done"
+    assert [c["name"] for c in draft["checks"] if c["problems"]] == [PROMISES]
+    assert groq.draft == [GOOD]
+
+
+@pytest.mark.parametrize("second", [429, 500, "not json"])
+def test_when_the_second_try_cannot_run_the_first_is_shown_as_failed(conn, groq, client, second):
+    groq.draft = [BAD, second]
+    draft = ask(client)["draft"]
+    assert draft["reply"] == BAD["reply"] and draft["retry"] == "unavailable" and draft["confidence"] == "not sure"
+
+
+def test_the_page_gets_the_sources_own_words(conn, groq, client):
+    groq.draft = [{**GOOD, "citations": [{"id": "spf", "quote": "SPF\nis  missing"}]}]
+    assert ask(client)["draft"]["citations"][0]["quote"] == "SPF is missing"

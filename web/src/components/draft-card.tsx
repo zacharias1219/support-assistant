@@ -11,26 +11,19 @@ const NEEDS = {
   unknown: 'your judgement',
 }
 
-/** Where the quote stands in the text. A line break in the source counts as a space. */
-function find(text: string, quote: string) {
-  const words = quote.trim().split(/\s+/).map((word) => word.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'))
-  const match = new RegExp(words.join('\\s+')).exec(text)
-  return match && match[0] ? { start: match.index, end: match.index + match[0].length } : null
-}
-
 function Source({ result, index }: { result: Result; index: number }) {
   const { id, quote } = result.draft.citations[index]
   const piece = result.pieces.find((p) => p.id === id)
   const text = piece?.text ?? result.facts[id]
-  const at = text ? find(text, quote) : null
+  const at = quote ? (text?.indexOf(quote) ?? -1) : -1
   return (
     <div className="rounded-md bg-secondary px-4 py-3 text-sm">
       <b className="break-words">{piece ? pieceName(piece) : text ? `Fact: ${id}` : `Unknown source: ${id}`}</b>
-      {text && at ? (
+      {text && at >= 0 ? (
         <p className="mt-1 whitespace-pre-wrap break-words">
-          {text.slice(0, at.start)}
-          <mark className="bg-highlight text-inherit">{text.slice(at.start, at.end)}</mark>
-          {text.slice(at.end)}
+          {text.slice(0, at)}
+          <mark className="bg-highlight text-inherit">{quote}</mark>
+          {text.slice(at + quote.length)}
         </p>
       ) : (
         <>
@@ -43,13 +36,25 @@ function Source({ result, index }: { result: Result; index: number }) {
 }
 
 export function DraftCard({ result }: { result: Result }) {
-  const { reply, note, needs, confidence, citations } = result.draft
+  const { reply, note, needs, confidence, citations, checks, retry } = result.draft
+  const failed = checks.filter((check) => check.problems.length > 0)
   const [open, setOpen] = useState<number | null>(null)
   const [copied, setCopied] = useState('Copy reply')
   const tone = confidence === 'high' ? 'bg-good text-good-foreground' : 'bg-warn text-warn-foreground'
 
   return (
     <article aria-label="Draft" className="divide-y rounded-xl border">
+      {failed.length > 0 && (
+        <div role="alert" className="rounded-t-xl bg-destructive px-5 py-3 text-background">
+          <b>{retry === 'done' ? 'Checks failed after one retry.' : 'Checks failed, and the retry could not run.'}</b> Do
+          not send this as it is.
+          <ul className="mt-1 list-disc break-words pl-5 text-sm">
+            {failed.flatMap((check) => check.problems).map((problem, i) => (
+              <li key={i}>{problem}</li>
+            ))}
+          </ul>
+        </div>
+      )}
       <div className="flex flex-wrap items-center gap-2 px-5 py-3">
         <Badge className={tone}>needs: {NEEDS[needs ?? 'unknown']}</Badge>
         <Badge className={tone}>confidence: {confidence}</Badge>

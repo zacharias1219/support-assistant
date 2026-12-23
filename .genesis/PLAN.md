@@ -178,15 +178,15 @@
 
 ### V1-T5b — Every message gets a structured, cited draft written from the 8 pieces and the confirmed facts, or a clear notice when Groq or the store is down
 
-- state/risk: active / medium
+- state/risk: done / medium
 - requirements: FR-5, FR-6, FR-7, FR-13, NFR-1, NFR-2, AC-2, AC-3, AC-4, AC-11
 - scope: app, web, tests, README.md, requirements.txt, requirements-dev.txt, build-log.md
-- gates: write: python -m pytest -q tests/test_write.py, independent-review: pending
+- gates: write: python -m pytest -q tests/test_write.py, independent-review: pass
 - next: See it: the Growth price question shows $129 with a citation that opens; a refund request shows ops and not sure; a wrong key shows the notice
 
 ### V1-T6b — The five checks run on every draft, with one retry and then the checks failed banner
 
-- state/risk: queued / medium
+- state/risk: active / medium
 - requirements: FR-8, FR-9, FR-10, NFR-5, AC-5
 - scope: app, web, tests, README.md, requirements.txt, requirements-dev.txt, build-log.md
 - gates: checks: python -m pytest -q tests/test_checks.py, independent-review: pending

@@ -15,7 +15,7 @@ from pydantic import BaseModel, Field
 from app import db, embedding, facts, llm
 from app.search import search
 from app.understand import understand
-from app.write import write
+from app.write import write_checked
 
 WEB = Path(__file__).parent.parent / "web" / "dist"
 
@@ -89,7 +89,7 @@ def draft(body: Message, request: Request):
         raise HTTPException(503, "The knowledge base is unavailable, so nothing was drafted. Your message is still here.")
     searched = time.perf_counter()
     try:
-        written, write_tokens = write(body.message, pieces, state.facts, state.unconfirmed)
+        written, write_tokens = write_checked(body.message, pieces, state.facts, state.unconfirmed)
     except llm.RateLimited as error:
         log.warning("write failed: %s", error)
         raise HTTPException(429, "Groq's limit is used up.", headers={"Retry-After": str(error.seconds)})

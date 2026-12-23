@@ -93,3 +93,9 @@ def test_the_log_never_holds_the_message(conn, groq, client, caplog):
 
 def test_the_app_starts_with_the_facts(client):
     assert main.app.state.facts["plan.growth.price"].startswith("$129")
+
+
+@pytest.mark.parametrize(("message", "allowed"), [("I joined in march 2026 at $99", True), ("a friend says $99", False)])
+def test_the_writer_is_told_if_the_old_price_may_apply(groq, message, allowed):
+    write(message, PIECES, {"a": "b"}, [])
+    assert ("Do not write $99" not in groq.sent["messages"][1]["content"]) is allowed

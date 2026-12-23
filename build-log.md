@@ -106,3 +106,16 @@ Still unsure:  in the first 7 practice messages, 3 of 19 quotes were not word fo
                differed by a line break, which the page now ignores; others were stitched together, and the page says
                so in red. Task 6 checks quotes before Meera sees the draft. Two drafts wrote "$129 x 10" for the yearly
                price, a sum the spec forbids, so the prompt now says to write "2 months free" instead.
+
+## 2026-12-23 · V1-T6 · the five checks
+Decision:      the $99 rule is plain code: one sentence must name a start and a time before 2026-09-01. When in doubt it
+               says no. The writer is told the answer before it writes, so it does not have to work it out.
+Why:           told only the general rule, it mentioned $99 to a new customer twice in a row and failed both tries.
+               On the practice messages the code finds the two who give a date (C-0036, C-0244).
+I rejected:    counting "I signed up at $99" as a date (C-0073, C-0106, C-0139). The spec wants the customer to say when;
+               the draft asks them instead.
+Also:          a quote may differ from its source in line breaks, typography and bold marks. A quote of four words or
+               more that names the wrong source gets the right one. The page shows the source's own words.
+Still unsure:  a draft with its retry uses about 9,000 tokens, more than Groq's 8,000 a minute. A retry that follows
+               another draft closely is refused; the first draft is then shown as "checks failed", not lost.
+               Promise words are a list, so a promise worded another way passes. The eval judge looks for those.
