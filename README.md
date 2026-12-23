@@ -20,7 +20,19 @@ Put a long passcode of your own in `.env` as `APP_PASSCODE=...`; the file is nev
 ```
 
 Open http://localhost:8000. The first start downloads the embedding model, about 67 MB.
-To run the tests, build `web` first, then `.venv/bin/python -m pytest`.
+To run the tests, build `web` first, set `DATABASE_URL`, then `.venv/bin/python -m pytest`. The tests work in a
+schema of their own and do not touch your cards.
+
+## Load the knowledge base
+
+Put `DATABASE_URL=...` (Postgres with pgvector) in `.env`, then:
+
+```
+.venv/bin/python -m app.ingest                     # Windows: .venv\Scripts\python
+```
+
+It prints the held-out check, and stops without storing anything if there is an overlap. Run it again after
+changing `kb/cards.jsonl`; it replaces the old cards.
 
 ## Put it online
 

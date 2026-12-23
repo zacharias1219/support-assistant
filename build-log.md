@@ -61,3 +61,11 @@ Decision:      Richard let every task change the README, package lists and build
 Why:           Genesis has no way to edit a task, so the old ones are marked rejected; outcomes and checks are the same.
 I rejected:    editing Genesis's own state file by hand.
 Still unsure:  nothing.
+
+## 2026-12-23 · V1-T3 · knowledge base
+Decision:      108 of 116 cards stored; the 8 with outdated facts stay out. Each run replaces all cards at once.
+Why:           a half-finished run must never leave a half-empty knowledge base.
+I rejected:    adding or updating single cards; 108 cards load in seconds.
+Still unsure:  Tiger's free service. So far this ran on a local Postgres with the same two extensions.
+Note:          the agent started this task before V1-T2 finished, inside the approved plan. Genesis lists that
+               step under Richard's name, but the choice was the agent's.

@@ -90,7 +90,7 @@
 
 ### V1-T2 — The app shell is live on a Railway URL behind the passcode
 
-- state/risk: active / medium
+- state/risk: blocked / medium
 - requirements: AC-1
 - scope: scripts, README.md, requirements.txt, requirements-dev.txt, build-log.md, Dockerfile, .dockerignore
 - gates: live: python scripts/check_live.py, independent-review: pending
@@ -98,11 +98,11 @@
 
 ### V1-T3 — The cards are in the store, and the ingest prints the held-out check and stops on an overlap
 
-- state/risk: queued / medium
+- state/risk: active / medium
 - requirements: FR-4, FR-12, NFR-3, NFR-6, AC-8
 - scope: app, kb, tests, README.md, requirements.txt, requirements-dev.txt, build-log.md
 - gates: ingest: python -m pytest -q tests/test_ingest.py, independent-review: pending
-- next: See it: the ingest prints cards stored, 0 overlap, 0 emails or phones; a planted held-out id stops it
+- next: Richard: load the cards into Tiger Data with python -m app.ingest, then review
 
 ### V1-T4 — A pasted message becomes one to three queries and shows the 8 pieces found
 
