@@ -3,8 +3,10 @@ import hmac
 import logging
 import os
 import time
-from contextlib import asynccontextmanager
+from contextlib import asynccontextmanager, contextmanager
 from pathlib import Path
+from typing import Literal
+from uuid import UUID, uuid4
 
 import psycopg
 from fastapi import FastAPI, HTTPException, Request, Response
@@ -12,7 +14,7 @@ from fastapi.responses import JSONResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 
-from app import db, embedding, facts, llm, trace
+from app import conversations, db, embedding, facts, llm, trace
 from app.search import search
 from app.understand import understand
 from app.write import write_checked
@@ -73,39 +75,63 @@ def session():
     return {"ok": True}
 
 
+KEPT = "Your message is still here."
+
+
+@contextmanager
+def store(problem: str):
+    """A connection to the store. When it fails, the page gets the problem in words."""
+    try:
+        with db.connect() as conn:
+            yield conn
+    except psycopg.Error as error:
+        log.error("store failed: %s", type(error).__name__)
+        raise HTTPException(503, problem) from error
+
+
 class Message(BaseModel):
     message: str = Field(min_length=1, max_length=10_000, pattern=r"\S")
+    conversation: UUID | None = None  # none starts a new conversation
 
 
 @app.post("/api/draft")
 def draft(body: Message, request: Request):
+    conversation = body.conversation or uuid4()
     with trace.step("draft", "chain", input=body.message) as span:
-        answer = make_draft(body, request)
-        span.update(output=answer["draft"], metadata={"seconds": answer["seconds"], "cost": answer["cost"]})
-    return answer
+        result = make_draft(body, request)
+        span.update(output=result["draft"], metadata={"seconds": result["seconds"], "cost": result["cost"]})
+        trace_id = trace.current()
+    try:
+        with db.connect() as conn:
+            turn = conversations.save(conn, conversation, body.message, result, trace_id)
+    except psycopg.Error as error:
+        log.error("draft not saved: %s", type(error).__name__)
+        turn = None  # the page shows the draft and says that it is not saved
+    return {"id": turn, "conversation": conversation, "result": result}
 
 
 def make_draft(body: Message, request: Request) -> dict:
     state = request.app.state
+    unavailable = f"The knowledge base is unavailable, so nothing was drafted. {KEPT}"
+    earlier = []
+    if body.conversation:
+        with store(unavailable) as conn:
+            earlier = conversations.history(conn, body.conversation)
     started = time.perf_counter()
-    queries, understand_tokens = understand(body.message)
+    queries, understand_tokens = understand(body.message, earlier)
     understood = time.perf_counter()
-    try:
-        with trace.step("search", "retriever", input=queries) as span, db.connect() as conn:
-            pieces = search(conn, state.embedder, queries)
-            span.update(output=[{key: piece[key] for key in ("id", "source", "date")} for piece in pieces])
-    except psycopg.Error as error:
-        log.error("search failed: %s", type(error).__name__)
-        raise HTTPException(503, "The knowledge base is unavailable, so nothing was drafted. Your message is still here.")
+    with trace.step("search", "retriever", input=queries) as span, store(unavailable) as conn:
+        pieces = search(conn, state.embedder, queries)
+        span.update(output=[{key: piece[key] for key in ("id", "source", "date")} for piece in pieces])
     searched = time.perf_counter()
     try:
-        written, write_tokens = write_checked(body.message, pieces, state.facts, state.unconfirmed)
+        written, write_tokens = write_checked(body.message, pieces, state.facts, state.unconfirmed, earlier)
     except llm.RateLimited as error:
         log.warning("write failed: %s", error)
-        raise HTTPException(429, "Groq's limit is used up.", headers={"Retry-After": str(error.seconds)})
+        raise HTTPException(429, "Groq's limit is used up.", headers={"Retry-After": str(error.seconds)}) from error
     except llm.Unavailable as error:
         log.error("write failed: %s", error)
-        raise HTTPException(503, "Drafting is unavailable, so nothing was drafted. Your message is still here.")
+        raise HTTPException(503, f"Drafting is unavailable, so nothing was drafted. {KEPT}") from error
     return {
         "queries": queries,
         "pieces": pieces,
@@ -119,6 +145,38 @@ def make_draft(body: Message, request: Request) -> dict:
         "tokens": {"understand": understand_tokens, "write": write_tokens},
         "cost": llm.cost(llm.UNDERSTAND_MODEL, understand_tokens) + llm.cost(llm.WRITE_MODEL, write_tokens),
     }
+
+
+@app.get("/api/conversations")
+def list_conversations():
+    with store("Past conversations are unavailable.") as conn:
+        return conversations.latest(conn)
+
+
+@app.get("/api/conversations/{conversation}")
+def read_conversation(conversation: UUID):
+    with store("Past conversations are unavailable.") as conn:
+        found = conversations.turns(conn, conversation)
+    if not found:
+        raise HTTPException(404, "This conversation does not exist.")
+    return found
+
+
+class Feedback(BaseModel):
+    rating: Literal["good", "bad", "sent something else"]
+    reason: str = Field(default="", max_length=2_000)
+    sent: str | None = Field(default=None, max_length=10_000)
+
+
+@app.post("/api/turns/{turn}/feedback")
+def rate(turn: UUID, body: Feedback):
+    sent = (body.sent or "").strip() or None
+    with store("The feedback was not saved. Try again.") as conn:
+        found = conversations.rate(conn, turn, body.rating, body.reason.strip(), sent)
+    if not found:
+        raise HTTPException(404, "This draft does not exist.")
+    trace.rate(found[0], str(turn), body.rating, f"{body.reason.strip()}\n\nSent: {sent or 'not given'}".strip())
+    return {"ok": True}
 
 
 @app.get("/health")

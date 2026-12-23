@@ -127,3 +127,15 @@ Why:           one real draft, sent to a local stand-in for Langfuse, held [emai
 I rejected:    recording the text of errors. A database error can name the host; only its type is traced.
 Still unsure:  customer names are in the traces. The spec masks emails and phone numbers only.
                Nothing has been sent to the real Langfuse yet: its keys stay with Richard.
+
+## 2026-12-23 · V1-T8 · conversations and feedback
+Decision:      each message and its draft are one row in the same database as the cards, in a table of its own that
+               ingest never reads. Emails and phone numbers are masked there too. The spec asks that only for cards and
+               traces, but Meera has the original, so there is no reason to keep a copy.
+Why:           after a reload the page shows [email] where the customer wrote an address.
+Also:          both models see the last 5 turns, 1,000 characters of each text, with what Meera sent in place of the
+               draft when she pasted it. The $99 rule looks at everything the customer wrote in the conversation.
+Changed in T6: the second try now waits up to 6 seconds for Groq. In the first live follow-up test it was refused 5
+               seconds too early. A longer wait would pass the 10 second limit.
+I rejected:    a delete button and search over past conversations. Nobody asked for them.
+Still unsure:  how long conversations should be kept. Nothing removes them yet.

@@ -66,7 +66,7 @@ def test_without_a_key_nothing_is_sent_and_the_log_says_why(groq, monkeypatch, c
 
 def test_the_page_gets_queries_pieces_and_seconds(conn, groq, client):
     groq.reply = {"queries": ["550 5.7.26"]}
-    r = client.post("/api/draft", json={"message": "bounce 550 5.7.26 ??"}).json()
+    r = client.post("/api/draft", json={"message": "bounce 550 5.7.26 ??"}).json()["result"]
     assert r["queries"] == ["550 5.7.26"] and r["pieces"][0]["id"] == "spf" and len(r["pieces"]) == 8
     assert set(r["seconds"]) == {"understand", "search", "write"}
 

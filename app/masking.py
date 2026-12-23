@@ -27,3 +27,14 @@ def mask(text: str) -> tuple[str, int, int]:
         return "[phone]"
 
     return PHONE.sub(phone, EMAIL.sub(email, text)), emails, phones
+
+
+def masked(data):
+    """The same data without emails and phone numbers in any text, however deep."""
+    if isinstance(data, str):
+        return mask(data)[0]
+    if isinstance(data, dict):
+        return {masked(key): masked(value) for key, value in data.items()}
+    if isinstance(data, list | tuple):
+        return [masked(value) for value in data]
+    return data

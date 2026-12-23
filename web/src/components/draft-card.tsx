@@ -1,7 +1,8 @@
 import { useState } from 'react'
 import { Badge } from '@/components/ui/badge'
 import { Button } from '@/components/ui/button'
-import { pieceName, type Result } from '@/lib'
+import { FeedbackForm } from '@/components/feedback-form'
+import { pieceName, type Result, type Turn } from '@/lib'
 
 const NEEDS = {
   kb: 'nothing else',
@@ -35,7 +36,8 @@ function Source({ result, index }: { result: Result; index: number }) {
   )
 }
 
-export function DraftCard({ result }: { result: Result }) {
+export function DraftCard({ turn }: { turn: Turn }) {
+  const { result } = turn
   const { reply, note, needs, confidence, citations, checks, retry } = result.draft
   const failed = checks.filter((check) => check.problems.length > 0)
   const [open, setOpen] = useState<number | null>(null)
@@ -90,6 +92,13 @@ export function DraftCard({ result }: { result: Result }) {
         {open !== null && <Source result={result} index={open} />}
       </div>
       {note && <p className="px-5 py-4 text-sm text-muted-foreground">For Meera: {note}</p>}
+      {turn.id ? (
+        <FeedbackForm turn={turn.id} given={turn.feedback} />
+      ) : (
+        <p className="px-5 py-4 text-sm text-destructive">
+          This draft could not be saved. Copy what you need before you leave the page.
+        </p>
+      )}
     </article>
   )
 }

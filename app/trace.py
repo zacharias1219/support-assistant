@@ -6,7 +6,7 @@ from contextlib import contextmanager
 
 from langfuse import Langfuse
 
-from app.masking import mask
+from app.masking import masked
 
 log = logging.getLogger("uvicorn.error")
 
@@ -32,15 +32,17 @@ def stop() -> None:
         _client.shutdown()
 
 
-def masked(data):
-    """The same data without emails and phone numbers in any text, however deep."""
-    if isinstance(data, str):
-        return mask(data)[0]
-    if isinstance(data, dict):
-        return {masked(key): masked(value) for key, value in data.items()}
-    if isinstance(data, list | tuple):
-        return [masked(value) for value in data]
-    return data
+def current() -> str | None:
+    """The id of the trace that is being made now."""
+    return _client.get_current_trace_id() if _client else None
+
+
+def rate(trace: str | None, turn: str, rating: str, comment: str) -> None:
+    """Put Meera's feedback on a draft's trace. Rating the same draft again replaces it."""
+    if _client and trace:
+        _client.create_score(
+            name="feedback", value=rating, data_type="CATEGORICAL", trace_id=trace, score_id=turn, comment=masked(comment)
+        )
 
 
 class NoStep:
@@ -60,7 +62,8 @@ def step(name: str, as_type: str = "span", **fields):
             yield span
         except Exception as error:
             # Caught here so that its text, which may hold a host or a message, is not recorded.
-            span.update(level="ERROR", status_message=getattr(error, "trace_text", type(error).__name__))
+            cause = error if hasattr(error, "trace_text") else error.__cause__ or error
+            span.update(level="ERROR", status_message=getattr(cause, "trace_text", type(cause).__name__))
             problem = error
     if problem:
         raise problem

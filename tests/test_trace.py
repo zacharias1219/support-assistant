@@ -60,7 +60,7 @@ def test_every_stage_is_in_one_trace_with_time_tokens_cost_and_cards(conn, groq,
 def test_no_email_phone_or_key_reaches_a_trace(conn, groq, spans, monkeypatch):
     groq.reply = {"queries": [f"who is {EMAIL}", PHONE]}
     groq.draft = GOOD
-    assert EMAIL in ask(monkeypatch).json()["draft"]["reply"]  # Meera still sees it
+    assert EMAIL in ask(monkeypatch).json()["result"]["draft"]["reply"]  # Meera still sees it
 
     sent = " ".join(s.to_json() for s in spans())
     assert "[email]" in sent and "[phone]" in sent

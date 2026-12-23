@@ -59,7 +59,7 @@ def test_a_draft_without_a_reply_is_no_draft(reply):
 
 def test_the_page_gets_the_draft_its_facts_and_its_cost(conn, groq, client):
     groq.draft = draft(citations=[{"id": "plan.growth.price", "quote": "$129 per month"}])
-    r = client.post("/api/draft", json={"message": "what does growth cost"}).json()
+    r = client.post("/api/draft", json={"message": "what does growth cost"}).json()["result"]
     assert r["draft"]["reply"] == "Hi" and r["draft"]["confidence"] == "high"
     assert "$129 per month" in r["facts"]["plan.growth.price"]
     # 160 in and 40 out for each of the two models

@@ -157,7 +157,7 @@ def finds_spf(request):
 def ask(client):
     r = client.post("/api/draft", json={"message": "hello"})
     assert r.status_code == 200
-    return r.json()
+    return r.json()["result"]
 
 
 def test_a_good_draft_is_written_once(conn, groq, client):
@@ -189,6 +189,14 @@ def test_when_the_second_try_cannot_run_the_first_is_shown_as_failed(conn, groq,
     groq.draft = [BAD, second]
     draft = ask(client)["draft"]
     assert draft["reply"] == BAD["reply"] and draft["retry"] == "unavailable" and draft["confidence"] == "not sure"
+
+
+@pytest.mark.parametrize(("seconds", "retry", "waits"), [("5", "done", [5]), ("7", "unavailable", [])])
+def test_a_second_try_waits_for_groq_only_if_it_is_short(conn, groq, client, monkeypatch, seconds, retry, waits):
+    waited = []
+    monkeypatch.setattr("app.write.time.sleep", waited.append)
+    groq.draft, groq.retry_after = [BAD, 429, GOOD], seconds
+    assert ask(client)["draft"]["retry"] == retry and waited == waits
 
 
 def test_the_page_gets_the_sources_own_words(conn, groq, client):
