@@ -29,6 +29,7 @@ export type Job = {
   asked: Asked
   state: 'writing' | 'waiting' | 'choose' | 'failed' | 'unsaved'
   note: string
+  since: number // when the writing started
   choices: Workspace[]
   turn?: Turn // when the draft came but could not be saved
 }
@@ -88,6 +89,7 @@ export function Desk({ onClosed }: { onClosed: () => void }) {
     setSource(0)
     setTab('account')
     setEditing(false)
+    scrollTo(0, 0) // on a phone the page itself scrolls
     const saved = id && !id.startsWith('job-')
     history.replaceState(null, '', saved ? `#${id}` : location.pathname)
     if (saved && !turns[id]) void load(id)
@@ -111,13 +113,13 @@ export function Desk({ onClosed }: { onClosed: () => void }) {
 
   function start(asked: Asked) {
     const key = `job-${++count.current}`
-    setJobs((before) => [{ key, asked, state: 'writing', note: WRITING, choices: [] }, ...before])
+    setJobs((before) => [{ key, asked, state: 'writing', note: WRITING, since: Date.now(), choices: [] }, ...before])
     pick(key)
     void run(key, asked)
   }
 
   async function run(key: string, asked: Asked) {
-    change(key, { asked, state: 'writing', note: WRITING })
+    change(key, { asked, state: 'writing', note: WRITING, since: Date.now() })
     let answer = await requestDraft(asked)
     if (answer !== 'closed' && 'wait' in answer && answer.wait <= MINUTE_LIMIT) {
       for (let left = answer.wait; left > 0 && !removed.current.has(key); left--) {
@@ -125,7 +127,7 @@ export function Desk({ onClosed }: { onClosed: () => void }) {
         await new Promise((done) => setTimeout(done, 1000))
       }
       if (removed.current.has(key)) return
-      change(key, { state: 'writing', note: WRITING })
+      change(key, { state: 'writing', note: WRITING, since: Date.now() })
       answer = await requestDraft(asked)
     }
     if (answer === 'closed') return onClosed()
@@ -166,7 +168,9 @@ export function Desk({ onClosed }: { onClosed: () => void }) {
   const shown = job?.turn ? [job.turn] : selected ? turns[selected] : undefined
   const turn = shown?.at(-1)
   const finished = Boolean(past?.find((c) => c.id === selected)?.finished)
-  const failed = turn && judged(turn.result).failed
+  const edit = selected ? edits[selected] : undefined
+  const changed = edit !== undefined && edit !== turn?.result.draft.reply
+  const blocked = turn && judged(turn.result).failed && !changed // C never copies a failed draft that nobody changed
 
   async function reopen(id: string) {
     if (!(await saveFinished(id, false))) return say({ text: 'This was not saved. Try again.' })
@@ -222,7 +226,7 @@ export function Desk({ onClosed }: { onClosed: () => void }) {
     if (key === 'p') setPasting(NEW)
     else if (key === 'j') move(1)
     else if (key === 'k') move(-1)
-    else if (key === 'c' && turn && !finished && !failed) void finish()
+    else if (key === 'c' && turn && !finished && !blocked) void finish()
     else if (key === 'e' && turn && !finished) setEditing(!editing)
     else if (/^[1-9]$/.test(key) && turn && turn.result.draft.citations[Number(key) - 1]) {
       setSource(Number(key) - 1)
@@ -255,6 +259,7 @@ export function Desk({ onClosed }: { onClosed: () => void }) {
           />
         ) : shown && selected ? (
           <ConversationView
+            id={selected}
             turns={shown}
             finished={finished}
             edit={edits[selected] ?? null}
@@ -284,7 +289,7 @@ export function Desk({ onClosed }: { onClosed: () => void }) {
             </div>
           </section>
         )}
-        {selected && <Evidence result={turn?.result ?? null} index={source} pick={setSource} tab={tab} setTab={setTab} />}
+        {selected && <Evidence key={selected} result={turn?.result ?? null} index={source} pick={setSource} tab={tab} setTab={setTab} />}
       </main>
       {pasting && (
         <PasteDialog

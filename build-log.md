@@ -258,3 +258,9 @@ Built:         `python -m evals.accounts`. It runs the app's own path on the 10 
 Decision:      the model that investigates does not judge its own cause: gpt-oss-120b compares the causes, Qwen judges
                the draft. Only findings about the question count, so a list of guesses does not match by luck.
 Still unsure:  Groq's 100 requests a day may split the run over two days.
+
+## 2026-12-24 · D-T1 · ten fixes after a comparison with the design
+Built:         an edited draft gets the normal button and C, and the screen says that the checks covered the original.
+               Each conversation starts at its verdict, J and K keep the chosen message in view, writing shows its
+               seconds, and a quote that is not in its source is marked in the list.
+Found:         scrollTo now returns a promise in Chromium, which React took for a clean-up function and crashed.

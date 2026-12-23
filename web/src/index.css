@@ -75,6 +75,13 @@
   box-shadow: 0 0 0 2px #16181d !important;
 }
 
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   * {
     animation: none !important;

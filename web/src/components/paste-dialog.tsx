@@ -24,7 +24,7 @@ export function PasteDialog({ start, onSend, onClose }: { start: Asked; onSend: 
       ref={box}
       onClose={onClose}
       aria-labelledby="paste-title"
-      className="m-auto w-[min(640px,calc(100%-32px))] rounded-2xl bg-background p-6 text-foreground backdrop:bg-black/50"
+      className="m-auto animate-[rise_.35s] w-[min(640px,calc(100%-32px))] rounded-2xl bg-background p-6 text-foreground backdrop:bg-black/50"
     >
       <form
         onSubmit={(e) => {

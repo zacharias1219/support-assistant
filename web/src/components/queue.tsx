@@ -1,4 +1,5 @@
 import { Key } from '@/components/header'
+import { useEffect, useRef } from 'react'
 import { stateOf, type Conversation, type State } from '@/lib'
 import type { Job } from '@/components/desk'
 
@@ -16,9 +17,13 @@ function ago(time: string) {
   return minutes < 48 * 60 ? `${Math.round(minutes / 60)} h` : `${Math.round(minutes / 1440)} days`
 }
 
-function Item({ title, about, when, on, pick }: { title: string; about: string; when?: string; on: boolean; pick: () => void }) {
+function Item({ title, about, when, on, pick }: { title: string; about?: string | null; when?: string; on: boolean; pick: () => void }) {
+  const row = useRef<HTMLLIElement>(null)
+  useEffect(() => {
+    if (on) row.current?.scrollIntoView({ block: 'nearest', inline: 'nearest' })
+  }, [on])
   return (
-    <li className="w-52 flex-none lg:w-auto">
+    <li ref={row} className="w-52 flex-none lg:w-auto">
       <button
         type="button"
         aria-current={on}
@@ -26,10 +31,10 @@ function Item({ title, about, when, on, pick }: { title: string; about: string; 
         className="block min-h-11 w-full cursor-pointer rounded-[10px] p-3 text-left hover:bg-background aria-[current=true]:bg-background aria-[current=true]:shadow-[0_1px_3px_#0002,0_0_0_1px_var(--border)]"
       >
         <span className="flex justify-between gap-2">
-          <b className="truncate text-[15px] font-semibold">{title}</b>
+          <b className={`text-[15px] font-semibold ${about ? 'truncate' : 'line-clamp-2 break-words'}`}>{title}</b>
           {when && <span className="text-[13px] whitespace-nowrap text-muted-foreground">{when}</span>}
         </span>
-        <span className="block truncate text-sm text-muted-foreground">{about}</span>
+        {about && <span className="block truncate text-sm text-muted-foreground">{about}</span>}
       </button>
     </li>
   )
@@ -62,7 +67,7 @@ export function Queue(props: {
     <Item
       key={c.id}
       title={c.title}
-      about={c.workspace ?? 'Account not looked at'}
+      about={c.workspace}
       when={ago(c.updated)}
       on={c.id === selected}
       pick={() => pick(c.id)}

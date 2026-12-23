@@ -163,6 +163,7 @@ function Proof({ result, index, pick }: { result: Result; index: number; pick: (
               <span className="min-w-0">
                 <span className="block text-[15px] leading-snug break-words">{citation.quote}</span>
                 <span className="text-[13px] break-words text-muted-foreground">{find(result, i).name}</span>
+                {find(result, i).at < 0 && <b className="block text-[13px] font-semibold text-destructive">Not in this source</b>}
               </span>
             </button>
           </li>

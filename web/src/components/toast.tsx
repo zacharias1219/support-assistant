@@ -21,7 +21,7 @@ export function Toast({ notice, onClose }: { notice: Notice; onClose: () => void
   return (
     <div
       role="status"
-      className="fixed bottom-5 left-1/2 z-10 flex w-[min(660px,calc(100%-24px))] -translate-x-1/2 flex-wrap items-center gap-2 rounded-xl border border-[#4a4f5b] bg-[#16181d] py-2.5 pr-2.5 pl-4.5 text-white"
+      className="fixed bottom-5 animate-[rise_.35s] left-1/2 z-10 flex w-[min(660px,calc(100%-24px))] -translate-x-1/2 flex-wrap items-center gap-2 rounded-xl border border-[#4a4f5b] bg-[#16181d] py-2.5 pr-2.5 pl-4.5 text-white"
     >
       <span className="flex-[1_1_200px] text-[15px]">{text}</span>
       {step === 'ask' && (

@@ -1,3 +1,4 @@
+import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { FeedbackForm } from '@/components/feedback-form'
 import { Key } from '@/components/header'
 import { NAMES, TONES } from '@/components/queue'
@@ -16,7 +17,8 @@ const NOT_CHECKED: Partial<Record<AccountStatus, string>> = {
 const ACT = 'h-11 bg-white text-[15px] text-[#16181d] hover:bg-white/85'
 const ALT = 'h-11 border border-current bg-transparent text-[15px] text-inherit hover:bg-black/10'
 
-function reason({ draft, account }: Result) {
+function reason({ draft, account }: Result, changed: boolean) {
+  if (judged({ draft } as Result).failed && changed) return 'The original draft failed a check. Your version has not been checked.'
   if (judged({ draft } as Result).failed) return 'A check failed. Read why below, and do not send this as it is.'
   if (draft.needs === 'ops') return 'Tara in ops has to act on this. The reply promises nothing.'
   if (draft.needs === 'bug') return 'An engineer has to look at this. The reply promises nothing.'
@@ -32,7 +34,7 @@ function reason({ draft, account }: Result) {
 
 export function Verdict({ title, about, tone, children }: { title: string; about: string; tone: string; children?: React.ReactNode }) {
   return (
-    <div className={`px-[clamp(18px,3vw,40px)] py-6 ${tone}`}>
+    <div className={`px-[clamp(18px,3vw,40px)] py-6 transition-colors duration-300 starting:bg-person ${tone}`}>
       <h2 className="text-[34px] leading-[1.1] font-semibold tracking-tight">{title}</h2>
       <p className="mt-1.5 max-w-[58ch] break-words">{about}</p>
       {children && <div className="mt-4.5 flex flex-wrap gap-2">{children}</div>}
@@ -43,6 +45,20 @@ export function Verdict({ title, about, tone, children }: { title: string; about
 export function Message({ children }: { children: string }) {
   return (
     <p className="rounded-[4px_14px_14px_14px] bg-secondary px-4.5 py-3.5 break-words whitespace-pre-wrap">{children}</p>
+  )
+}
+
+function Elapsed({ since }: { since: number }) {
+  const [now, setNow] = useState(since)
+  useEffect(() => {
+    const tick = setInterval(() => setNow(Date.now()), 1000)
+    return () => clearInterval(tick)
+  }, [])
+  return (
+    <p aria-hidden className="mt-3 flex items-center gap-2 font-mono text-[15px]">
+      <span className="size-2.5 animate-pulse rounded-full bg-current" />
+      {Math.max(0, Math.round((now - since) / 1000))} s
+    </p>
   )
 }
 
@@ -60,6 +76,7 @@ export function JobView({ job, onChoose, onRetry, onEdit, onRemove }: {
     <section aria-label="Conversation" className="min-h-0 overflow-y-auto">
       <div role={state === 'failed' ? 'alert' : 'status'}>
         <Verdict title={titles[state]} about={note} tone={state === 'choose' || state === 'failed' ? TONES.check : TONES.person}>
+          {state === 'writing' && <Elapsed since={job.since} />}
           {state === 'failed' && (
             <>
               <Button className={ACT} onClick={onRetry}>
@@ -103,6 +120,7 @@ export function JobView({ job, onChoose, onRetry, onEdit, onRemove }: {
 }
 
 export function ConversationView(props: {
+  id: string
   turns: Turn[]
   finished: boolean
   edit: string | null // the reply as Meera changes it, or null while she reads the draft
@@ -113,19 +131,25 @@ export function ConversationView(props: {
   onReopen: () => void
   onFollowUp: () => void
 }) {
-  const { turns, finished, edit, editing } = props
+  const { id, turns, finished, edit, editing } = props
+  const top = useRef<HTMLElement>(null)
+  useLayoutEffect(() => {
+    top.current?.scrollTo(0, 0) // each conversation starts at its verdict
+  }, [id])
   const turn = turns.at(-1)!
   const { result } = turn
   const { reply, note, checks, retry } = result.draft
   const state = stateOf(judged(result))
   const failed = checks.flatMap((check) => check.problems)
+  const changed = edit !== null && edit !== reply
+  const blocked = failed.length > 0 && !changed
   const notChecked =
     result.gate?.allow === false
       ? `the gate refused this message, because: ${result.gate.reason}`
       : result.account && NOT_CHECKED[result.account.status]
 
   return (
-    <section aria-label="Conversation" className="min-h-0 overflow-y-auto">
+    <section ref={top} aria-label="Conversation" className="min-h-0 overflow-y-auto">
       {finished ? (
         <Verdict title="Finished" about="A new message from them brings it back too." tone="bg-secondary">
           <Button variant="outline" className="h-11 text-[15px]" onClick={props.onReopen}>
@@ -133,13 +157,13 @@ export function ConversationView(props: {
           </Button>
         </Verdict>
       ) : (
-        <Verdict title={NAMES[state]} about={reason(result)} tone={TONES[state]}>
+        <Verdict title={NAMES[state]} about={reason(result, changed)} tone={TONES[state]}>
           <Button
-            className={failed.length ? ALT : state === 'person' ? 'h-11 bg-background text-[15px] text-foreground hover:bg-background/85' : ACT}
+            className={blocked ? ALT : state === 'person' ? 'h-11 bg-background text-[15px] text-foreground hover:bg-background/85' : ACT}
             onClick={props.onFinish}
           >
-            {failed.length ? 'Copy anyway and finish' : 'Copy reply and finish'}
-            {failed.length === 0 && <Key>C</Key>}
+            {blocked ? 'Copy anyway and finish' : 'Copy reply and finish'}
+            {!blocked && <Key>C</Key>}
           </Button>
           <Button className={ALT} aria-pressed={editing} onClick={props.onToggleEdit}>
             {editing ? 'Done editing' : 'Edit'}
@@ -176,6 +200,7 @@ export function ConversationView(props: {
               <Textarea
                 id="edit"
                 autoFocus
+                onFocus={(e) => e.target.setSelectionRange(e.target.value.length, e.target.value.length)}
                 maxLength={10_000}
                 className="mt-2 text-lg leading-relaxed md:text-lg"
                 value={edit ?? reply}
@@ -189,6 +214,7 @@ export function ConversationView(props: {
             <div role="alert" className="mt-4 rounded-[10px] bg-bad px-4.5 py-3.5">
               <b className="font-semibold">
                 {retry === 'done' ? 'Checks failed after one retry.' : 'Checks failed, and the retry could not run.'}
+                {changed && ' They covered the original draft, not your version.'}
               </b>
               <ul className="mt-1 list-disc pl-5 text-[15px] break-words">
                 {failed.map((problem, i) => (

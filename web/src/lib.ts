@@ -40,8 +40,12 @@ export type Result = {
   cost: number
 }
 
+/** docs/billing-and-invoices.md#Refunds becomes "Billing and invoices: Refunds". */
 export function pieceName(piece: Piece) {
-  return piece.kind === 'doc' ? piece.source : `Past conversation ${piece.id}`
+  if (piece.kind !== 'doc') return `Past conversation ${piece.id}`
+  const [file, heading] = piece.source.replace(/^.*\//, '').split(/\.md#?/)
+  const page = file.replace(/-/g, ' ').replace(/^(csv|faq|.)/, (start) => start.toUpperCase())
+  return heading && heading !== page ? `${page}: ${heading}` : page
 }
 
 /** plan.growth.price becomes "Growth price". */
