@@ -241,3 +241,13 @@ Built:         the approved design as the live screen. Several messages can be w
 Decision:      proof numbers belong to the sources for now, not to sentences. That comes with D-T2. The Results page
                comes with D-T3, so its button is not shown yet. After a blocked copy nothing is finished by itself.
 Kept:          the customer's email is not stored, so after a reload it must be typed again for a follow-up.
+
+## 2026-12-24 · V2-T4 · findings on the desk and in the draft
+Built:         an Account tab with each finding, its raw records, the lookups with their time, and what was not checked.
+               The draft may state a finding and must quote it. A sixth check fails a finding that cites something
+               that was never read, and the writer never sees that finding.
+Decision:      an account draft can be "Ready to send" when a cause was found and all checks pass. A look that was cut
+               short is always "Check first".
+Tried:         one real case on local account data: right cause, 2.2 s and $0.0038 to look, 0.9 s to write.
+Still unsure:  the sixth check proves that a record was read, not that it says what the finding claims. The screen asks
+               Meera to compare them, and V2-T5 measures how often a finding is right.

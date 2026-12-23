@@ -4,9 +4,24 @@ export type Workspace = { id: string; name: string; plan: string | null }
 
 export type AccountStatus = 'found' | 'refused' | 'unclear' | 'not needed' | 'no email' | 'unknown email' | 'unavailable'
 
+export type Finding = { text: string; about: 'asked' | 'other'; evidence: string[]; problems: string[] }
+
+/** What was found in the customer's account, what was read, and what was left. */
+export type Investigation = {
+  now: string | null // how far the account data goes
+  findings: Finding[]
+  unknown: string
+  stopped: string | null
+  not_checked: Record<string, string>[]
+  steps: { asked: Record<string, string>; rows: number | null; seconds: number }[]
+  limits: { lookups: number; calls: number }
+  evidence: Record<string, unknown> // the raw rows, by the name a finding cites them with
+  lookups: number
+}
+
 export type Result = {
   gate?: { allow: boolean; reason: string } // drafts from before the gate have none
-  account?: { status: AccountStatus; workspace?: Workspace }
+  account?: { status: AccountStatus; workspace?: Workspace; investigation?: Investigation }
   queries: string[]
   pieces: Piece[]
   draft: {
@@ -57,7 +72,8 @@ export type State = 'ready' | 'check' | 'person'
 
 export function stateOf({ needs, confidence, failed }: Judged): State {
   if (needs === 'ops' || needs === 'bug') return 'person'
-  return needs === 'kb' && confidence !== 'not sure' && !failed ? 'ready' : 'check'
+  // An account question is only sure when the account was looked at and the cause was found.
+  return (needs === 'kb' || needs === 'account') && confidence !== 'not sure' && !failed ? 'ready' : 'check'
 }
 
 export function judged(result: Result): Judged {

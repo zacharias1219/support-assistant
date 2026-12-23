@@ -134,21 +134,21 @@ def make_draft(body: Message, request: Request) -> dict:
     if account["status"] == "choose":
         return {"choose": account["workspaces"]}
     looked = time.perf_counter()
+    investigation = account.get("investigation")
     with trace.step("search", "retriever", input=queries) as span, store(unavailable) as conn:
         pieces = search(conn, state.embedder, queries)
         span.update(output=[{key: piece[key] for key in ("id", "source", "date")} for piece in pieces])
     searched = time.perf_counter()
     try:
-        written, write_tokens = write_checked(body.message, pieces, state.facts, state.unconfirmed, earlier, first)
+        written, write_tokens = write_checked(
+            body.message, pieces, state.facts, state.unconfirmed, earlier, first, investigation
+        )
     except llm.RateLimited as error:
         log.warning("write failed: %s", error)
         raise HTTPException(429, "Groq's limit is used up.", headers={"Retry-After": str(error.seconds)}) from error
     except llm.Unavailable as error:
         log.error("write failed: %s", error)
         raise HTTPException(503, f"Drafting is unavailable, so nothing was drafted. {KEPT}") from error
-    investigation = account.get("investigation")
-    if investigation and investigation["stopped"]:
-        written["confidence"] = "not sure"
     return {
         "gate": gated,
         "account": account,

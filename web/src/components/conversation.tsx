@@ -16,11 +16,16 @@ const NOT_CHECKED: Partial<Record<AccountStatus, string>> = {
 const ACT = 'h-11 bg-white text-[15px] text-[#16181d] hover:bg-white/85'
 const ALT = 'h-11 border border-current bg-transparent text-[15px] text-inherit hover:bg-black/10'
 
-function reason({ draft }: Result) {
+function reason({ draft, account }: Result) {
   if (judged({ draft } as Result).failed) return 'A check failed. Read why below, and do not send this as it is.'
   if (draft.needs === 'ops') return 'Tara in ops has to act on this. The reply promises nothing.'
   if (draft.needs === 'bug') return 'An engineer has to look at this. The reply promises nothing.'
-  if (draft.needs === 'account') return 'The cause is somewhere in their account.'
+  if (draft.needs === 'account') {
+    if (!account?.investigation) return 'The cause is somewhere in their account.'
+    return draft.confidence === 'not sure'
+      ? 'Their account was checked, but the cause is not certain. Read the Account tab first.'
+      : 'The cause was found in their account. Compare it with the record on the Account tab.'
+  }
   if (draft.confidence === 'not sure') return 'The assistant is not sure of this answer.'
   return 'The help pages answer this, and every check passed.'
 }

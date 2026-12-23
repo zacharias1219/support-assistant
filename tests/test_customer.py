@@ -5,6 +5,7 @@ import pytest
 
 from app import accounts
 
+LOOKED = {"findings": [], "unknown": "", "stopped": None, "now": "2026-11-30", "cost": 0}
 SEVERAL = "ops@northwind-sales.example"
 
 
@@ -24,7 +25,7 @@ def ask(client, email="", **more):
 
 @pytest.fixture(autouse=True)
 def about_the_account(groq, monkeypatch):
-    monkeypatch.setattr(accounts, "investigate", lambda *_: {"stopped": None, "cost": 0})
+    monkeypatch.setattr(accounts, "investigate", lambda *_: LOOKED)
     groq.reply = {"needs": "account", "queries": ["campaign does not send"]}
 
 

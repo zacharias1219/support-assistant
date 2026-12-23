@@ -39,7 +39,7 @@ export function Desk({ onClosed }: { onClosed: () => void }) {
   const [selected, setSelected] = useState<string | null>(location.hash.slice(1) || null)
   const [turns, setTurns] = useState<Record<string, Turn[]>>({})
   const [source, setSource] = useState(0)
-  const [tab, setTab] = useState<Tab>('proof')
+  const [tab, setTab] = useState<Tab>('account') // shows Proof when no account was read
   const [edits, setEdits] = useState<Record<string, string>>({}) // by conversation, until it is finished
   const [editing, setEditing] = useState(false)
   const [pasting, setPasting] = useState<Asked | null>(null)
@@ -86,7 +86,7 @@ export function Desk({ onClosed }: { onClosed: () => void }) {
     current.current = id
     setSelected(id)
     setSource(0)
-    setTab('proof')
+    setTab('account')
     setEditing(false)
     const saved = id && !id.startsWith('job-')
     history.replaceState(null, '', saved ? `#${id}` : location.pathname)

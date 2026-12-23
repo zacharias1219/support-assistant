@@ -11,7 +11,7 @@ from datetime import datetime
 import psycopg
 
 from app import llm, trace
-from app.checks import plain
+from app.checks import plain, unsupported
 from app.masking import masked
 
 MODEL = "qwen/qwen3.8-27b"  # a third model, because Groq limits each one apart
@@ -241,6 +241,8 @@ def investigate(conn: psycopg.Connection, workspace: str, message: str) -> dict:
             cut = f"{MAX_LOOKUPS} lookups"  # it may still answer from what was read
 
     stopped = stopped or cut
+    for finding in findings:
+        finding["problems"] = unsupported(finding["evidence"], account.read)
     return {
         "now": overview["now"].isoformat() if overview["now"] else None,
         "findings": findings,
@@ -248,6 +250,7 @@ def investigate(conn: psycopg.Connection, workspace: str, message: str) -> dict:
         "stopped": stopped,
         "not_checked": not_checked,
         "steps": steps,
+        "limits": {"lookups": MAX_LOOKUPS, "calls": MAX_CALLS},
         "evidence": {source: account.read[source] for f in findings for source in f["evidence"] if source in account.read},
         "calls": calls,
         "lookups": lookups,

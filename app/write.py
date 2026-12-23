@@ -25,6 +25,15 @@ FIRST_READER = {
     "bug": UNSURE_CAUSE.format(who="an engineer (\"bug\")"),
 }
 
+# What the writer is told when the account was looked at. It never sees a finding that failed its check.
+LOOKED = """Support looked into this customer's account, and these findings are what was found. The data goes up to {now}.
+{findings}
+{open}
+You may state a finding as what we found, in plain words, without ids, field names or stored values such as "bounce_rate_high". Say nothing else about the account. Cite each \
+finding you use by its "id", with a quote copied from its text. Then say what the customer can do, from the pieces. \
+needs is "account", or "ops" or "bug" when a person at Larkline must act. confidence is "high" or "medium" only when a \
+finding explains what this customer describes."""
+
 SYSTEM = """You draft replies for Meera, support lead at Larkline, a tool that sends cold email campaigns. Meera \
 edits and sends them. Today is {today}.
 
@@ -73,18 +82,19 @@ def write_checked(
     unconfirmed: list[str],
     earlier: Sequence[dict] = (),
     first: str | None = None,
+    account: dict | None = None,
 ) -> tuple[dict, dict]:
     """A draft that went through the checks, with one more try if any failed, and the tokens of all tries.
-    first is who the understand step thinks must act."""
-    sources = {**facts, **{piece["id"]: piece["text"] for piece in pieces}}
+    first is who the understand step thinks must act, and account is what the investigation found."""
+    sources = {**facts, **{piece["id"]: piece["text"] for piece in pieces}, **finding_texts(account)}
     said = customer_words(message, earlier)
-    draft, usage = write(message, pieces, facts, unconfirmed, earlier, None, first)
+    draft, usage = write(message, pieces, facts, unconfirmed, earlier, None, first, account)
     results = run_checks(draft, said, sources, facts)
     first_problems = problems(results)
     retry = None
     if first_problems:
         try:
-            again, more = write_again(message, pieces, facts, unconfirmed, earlier, (draft, first_problems), first)
+            again, more = write_again(message, pieces, facts, unconfirmed, earlier, (draft, first_problems), first, account)
         except llm.Unavailable as error:
             log.warning("second try failed: %s", error)
             retry = "unavailable"
@@ -92,7 +102,9 @@ def write_checked(
             draft, retry = again, "done"
             usage = {key: usage[key] + more[key] for key in usage}
             results = run_checks(draft, said, sources, facts)
-    if problems(results):
+    if account:
+        results[checks.FINDINGS] = [problem for finding in account["findings"] for problem in finding["problems"]]
+    if problems(results) or (account and account["stopped"]):
         draft["confidence"] = "not sure"
     for citation in draft["citations"]:
         # Show the source's own words, so that the page can find them.
@@ -112,6 +124,26 @@ def write_again(*args) -> tuple[dict, dict]:
             raise
         time.sleep(error.seconds)
         return write(*args)
+
+
+def finding_texts(account: dict | None) -> dict[str, str]:
+    """The findings that passed their check, by the name a draft cites them with."""
+    found = account["findings"] if account else []
+    return {f"finding.{n}": finding["text"] for n, finding in enumerate(found, 1) if not finding["problems"]}
+
+
+def looked(account: dict) -> str:
+    about = {f"finding.{n}": finding["about"] for n, finding in enumerate(account["findings"], 1)}
+    found = [
+        {"id": id, "about": "what they asked" if about[id] == "asked" else "another problem", "text": text}
+        for id, text in finding_texts(account).items()
+    ]
+    left = "The look was cut short, so more may be wrong. " if account["stopped"] else ""
+    if not any(finding["about"] == "what they asked" for finding in found):
+        left += "The cause of what they asked was not found. Say that the team will look further. "
+    if account["unknown"]:
+        left += f"Not known: {account['unknown']}"
+    return LOOKED.format(now=account["now"], findings=json.dumps(found, ensure_ascii=False), open=left)
 
 
 def customer_words(message: str, earlier: Sequence[dict]) -> str:
@@ -148,6 +180,7 @@ def write(
     earlier: Sequence[dict] = (),
     rejected: tuple[dict, list[str]] | None = None,
     first: str | None = None,
+    account: dict | None = None,
 ) -> tuple[dict, dict]:
     """One structured draft, not checked yet, and the tokens it used."""
     system = SYSTEM.format(
@@ -162,27 +195,32 @@ def write(
         user += f"EARLIER IN THIS CONVERSATION\n{json.dumps(earlier, ensure_ascii=False)}\n\n"
     user += f"CUSTOMER MESSAGE\n{json.dumps(message, ensure_ascii=False)}"
     user += f"\n\nOLD PRICE\n{old_price_rule(customer_words(message, earlier))}"
-    if first in FIRST_READER:
+    if account:
+        user += f"\n\nACCOUNT\n{looked(account)}"
+    elif first in FIRST_READER:
         user += f"\n\nFIRST READER\n{FIRST_READER[first]}"
     if rejected:
         draft, why = rejected
         user += f"\n\nYOUR LAST DRAFT\n{json.dumps(draft, ensure_ascii=False)}\n\nIt was rejected. Fix each of these and answer again:\n"
         user += "\n".join(f"- {problem}" for problem in why)
     answer, usage = llm.complete_json("write", llm.WRITE_MODEL, system, user, max_tokens=1500)
-    draft = tidy(answer)
+    draft = tidy(answer, looked=bool(account))
     if first == "ops":  # a person must act, whatever the help pages say
         draft.update(needs="ops", confidence="not sure")
-    sources = {**facts, **{piece["id"]: piece["text"] for piece in pieces}}
+    sources = {**facts, **{piece["id"]: piece["text"] for piece in pieces}, **finding_texts(account)}
     draft["citations"] = [checks.named_right(citation, sources) for citation in draft["citations"]]
     return draft, usage
 
 
-def tidy(answer: dict) -> dict:
-    """Keep only the fields the screen knows, and make an unclear answer "not sure"."""
+def tidy(answer: dict, looked: bool = False) -> dict:
+    """Keep only the fields the screen knows, and make an unclear answer "not sure". Once the account was looked at, an
+    answer from it can be sure too, but it stays an account question, so Meera compares it with the findings."""
     reply = answer.get("reply")
     if not isinstance(reply, str) or not reply.strip():
         raise llm.Unavailable("the draft has no reply")
     needs = answer.get("needs") if answer.get("needs") in NEEDS else None
+    if looked and needs == "kb":
+        needs = "account"
     confidence = answer.get("confidence") if answer.get("confidence") in CONFIDENCE else "not sure"
     note = answer.get("note")
     citations = answer.get("citations")
@@ -190,7 +228,7 @@ def tidy(answer: dict) -> dict:
         "reply": checks.plain(reply).strip(),
         "note": checks.plain(note).strip() if isinstance(note, str) else "",
         "needs": needs,
-        "confidence": confidence if needs == "kb" else "not sure",
+        "confidence": confidence if needs == "kb" or (looked and needs == "account") else "not sure",
         "citations": [
             {"id": c["id"], "quote": c["quote"]}
             for c in (citations if isinstance(citations, list) else [])

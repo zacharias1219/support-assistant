@@ -1,4 +1,4 @@
-"""Five plain-code checks on every draft (FR-8, FR-9). No model is asked."""
+"""Five plain-code checks on every draft (FR-8, FR-9), and one on what was found in an account (FR-26). No model is asked."""
 
 import re
 from datetime import date
@@ -8,6 +8,8 @@ OLD_PRICE_FACT = "plan.growth.price_change_existing"
 OLD_PRICE = 99.0
 
 NAMES = ("Sources were found", "Quotes are exact", "No promises", "Amounts come from cited facts", "Something is cited")
+
+FINDINGS = "Findings cite what was read"
 
 NUMBER = r"\d[\d,]*(?:\.\d+)?"
 AMOUNT = re.compile(rf"(?:\$|\busd)\s?({NUMBER})|({NUMBER})\s?(?:dollars|usd)\b", re.I)
@@ -93,6 +95,13 @@ def _start(found: re.Match, today: date) -> tuple[int, int]:
     if found["last_year"]:
         return today.year - 1, 12
     return int(found["only_year"]), 12
+
+
+def unsupported(evidence: list[str], read: dict[str, dict]) -> list[str]:
+    """What is wrong with a finding's evidence: every source must have been read in this same investigation."""
+    if not evidence:
+        return ["a finding cites nothing that was read"]
+    return [f"“{source}” was not read in this account" for source in evidence if source not in read]
 
 
 def check(draft: dict, message: str, sources: dict[str, str], facts: dict[str, str], today: date) -> dict[str, list[str]]:
