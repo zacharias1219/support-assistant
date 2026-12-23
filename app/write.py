@@ -29,8 +29,9 @@ FIRST_READER = {
 LOOKED = """Support looked into this customer's account, and these findings are what was found. The data goes up to {now}.
 {findings}
 {open}
-You may state a finding as what we found, in plain words, without ids, field names or stored values such as "bounce_rate_high". Say nothing else about the account. Cite each \
-finding you use by its "id", with a quote copied from its text. Then say what the customer can do, from the pieces. \
+You may state a finding as what we found, in plain words, without ids, field names or stored values such as \
+"bounce_rate_high". Say nothing else about the account. Cite each finding you use by its "id", with a quote copied from \
+its text. Then say what the customer can do, from the pieces. \
 needs is "account", or "ops" or "bug" when a person at Larkline must act. confidence is "high" or "medium" only when a \
 finding explains what this customer describes."""
 

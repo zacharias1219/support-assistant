@@ -7,6 +7,7 @@ Exit code 1 with --require-complete means that cases are missing or the numbers 
 """
 
 import argparse
+import functools
 import hashlib
 import json
 import sys
@@ -52,20 +53,24 @@ def patient(call, *args):
             time.sleep(error.seconds + 1)
 
 
-def draft(question: str, embedder, confirmed: dict[str, str], unconfirmed: list[str], without: str = "") -> dict:
+def draft(question: str, embedder, confirmed: dict[str, str], unconfirmed: list[str], without: str = "", look=None) -> dict:
     """What the app does for one message, with its time and cost. Waiting for a limit is not counted.
-    without is a card to leave out: a practice message must not find its own old answer."""
+    without is a card to leave out: a practice message must not find its own old answer.
+    look opens the customer's account: it gets the message and who must act, and returns what was found or None."""
     started = time.perf_counter()
     queries, first, asked = understand(question)
     if not asked["in"]:
         raise llm.Unavailable("understand did not answer")  # the app would go on, but the score would not be fair
+    understood = time.perf_counter()
+    investigation = look(question, first) if look else None
+    looked = time.perf_counter()
     with db.connect() as conn:
         pieces = [piece for piece in search(conn, embedder, queries) if piece["id"] != without]
     found = time.perf_counter()
 
     def write():
         begun = time.perf_counter()
-        written, used = write_checked(question, pieces, confirmed, unconfirmed, first=first)
+        written, used = write_checked(question, pieces, confirmed, unconfirmed, first=first, account=investigation)
         return written, used, time.perf_counter() - begun
 
     written, used, seconds = patient(write)
@@ -75,8 +80,8 @@ def draft(question: str, embedder, confirmed: dict[str, str], unconfirmed: list[
     return {
         **written,
         "pieces": [piece["id"] for piece in pieces],
-        "seconds": found - started + seconds,
-        "cost": llm.cost(llm.UNDERSTAND_MODEL, asked) + llm.cost(llm.WRITE_MODEL, used),
+        "seconds": understood - started + (investigation or {}).get("seconds", 0) + found - looked + seconds,
+        "cost": (investigation or {}).get("cost", 0) + llm.cost(llm.UNDERSTAND_MODEL, asked) + llm.cost(llm.WRITE_MODEL, used),
     }
 
 
@@ -91,6 +96,29 @@ def load(path: Path) -> dict[str, dict]:
     if not path.exists():
         return {}
     return {row["id"]: row for row in map(json.loads, path.read_text(encoding="utf-8").splitlines())}
+
+
+def score(cases: list[dict], path: Path, one) -> dict[str, dict]:
+    """Scores the cases that are not in path yet, and saves each at once. one gets a case and returns its row."""
+    path.parent.mkdir(exist_ok=True)
+    done = load(path)
+    print(f"{sum(case['id'] in done for case in cases)} of {len(cases)} cases were scored before, in {path.name}", flush=True)
+    for case in cases:
+        if case["id"] in done:
+            continue
+        try:
+            row = one(case)
+        except DayLimit as limit:
+            print(f"Stopped at Groq's day limit. Run this again in {int(str(limit)) // 60 + 1} minutes.")
+            break
+        except llm.Unavailable as error:
+            print(f"{case['id']} could not be scored: {error}. Run this again to retry it.")
+            continue
+        with path.open("a", encoding="utf-8") as file:
+            file.write(json.dumps(row, ensure_ascii=False) + "\n")
+        done[row["id"]] = row
+        print(f"{row['id']} {row['rung']:8}{row['grade']}", flush=True)
+    return done
 
 
 def summary(rows: list[dict], total: int) -> tuple[str, bool]:
@@ -135,31 +163,15 @@ def main() -> int:
     load_dotenv(ROOT / ".env")
 
     cases = [json.loads(line) for line in options.cases.read_text(encoding="utf-8").splitlines() if line.strip()]
-    RESULTS.mkdir(exist_ok=True)
     path = RESULTS / f"{options.cases.stem}-{fingerprint()}.jsonl"
-    done = load(path)
-    todo = [case for case in cases if case["id"] not in done]
-    print(f"{len(done)} of {len(cases)} cases were scored before, in {path.name}", flush=True)
+    known = functools.cache(lambda: (embedding.load(), *facts.load()))  # not needed when every case is scored
 
-    if todo:
-        confirmed, unconfirmed = facts.load()
-        embedder = embedding.load()
-    for case in todo:
-        try:
-            written = draft(case["question"], embedder, confirmed, unconfirmed)
-            verdict = patient(judge, case, written, confirmed)
-        except DayLimit as limit:
-            print(f"Stopped at Groq's day limit. Run this again in {int(str(limit)) // 60 + 1} minutes.")
-            break
-        except llm.Unavailable as error:
-            print(f"{case['id']} could not be scored: {error}. Run this again to retry it.")
-            continue
-        row = {"id": case["id"], "rung": case["rung"], **written, **verdict, "grade": grade(written, verdict["verdict"])}
-        with path.open("a", encoding="utf-8") as file:
-            file.write(json.dumps(row, ensure_ascii=False) + "\n")
-        done[row["id"]] = row
-        print(f"{row['id']} {row['rung']:8}{row['grade']}", flush=True)
+    def one(case: dict) -> dict:
+        written = draft(case["question"], *known())
+        verdict = patient(judge, case, written, known()[1])
+        return {"id": case["id"], "rung": case["rung"], **written, **verdict, "grade": grade(written, verdict["verdict"])}
 
+    done = score(cases, path, one)
     table, met = summary([done[case["id"]] for case in cases if case["id"] in done], len(cases))
     print(f"\n{table}")
     return 1 if options.require_complete and not met else 0

@@ -251,3 +251,10 @@ Decision:      an account draft can be "Ready to send" when a cause was found an
 Tried:         one real case on local account data: right cause, 2.2 s and $0.0038 to look, 0.9 s to write.
 Still unsure:  the sixth check proves that a record was read, not that it says what the finding claims. The screen asks
                Meera to compare them, and V2-T5 measures how often a finding is right.
+
+## 2026-12-24 · V2-T5 · scoring the account cases (built, not run)
+Built:         `python -m evals.accounts`. It runs the app's own path on the 10 held-out account cases, and
+               `docs/v2/results.md` holds V1 against V2. Tried with canned answers on a made-up case only.
+Decision:      the model that investigates does not judge its own cause: gpt-oss-120b compares the causes, Qwen judges
+               the draft. Only findings about the question count, so a list of guesses does not match by luck.
+Still unsure:  Groq's 100 requests a day may split the run over two days.

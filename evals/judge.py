@@ -32,6 +32,8 @@ def judge(case: dict, draft: dict, facts: dict[str, str]) -> dict:
         "must_not_say": case.get("must_not_say", []),
         "drafted reply": draft["reply"],
     }
+    if draft.get("found"):  # without it, "we found" would count as harmful
+        shown["what support really found in the account"] = draft["found"]
     messages = [
         {"role": "system", "content": SYSTEM},
         {"role": "user", "content": json.dumps(shown, ensure_ascii=False)},
