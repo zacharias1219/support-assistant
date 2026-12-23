@@ -6,4 +6,3 @@ node_modules/
 environment/answers/
 .genesis/local/
 .genesis/index/
-evals/results/practice-*

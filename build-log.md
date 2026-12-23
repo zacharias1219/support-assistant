@@ -153,3 +153,10 @@ Waits for:     Richard's permission to use heldout.jsonl in full.
 
 ## 2026-12-23 · V1-T7 · review
 Decision:      Richard approved task 7 on the card that asked them to look at a trace in Langfuse first.
+Not closed:    Genesis refuses to mark it done, because it was started before task 8 and the files of tasks 8 and 9 have
+               changed since. Its own commit touches only its own files. It stays queued, with the approval recorded,
+               until the plan is next reopened. Lesson: finish or wait for one task before starting the next.
+
+## 2026-12-23 · V1-T9 · permission
+Decision:      Richard allowed the scoring command to use heldout.jsonl in full. The agent reads the results, not the
+               file, and does not tune the app on them.

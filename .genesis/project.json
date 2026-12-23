@@ -9,7 +9,7 @@
     "non_goals": [],
     "trust_boundary": "local repository",
     "created_at": "2026-12-23T11:09:52.201Z",
-    "updated_at": "2026-12-23T14:25:33.965Z"
+    "updated_at": "2026-12-23T14:26:52.708Z"
   },
   "policy": {
     "ponytail": "full",
@@ -25,9 +25,9 @@
   "lifecycle": {
     "phase": "build",
     "status": "active",
-    "active_task": "V1-T7b",
+    "active_task": "V1-T9b",
     "blocker": null,
-    "next_action": "See it: open the trace in Langfuse; a pasted email and phone show as [email] and [phone]"
+    "next_action": "See it: a table of right, partly, not sure, wrong and harmful, with every harmful answer in full"
   },
   "commands": {},
   "workflow": {
@@ -5084,7 +5084,7 @@
     {
       "id": "V1-T7b",
       "outcome": "Every draft has a masked trace with time, tokens, cost and cards for each stage",
-      "state": "active",
+      "state": "queued",
       "risk": "medium",
       "owner": null,
       "scope": [
@@ -6056,7 +6056,7 @@
     {
       "id": "V1-T9b",
       "outcome": "One command scores the app on the held-out 50, plain checks first and then a judge, and can resume after a daily limit",
-      "state": "queued",
+      "state": "active",
       "risk": "medium",
       "owner": null,
       "scope": [
@@ -7272,6 +7272,24 @@
       "task": "V1-T7b",
       "human": "Richard",
       "reason": "Chose \"Approve task 7\" on the card \"Approve task 7, once you have seen a trace in Langfuse?\" (2026-12-23)",
+      "revision": null
+    },
+    {
+      "id": "3dac738f-e044-4b79-ad75-e772e48169bb",
+      "at": "2026-12-23T14:26:50.767Z",
+      "action": "requeue",
+      "task": "V1-T7b",
+      "human": null,
+      "reason": "Approved by Richard and gate passed. Genesis cannot close it: files of tasks 8 and 9 changed after it was started",
+      "revision": null
+    },
+    {
+      "id": "f9047fa5-03fb-4954-8ae0-24042aafb4d2",
+      "at": "2026-12-23T14:26:52.707Z",
+      "action": "resume",
+      "task": "V1-T9b",
+      "human": null,
+      "reason": null,
       "revision": null
     }
   ],
