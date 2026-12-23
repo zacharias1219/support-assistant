@@ -1,6 +1,7 @@
-# V2 specification, draft
+# V2 specification
 
-**Waiting for Richard.** After approval it goes into SPEC.md. Every V1 requirement stays. B1 to B18 are the answers in
+**Approved by Richard on 2026-12-23 (19:44 UTC), with its five tasks, by choosing "Approve both" on a card.** It goes into
+SPEC.md and the Genesis plan when V1 is closed. Every V1 requirement stays. B1 to B18 are the answers in
 proposed-answers.md, adopted on 2026-12-23.
 
 **Outcome.** For an account question, Meera sees the likely cause with its evidence in under 30 seconds instead of

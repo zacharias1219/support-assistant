@@ -206,3 +206,4 @@ Still unsure:  the gate is untested, and Groq's limits may be too small for the 
 Decision:      Richard adopted the 18 answers and design B, and allowed one held-out case for the dry run.
 Result:        for C-0258 the finding, written first, matched the expected cause: an expired LinkedIn session.
 Spec change:   sender health is the latest line with a state, of either kind. The notes and the workbook are both wrong.
+Approved:      the V2 spec (docs/v2/spec.md) and its five tasks, by Richard on a card. Building starts when V1 is closed.
