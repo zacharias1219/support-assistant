@@ -19,19 +19,21 @@ export function PasteScreen() {
       </header>
       <div className="grid flex-1 grid-cols-1 lg:grid-cols-[240px_minmax(0,1fr)_330px]">
         <nav aria-label="Conversations" className="bg-secondary p-4">
-          <Button className="w-full" onClick={startNew}>
+          <Button className="h-11 w-full" onClick={startNew}>
             New conversation
           </Button>
         </nav>
         <main className="w-full max-w-4xl space-y-4 p-6">
           <h1 className="text-lg font-semibold">New conversation</h1>
           <Textarea
+            className="min-h-36"
             aria-label="Customer message"
             placeholder="Paste the customer message"
             value={message}
             onChange={(e) => setMessage(e.target.value)}
           />
           <Button
+            className="h-11"
             onClick={() =>
               setNotice(message.trim() ? 'Drafting is not built yet. Nothing was sent.' : 'Paste a message first.')
             }

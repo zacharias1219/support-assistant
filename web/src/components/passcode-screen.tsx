@@ -30,13 +30,14 @@ export function PasscodeScreen({ onOpen }: { onOpen: () => void }) {
       <h1 className="text-3xl font-bold">Larkline Support</h1>
       <label htmlFor="passcode">Passcode</label>
       <Input
+        className="h-11"
         id="passcode"
         type="password"
         autoComplete="current-password"
         value={passcode}
         onChange={(e) => setPasscode(e.target.value)}
       />
-      <Button disabled={busy}>Open</Button>
+      <Button className="h-11" disabled={busy}>Open</Button>
       <p role="alert" className="min-h-6 text-destructive">
         {error}
       </p>

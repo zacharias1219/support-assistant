@@ -49,3 +49,9 @@ Decision:      Richard approved SPEC.md by card. PROPOSED plan: 9 tasks covering
 Why:           each task ends in something visible and has one gate to run.
 I rejected:    making the live URL the first task; it needs a Railway account, so the shell is built first.
 Still unsure:  whether the model fits Railway's free memory.
+
+## 2026-12-23 · V1-1 · app shell
+Decision:      one shared passcode; the login cookie is derived from it, so changing it logs everyone out.
+Why:           no user accounts in V1, and nothing extra to store.
+I rejected:    a session store and a second secret.
+Still unsure:  memory. The app used 286 MB here with the model loaded; Railway's free plan gives 512 MB.
