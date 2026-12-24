@@ -4,7 +4,7 @@ from datetime import date
 
 import pytest
 
-from app import claims
+from app import checks, claims
 from app.checks import NAMES, check, exact, named_right, subscribed_before_the_price_change
 
 TODAY = date(2026, 12, 23)
@@ -203,3 +203,35 @@ def test_a_second_try_waits_for_groq_only_if_it_is_short(conn, groq, client, mon
 def test_the_page_gets_the_sources_own_words(conn, groq, client):
     groq.draft = [{**GOOD, "citations": [{"id": "spf", "quote": "SPF\nis  missing"}]}]
     assert ask(client)["draft"]["citations"][0]["quote"] == "SPF is missing"
+
+
+TABLE = "| `needs_reauth` | LinkedIn session expired (about every 30 days, or after you log in on a new device) | Reconnect |"
+
+
+def test_a_quote_with_a_small_slip_becomes_the_sources_own_words():
+    slip = {"id": "D-1", "quote": "LinkedIn session expired (about every 30 days, or when you log in on a new device)"}
+    mended = checks.sourced(slip, {"D-1": TABLE}, {})
+    assert mended["quote"] == "LinkedIn session expired (about every 30 days, or after you log in on a new device"
+    assert checks.exact(mended["quote"], TABLE)
+
+
+def test_a_quote_with_another_number_or_without_the_not_is_never_mended():
+    for text, quote in (
+        ("Credits reset every 30 days at renewal.", "Credits reset every 60 days at renewal."),
+        ("Unused credits do not roll over to the next month.", "Unused credits do roll over to the next month."),
+        ("Only the owner can transfer the workspace.", "The admin can export every campaign as a file."),
+    ):
+        assert checks.sourced({"id": "D-1", "quote": quote}, {"D-1": text}, {})["quote"] == quote
+
+
+def test_a_fact_is_quoted_whole():
+    facts = {"plan.starter.price": "$49 per month"}
+    assert checks.sourced({"id": "plan.starter.price", "quote": "Starter is $49"}, facts, facts)["quote"] == "$49 per month"
+
+
+def test_a_reply_may_not_say_that_someone_looked_when_nobody_did():
+    draft = {"reply": "I see the account is paused. The team will look at it.", "citations": [], "confidence": "not sure"}
+    assert checks.check(draft, "", {}, {}, date(2026, 12, 24))["No promises"]
+    assert not checks.check(draft, "", {"finding.1": "The account is paused"}, {}, date(2026, 12, 24))["No promises"]
+    asked = draft | {"reply": "You mentioned that the account is paused. You can see the reason on the campaign page."}
+    assert not checks.check(asked, "", {}, {}, date(2026, 12, 24))["No promises"]

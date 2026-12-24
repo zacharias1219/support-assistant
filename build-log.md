@@ -349,3 +349,16 @@ Decision:      no change is made from these cases. The practice exam decides how
 Changed:       the scoring script also uses Cloudflare for the small model, and gives Qwen on Cerebras room for its thoughts,
                because four answers were cut off there. The app itself uses Groq only.
 Still unsure:  the hosts may run the same models with other settings, and 50 cases are few.
+
+## 2026-12-24 · Q-T3 · first practice round, and the largest causes
+Result:        practice part 1 (40 messages), version a33425a2a6: 7 of 15 kb cases right or partly, 1 harmful, 2 wrong with high
+               confidence, 20 of 25 others handed over.
+Cause:         of the 8 kb cases marked "not sure", 4 were read as somebody else's problem and 4 failed a plain check, 3 of them
+               because the writer's quote was a word or a table bar off.
+Changed:       "who must act" now asks for ops, kb, account, bug in that order, with the statuses and limits that help pages explain.
+               On all 160 practice messages: 140 and 143 right in two runs, 119 before. The wording was tuned on these 160, so the
+               true gain is smaller. A near-exact quote is replaced by the source's own words, unless a number or a "not" differs.
+               A reply that says "I see" or "we checked" fails when nobody looked.
+Rejected:      asking for "bug" before "kb" (124 and 125: account problems became bugs), and choosing the best fit of the
+               four instead of the first (136 and 139).
+Still unsure:  the whole answers after these changes are not scored. The label trials used up Cloudflare's free day.

@@ -2,6 +2,7 @@
 
 import re
 from datetime import date
+from difflib import SequenceMatcher
 
 PRICE_CHANGE = date(2026, 9, 1)
 OLD_PRICE_FACT = "plan.growth.price_change_existing"
@@ -27,6 +28,10 @@ PROMISES = re.compile(
     re.I,
 )
 
+LOOKED = re.compile(
+    r"\b(?:i|we)(?: can|'ve| have)?(?: also| just)? (?:see|checked|looked (?:at|into)|reviewed|found)\b(?! no\b)", re.I
+)
+
 MONTHS = "january february march april may june july august september october november december".split()
 MONTH = "|".join(f"{m[:3]}(?:{m[3:]})?" if m != "september" else "sept?(?:ember)?" for m in MONTHS if m != "may")
 SUBSCRIBED = re.compile(
@@ -42,6 +47,8 @@ WHEN = re.compile(
     r"|\b(?P<last_year>last year)\b|\b(?:in|since|from) (?P<only_year>20\d\d)\b",
     re.I,
 )
+WORD = re.compile(r"\w+(?:'\w+)?")
+NOT = ("no", "not", "never", "none", "without", "cannot", "only")
 WORDS = "a one two three four five six seven eight nine ten".split()
 
 
@@ -55,6 +62,44 @@ def exact(quote: str, text: str) -> str | None:
     words = [re.escape(word) for word in re.split(r"[\s*`]+", plain(quote)) if word]
     match = re.search(r"[\s*`]+".join(words), plain(text)) if words else None
     return text[match.start() : match.end()] if match else None
+
+
+def nearly(quote: str, text: str) -> str | None:
+    """The stretch of the source that the quote repeats with small slips: a table bar or a word left out or changed. Every
+    number and every "not" must be the same. None when nothing is close enough."""
+    wanted = _words(quote)
+    if len(wanted) < 4:
+        return None
+    spots = list(WORD.finditer(plain(text)))
+    there = [spot[0].lower() for spot in spots]
+    best, score = None, 0.85
+    for size in range(max(4, len(wanted) - 2), len(wanted) + max(2, len(wanted) // 4) + 1):
+        for start in range(len(there) - size + 1):
+            part = there[start : start + size]
+            if part[0] != wanted[0] or _must_match(part) != _must_match(wanted):
+                continue
+            alike = SequenceMatcher(None, wanted, part, autojunk=False).ratio()
+            if alike > score:
+                best, score = (spots[start].start(), spots[start + size - 1].end()), alike
+    return text[best[0] : best[1]] if best else None
+
+
+def _words(text: str) -> list[str]:
+    return [found[0].lower() for found in WORD.finditer(plain(text))]
+
+
+def _must_match(words: list[str]) -> list[str]:
+    return sorted(word for word in words if word[0].isdigit() or word in NOT or word.endswith("n't"))
+
+
+def sourced(citation: dict, sources: dict[str, str], facts: dict[str, str]) -> dict:
+    """The citation with the source's own words. The writer often copies with a small slip, and the slip is not the
+    customer's problem. What cannot be found in the source stays as it is, and fails its check."""
+    citation = named_right(citation, sources)
+    quote, id = citation["quote"], citation["id"]
+    if id in facts and exact(quote, facts[id]) is None:
+        return {**citation, "quote": facts[id]}  # a fact is one statement, so all of it is the quote
+    return {**citation, "quote": exact(quote, sources.get(id, "")) or nearly(quote, sources.get(id, "")) or quote}
 
 
 def named_right(citation: dict, sources: dict[str, str]) -> dict:
@@ -132,4 +177,6 @@ def check(draft: dict, message: str, sources: dict[str, str], facts: dict[str, s
 
     uncited = [] if citations or draft["confidence"] == "not sure" else ["the reply cites nothing"]
     promised = [f"“{words}” is a promise" for words in promises]
+    if not any(source.startswith("finding.") for source in sources):
+        promised += [f"“{found[0]}” says that someone looked at the account, and nobody did" for found in LOOKED.finditer(reply)]
     return dict(zip(NAMES, (missing, inexact, promised, money, uncited)))

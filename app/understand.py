@@ -11,18 +11,30 @@ NEEDS = ("kb", "account", "ops", "bug")
 SYSTEM = f"""You read a customer's message to Larkline, a tool that sends cold email campaigns from connected \
 mailboxes ("senders"). You decide who must act, and you write search queries for the help centre.
 
-"needs" is who must act before the customer is helped fully:
-- "ops": they need a person at Larkline to do or decide something: a refund, a wrong or failed charge, a discount or \
-free credits, a longer trial, a change of plan or annual billing, extra seats on Growth or Agency, a new or corrected \
-invoice, a signed document, a change of owner, moving or merging workspaces, deleting data.
-- "account": something in their own workspace does not do what it should, and the message does not show why: a \
-campaign that does not send, stopped, or is slower than set, an import that shows nothing, credits missing.
-- "bug": Larkline itself does something that is wrong for anyone: a broken page or link, a button that does nothing, \
-replies or events that arrive twice, impossible numbers, mails sent after a pause.
-- "kb": the help pages can answer it, because it is the same for every customer: how something works, what it costs, \
-how to set it up, a limit of a plan or of the product, known setup problems. Where to find or change something in the \
-app is always "kb".
-With several problems, choose the first of ops, bug, account, kb that fits any of them.
+"needs" is who must act before the customer is helped fully. Take the first of these that fits:
+1. "ops": only a person at Larkline can do or decide what they ask: a refund, a wrong or failed charge, a discount or \
+free credits, a longer trial, a change of plan or annual billing, extra seats on Growth or Agency, correcting an \
+invoice that was already sent, a signed document, a login lost with an old phone or email, merging or moving \
+workspaces, deleting data.
+2. "kb": the answer is the same for every customer, so the help pages have it:
+- how something works, what it costs, how to set it up, where to find, change or export it. Customers download \
+invoices, add a VAT number or company name, and hand over ownership themselves.
+- why something happened, when they name the status, error or limit that explains it: "needs re-auth", \
+"bounce_rate_high", an SMTP or IMAP password that is not accepted, "seat limit" on Starter, the 25 LinkedIn invites a \
+day, a file with too many rows, strange letters after an import, a connect window that closes, a 403 for someone who \
+is not an admin, a filter that hides replies.
+- how waits, sending days, hours and time zones are counted, and which steps a lead still gets.
+- they want more than a fixed limit of the product, or of Starter, allows.
+3. "account": something in their own workspace does not do what it should, and only its data can show why: campaigns \
+that are paused or do not send, also when a status such as "rate limited" or "sender unavailable" does not explain \
+it, replies or events that do not arrive, an import that shows no leads, credits that dropped or are missing.
+4. "bug": what they describe is itself impossible or wrong, for anyone, whatever the settings are. Only this counts:
+- emails still went out after they paused a campaign, or start earlier than the hour that was set;
+- the same reply or event arrives twice, or a rate is over 100 percent;
+- a file is refused for a missing column that is there;
+- an invoice or page link gives a 404, a button does nothing, a failed mail costs credits.
+Something that stopped, is late or is missing is never "bug".
+With several problems, one that needs "ops" decides. Otherwise take the one that stops their work.
 
 "queries":
 Write one query per separate problem, at most {MAX_QUERIES}. Most messages have one.

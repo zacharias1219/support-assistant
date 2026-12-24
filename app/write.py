@@ -112,9 +112,6 @@ def write_checked(
         results[checks.FINDINGS] = [problem for finding in account["findings"] for problem in finding["problems"]]
     if problems(results) or (account and account["stopped"]):
         draft["confidence"] = "not sure"
-    for citation in draft["citations"]:
-        # Show the source's own words, so that the page can find them.
-        citation["quote"] = checks.exact(citation["quote"], sources.get(citation["id"], "")) or citation["quote"]
     draft["checks"] = [{"name": name, "problems": found} for name, found in results.items()]
     draft["retry"] = retry
     draft["first_problems"] = first_problems
@@ -230,7 +227,7 @@ def write(
     if first == "ops":  # a person must act, whatever the help pages say
         draft.update(needs="ops", confidence="not sure")
     sources = {**facts, **{piece["id"]: piece["text"] for piece in pieces}, **finding_texts(account)}
-    draft["citations"] = [checks.named_right(citation, sources) for citation in draft["citations"]]
+    draft["citations"] = [checks.sourced(citation, sources, facts) for citation in draft["citations"]]
     return draft, usage
 
 
