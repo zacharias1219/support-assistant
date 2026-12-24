@@ -1,6 +1,6 @@
 # V3 questions, for the feedback loop
 
-PROPOSED by the agent on 2026-12-24. They count only when Richard adopts or changes them.
+PROPOSED by the agent on 2026-12-24. They were drafted for the first of the four parts; `spec.md` holds what follows from them.
 
 **Is it painful?**
 1. How often is a kb draft only partly right? 11 of 20.

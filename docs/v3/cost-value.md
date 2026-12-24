@@ -1,7 +1,7 @@
 # V3 candidates, ranked
 
 PROPOSED by the agent on 2026-12-24. The workbook wants the breaks and the ranking in Richard's own words; Richard
-chooses. Numbers are from the first V1 score unless marked "guess".
+chooses. **Richard chose all four on 2026-12-24**; `spec.md` says how far each one goes. Numbers are from the first V1 score unless marked "guess".
 
 | Candidate | What breaks today | Who gains | Build cost | Run cost | What could go wrong | Rank |
 |---|---|---|---|---|---|---|

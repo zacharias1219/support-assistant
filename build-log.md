@@ -279,3 +279,9 @@ Built:         the search is one statement instead of up to seven, and the app k
                one each time. A dropped connection is replaced before it is used.
 Checked:       80 of 80 practice searches give the same 8 cards in the same order as before.
 Still unsure:  the time on the live app, which also depends on where Railway runs. Neon is in Singapore.
+
+## 2026-12-24 · V3 · what it is
+Decision:      Richard chose all four candidates, on a card. PROPOSED spec: docs/v3/spec.md, eight tasks.
+Why:           no reason given. My ranking was: edits first, then scoring changes, Slack, bug fixes.
+I rejected:    patches without Larkline's code, and a bot that answers customers before the numbers allow it.
+Still unsure:  whether a second person will accept proposals; without that, the loop does nothing.
