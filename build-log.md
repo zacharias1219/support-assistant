@@ -264,3 +264,8 @@ Built:         an edited draft gets the normal button and C, and the screen says
                Each conversation starts at its verdict, J and K keep the chosen message in view, writing shows its
                seconds, and a quote that is not in its source is marked in the list.
 Found:         scrollTo now returns a promise in Chromium, which React took for a clean-up function and crashed.
+
+## 2026-12-24 · V1-T10 · tried on practice messages
+Result:        15 of 17 messages that need a person were handed over (the goal on the exam is 25 of 30), and 4 of 5
+               help questions stayed help questions. 2 of the 24 messages were not run, because the daily limit came first.
+Decision:      good enough to score V1 on the 50, from the frozen commit 92a22de, so that V2's changes do not mix in.
