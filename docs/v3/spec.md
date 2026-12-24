@@ -1,5 +1,7 @@
 # V3: four additions
 
+**Approved by Richard on 2026-12-24**, in the thread, with the words "I agree with all".
+
 Richard chose all four candidates on 2026-12-24. The workbook asks to skip at least one; two of these are therefore cut to
 what can be tested honestly now. Every V1 and V2 requirement stays.
 

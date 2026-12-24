@@ -4,7 +4,7 @@
 
 - workflow: new-product
 - phase: build
-- plan approval: Richard at 2026-12-23T20:12:24.835Z
+- plan approval: Richard at 2026-12-24T07:04:27.112Z
 
 ## Tasks
 
@@ -282,7 +282,7 @@
 
 ### V2-T5 — The account cases, the gate set and all 50 are scored, V1 against V2
 
-- state/risk: active / medium
+- state/risk: paused / medium
 - requirements: AC-20
 - scope: app, web, evals, tests, scripts, docs, SPEC.md, mock, README.md, requirements.txt, requirements-dev.txt, build-log.md
 - gates: score: python -m evals.accounts --require-complete, independent-review: pending
@@ -298,7 +298,7 @@
 
 ### Q-T2 — Search is fast: an open connection and one trip
 
-- state/risk: queued / low
+- state/risk: active / low
 - requirements: AC-22, NFR-1
 - scope: app, web, evals, tests, scripts, docs, SPEC.md, mock, README.md, requirements.txt, requirements-dev.txt, build-log.md
 - gates: fast: python -m pytest -q tests/test_search.py
@@ -375,4 +375,68 @@
 - scope: app, web, evals, tests, scripts, docs, SPEC.md, mock, README.md, requirements.txt, requirements-dev.txt, build-log.md
 - gates: results: python -m pytest -q tests/test_results_page.py
 - next: See it: a refund plus a how-to
+
+### V3-T2 — A person accepts, rejects or undoes a proposal, and only accepted cards are used
+
+- state/risk: queued / medium
+- requirements: FR-40, FR-41, FR-42, AC-27
+- scope: app, web, evals, tests, scripts, docs, SPEC.md, README.md, requirements.txt, requirements-dev.txt, build-log.md
+- gates: tests: python -m pytest -q tests/test_proposals.py, independent-review: pending
+- next: Run the task pre-flight.
+
+### V3-T3 — Contradictions between cards and facts are found and shown side by side
+
+- state/risk: queued / low
+- requirements: FR-43, AC-26
+- scope: app, web, evals, tests, scripts, docs, SPEC.md, README.md, requirements.txt, requirements-dev.txt, build-log.md
+- gates: tests: python -m pytest -q tests/test_contradictions.py
+- next: Run the task pre-flight.
+
+### V3-T4 — A pull request that changes prompts, models, checks or facts is scored before and after
+
+- state/risk: queued / medium
+- requirements: FR-44, AC-28
+- scope: app, web, evals, tests, scripts, docs, SPEC.md, README.md, requirements.txt, requirements-dev.txt, build-log.md, .github
+- gates: tests: python -m pytest -q tests/test_pull_request.py, independent-review: pending
+- next: Run the task pre-flight.
+
+### V3-T5 — A bug report for Rohan that names only log lines that exist
+
+- state/risk: queued / medium
+- requirements: FR-45, AC-29
+- scope: app, web, evals, tests, scripts, docs, SPEC.md, README.md, requirements.txt, requirements-dev.txt, build-log.md
+- gates: tests: python -m pytest -q tests/test_bug_report.py, independent-review: pending
+- next: Run the task pre-flight.
+
+### V3-T6 — The bar for answering alone, on the Results page
+
+- state/risk: queued / low
+- requirements: FR-46
+- scope: app, web, evals, tests, scripts, docs, SPEC.md, README.md, requirements.txt, requirements-dev.txt, build-log.md
+- gates: tests: python -m pytest -q tests/test_bar.py
+- next: Run the task pre-flight.
+
+### V3-T7 — A Slack bot in a test workspace that is held back by the bar
+
+- state/risk: queued / medium
+- requirements: FR-47, AC-30
+- scope: app, web, evals, tests, scripts, docs, SPEC.md, README.md, requirements.txt, requirements-dev.txt, build-log.md
+- gates: tests: python -m pytest -q tests/test_slack.py, independent-review: pending
+- next: Run the task pre-flight.
+
+### V3-T8 — Final scores of version 3
+
+- state/risk: queued / medium
+- requirements: NFR-8
+- scope: app, web, evals, tests, scripts, docs, SPEC.md, README.md, requirements.txt, requirements-dev.txt, build-log.md
+- gates: tests: python -m pytest -q tests/test_evals.py, independent-review: pending
+- next: Run the task pre-flight.
+
+### V3-T1 — An edited reply or an explained bad draft becomes one proposal
+
+- state/risk: queued / low
+- requirements: FR-39
+- scope: app, web, evals, tests, scripts, docs, SPEC.md, README.md, requirements.txt, requirements-dev.txt, build-log.md
+- gates: tests: python -m pytest -q tests/test_proposals.py
+- next: Run the task pre-flight.
 

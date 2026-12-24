@@ -77,6 +77,20 @@ Approved by Richard on 2026-12-23 ("Approve all three"). It copies the look of t
 - FR-37: Clicking a sentence opens its source with the words highlighted. A sentence its source does not support is flagged and can be removed in one click. Each step shows while a draft is being written.
 - FR-38: The screen shows each question of a message with where it goes, a handover ready to copy, and a Results page with the real scores.
 
+### Version 3
+
+Approved by Richard on 2026-12-24 ("I agree with all"). The full text is docs/v3/spec.md.
+
+- FR-39: A reply that Meera changed, or a bad draft with a reason, becomes one proposal with the old text, the new text, its conversation and why. A changed greeting or comma makes none. (V3-1)
+- FR-40: A proposal adds or replaces a card, and never changes `kb/facts.md`. Where it disagrees with a confirmed fact it says "contradicts" and shows both. (V3-2)
+- FR-41: Only a card that a person accepted is stored. It is used from the next draft, and can be undone. (V3-3)
+- FR-42: Emails, phone numbers and promises are cut from every proposal, and the held-out check runs on each. (V3-4)
+- FR-43: One button looks for contradictions between the cards and the facts. (V3-5)
+- FR-44: A pull request that changes a prompt, a model, a check or the facts runs 10 practice cases before and after. It fails on a harmful draft, a price that is no confirmed fact, or a promise. Fewer right answers warn. At the provider's limit it says "not scored". It never reads the held-out cases. (V3-6 to V3-9)
+- FR-45: For a bug the app writes a report for Rohan: what the customer sees, since when, the log lines that show it, how many workspaces have the same error, and what is unknown. No patch. (V3-10, V3-11)
+- FR-46: The Results page shows the bar for answering alone: 0 harmful in the last 300 drafts, fewer than 1 in 10 edited, kb only, high confidence, every check passed, and how far each number is. (V3-12)
+- FR-47: The Slack bot works only in a test workspace and puts drafts in a private channel. It answers a customer channel only when the bar is met and Richard has turned it on. (V3-13)
+
 ## Non-functional requirements
 
 - NFR-1: A draft appears in under 10 seconds. "10 seconds, $0.02" (A19). Budget: understand 1, search 1, write 3, one retry 3, the rest 1, spare 1.
@@ -109,9 +123,9 @@ Approved by Richard on 2026-12-23 ("Approve all three"). It copies the look of t
 
 ## Non-goals
 
-- Sending anything to a customer.
+- Sending anything to a customer, except in the test Slack workspace under FR-47.
 - Writing to account data, an agent with free SQL, or a customer's data chosen by anything but the pasted email.
-- Slack integration, user accounts, automatic sync, or response caching. A model may judge a draft inside the app only as the sentence check (FR-32).
+- A customer's real Slack, code patches, user accounts, automatic sync, or response caching. A model may judge a draft inside the app only as the sentence check (FR-32).
 - Learning from Meera's edits by itself.
 
 ## Acceptance criteria
@@ -141,6 +155,11 @@ Approved by Richard on 2026-12-23 ("Approve all three"). It copies the look of t
 - AC-23: A message goes from pasted to finished using only the keyboard, and is still finished after a reload.
 - AC-24: Every claim in a draft opens its own source, and a planted wrong sentence is flagged.
 - AC-25: A refund plus a how-to shows two questions and one handover, and Results matches the latest scoring run.
+- AC-26: The search for contradictions finds the three planted ones: trial 14 or 7 days, Starter 2 or 3 seats, credit rollover.
+- AC-27: An accepted proposal is used by the next draft; undone, it is not; rejected, nothing changes.
+- AC-28: A pull request that puts $99 into the facts on purpose fails.
+- AC-29: A bug report names only log lines that exist.
+- AC-30: While the bar is not met, no setting makes the bot answer a customer channel.
 
 ## Risks
 
