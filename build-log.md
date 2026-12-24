@@ -339,3 +339,13 @@ Result:        the Slack bot works in Richard's test workspace: a question in #h
                The sentence check stopped it, rightly: no help page says how to add a teammate, and the draft made up a button.
 Changed:       Railway runs in Singapore now, next to the databases. It was in EU West, and opening an account took 2.08 s.
 Still unsure:  the speed after the move is not measured.
+
+## 2026-12-24 · second V1 score and the V2 score
+Result:        V1 after V1-T10: right 5, partly 6, not sure 31, wrong 5, harmful 3. V1-T10 made it worse: kb cases right or partly
+               fell from 17 to 9 of 20, and only one more case was handed over (22 of 30).
+Result:        V2: right 6, partly 7, not sure 32, wrong 3, harmful 2. On the 10 account cases it found 6 causes (goal 7), was
+               never sure about a wrong cause, and wrote 2 harmful drafts (goal 0). No spec goal for quality is met.
+Decision:      no change is made from these cases. The practice exam decides how the "who must act" wording is loosened.
+Changed:       the scoring script also uses Cloudflare for the small model, and gives Qwen on Cerebras room for its thoughts,
+               because four answers were cut off there. The app itself uses Groq only.
+Still unsure:  the hosts may run the same models with other settings, and 50 cases are few.
