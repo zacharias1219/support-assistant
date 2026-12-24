@@ -325,3 +325,9 @@ Still unsure:  Qwen's check costs about $0.004, so a draft now costs about $0.00
 Built:         clicking a sentence opens its source with the nearest words highlighted, by mouse or keyboard. A sentence
                without a source is marked, and one click takes it out.
 Not built:     showing each step while a draft is being written.
+
+## 2026-12-24 · two real drafts through the whole app
+Result:        a double charge with a how-to went to Tara, and the sentence check caught a wrong sentence that the five
+               checks had passed ("give them Admin rights" to add a teammate). 4.5 s and $0.0097 with its second try.
+               A correct answer about Starter seats came out "not sure", because the sentence check met both models' limits.
+Still unsure:  the writer left "missing" empty, so the handover fell back to its general sentence.
