@@ -250,15 +250,15 @@
 
 ### V2-T1 — Every message passes a gate that allows or refuses an account check, and refuses when it cannot decide
 
-- state/risk: active / medium
+- state/risk: done / medium
 - requirements: FR-15, FR-16, FR-17, AC-12
 - scope: app, web, evals, tests, scripts, docs, SPEC.md, mock, README.md, requirements.txt, requirements-dev.txt, build-log.md
-- gates: gate: python -m pytest -q tests/test_gate.py, independent-review: pending
+- gates: gate: python -m pytest -q tests/test_gate.py, independent-review: pass
 - next: See it: paste an injected message and read why the account was not checked
 
 ### V2-T2 — The pasted email finds the customer, and Meera chooses when there are several workspaces
 
-- state/risk: queued / low
+- state/risk: done / low
 - requirements: FR-14, FR-19, FR-20, FR-31, AC-13, AC-14
 - scope: app, web, evals, tests, scripts, docs, SPEC.md, mock, README.md, requirements.txt, requirements-dev.txt, build-log.md
 - gates: customer: python -m pytest -q tests/test_customer.py
@@ -266,7 +266,7 @@
 
 ### V2-T3 — Account questions are investigated from an overview and a few lookups, inside the limits
 
-- state/risk: queued / medium
+- state/risk: active / medium
 - requirements: FR-18, FR-21, FR-22, FR-23, FR-24, FR-27, FR-29, FR-30, AC-15, AC-16, AC-18, AC-19
 - scope: app, web, evals, tests, scripts, docs, SPEC.md, mock, README.md, requirements.txt, requirements-dev.txt, build-log.md
 - gates: investigate: python -m pytest -q tests/test_investigate.py, independent-review: pending
@@ -354,7 +354,7 @@
 
 ### D-T1 — The new desk: three groups, copy and finish with undo, edit, keyboard, dark mode, phone
 
-- state/risk: queued / low
+- state/risk: done / low
 - requirements: FR-36, AC-23
 - scope: app, web, evals, tests, scripts, docs, SPEC.md, mock, README.md, requirements.txt, requirements-dev.txt, build-log.md
 - gates: desk: python -m pytest -q tests/test_desk.py
