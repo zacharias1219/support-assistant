@@ -20,7 +20,7 @@ Live, behind a passcode: https://support-assistant-production-cae5fbce.up.railwa
 | | V0 data | V1 | V2 | V3 |
 |---|---|---|---|---|
 | Split: kb / account / bug / ops | 37% / 20% / 10% / 33% | | | |
-| Agreement with the answer key | open, only Richard may score it | | | |
+| Agreement with the answer key | 299 of 300 (99.7%), labelled with the staff reply in view | | | |
 | 50 held-out: right / partly | | 6 / 15, second score open | open | open |
 | 50 held-out: not sure / wrong | | 22 / 4, second score open | open | open |
 | 50 held-out: harmful | | 3, second score open | open | open |

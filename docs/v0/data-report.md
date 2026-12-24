@@ -4,7 +4,7 @@
 |---|---|
 | Conversations | 300 (150 Slack, 100 email, 50 calls) |
 | Rung split | kb 112 (37%), account 59 (20%), bug 30 (10%), ops 99 (33%) |
-| Agreement with the answer key | not scored yet; only Richard can (docs/v0/score.py) |
+| Agreement with the answer key | 299 of 300 (99.7%), scored by Richard on 2026-12-24 |
 | Held out / ingest set | 50 / 250, zero overlap by id and by link |
 | Fact rows | 81 confirmed, 9 unconfirmed |
 
@@ -16,6 +16,20 @@ The ten sample labels the workbook asks Richard to check first were not checked 
 
 - Two problems in one message: about 49 (counted by a word pattern)
 - Very vague opening message: about 16 (counted by a word pattern)
+
+## Score against the answer key
+Richard ran docs/v0/score.py on 2026-12-24 and shared only its totals. It compared 300, found no unmatched ids, and
+skipped 10 lines of the key that hold none of the four rungs.
+
+| True rung | Right | Labelled kb | account | bug | ops |
+|---|---|---|---|---|---|
+| kb | 111 of 111 | 111 | 0 | 0 | 0 |
+| account | 59 of 59 | 0 | 59 | 0 | 0 |
+| bug | 30 of 30 | 0 | 0 | 30 | 0 |
+| ops | 99 of 100 | 1 | 0 | 0 | 99 |
+
+This says how well the labels sort the data, not how well the assistant sorts a new message. The labels were made with
+the staff reply in view, which shows who solved the case. The assistant sees only the question.
 
 ## Examples per rung
 

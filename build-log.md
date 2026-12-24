@@ -9,7 +9,7 @@ I rejected:    keeping the parser's own question and reply fields; its replies o
 Still unsure:  nothing.
 
 ## 2026-12-23 · V0 · rung split
-Decision:      kb 37%, account 20%, bug 10%, ops 33%. Agreement with the key: not scored yet.
+Decision:      kb 37%, account 20%, bug 10%, ops 33%. Agreement with the key: 99.7% (299 of 300), scored by Richard on 2026-12-24.
 Why:           112, 59, 30 and 99 of 300.
 I rejected:    a paid labelling model; the agent labelled them directly.
 Still unsure:  19 labels, most of them between kb and ops.
