@@ -34,6 +34,7 @@ export type Result = {
     retry: 'done' | 'unavailable' | null
     first_problems: string[]
   }
+  handover?: { who: string; why: string; found: string[]; missing: string[] } | null // older drafts have none
   facts: Record<string, string>
   seconds: { understand: number; account?: number; search: number; write: number }
   tokens: Record<'understand' | 'write', { in: number; out: number }>

@@ -16,7 +16,7 @@ from fastapi.responses import JSONResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 
-from app import accounts, conversations, db, embedding, facts, gate, llm, trace
+from app import accounts, conversations, db, embedding, facts, gate, handover, llm, trace
 from app.search import search
 from app.understand import understand
 from app.write import write_checked
@@ -156,6 +156,7 @@ def make_draft(body: Message, request: Request) -> dict:
         "queries": queries,
         "pieces": pieces,
         "draft": written,
+        "handover": handover.summary(written, account),
         "facts": {c["id"]: state.facts[c["id"]] for c in written["citations"] if c["id"] in state.facts},
         "seconds": {
             "understand": understood - started,

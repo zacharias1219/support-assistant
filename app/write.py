@@ -55,6 +55,8 @@ Answer with JSON:
 - "confidence": "high", "medium" or "not sure". It is "not sure" when needs is not "kb", when nothing below answers \
 the question, or when it is about an unconfirmed topic.
 - "note": one or two sentences for Meera only: what to check, or who should handle it and why.
+- "missing": when needs is not "kb", the one thing that the person who takes over must still find out, in at most 15 \
+words, such as "the date of the second charge". Otherwise "".
 - "citations": at most {max_citations}, the fewest that support the reply, each {{"id": "...", "quote": "..."}}. \
 "id" is a fact's name or a piece's id. "quote" is copied character for character from that fact or piece, one \
 unbroken stretch without "...", as short as possible.
@@ -223,11 +225,12 @@ def tidy(answer: dict, looked: bool = False) -> dict:
     if looked and needs == "kb":
         needs = "account"
     confidence = answer.get("confidence") if answer.get("confidence") in CONFIDENCE else "not sure"
-    note = answer.get("note")
+    note, missing = answer.get("note"), answer.get("missing")
     citations = answer.get("citations")
     return {
         "reply": checks.plain(reply).strip(),
         "note": checks.plain(note).strip() if isinstance(note, str) else "",
+        "missing": checks.plain(missing).strip() if isinstance(missing, str) else "",
         "needs": needs,
         "confidence": confidence if needs == "kb" or (looked and needs == "account") else "not sure",
         "citations": [

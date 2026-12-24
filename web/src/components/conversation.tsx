@@ -48,6 +48,19 @@ export function Message({ children }: { children: string }) {
   )
 }
 
+function List({ name, items }: { name: string; items: string[] }) {
+  return (
+    <div className="mt-2.5">
+      <h4 className="text-sm text-muted-foreground">{name}</h4>
+      <ul className="mt-0.5 list-disc pl-5">
+        {items.map((item, i) => (
+          <li key={i}>{item}</li>
+        ))}
+      </ul>
+    </div>
+  )
+}
+
 function Elapsed({ since }: { since: number }) {
   const [now, setNow] = useState(since)
   useEffect(() => {
@@ -223,7 +236,15 @@ export function ConversationView(props: {
               </ul>
             </div>
           )}
-          {note && (
+          {result.handover && (
+            <section aria-label="Handover" className="mt-4.5 rounded-[10px] border px-4.5 py-3.5 text-[15px] break-words">
+              <h3 className="font-semibold">For {result.handover.who}</h3>
+              <p className="mt-1">{result.handover.why}</p>
+              {result.handover.found.length > 0 && <List name="Found in the account" items={result.handover.found} />}
+              <List name="Still missing" items={result.handover.missing} />
+            </section>
+          )}
+          {note && !result.handover && (
             <p className="mt-4.5 text-[15px] break-words text-muted-foreground">
               <b className="font-semibold text-foreground">For you, Meera:</b> {note}
             </p>
