@@ -272,6 +272,10 @@ export function Desk({ onClosed }: { onClosed: () => void }) {
             edit={edits[selected] ?? null}
             editing={editing}
             onEdit={(text) => setEdits((before) => ({ ...before, [selected]: text }))}
+            onProof={(index) => {
+              setSource(index)
+              setTab('proof')
+            }}
             onToggleEdit={() => setEditing(!editing)}
             onFinish={() => void finish()}
             onReopen={() => void reopen(selected)}

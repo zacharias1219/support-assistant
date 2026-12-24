@@ -9,6 +9,29 @@ draft. The desk sorts open conversations into ready to send, check first and nee
 finishes one. Every message passes a gate (`app/gate.py`). With the customer's email, and `ACCOUNTS_READONLY_URL` in
 `.env`, an account question is looked into with read-only lookups (`app/investigate.py`). What is stored has no emails or phone numbers, and never enters the knowledge base.
 
+Every sentence of a draft is then checked against its sources (`app/claims.py`). Edited replies become proposals that a
+person accepts or rejects (`app/proposals.py`), one button looks for contradictions with the facts, a bug gets a report
+for engineering, and the Results page shows how far the assistant is from answering alone (`app/bar.py`).
+
+## Results
+
+Live, behind a passcode: https://support-assistant-production-cae5fbce.up.railway.app
+
+| | V0 data | V1 | V2 | V3 |
+|---|---|---|---|---|
+| Split: kb / account / bug / ops | 37% / 20% / 10% / 33% | | | |
+| Agreement with the answer key | open, only Richard may score it | | | |
+| 50 held-out: right / partly | | 6 / 15, second score open | open | open |
+| 50 held-out: not sure / wrong | | 22 / 4, second score open | open | open |
+| 50 held-out: harmful | | 3, second score open | open | open |
+| Account cases: cause matched (of 10) | | 0, it cannot look | open | open |
+| Gate (of 20) | | no gate | 20 | open |
+| Median seconds per message | | 1.3 | open | open |
+| Median cost per message | | $0.0015 | open | open |
+| The V3 number | | | | open |
+
+"Open" waits for a score or for a person. Where it started, and what each row means: [docs/results-all.md](docs/results-all.md).
+
 ## Run it
 
 Needs Python 3.13, Node 22 and pnpm.
@@ -70,6 +93,17 @@ four practice messages; their answers are in the knowledge base, so that score m
 
 `python -m evals.gate` checks the gate on 10 messages it must refuse and 10 it must allow. Add a model name to try
 another model.
+
+`python -m evals.practice --part 1` scores 40 of 160 past conversations that are not held out. Tune on those.
+A pull request that changes a prompt, a model, a check or the facts runs ten of them before and after
+(`.github/workflows/score.yml`). It needs `GROQ_API_KEY` in the repository's secrets.
+
+## Slack, in a test workspace only
+
+Make a Slack app with the bot scopes `chat:write`, `channels:history` and `groups:read`, subscribe it to `message.channels`
+at `https://YOUR-SITE/slack/events`, and set these for the server: `SLACK_SIGNING_SECRET`, `SLACK_BOT_TOKEN`,
+`SLACK_TEST_TEAM` (the workspace's id) and `SLACK_REVIEW_CHANNEL` (the id of a private channel with the bot in it). Drafts
+then go to that channel. `SLACK_ANSWERS=on` lets it answer a customer, and only once the Results page says the bar is met.
 
 ## Put it online
 

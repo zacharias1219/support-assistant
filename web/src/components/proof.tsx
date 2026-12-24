@@ -1,9 +1,9 @@
 import { Button } from '@/components/ui/button'
-import { factName, pieceName, type Finding, type Investigation, type Result } from '@/lib'
+import { factName, pieceName, proofs, type Finding, type Investigation, type Result } from '@/lib'
 
 /** Which source a citation points to, and where the quote is in it. */
 function find(result: Result, index: number) {
-  const { id, quote } = result.draft.citations[index]
+  const { id, quote } = proofs(result)[index]
   const piece = result.pieces.find((p) => p.id === id)
   const finding = id.startsWith('finding.') ? result.account?.investigation?.findings[Number(id.slice(8)) - 1] : undefined
   const text = piece?.text ?? finding?.text ?? result.facts[id]
@@ -143,10 +143,12 @@ function Account({ result, found }: { result: Result; found: Investigation }) {
 
 function Proof({ result, index, pick }: { result: Result; index: number; pick: (index: number) => void }) {
   const { citations } = result.draft
-  if (!citations.length) return <p className="text-muted-foreground">This draft cites nothing.</p>
+  const all = proofs(result)
+  const at = Math.min(index, all.length - 1)
+  if (!all[at]?.id) return <p className="text-muted-foreground">This draft cites nothing.</p>
   return (
     <>
-      <Source result={result} index={Math.min(index, citations.length - 1)} />
+      <Source result={result} index={at} />
       <h3 className="mt-6 mb-1 text-sm font-semibold">Everything this reply rests on</h3>
       <ol>
         {citations.map((citation, i) => (

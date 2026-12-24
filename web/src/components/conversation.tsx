@@ -146,6 +146,58 @@ export function JobView({ job, onChoose, onRetry, onEdit, onRemove }: {
   )
 }
 
+/** The reply, where a sentence with a source opens it and one without can be taken out. */
+function Sentences({ result, onProof, onRemove }: {
+  result: Result
+  onProof: (index: number) => void
+  onRemove: (text: string) => void
+}) {
+  const { reply, claims, citations } = result.draft
+  const parts: React.ReactNode[] = []
+  let done = 0
+  claims?.forEach((claim, i) => {
+    const at = reply.indexOf(claim.text, done)
+    if (at < 0) return
+    parts.push(reply.slice(done, at))
+    done = at + claim.text.length
+    if (claim.problem) {
+      const without = (reply.slice(0, at).trimEnd() + reply.slice(done)).trim()
+      parts.push(
+        <span key={i}>
+          <mark className="bg-bad box-decoration-clone px-0.5 text-inherit">{claim.text}</mark>{' '}
+          <button
+            type="button"
+            className="min-h-6 cursor-pointer text-[15px] font-semibold text-destructive underline underline-offset-4"
+            aria-label={`Remove: ${claim.text}`}
+            onClick={() => onRemove(without)}
+          >
+            Remove
+          </button>
+        </span>,
+      )
+    } else if (claim.source) {
+      parts.push(
+        <span
+          key={i}
+          role="button"
+          tabIndex={0}
+          title="Show where this comes from"
+          className="cursor-pointer decoration-border decoration-2 underline-offset-[6px] outline-offset-2 hover:underline focus-visible:underline"
+          onClick={() => onProof(citations.length + i)}
+          onKeyDown={(e) => {
+            if (e.key !== 'Enter' && e.key !== ' ') return
+            e.preventDefault()
+            onProof(citations.length + i)
+          }}
+        >
+          {claim.text}
+        </span>,
+      )
+    } else parts.push(claim.text)
+  })
+  return [...parts, reply.slice(done)]
+}
+
 export function ConversationView(props: {
   id: string
   turns: Turn[]
@@ -153,6 +205,7 @@ export function ConversationView(props: {
   edit: string | null // the reply as Meera changes it, or null while she reads the draft
   editing: boolean
   onEdit: (text: string) => void
+  onProof: (index: number) => void
   onToggleEdit: () => void
   onFinish: () => void
   onReopen: () => void
@@ -235,7 +288,9 @@ export function ConversationView(props: {
               />
             </>
           ) : (
-            <p className="text-xl leading-[1.75] break-words whitespace-pre-wrap">{edit ?? reply}</p>
+            <p className="text-xl leading-[1.75] break-words whitespace-pre-wrap">
+              {edit === null ? <Sentences result={result} onProof={props.onProof} onRemove={props.onEdit} /> : edit}
+            </p>
           )}
           {failed.length > 0 && (
             <div role="alert" className="mt-4 rounded-[10px] bg-bad px-4.5 py-3.5">

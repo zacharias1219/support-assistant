@@ -19,6 +19,9 @@ export type Investigation = {
   lookups: number
 }
 
+/** One sentence of a draft, with the words of the source that say it. */
+export type Claim = { text: string; source: string | null; quote: string | null; problem: string | null }
+
 export type Result = {
   gate?: { allow: boolean; reason: string } // drafts from before the gate have none
   account?: { status: AccountStatus; workspace?: Workspace; investigation?: Investigation }
@@ -33,12 +36,18 @@ export type Result = {
     checks: { name: string; problems: string[] }[]
     retry: 'done' | 'unavailable' | null
     first_problems: string[]
+    claims?: Claim[] | null // null when the check could not run; older drafts have none
   }
   handover?: { who: string; why: string; found: string[]; missing: string[]; report?: string | null } | null // older drafts have none
   facts: Record<string, string>
   seconds: { understand: number; account?: number; search: number; write: number }
   tokens: Record<'understand' | 'write', { in: number; out: number }>
   cost: number
+}
+
+/** What Proof can show: the draft's citations, then one for each checked sentence. */
+export function proofs({ draft }: Result) {
+  return [...draft.citations, ...(draft.claims ?? []).map(({ source, quote }) => ({ id: source ?? '', quote: quote ?? '' }))]
 }
 
 /** docs/billing-and-invoices.md#Refunds becomes "Billing and invoices: Refunds". */

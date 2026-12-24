@@ -52,6 +52,12 @@ def test_promises_invented_sources_and_unknown_verdicts_are_problems(conn, spf, 
     assert ask(client)["draft"]["confidence"] == "not sure"
 
 
+def test_the_words_to_highlight_come_from_the_source():
+    source = "The trial is 7 days. No card is needed to start. Ask ops for more."
+    assert claims.nearest("You need no card for the trial start.", source) == "No card is needed to start."
+    assert claims.nearest("Growth is $129.", "$129 per month") == "$129 per month"
+
+
 def test_a_greeting_needs_no_source(conn, spf, client):
     spf.claims = [{"verdict": "no claim", "source": None}]
     draft = ask(client)["draft"]

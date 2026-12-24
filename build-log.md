@@ -320,3 +320,8 @@ Tried:         8 made-up replies, 24 sentences, half with planted errors. Qwen j
 Found:         tests on a fresh database showed that the Proposals page failed before the first draft was saved. Fixed.
 Still unsure:  Qwen's check costs about $0.004, so a draft now costs about $0.0055 and the target is $0.005. The spare
                model costs $0.0005. The practice exam decides which one stays, and how many good drafts are stopped.
+
+## 2026-12-24 · D-T2 · proof on each sentence (first part)
+Built:         clicking a sentence opens its source with the nearest words highlighted, by mouse or keyboard. A sentence
+               without a source is marked, and one click takes it out.
+Not built:     showing each step while a draft is being written.

@@ -67,7 +67,14 @@ def _claim(text: str, item: dict, sources: dict[str, str]) -> dict:
         problem = f"“{text}” is in no source"
     if problem and verdict in ("promise", "unsupported") and isinstance(why, str) and why.strip():
         problem += f": {plain(why).strip()}"
-    return {"text": text, "source": source if verdict == "supported" else None, "problem": problem}
+    source = source if verdict == "supported" else None
+    return {"text": text, "source": source, "quote": nearest(text, sources[source]) if source else None, "problem": problem}
+
+
+def nearest(text: str, source: str) -> str:
+    """The sentence of the source that shares the most words with this one, to highlight on the screen."""
+    words = set(re.findall(r"\w+", text.lower()))
+    return max(sentences(source) or [source], key=lambda part: len(words & set(re.findall(r"\w+", part.lower()))))
 
 
 def problems(claims: list[dict] | None) -> list[str]:
