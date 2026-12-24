@@ -299,3 +299,14 @@ Checked:       the search for contradictions finds exactly the 8 texts that were
 Decision:      "harmful" is a rating of its own, because the bar needs a person to say so. The exam list travels with the
                app as fingerprints, not as questions, so a pasted exam question never becomes a card.
 Still unsure:  a reworded exam question has another fingerprint. A person who accepts a card is the last check.
+
+## 2026-12-24 · Q-T1, V3-T4 and V3-T7 · practice exam, score on pull requests, Slack bot (built, not run for real)
+Built:         `python -m evals.practice` (160 past conversations in 4 parts of 40, each without its own card, and a sheet
+               to grade), `.github/workflows/score.yml` with `evals/pull_request.py`, `.github/workflows/tests.yml`, and
+               `app/slack.py`.
+Decision:      a case without a score makes the check red, because a green one would read as a pass. A real price change
+               is red too, until a person merges it.
+Decision:      the bot listens on /slack/events with Slack's signature, so it needs no process of its own. It answers a
+               customer only when the bar is met, SLACK_ANSWERS is "on", and the draft is of the kind the bar measures.
+Still unsure:  none of the three has met the real service: no practice case is scored yet, GitHub has no Groq key, and
+               the bot was tried against a fake Slack.
