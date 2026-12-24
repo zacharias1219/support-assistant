@@ -1,4 +1,5 @@
-"""Runs a scoring command with the drafting model on Cerebras when Groq's limit is used up. Same model, other host.
+"""Runs a scoring command with the drafting and judging models on Cerebras when Groq's limit is used up. Same models,
+other host. The small model that reads the message is only on Groq.
 
     python scripts/score_with_cerebras.py evals.run                 in the folder of the version to score
     python scripts/score_with_cerebras.py evals.accounts
@@ -14,7 +15,7 @@ import time
 import httpx
 
 URL = "https://api.cerebras.ai/v1/chat/completions"
-MODELS = {"openai/gpt-oss-120b": "gpt-oss-120b"}
+MODELS = {"openai/gpt-oss-120b": "gpt-oss-120b", "qwen/qwen3.8-27b": "qwen-3.8-27b"}
 groq = httpx.post
 used = {"cerebras": 0}
 
@@ -42,4 +43,4 @@ if __name__ == "__main__":
     try:
         runpy.run_module(sys.argv[0], run_name="__main__", alter_sys=True)
     finally:
-        print(f"drafting calls answered by Cerebras: {used['cerebras']}")
+        print(f"calls answered by Cerebras: {used['cerebras']}")
