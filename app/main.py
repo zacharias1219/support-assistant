@@ -1,6 +1,7 @@
 import contextvars
 import hashlib
 import hmac
+import json
 import logging
 import os
 import time
@@ -11,12 +12,12 @@ from typing import Literal
 from uuid import UUID, uuid4
 
 import psycopg
-from fastapi import FastAPI, HTTPException, Request, Response
+from fastapi import BackgroundTasks, FastAPI, HTTPException, Request, Response
 from fastapi.responses import JSONResponse
 from fastapi.staticfiles import StaticFiles
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, Field, ValidationError
 
-from app import accounts, bar, contradictions, conversations, db, embedding, facts, gate, handover, llm, proposals, trace
+from app import accounts, bar, contradictions, conversations, db, embedding, facts, gate, handover, llm, proposals, slack, trace
 from app.search import search
 from app.understand import understand
 from app.write import write_checked
@@ -248,6 +249,45 @@ def list_contradictions(request: Request):
 def show_bar():
     with store("The numbers are unavailable.") as conn:
         return bar.measure(conn)
+
+
+@app.post("/slack/events")
+async def slack_event(request: Request, later: BackgroundTasks):
+    """Slack signs each request, so this needs no passcode. It must answer within 3 seconds, so the draft comes later."""
+    config = slack.settings()
+    if not config:
+        raise HTTPException(404)
+    body = await request.body()
+    signed = request.headers.get("x-slack-request-timestamp", ""), request.headers.get("x-slack-signature", "")
+    if not slack.genuine(config["SLACK_SIGNING_SECRET"], *signed, body, slack.now()):
+        raise HTTPException(401, "Not signed by Slack")
+    envelope = json.loads(body)
+    if envelope.get("type") == "url_verification":
+        return {"challenge": envelope["challenge"]}
+    message = slack.wanted(envelope, config)
+    if message:
+        later.add_task(answer_slack, config, envelope["event_id"], message, request)
+    return {"ok": True}
+
+
+def answer_slack(config: dict, event_id: str, message: dict, request: Request) -> None:
+    try:
+        with db.connection() as conn:
+            if not slack.first_time(conn, event_id):
+                return
+        made = draft(Message(message=message["text"], conversation=message["conversation"]), request)
+        with db.connection() as conn:
+            measured = bar.measure(conn)
+        slack.deliver(config, message, made["result"], measured)
+    except HTTPException as error:
+        slack.failed(config, str(error.detail))
+    except ValidationError:
+        slack.failed(config, "it is longer than 10,000 characters.")
+    except psycopg.Error as error:
+        slack.failed(config, f"the store failed ({type(error).__name__}).")
+    except slack.Refused as error:
+        log.error("slack refused: %s", error)
+        slack.failed(config, f"Slack refused ({error}).")
 
 
 @app.get("/health")
