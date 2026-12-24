@@ -44,6 +44,7 @@ async def lifespan(app: FastAPI):
     trace.start()
     yield
     trace.stop()
+    db.close()
 
 
 app = FastAPI(lifespan=lifespan, docs_url=None, redoc_url=None, openapi_url=None)
@@ -84,7 +85,7 @@ KEPT = "Your message is still here."
 def store(problem: str):
     """A connection to the store. When it fails, the page gets the problem in words."""
     try:
-        with db.connect() as conn:
+        with db.connection() as conn:
             yield conn
     except psycopg.Error as error:
         log.error("store failed: %s", type(error).__name__)
@@ -109,7 +110,7 @@ def draft(body: Message, request: Request):
         span.update(output=result["draft"], metadata={"seconds": result["seconds"], "cost": result["cost"]})
         trace_id = trace.current()
     try:
-        with db.connect() as conn:
+        with db.connection() as conn:
             turn = conversations.save(conn, conversation, body.message, result, trace_id)
     except psycopg.Error as error:
         log.error("draft not saved: %s", type(error).__name__)

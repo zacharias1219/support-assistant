@@ -76,7 +76,7 @@ def test_a_failure_is_traced_without_its_text(conn, groq, spans, monkeypatch):
     def down():
         raise psycopg.OperationalError(f"host secret-host, user {EMAIL}")
 
-    monkeypatch.setattr(db, "connect", down)
+    monkeypatch.setattr(db, "connection", down)
     assert ask(monkeypatch).status_code == 503
     sent = " ".join(s.to_json() for s in spans())
     assert "OperationalError" in sent and "secret-host" not in sent and EMAIL not in sent

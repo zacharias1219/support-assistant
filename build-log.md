@@ -269,3 +269,13 @@ Found:         scrollTo now returns a promise in Chromium, which React took for 
 Result:        15 of 17 messages that need a person were handed over (the goal on the exam is 25 of 30), and 4 of 5
                help questions stayed help questions. 2 of the 24 messages were not run, because the daily limit came first.
 Decision:      good enough to score V1 on the 50, from the frozen commit 92a22de, so that V2's changes do not mix in.
+
+## 2026-12-24 · quality tasks start beside the scores
+Decision:      Richard: "complete everything right now". The quality tasks no longer wait for V1's second score. V1 is
+               scored from a frozen copy of commit 92a22de and V2 from dce8a95, so nothing mixes.
+
+## 2026-12-24 · Q-T2 · fast search
+Built:         the search is one statement instead of up to seven, and the app keeps connections open instead of opening
+               one each time. A dropped connection is replaced before it is used.
+Checked:       80 of 80 practice searches give the same 8 cards in the same order as before.
+Still unsure:  the time on the live app, which also depends on where Railway runs. Neon is in Singapore.

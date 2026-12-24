@@ -5,13 +5,40 @@ import pytest
 from conftest import FakeModel
 
 from app import db
-from app.search import KEYWORD, LIMIT, merge, search
+from app.search import LIMIT, search
 from app.understand import understand
 
 
-def test_a_card_both_lists_like_beats_a_card_only_one_likes():
-    # The workbook's example: A is 1st and 4th, B is 2nd in one list only.
-    assert merge([["A"], ["x", "B", "y", "A"]])[0] == "A"
+def test_a_card_that_both_lists_like_comes_first(conn):
+    # By meaning it is one of many equal cards. The word lifts it to the top.
+    assert search(conn, FakeModel(), ["7"])[0]["id"] == "other-7"
+
+
+def test_search_is_one_trip_to_the_store(conn):
+    trips = []
+
+    class Counted:
+        def execute(self, *args):
+            trips.append(1)
+            return conn.execute(*args)
+
+    search(Counted(), FakeModel(), ["550 5.7.26", "charged twice", "a third"])
+    assert len(trips) == 1
+
+
+def test_a_connection_that_the_store_dropped_is_replaced(conn):
+    with db.connection() as first:
+        pid = first.info.backend_pid
+    conn.execute("SELECT pg_terminate_backend(%s)", (pid,))
+    with db.connection() as second:
+        assert second.execute("SELECT 1").fetchone() == (1,)
+
+
+def test_the_open_connection_is_used_again(conn):
+    with db.connection() as first, first.cursor():
+        pid = first.info.backend_pid
+    with db.connection() as second:
+        assert second.info.backend_pid == pid
 
 
 def test_exact_words_find_an_error_code(conn):
@@ -21,8 +48,7 @@ def test_exact_words_find_an_error_code(conn):
 
 
 def test_one_matching_word_is_enough(conn):
-    ids = [row[0] for row in conn.execute(KEYWORD, ("SPF record on my unicorn", 30))]
-    assert ids == ["spf"]
+    assert search(conn, FakeModel(), ["SPF record on my unicorn"])[0]["id"] == "spf"
 
 
 def test_meaning_finds_a_card_that_shares_no_words(conn):
@@ -81,7 +107,7 @@ def test_store_down_says_so_without_details(client, groq, monkeypatch):
     def down():
         raise psycopg.OperationalError("connection to secret-host failed")
 
-    monkeypatch.setattr(db, "connect", down)
+    monkeypatch.setattr(db, "connection", down)
     r = client.post("/api/draft", json={"message": "hello"})
     assert r.status_code == 503 and "knowledge base is unavailable" in r.json()["detail"]
     assert "secret-host" not in r.text

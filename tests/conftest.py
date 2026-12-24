@@ -49,23 +49,17 @@ def no_real_traces(monkeypatch):
 @pytest.fixture
 def conn(monkeypatch):
     db.create_extension()
-    real_connect = db.connect
-
-    def connect():
-        c = real_connect()
-        c.execute("SET search_path TO search_test, public")
-        c.commit()
-        return c
-
-    with real_connect() as c:
+    url = os.environ["DATABASE_URL"]
+    with psycopg.connect(url) as c:
         c.execute("DROP SCHEMA IF EXISTS search_test CASCADE")
         c.execute("CREATE SCHEMA search_test")
-    with connect() as c:
+    monkeypatch.setenv("DATABASE_URL", f"{url}{'&' if '?' in url else '?'}options=-csearch_path%3Dsearch_test,public")
+    with db.connect() as c:
         ingest.ingest(CARDS, c, FakeModel())
-    monkeypatch.setattr(db, "connect", connect)
-    with connect() as c:
+    with db.connect() as c:
         yield c
-    with real_connect() as c:
+    db.close()
+    with psycopg.connect(url) as c:
         c.execute("DROP SCHEMA search_test CASCADE")
 
 

@@ -138,7 +138,7 @@ def test_with_the_store_down_every_page_call_says_so(conn, client, monkeypatch):
     def down():
         raise psycopg.OperationalError
 
-    monkeypatch.setattr(db, "connect", down)
+    monkeypatch.setattr(db, "connection", down)
     some = uuid.uuid4()
     assert client.get("/api/conversations").status_code == 503
     assert client.post(f"/api/turns/{some}/feedback", json={"rating": "good"}).status_code == 503
