@@ -4,7 +4,7 @@ Step 70. Speak first, then write, in your own words. The numbers under each ques
 drafted on purpose.
 
 **1. Why was V1 the knowledge base and not the bug fixer? What split would have changed your first rung?**
-Numbers: kb 37%, ops 33%, account 20%, bug 10% of 300 conversations (the agent's own labels, not scored yet).
+Numbers: kb 37%, ops 33%, account 20%, bug 10% of 300 conversations (the agent's own labels; 299 of 300 match the answer key).
 
 
 **2. Why did you lock away the 50 before storing anything? What would your results have looked like if you had not?**
