@@ -1,0 +1,13 @@
+{
+  "task": "V2-T3",
+  "gate": "independent-review",
+  "kind": "review",
+  "attempt": "87556d74-b237-4087-a310-eedc077f6331",
+  "human": "Richard",
+  "reason": "Chose \"Approve both tasks\" on the card \"Approve how the app looks into an account and shows what it found?\"",
+  "observed_at": "2026-12-24T06:29:22.409Z",
+  "source_hash": "9b64317687049c1d1d92c8ff91d771e84e287edc942cda667506bc80c055d001",
+  "config_hash": "f8e0ced7bb8f29cf3d7e8ef5f03eca9290561e36ba5af61c6d556005a00eba68",
+  "reviewed_proofs": "886245ff4cf0f77f4672ad568c8138d10ff3fb298112f2d83c8e26870b73fc12",
+  "hash": "e51999995711affb732cc67182d0dcfacd130150e77467f83a3e01e6e5cc5899"
+}

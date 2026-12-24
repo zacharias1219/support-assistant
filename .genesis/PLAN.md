@@ -266,23 +266,23 @@
 
 ### V2-T3 — Account questions are investigated from an overview and a few lookups, inside the limits
 
-- state/risk: active / medium
+- state/risk: done / medium
 - requirements: FR-18, FR-21, FR-22, FR-23, FR-24, FR-27, FR-29, FR-30, AC-15, AC-16, AC-18, AC-19
 - scope: app, web, evals, tests, scripts, docs, SPEC.md, mock, README.md, requirements.txt, requirements-dev.txt, build-log.md
-- gates: investigate: python -m pytest -q tests/test_investigate.py, independent-review: pending
+- gates: investigate: python -m pytest -q tests/test_investigate.py, independent-review: pass
 - next: See it: each lookup with its time, and the counter
 
 ### V2-T4 — Findings carry evidence that opens, reach the draft, and are checked
 
-- state/risk: queued / medium
+- state/risk: done / medium
 - requirements: FR-25, FR-26, FR-28, AC-17
 - scope: app, web, evals, tests, scripts, docs, SPEC.md, mock, README.md, requirements.txt, requirements-dev.txt, build-log.md
-- gates: findings: python -m pytest -q tests/test_findings.py, independent-review: pending
+- gates: findings: python -m pytest -q tests/test_findings.py, independent-review: pass
 - next: See it: a finding that opens its log line, and a draft that uses it
 
 ### V2-T5 — The account cases, the gate set and all 50 are scored, V1 against V2
 
-- state/risk: queued / medium
+- state/risk: active / medium
 - requirements: AC-20
 - scope: app, web, evals, tests, scripts, docs, SPEC.md, mock, README.md, requirements.txt, requirements-dev.txt, build-log.md
 - gates: score: python -m evals.accounts --require-complete, independent-review: pending
