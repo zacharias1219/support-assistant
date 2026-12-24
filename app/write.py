@@ -4,7 +4,7 @@ import time
 from collections.abc import Sequence
 from datetime import date
 
-from app import checks, llm, trace
+from app import checks, claims, llm, trace
 
 log = logging.getLogger("uvicorn.error")
 
@@ -93,9 +93,10 @@ def write_checked(
     said = customer_words(message, earlier)
     draft, usage = write(message, pieces, facts, unconfirmed, earlier, None, first, account)
     results = run_checks(draft, said, sources, facts)
+    judged, checked = check_claims(draft, said, sources, results)
     first_problems = problems(results)
     retry = None
-    if first_problems:
+    if first_problems and judged is not None:
         try:
             again, more = write_again(message, pieces, facts, unconfirmed, earlier, (draft, first_problems), first, account)
         except llm.Unavailable as error:
@@ -105,6 +106,8 @@ def write_checked(
             draft, retry = again, "done"
             usage = {key: usage[key] + more[key] for key in usage}
             results = run_checks(draft, said, sources, facts)
+            judged, more = check_claims(draft, said, sources, results)
+            checked += more
     if account:
         results[checks.FINDINGS] = [problem for finding in account["findings"] for problem in finding["problems"]]
     if problems(results) or (account and account["stopped"]):
@@ -115,7 +118,23 @@ def write_checked(
     draft["checks"] = [{"name": name, "problems": found} for name, found in results.items()]
     draft["retry"] = retry
     draft["first_problems"] = first_problems
+    draft["claims"] = judged
+    draft["claims_cost"] = checked
     return draft, usage
+
+
+def check_claims(draft: dict, said: str, sources: dict[str, str], results: dict[str, list[str]]) -> tuple[list[dict] | None, float]:
+    """Adds the sentence check to results. It is left out when a plain check failed, because that draft is written again
+    or flagged anyway."""
+    if problems(results):
+        return [], 0
+    try:
+        judged, cost = claims.check(draft["reply"], said, sources)
+    except llm.Unavailable as error:
+        log.warning("sentence check failed: %s", error)
+        judged, cost = None, 0
+    results[claims.NAME] = claims.problems(judged)
+    return judged, cost
 
 
 def write_again(*args) -> tuple[dict, dict]:

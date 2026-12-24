@@ -4,6 +4,7 @@ from datetime import date
 
 import pytest
 
+from app import claims
 from app.checks import NAMES, check, exact, named_right, subscribed_before_the_price_change
 
 TODAY = date(2026, 12, 23)
@@ -164,7 +165,7 @@ def test_a_good_draft_is_written_once(conn, groq, client):
     groq.draft = [GOOD]
     draft = ask(client)["draft"]
     assert draft["retry"] is None and draft["confidence"] == "high"
-    assert [c["name"] for c in draft["checks"]] == list(NAMES) and not any(c["problems"] for c in draft["checks"])
+    assert [c["name"] for c in draft["checks"]] == [*NAMES, claims.NAME] and not any(c["problems"] for c in draft["checks"])
 
 
 def test_a_failed_draft_is_written_again_with_the_reason(conn, groq, client):

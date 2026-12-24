@@ -10,7 +10,7 @@ import psycopg
 import pytest
 from fastapi.testclient import TestClient
 
-from app import db, embedding, gate, ingest, llm, main
+from app import claims, db, embedding, gate, ingest, llm, main
 
 
 class FakeModel:
@@ -123,17 +123,29 @@ def groq(monkeypatch):
         }
         gate = {"decision": "allow", "reason": "A normal question."}
         retry_after = "20"
-        sent = gate_sent = None
+        claims = None  # verdicts for the first sentences, or a status code; every other sentence is supported
+        sent = gate_sent = claims_sent = None
 
     def post(url, **kwargs):
         if kwargs["json"]["messages"][0]["content"] == gate.SYSTEM:
             Groq.gate_sent = kwargs["json"]
             return respond(url, Groq.gate)
+        if kwargs["json"]["messages"][0]["content"] == claims.SYSTEM:
+            Groq.claims_sent = json.loads(kwargs["json"]["messages"][1]["content"])
+            return respond(url, Groq.claims if isinstance(Groq.claims, int) else verdicts(Groq.claims or []))
         Groq.sent = kwargs["json"]
         answer = Groq.draft if Groq.sent["model"] == llm.WRITE_MODEL else Groq.reply
         if isinstance(answer, list):
             answer = answer.pop(0)
         return respond(url, answer)
+
+    def verdicts(given):
+        if given and isinstance(given[0], list):  # one list for each try
+            given = given.pop(0)
+        source = next(iter(Groq.claims_sent["sources"]), None)
+        good = {"verdict": "supported", "source": source}
+        rows = [good | {"n": s["n"]} for s in Groq.claims_sent["reply"]]
+        return {"sentences": [row | extra for row, extra in zip(rows, [*given, *[{}] * len(rows)])]}
 
     def respond(url, answer):
         if isinstance(answer, Exception):

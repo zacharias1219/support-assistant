@@ -48,7 +48,7 @@ def test_every_stage_is_in_one_trace_with_time_tokens_cost_and_cards(conn, groq,
     assert "allow" in judged.attributes["langfuse.observation.output"]
     assert judged.parent.span_id == everything[0].context.span_id
     found = [s for s in everything if s is not judged]
-    assert [s.name for s in found] == ["draft", "understand", "search", "write", "checks", "write", "checks"]
+    assert [s.name for s in found] == ["draft", "understand", "search", "write", "checks", "write", "checks", "claims"]
     assert len({s.context.trace_id for s in found}) == 1
     assert all(s.end_time > s.start_time and s.parent.span_id == found[0].context.span_id for s in found[1:])
 

@@ -63,7 +63,7 @@ def test_the_page_gets_the_draft_its_facts_and_its_cost(conn, groq, client):
     assert r["draft"]["reply"] == "Hi" and r["draft"]["confidence"] == "high"
     assert "$129 per month" in r["facts"]["plan.growth.price"]
     # 160 in and 40 out for each call: the gate and understand cost the same, the draft more
-    assert r["cost"] == pytest.approx((2 * (160 * 0.17 + 40 * 0.36) + 160 * 0.33 + 40 * 0.71) / 1e6)
+    assert r["cost"] == pytest.approx((2 * (160 * 0.17 + 40 * 0.36) + 160 * 0.33 + 40 * 0.71 + 160 * 0.8 + 40 * 4) / 1e6)
 
 
 @pytest.mark.parametrize("answer", [401, 500, "not json", "[]", {}])

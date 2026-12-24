@@ -74,14 +74,16 @@ def draft(question: str, embedder, confirmed: dict[str, str], unconfirmed: list[
         return written, used, time.perf_counter() - begun
 
     written, used, seconds = patient(write)
-    if written["retry"] == "unavailable":
-        time.sleep(61)  # the second try met the minute limit; score a draft that had its two tries
+    if written["retry"] == "unavailable" or written["claims"] is None:
+        time.sleep(61)  # a second try or the sentence check met the minute limit; score a draft that had both
         written, used, seconds = patient(write)
+        if written["claims"] is None:
+            raise llm.Unavailable("the sentence check did not answer")
     return {
         **written,
         "pieces": [piece["id"] for piece in pieces],
         "seconds": understood - started + (investigation or {}).get("seconds", 0) + found - looked + seconds,
-        "cost": (investigation or {}).get("cost", 0) + llm.cost(llm.UNDERSTAND_MODEL, asked) + llm.cost(llm.WRITE_MODEL, used),
+        "cost": (investigation or {}).get("cost", 0) + llm.cost(llm.UNDERSTAND_MODEL, asked) + llm.cost(llm.WRITE_MODEL, used) + written["claims_cost"],
     }
 
 

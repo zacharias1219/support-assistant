@@ -7,7 +7,7 @@ import psycopg
 import pytest
 from langfuse import Langfuse
 
-from app import conversations, db, gate, llm, trace
+from app import claims, conversations, db, gate, llm, trace
 
 SPF = [{"id": "spf", "quote": "SPF is missing"}]
 GOOD = {"reply": "Reconnect the sender.", "note": "", "needs": "kb", "confidence": "high", "citations": SPF}
@@ -34,7 +34,7 @@ def test_a_follow_up_gives_both_models_the_earlier_messages(conn, client, monkey
     real = llm._ask
 
     def ask_and_note(model, messages, *rest):
-        if messages[0]["content"] != gate.SYSTEM:
+        if messages[0]["content"] not in (gate.SYSTEM, claims.SYSTEM):
             sent.append(messages[1]["content"])
         return real(model, messages, *rest)
 

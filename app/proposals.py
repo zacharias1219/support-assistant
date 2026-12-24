@@ -9,7 +9,7 @@ from uuid import UUID
 
 import psycopg
 
-from app import checks, contradictions
+from app import checks, contradictions, conversations
 from app.masking import masked
 
 log = logging.getLogger("uvicorn.error")
@@ -82,6 +82,7 @@ def warn(text: str, facts: dict[str, str]) -> list[str]:
 
 def make(conn: psycopg.Connection, turn: UUID, facts: dict[str, str]) -> None:
     """Turn the feedback on this draft into a proposal, or take a waiting one back when there is nothing to learn."""
+    conn.execute(conversations.TABLE)
     conn.execute(TABLE)
     question, result, rating, reason, sent = conn.execute(
         "SELECT message, result, rating, reason, sent FROM turns WHERE id = %s", (turn,)
@@ -112,6 +113,7 @@ def make(conn: psycopg.Connection, turn: UUID, facts: dict[str, str]) -> None:
 
 def latest(conn: psycopg.Connection) -> list[dict]:
     """The proposals that wait, oldest first, then the 20 decided last."""
+    conn.execute(conversations.TABLE)
     conn.execute(TABLE)
     fields = ("turn", "created", "kind", "question", "draft", "sent", "reason", "warnings", "state")
     rows = conn.execute(
@@ -125,6 +127,7 @@ def latest(conn: psycopg.Connection) -> list[dict]:
 
 def decide(conn: psycopg.Connection, model, turn: UUID, state: str) -> bool:
     """Accept, reject, or put back to waiting. Only an accepted card is in the knowledge base."""
+    conn.execute(conversations.TABLE)
     conn.execute(TABLE)
     card = f"M-{turn}"
     with conn.transaction():

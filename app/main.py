@@ -169,6 +169,7 @@ def make_draft(body: Message, request: Request) -> dict:
         "cost": llm.cost(gate.GATE_MODEL, gate_tokens)
         + llm.cost(llm.UNDERSTAND_MODEL, understand_tokens)
         + llm.cost(llm.WRITE_MODEL, write_tokens)
+        + written["claims_cost"]
         + (investigation["cost"] if investigation else 0),
     }
 

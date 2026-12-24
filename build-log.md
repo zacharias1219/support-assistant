@@ -310,3 +310,13 @@ Decision:      the bot listens on /slack/events with Slack's signature, so it ne
                customer only when the bar is met, SLACK_ANSWERS is "on", and the draft is of the kind the bar measures.
 Still unsure:  none of the three has met the real service: no practice case is scored yet, GitHub has no Groq key, and
                the bot was tried against a fake Slack.
+
+## 2026-12-24 · Q-T4 · sentence check
+Built:         `app/claims.py`. The code cuts a draft into sentences, and Qwen says for each which source supports it, or
+               that it is unsupported or a promise. The draft is then written once more, or flagged and "not sure".
+Tried:         8 made-up replies, 24 sentences, half with planted errors. Qwen judged 16 of 16 right before its minute limit;
+               gpt-oss-20b, the spare one, 8 of 9: it stopped "our billing team will look into it". I named that case in the
+               prompt afterwards and have not tried it again.
+Found:         tests on a fresh database showed that the Proposals page failed before the first draft was saved. Fixed.
+Still unsure:  Qwen's check costs about $0.004, so a draft now costs about $0.0055 and the target is $0.005. The spare
+               model costs $0.0005. The practice exam decides which one stays, and how many good drafts are stopped.
