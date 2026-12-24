@@ -331,3 +331,11 @@ Result:        a double charge with a how-to went to Tara, and the sentence chec
                checks had passed ("give them Admin rights" to add a teammate). 4.5 s and $0.0097 with its second try.
                A correct answer about Starter seats came out "not sure", because the sentence check met both models' limits.
 Still unsure:  the writer left "missing" empty, so the handover fell back to its general sentence.
+
+## 2026-12-24 · live tests with Richard
+Result:        the live app found an expired subscription behind paused campaigns, in the Neon account data. The first try said
+               "data unavailable" and handed over, because the setting's value was copied wrong. Pasting it again fixed it.
+Result:        the Slack bot works in Richard's test workspace: a question in #help became a draft in the private channel.
+               The sentence check stopped it, rightly: no help page says how to add a teammate, and the draft made up a button.
+Changed:       Railway runs in Singapore now, next to the databases. It was in EU West, and opening an account took 2.08 s.
+Still unsure:  the speed after the move is not measured.
