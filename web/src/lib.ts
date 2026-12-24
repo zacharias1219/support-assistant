@@ -34,7 +34,7 @@ export type Result = {
     retry: 'done' | 'unavailable' | null
     first_problems: string[]
   }
-  handover?: { who: string; why: string; found: string[]; missing: string[] } | null // older drafts have none
+  handover?: { who: string; why: string; found: string[]; missing: string[]; report?: string | null } | null // older drafts have none
   facts: Record<string, string>
   seconds: { understand: number; account?: number; search: number; write: number }
   tokens: Record<'understand' | 'write', { in: number; out: number }>
@@ -55,7 +55,7 @@ export function factName(id: string) {
   return words.charAt(0).toUpperCase() + words.slice(1)
 }
 
-export const RATINGS = ['good', 'bad', 'sent something else'] as const
+export const RATINGS = ['good', 'bad', 'sent something else', 'harmful'] as const
 
 export type Feedback = { rating: (typeof RATINGS)[number]; reason: string; sent: string | null }
 
@@ -117,6 +117,37 @@ export async function saveFeedback(turn: string, feedback: Feedback): Promise<bo
 export async function saveFinished(conversation: string, finished: boolean): Promise<boolean> {
   try {
     return (await fetch(`/api/conversations/${conversation}/finished`, json({ finished }, 'PUT'))).ok
+  } catch {
+    return false
+  }
+}
+
+export type Proposal = {
+  turn: string
+  kind: 'card' | 'case' // a card for the knowledge base, or a practice case
+  question: string
+  draft: string
+  sent: string | null
+  reason: string
+  warnings: string[]
+  state: 'waiting' | 'accepted' | 'rejected'
+}
+
+export type Contradiction = { card: string; source: string; used: boolean; fact: string; value: string; says: string }
+
+export type Bar = {
+  judged: number
+  needed: number
+  harmful: number
+  edited: number
+  edited_share: number
+  edited_goal: number
+  met: boolean
+}
+
+export async function decide(turn: string, state: Proposal['state']): Promise<boolean> {
+  try {
+    return (await fetch(`/api/proposals/${turn}`, json({ state }, 'PUT'))).ok
   } catch {
     return false
   }

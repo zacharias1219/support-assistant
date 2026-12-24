@@ -6,7 +6,7 @@ from contextlib import contextmanager
 import psycopg
 from psycopg.rows import dict_row
 
-from app import trace
+from app import bug_report, trace
 from app.investigate import investigate
 
 CHECKED = ("account", "bug")  # who must act, from the understand step, when the account may show the cause
@@ -58,6 +58,7 @@ def check(gated: dict, needs: str | None, email: str, picked: str | None, messag
             chosen = rows if len(rows) == 1 else [row for row in rows if row["id"] == picked]
             if chosen:
                 found = investigate(conn, chosen[0]["id"], message)
+                found["errors"] = bug_report.problems(conn, chosen[0]["id"], found)
                 return {"status": "found", "workspace": chosen[0], "investigation": found}
     except psycopg.Error as error:
         trace.log.error("account data unavailable: %s", type(error).__name__)

@@ -16,7 +16,7 @@ from fastapi.responses import JSONResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 
-from app import accounts, conversations, db, embedding, facts, gate, handover, llm, trace
+from app import accounts, bar, contradictions, conversations, db, embedding, facts, gate, handover, llm, proposals, trace
 from app.search import search
 from app.understand import understand
 from app.write import write_checked
@@ -156,7 +156,7 @@ def make_draft(body: Message, request: Request) -> dict:
         "queries": queries,
         "pieces": pieces,
         "draft": written,
-        "handover": handover.summary(written, account),
+        "handover": handover.summary(written, account, body.message),
         "facts": {c["id"]: state.facts[c["id"]] for c in written["citations"] if c["id"] in state.facts},
         "seconds": {
             "understand": understood - started,
@@ -201,20 +201,53 @@ def finish_conversation(conversation: UUID, body: Finished):
 
 
 class Feedback(BaseModel):
-    rating: Literal["good", "bad", "sent something else"]
+    rating: Literal["good", "bad", "sent something else", "harmful"]
     reason: str = Field(default="", max_length=2_000)
     sent: str | None = Field(default=None, max_length=10_000)
 
 
 @app.post("/api/turns/{turn}/feedback")
-def rate(turn: UUID, body: Feedback):
+def rate(turn: UUID, body: Feedback, request: Request):
     sent = (body.sent or "").strip() or None
     with store("The feedback was not saved. Try again.") as conn:
         found = conversations.rate(conn, turn, body.rating, body.reason.strip(), sent)
+        if found:
+            proposals.make(conn, turn, request.app.state.facts)
     if not found:
         raise HTTPException(404, "This draft does not exist.")
     trace.rate(found[0], str(turn), body.rating, f"{body.reason.strip()}\n\nSent: {sent or 'not given'}".strip())
     return {"ok": True}
+
+
+@app.get("/api/proposals")
+def list_proposals():
+    with store("The proposals are unavailable.") as conn:
+        return proposals.latest(conn)
+
+
+class Decision(BaseModel):
+    state: Literal["accepted", "rejected", "waiting"]
+
+
+@app.put("/api/proposals/{turn}")
+def decide_proposal(turn: UUID, body: Decision, request: Request):
+    with store("This was not saved. Try again.") as conn:
+        found = proposals.decide(conn, request.app.state.embedder, turn, body.state)
+    if not found:
+        raise HTTPException(404, "This proposal does not exist.")
+    return {"ok": True}
+
+
+@app.get("/api/contradictions")
+def list_contradictions(request: Request):
+    with store("The cards are unavailable.") as conn:
+        return contradictions.search(conn, request.app.state.facts)
+
+
+@app.get("/api/bar")
+def show_bar():
+    with store("The numbers are unavailable.") as conn:
+        return bar.measure(conn)
 
 
 @app.get("/health")

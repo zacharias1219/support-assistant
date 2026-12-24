@@ -61,6 +61,20 @@ function List({ name, items }: { name: string; items: string[] }) {
   )
 }
 
+function CopyButton({ text }: { text: string }) {
+  const [label, setLabel] = useState('Copy the report')
+  const copy = () =>
+    navigator.clipboard.writeText(text).then(
+      () => setLabel('Copied'),
+      () => setLabel('This browser blocked copying. Select the text.'),
+    )
+  return (
+    <Button variant="outline" className="h-11 text-[15px]" onClick={copy}>
+      {label}
+    </Button>
+  )
+}
+
 function Elapsed({ since }: { since: number }) {
   const [now, setNow] = useState(since)
   useEffect(() => {
@@ -242,6 +256,15 @@ export function ConversationView(props: {
               <p className="mt-1">{result.handover.why}</p>
               {result.handover.found.length > 0 && <List name="Found in the account" items={result.handover.found} />}
               <List name="Still missing" items={result.handover.missing} />
+              {result.handover.report && (
+                <details className="mt-2.5">
+                  <summary className="cursor-pointer py-2 font-semibold">Bug report</summary>
+                  <pre className="mb-3 overflow-x-auto rounded-md bg-secondary p-3 font-sans text-[15px] leading-relaxed break-words whitespace-pre-wrap">
+                    {result.handover.report}
+                  </pre>
+                  <CopyButton text={result.handover.report} />
+                </details>
+              )}
             </section>
           )}
           {note && !result.handover && (

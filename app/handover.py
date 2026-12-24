@@ -1,5 +1,7 @@
 """What the person who takes over needs to know: who acts, why, and what is still missing (FR-34). No model is asked."""
 
+from app import bug_report
+
 OWNERS = {"ops": "Tara in ops", "bug": "Rohan in engineering", "account": "Someone who can look into the account"}
 WHY = {
     "ops": "A person has to decide or change something.",
@@ -18,7 +20,7 @@ NOT_LOOKED = {
 }
 
 
-def summary(draft: dict, account: dict) -> dict | None:
+def summary(draft: dict, account: dict, message: str = "") -> dict | None:
     """None when nobody has to take over. draft is the checked draft, and account says whether the account was read."""
     needs = draft["needs"]
     if needs not in OWNERS:
@@ -34,4 +36,5 @@ def summary(draft: dict, account: dict) -> dict | None:
         missing.append(looked["unknown"])
     if looked and looked["stopped"]:
         missing.append("The rest of the account. The look was cut short.")
-    return {"who": OWNERS[needs], "why": draft["note"] or WHY[needs], "found": found, "missing": missing}
+    report = bug_report.write(message, account) if needs == "bug" else None
+    return {"who": OWNERS[needs], "why": draft["note"] or WHY[needs], "found": found, "missing": missing, "report": report}

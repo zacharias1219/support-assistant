@@ -82,6 +82,31 @@ def accounts_on(account_data, monkeypatch):
     monkeypatch.setenv("ACCOUNTS_READONLY_URL", account_data)
 
 
+LOGS = """
+CREATE TABLE logs (id bigint GENERATED ALWAYS AS IDENTITY PRIMARY KEY, ts timestamptz NOT NULL, level text NOT NULL,
+    service text NOT NULL, msg text NOT NULL, workspace_id text, campaign_id text, sender_id text, line jsonb NOT NULL)"""
+
+
+@pytest.fixture
+def write(account_data, accounts_on):
+    """Writes log lines for this test only."""
+    with psycopg.connect(account_data, autocommit=True) as conn:
+        conn.execute("DROP TABLE IF EXISTS logs")
+        conn.execute(LOGS)
+
+        def line(ts, msg, level="info", service="sender-worker", workspace_id="ws_086", **more):
+            found = {"ts": ts, "msg": msg, "level": level, "service": service, "workspace_id": workspace_id, **more}
+            conn.execute(
+                "INSERT INTO logs (ts, level, service, msg, workspace_id, campaign_id, sender_id, line)"
+                " VALUES (%s, %s, %s, %s, %s, %s, %s, %s)",
+                (ts, level, service, msg, workspace_id, more.get("campaign_id"), more.get("sender_id"), json.dumps(found)),
+            )
+
+        line("2026-11-30T10:00:00Z", "sent", service="campaign-worker", campaign_id="cmp_0165")
+        yield line
+        conn.execute("DROP TABLE logs")
+
+
 @pytest.fixture
 def groq(monkeypatch):
     """Answers like Groq. Set reply (understand), draft (write) or gate to a dict, a string or a status code,

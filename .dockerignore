@@ -2,6 +2,8 @@
 !requirements.txt
 !app/
 !kb/facts.md
+!kb/left-out.json
+!docs/v0/heldout-questions.sha256
 !web/
 **/__pycache__/
 web/node_modules/

@@ -1,6 +1,7 @@
 """Load the knowledge base. Run by hand: python -m app.ingest
 
-Replaces every stored card in one transaction, so a failure leaves the old cards in place.
+Replaces every stored card in one transaction, so a failure leaves the old cards in place. Cards that a person accepted
+in the app (their id starts with M-) stay.
 """
 
 import json
@@ -64,7 +65,7 @@ def ingest(cards: list[dict], conn, model) -> int:
     vectors = list(model.passage_embed([row[4] for row in rows]))
     with conn.transaction(), conn.cursor() as cur:
         cur.execute(TABLE)
-        cur.execute("DELETE FROM cards")
+        cur.execute("DELETE FROM cards WHERE id NOT LIKE 'M-%'")
         cur.executemany(
             "INSERT INTO cards (id, kind, source, date, text, embedding) VALUES (%s, %s, %s, %s, %s, %s)",
             [(*row, vector) for row, vector in zip(rows, vectors, strict=True)],

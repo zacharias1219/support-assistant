@@ -1,9 +1,11 @@
 import { useEffect, useEffectEvent, useRef, useState } from 'react'
 import { ConversationView, JobView } from '@/components/conversation'
-import { Header } from '@/components/header'
+import { Header, type View } from '@/components/header'
 import { PasteDialog } from '@/components/paste-dialog'
 import { Evidence, type Tab } from '@/components/proof'
+import { ProposalsPage } from '@/components/proposals-page'
 import { Queue } from '@/components/queue'
+import { ResultsPage } from '@/components/results-page'
 import { Toast, type Notice } from '@/components/toast'
 import { Button } from '@/components/ui/button'
 import {
@@ -35,6 +37,7 @@ export type Job = {
 }
 
 export function Desk({ onClosed }: { onClosed: () => void }) {
+  const [view, setView] = useState<View>('desk')
   const [jobs, setJobs] = useState<Job[]>([])
   const [past, setPast] = useState<Conversation[] | null>([])
   const [selected, setSelected] = useState<string | null>(location.hash.slice(1) || null)
@@ -114,6 +117,7 @@ export function Desk({ onClosed }: { onClosed: () => void }) {
   function start(asked: Asked) {
     const key = `job-${++count.current}`
     setJobs((before) => [{ key, asked, state: 'writing', note: WRITING, since: Date.now(), choices: [] }, ...before])
+    setView('desk')
     pick(key)
     void run(key, asked)
   }
@@ -176,6 +180,7 @@ export function Desk({ onClosed }: { onClosed: () => void }) {
     if (!(await saveFinished(id, false))) return say({ text: 'This was not saved. Try again.' })
     setNotice(null)
     await refresh()
+    setView('desk')
     pick(id)
   }
 
@@ -221,7 +226,7 @@ export function Desk({ onClosed }: { onClosed: () => void }) {
   const onKey = useEffectEvent((e: KeyboardEvent) => {
     const typing = e.target instanceof HTMLElement && /^(INPUT|TEXTAREA)$/.test(e.target.tagName)
     if (e.key === 'Escape' && editing) return setEditing(false)
-    if (typing || pasting || e.ctrlKey || e.metaKey || e.altKey || e.repeat) return
+    if (view !== 'desk' || typing || pasting || e.ctrlKey || e.metaKey || e.altKey || e.repeat) return
     const key = e.key.toLowerCase()
     if (key === 'p') setPasting(NEW)
     else if (key === 'j') move(1)
@@ -243,8 +248,10 @@ export function Desk({ onClosed }: { onClosed: () => void }) {
   const doneToday = past?.filter((c) => c.finished && new Date(c.finished).toDateString() === new Date().toDateString())
   return (
     <div className="grid min-h-screen grid-cols-[minmax(0,1fr)] grid-rows-[auto_minmax(0,1fr)] md:h-screen">
-      <Header onPaste={() => setPasting(NEW)} />
-      <main className="block min-h-0 md:grid md:grid-cols-[minmax(0,1fr)_340px] md:grid-rows-[auto_minmax(0,1fr)] lg:grid-cols-[300px_minmax(0,1fr)_400px] lg:grid-rows-1">
+      <Header view={view} setView={setView} onPaste={() => setPasting(NEW)} />
+      {view === 'proposals' && <ProposalsPage onClosed={onClosed} />}
+      {view === 'results' && <ResultsPage onClosed={onClosed} />}
+      <main hidden={view !== 'desk'} className="block min-h-0 [&[hidden]]:hidden! md:grid md:grid-cols-[minmax(0,1fr)_340px] md:grid-rows-[auto_minmax(0,1fr)] lg:grid-cols-[300px_minmax(0,1fr)_400px] lg:grid-rows-1">
         <Queue jobs={jobs} past={past} selected={selected} pick={pick} />
         {job && !job.turn ? (
           <JobView

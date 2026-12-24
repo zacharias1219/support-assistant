@@ -285,3 +285,17 @@ Decision:      Richard chose all four candidates, on a card. PROPOSED spec: docs
 Why:           no reason given. My ranking was: edits first, then scoring changes, Slack, bug fixes.
 I rejected:    patches without Larkline's code, and a bot that answers customers before the numbers allow it.
 Still unsure:  whether a second person will accept proposals; without that, the loop does nothing.
+
+## 2026-12-24 · Q-T6 · handover summary
+Built:         every draft that a person takes over names who, why, and what is still missing (`app/handover.py`).
+Still unsure:  the "missing" line comes from the writer, and was tried with canned answers only.
+
+## 2026-12-24 · V3 · approved, and its parts that need no key
+Decision:      Richard: "I agree with all", after a list of the four choices in the spec.
+Built:         proposals from edited replies with accept, reject and undo (`app/proposals.py`), contradictions
+               (`app/contradictions.py`), bug reports (`app/bug_report.py`), and the bar for answering alone (`app/bar.py`).
+Checked:       the search for contradictions finds exactly the 8 texts that were left out by hand, and nothing else in the
+               other cards. Walked through in a browser with canned answers, on a desktop and a phone width.
+Decision:      "harmful" is a rating of its own, because the bar needs a person to say so. The exam list travels with the
+               app as fingerprints, not as questions, so a pasted exam question never becomes a card.
+Still unsure:  a reworded exam question has another fingerprint. A person who accepts a card is the last check.

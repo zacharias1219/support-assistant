@@ -3,7 +3,7 @@ import { Button } from '@/components/ui/button'
 import { Textarea } from '@/components/ui/textarea'
 import { RATINGS, saveFeedback, type Feedback } from '@/lib'
 
-const LABELS = { good: 'Good', bad: 'Bad', 'sent something else': 'I sent something else' }
+const LABELS = { good: 'Good', bad: 'Bad', 'sent something else': 'I sent something else', harmful: 'Would do harm' }
 
 export function FeedbackForm({ turn, given }: { turn: string; given: Feedback | null }) {
   const [rating, setRating] = useState(given?.rating ?? null)
