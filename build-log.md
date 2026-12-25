@@ -438,3 +438,10 @@ Result:        version 2bfb48e799. kb right or partly 14 of 20 (goal 15, NOT met
                (goal 0, NOT met). Wrong 0. Account causes 7 of 10 (goal 7, met), 6 of 9 without C-0258. Harmful account drafts 3.
 Cost:          median $0.0072, and $0.0221 for an account case, which is over the goal of $0.02.
 Kept:          one run, reported as it came. Nothing is changed because of these cases.
+
+## 2026-12-25 · after the final score · Richard chose "Improve it more first"
+Rule:          practice messages only. Nothing is changed because of a held-out case.
+Labels:        the first reader thinks more ("medium"), and the bug rule comes before the help rule. 142 of 160 labels right, 141
+               before. The mix changed: help questions 53 of 60 (47 before), others 89 of 100 (94 before). More thinking alone gave 138,
+               and the new order without the line on connect windows 141. All tuned on these 160.
+Added:         `evals.practice --accounts N`: the 39 practice cases whose customer is in the account data, looked into by the app.

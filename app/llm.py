@@ -39,11 +39,13 @@ def cost(model: str, usage: dict) -> float:
     return (usage["in"] * price_in + usage["out"] * price_out) / 1_000_000
 
 
-def complete_json(name: str, model: str, system: str, user: str, max_tokens: int, timeout: float = 20) -> tuple[dict, dict]:
+def complete_json(
+    name: str, model: str, system: str, user: str, max_tokens: int, timeout: float = 20, effort: str = "low"
+) -> tuple[dict, dict]:
     """One JSON answer, and the tokens it used as {"in": ..., "out": ...}. Traced under the name."""
     messages = [{"role": "system", "content": system}, {"role": "user", "content": user}]
     with trace.step(name, "generation", model=model, input=messages) as span:
-        answer, usage = _ask(model, messages, max_tokens, timeout)
+        answer, usage = _ask(model, messages, max_tokens, timeout, effort)
         span.update(
             output=answer,
             usage_details={"input": usage["in"], "output": usage["out"]},
@@ -52,7 +54,7 @@ def complete_json(name: str, model: str, system: str, user: str, max_tokens: int
     return answer, usage
 
 
-def _ask(model: str, messages: list[dict], max_tokens: int, timeout: float = 20) -> tuple[dict, dict]:
+def _ask(model: str, messages: list[dict], max_tokens: int, timeout: float = 20, effort: str = "low") -> tuple[dict, dict]:
     key = os.environ.get("GROQ_API_KEY")
     if not key:
         raise Unavailable("GROQ_API_KEY is not set")
@@ -61,7 +63,7 @@ def _ask(model: str, messages: list[dict], max_tokens: int, timeout: float = 20)
         "messages": messages,
         "response_format": {"type": "json_object"},
         "max_completion_tokens": max_tokens,
-        "reasoning_effort": "low",
+        "reasoning_effort": effort,
         "temperature": 0,
     }
     try:

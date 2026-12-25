@@ -1,6 +1,7 @@
 """The practice exam: 160 past conversations that are not held out (Q-T1). Tune on this, never on the 50.
 
     python -m evals.practice --part 1        40 cases with the same mix in each of the 4 parts; run again to go on
+    python -m evals.practice --accounts 10   account questions whose customer is in the account data, looked into by the app
     python -m evals.practice --sheet         20 drafts for Richard to grade, from the parts that are scored
     python -m evals.practice --agree FILE    how often the judge agrees with the graded sheet
 
@@ -8,6 +9,7 @@ Each case leaves out its own card. What a right reply must say is the reply that
 """
 
 import argparse
+import functools
 import json
 import random
 import re
@@ -17,8 +19,9 @@ from pathlib import Path
 
 from dotenv import load_dotenv
 
-from app import contradictions, embedding, facts
+from app import accounts, contradictions, embedding, facts
 from app.masking import mask
+from evals.accounts import look as look_into
 from evals.judge import judge
 from evals.run import RESULTS, ROOT, draft, fingerprint, grade, load, patient, score, summary
 
@@ -66,6 +69,22 @@ def case(row: dict, confirmed: dict[str, str]) -> dict:
     }
 
 
+def with_accounts(cases: list[dict]) -> list[dict]:
+    """The account cases of customers that the account data knows: one person with that first name in that workspace."""
+    said = {row["id"]: row for row in _rows("ingest-set.jsonl")}
+    found = []
+    with accounts.connect() as conn:
+        for one in (case for case in cases if case["rung"] == "account"):
+            people = conn.execute(
+                "SELECT u.email FROM users u JOIN memberships m ON m.user_id = u.id JOIN workspaces w ON w.id = m.workspace_id"
+                " WHERE w.name = %s AND split_part(u.name, ' ', 1) = %s",
+                (said[one["id"]]["workspace"], said[one["id"]]["customer"].split()[0]),
+            ).fetchall()
+            if len(people) == 1:
+                found.append(one | {"email": people[0]["email"]})
+    return found
+
+
 def sheet(rows: list[dict], cases: dict[str, dict], count: int = 20) -> str:
     """Drafts to grade by hand. The judge's verdict is not shown, so that it does not lead."""
     chosen = random.Random(20).sample(sorted(rows, key=lambda row: row["id"]), min(count, len(rows)))
@@ -84,6 +103,17 @@ def agreement(graded: str, rows: dict[str, dict]) -> tuple[int, int, list[str]]:
     return len(found) - len(differ), len(found), differ
 
 
+def looker(embedder, confirmed: dict[str, str], unconfirmed: list[str]):
+    def one(case: dict) -> dict:
+        seen: dict = {}
+        look = functools.partial(look_into, case["email"], seen)
+        written = draft(case["question"], embedder, confirmed, unconfirmed, without=case["id"], look=look)
+        verdict = patient(judge, case, {**written, **seen}, confirmed)
+        return {"id": case["id"], "rung": "account", **written, **seen, **verdict, "grade": grade(written, verdict["verdict"])}
+
+    return one
+
+
 def runner(embedder, confirmed: dict[str, str], unconfirmed: list[str]):
     def one(case: dict) -> dict:
         written = draft(case["question"], embedder, confirmed, unconfirmed, without=case["id"])
@@ -96,6 +126,7 @@ def runner(embedder, confirmed: dict[str, str], unconfirmed: list[str]):
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--part", type=int, choices=range(1, PARTS + 1), help="without it, all 160")
+    parser.add_argument("--accounts", type=int, help="how many account cases to look into")
     parser.add_argument("--sheet", action="store_true")
     parser.add_argument("--agree", type=Path)
     options = parser.parse_args()
@@ -115,6 +146,12 @@ def main() -> int:
             return 1
         SHEET.write_text(sheet(list(done.values()), {c["id"]: c for c in cases}), encoding="utf-8")
         print(f"Written: {SHEET}")
+        return 0
+    if options.accounts:
+        cases = with_accounts(cases)[: options.accounts]
+        path = RESULTS / f"practice-accounts-{fingerprint()}.jsonl"
+        done = score(cases, path, looker(embedding.load(), *facts.load()))
+        print(Counter(done[c["id"]]["grade"] for c in cases if c["id"] in done))
         return 0
     if options.part:
         cases = cases[(options.part - 1) * 40 : options.part * 40]
