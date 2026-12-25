@@ -252,3 +252,19 @@ def test_an_amount_from_one_fact_gets_its_source():
     assert checks.priced([], "It is $49, or $99, or $7.", facts) == []  # two facts, the old price, and no fact
     cited = [{"id": "seat", "quote": "$25"}]
     assert checks.priced(cited, "A seat is $25.", facts) == cited
+
+
+@pytest.mark.parametrize(
+    "reply, promised",
+    [
+        ("Our operations team will verify your identity and reset the 2FA for you.", True),
+        ("I've told ops, who will refund the charge.", True),
+        ("We'll extend your trial.", True),
+        ("Ops will look into whether they can refund the charge.", False),
+        ("Our team will review your refund request.", False),
+        ("Our team will look at the reset link. You can restore the lead yourself.", False),
+    ],
+)
+def test_saying_what_a_person_will_do_is_a_promise(reply, promised):
+    draft = {"reply": reply, "citations": [], "confidence": "not sure"}
+    assert bool(checks.check(draft, "", {}, {}, date(2026, 12, 25))["No promises"]) is promised

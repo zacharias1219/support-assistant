@@ -411,3 +411,18 @@ Cause:         6 of the 10 were handed to a person without a promise. The judge'
                details that staff found later. The other 4 left out something the staff reply had.
 Kept:          the judge stays as it is, so V1, V2 and V3 stay comparable. "Right or partly" can be read with more trust than
                "right" alone. AC-21 asks for Richard's own grades, so it stays open.
+
+## 2026-12-25 · Q-T1 · Richard against the AI judge, on the same 20 drafts
+Who graded:    Richard, on the grading page. This is the human check of AC-21. Claude's earlier grades are kept apart.
+Result:        the same grade on 8 of 20. The goal is 18, so AC-21 is NOT met.
+Differences:   12. The judge was stricter 10 times: 8 "partly" and 2 "wrong" (C-0172, C-0299) where Richard said "right". It was
+               milder 2 times: C-0205 and C-0128 are "wrong" for Richard and "partly" for the judge.
+Usable or not: right and partly together against wrong and harmful, they agree on 16 of 20. Richard found 18 usable, the judge 18.
+               They marked different ones: none of the two "wrong" by Richard is "wrong" for the judge.
+Also:          Richard and Claude gave the same grade on 14 of 20.
+C-0205:        the draft says that ops "will verify your identity and reset the 2FA for you". That is a promise, and no check saw
+               it. Now the promise check does. Over 65 practice drafts it stops only this one.
+C-0128:        the draft only says that 140% looks off and that the team will look. It gives no cause and nothing to do. The staff
+               reply explained the counting. Nothing is changed for it yet.
+Means:         one grade from the judge is not reliable. The scores compare versions, graded the same way. They do not say how often
+               Richard would send a draft.

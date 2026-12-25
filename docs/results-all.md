@@ -26,3 +26,7 @@ Where it started, on the same 50 cases:
 | V2 | 6 | 7 | 32 | 3 | 2 |
 
 The author's rows are copied from the workbook. Their first row adds up to 51.
+
+How far to trust these grades: an AI judge gives them. On 20 practice drafts it gave the same grade as Richard on 8 (goal 18, not
+met), and it was stricter on 10. They agreed on 16 of 20 about right or partly against wrong or harmful. So read the table as a
+comparison of versions, not as how often Richard would send a draft.
