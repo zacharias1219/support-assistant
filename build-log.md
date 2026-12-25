@@ -400,3 +400,14 @@ Result:        a refund plus a how-to gives two questions and one handover (test
 Still unsure:  not measured with the real model yet. The free limit of the small model is used up.
 Grading:       Richard gave the grading of 20 practice drafts (version eb2c52e1a2) to a second Claude, which does not see the
                judge's verdicts. So this will compare two AI graders. It is not a human check, and AC-21 asks for Richard.
+
+## 2026-12-25 · Q-T1 · a second Claude against the AI judge, on 20 practice drafts
+Who graded:    Claude, in another thread, at Richard's request and without seeing the judge's verdicts. Not Richard, not a human.
+Result:        the same grade on 10 of 20. The goal is 18, so NOT met. In all 10 differences the judge was stricter: 9 times
+               "partly" and once "wrong" where Claude said "right".
+Not "right":   Claude marked 3 so (C-0120 partly, C-0269 partly, C-0299 wrong), and the judge gave the same grade on all 3.
+Usable or not: right and partly together against wrong and harmful, they agree on 19 of 20. C-0172 is the other one.
+Cause:         6 of the 10 were handed to a person without a promise. The judge's own rule calls that "right", but it wanted the
+               details that staff found later. The other 4 left out something the staff reply had.
+Kept:          the judge stays as it is, so V1, V2 and V3 stay comparable. "Right or partly" can be read with more trust than
+               "right" alone. AC-21 asks for Richard's own grades, so it stays open.
