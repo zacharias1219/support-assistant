@@ -391,3 +391,11 @@ Changed:       when the first reader says "bug" or "account", and no account was
                the writer could overrule that. A quote joined with "..." keeps its longest part if every part is in the source.
                An amount that is in exactly one fact gets that fact as its source.
 Still unsure:  these changes are tested in code, not scored yet.
+
+## 2026-12-25 · Q-T5 and D-T3 · a message is split into its questions
+Changed:       the first reader names who must act on each question. A message with two or more shows each one, where it goes
+               and its sources. The writer is told to answer the help questions and hand over the others. When the split does not
+               agree with who must act on the whole message, it is not shown.
+Result:        a refund plus a how-to gives two questions and one handover (tests/test_split.py, with a stand-in model).
+Still unsure:  not measured with the real model yet. The free limit of the small model is used up.
+Grading:       Richard grades 20 practice drafts of version eb2c52e1a2 on a page, without seeing the judge's verdicts.

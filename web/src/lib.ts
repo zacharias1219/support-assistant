@@ -26,13 +26,14 @@ export type Result = {
   gate?: { allow: boolean; reason: string } // drafts from before the gate have none
   account?: { status: AccountStatus; workspace?: Workspace; investigation?: Investigation }
   queries: string[]
+  problems?: { question: string; needs: 'kb' | 'account' | 'ops' | 'bug' }[] // older drafts have none
   pieces: Piece[]
   draft: {
     reply: string
     note: string
     needs: 'kb' | 'account' | 'ops' | 'bug' | null
     confidence: 'high' | 'medium' | 'not sure'
-    citations: { id: string; quote: string }[]
+    citations: { id: string; quote: string; question?: number }[] // question counts from 1
     checks: { name: string; problems: string[] }[]
     retry: 'done' | 'unavailable' | null
     first_problems: string[]

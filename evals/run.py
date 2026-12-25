@@ -58,7 +58,8 @@ def draft(question: str, embedder, confirmed: dict[str, str], unconfirmed: list[
     without is a card to leave out: a practice message must not find its own old answer.
     look opens the customer's account: it gets the message and who must act, and returns what was found or None."""
     started = time.perf_counter()
-    queries, first, asked = understand(question)
+    queries, first, asked, each = understand(question)
+    problems = [{"question": query, "needs": needs} for query, needs in zip(queries, each)]
     if not asked["in"]:
         raise llm.Unavailable("understand did not answer")  # the app would go on, but the score would not be fair
     understood = time.perf_counter()
@@ -70,7 +71,7 @@ def draft(question: str, embedder, confirmed: dict[str, str], unconfirmed: list[
 
     def write():
         begun = time.perf_counter()
-        written, used = write_checked(question, pieces, confirmed, unconfirmed, first=first, account=investigation)
+        written, used = write_checked(question, pieces, confirmed, unconfirmed, first=first, account=investigation, split=problems)
         return written, used, time.perf_counter() - begun
 
     written, used, seconds = patient(write)
@@ -82,6 +83,7 @@ def draft(question: str, embedder, confirmed: dict[str, str], unconfirmed: list[
     return {
         **written,
         "reader": first,
+        "problems": problems,
         "pieces": [piece["id"] for piece in pieces],
         "seconds": understood - started + (investigation or {}).get("seconds", 0) + found - looked + seconds,
         "cost": (investigation or {}).get("cost", 0) + llm.cost(llm.UNDERSTAND_MODEL, asked) + llm.cost(llm.WRITE_MODEL, used) + written["claims_cost"],

@@ -23,6 +23,11 @@ FIRST_READER = {
     "Say that the team will look at it. You may add one or two things to check until then, but do not call them the cause.",
 }
 
+# What the writer is told when the message holds several problems (FR-33).
+SPLIT = """The message has these questions, each with who must act on it:
+{questions}
+Answer each one marked "kb" from the facts and pieces. For each other one, say that the team will look at it. Give every citation a "question": the number of the question that it answers."""
+
 # What the writer is told when the account was looked at. It never sees a finding that failed its check.
 LOOKED = """Support looked into this customer's account, and these findings are what was found. The data goes up to {now}.
 {findings}
@@ -84,19 +89,21 @@ def write_checked(
     earlier: Sequence[dict] = (),
     first: str | None = None,
     account: dict | None = None,
+    split: Sequence[dict] = (),
 ) -> tuple[dict, dict]:
     """A draft that went through the checks, with one more try if any failed, and the tokens of all tries.
-    first is who the understand step thinks must act, and account is what the investigation found."""
+    first is who the understand step thinks must act, account is what the investigation found, and
+    split is each question of the message with who must act on it."""
     sources = {**facts, **{piece["id"]: piece["text"] for piece in pieces}, **finding_texts(account)}
     said = customer_words(message, earlier)
-    draft, usage = write(message, pieces, facts, unconfirmed, earlier, None, first, account)
+    draft, usage = write(message, pieces, facts, unconfirmed, earlier, None, first, account, split)
     results = run_checks(draft, said, sources, facts)
     judged, checked = check_claims(draft, said, sources, results)
     first_problems = problems(results)
     retry = None
     if first_problems and judged is not None:
         try:
-            again, more = write_again(message, pieces, facts, unconfirmed, earlier, (draft, first_problems), first, account)
+            again, more = write_again(message, pieces, facts, unconfirmed, earlier, (draft, first_problems), first, account, split)
         except llm.Unavailable as error:
             log.warning("second try failed: %s", error)
             retry = "unavailable"
@@ -204,6 +211,7 @@ def write(
     rejected: tuple[dict, list[str]] | None = None,
     first: str | None = None,
     account: dict | None = None,
+    split: Sequence[dict] = (),
 ) -> tuple[dict, dict]:
     """One structured draft, not checked yet, and the tokens it used."""
     system = SYSTEM.format(
@@ -218,6 +226,9 @@ def write(
         user += f"EARLIER IN THIS CONVERSATION\n{json.dumps(earlier, ensure_ascii=False)}\n\n"
     user += f"CUSTOMER MESSAGE\n{json.dumps(message, ensure_ascii=False)}"
     user += f"\n\nOLD PRICE\n{old_price_rule(customer_words(message, earlier))}"
+    if len(split) > 1:
+        questions = "\n".join(f"{n}. {one['question']} ({one['needs']})" for n, one in enumerate(split, 1))
+        user += f"\n\nQUESTIONS\n{SPLIT.format(questions=questions)}"
     if account:
         user += f"\n\nACCOUNT\n{looked(account)}"
     elif first in FIRST_READER:
@@ -255,7 +266,7 @@ def tidy(answer: dict, looked: bool = False) -> dict:
         "needs": needs,
         "confidence": confidence if needs == "kb" or (looked and needs == "account") else "not sure",
         "citations": [
-            {"id": c["id"], "quote": c["quote"]}
+            {"id": c["id"], "quote": c["quote"]} | ({"question": c["question"]} if isinstance(c.get("question"), int) else {})
             for c in (citations if isinstance(citations, list) else [])
             if isinstance(c, dict) and isinstance(c.get("id"), str) and isinstance(c.get("quote"), str)
         ][:MAX_CITATIONS],

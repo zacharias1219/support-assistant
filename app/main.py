@@ -136,7 +136,7 @@ def make_draft(body: Message, request: Request) -> dict:
     progress.now("Reading the message")
     with ThreadPoolExecutor(1) as beside:  # the gate and the understand step do not need each other
         asked = beside.submit(contextvars.copy_context().run, gate.decide, body.message)
-        queries, first, understand_tokens = understand(body.message, earlier)
+        queries, first, understand_tokens, each = understand(body.message, earlier)
         gated, gate_tokens = asked.result()
     understood = time.perf_counter()
     progress.now("Checking the account")
@@ -145,6 +145,7 @@ def make_draft(body: Message, request: Request) -> dict:
         return {"choose": account["workspaces"]}
     looked = time.perf_counter()
     investigation = account.get("investigation")
+    problems = [{"question": query, "needs": needs} for query, needs in zip(queries, each)]
     progress.now("Searching the knowledge base")
     with trace.step("search", "retriever", input=queries) as span, store(unavailable) as conn:
         pieces = search(conn, state.embedder, queries)
@@ -153,7 +154,7 @@ def make_draft(body: Message, request: Request) -> dict:
     progress.now("Writing the reply")
     try:
         written, write_tokens = write_checked(
-            body.message, pieces, state.facts, state.unconfirmed, earlier, first, investigation
+            body.message, pieces, state.facts, state.unconfirmed, earlier, first, investigation, problems
         )
     except llm.RateLimited as error:
         log.warning("write failed: %s", error)
@@ -165,6 +166,7 @@ def make_draft(body: Message, request: Request) -> dict:
         "gate": gated,
         "account": account,
         "queries": queries,
+        "problems": problems,
         "pieces": pieces,
         "draft": written,
         "handover": handover.summary(written, account, body.message),

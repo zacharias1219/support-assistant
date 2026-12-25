@@ -106,6 +106,47 @@ function handoverText({ who, why, found, missing, report }: NonNullable<Result['
     .join('\n\n')
 }
 
+const GOES = {
+  kb: 'Answered in the reply',
+  ops: 'Goes to Tara in ops',
+  bug: 'Goes to Rohan in engineering',
+  account: 'Someone has to look into the account',
+}
+
+/** Each question of a message that holds several, where it goes, and the sources of its answer. */
+function Questions({ result, onProof }: { result: Result; onProof: (index: number) => void }) {
+  const { problems = [], draft } = result
+  if (problems.length < 2) return null
+  return (
+    <section aria-label="Questions in this message">
+      <h3 className="mb-2.5 text-sm font-semibold">{problems.length} questions in this message</h3>
+      <ol className="divide-y rounded-[10px] border">
+        {problems.map(({ question, needs }, i) => (
+          <li key={i} className="px-4.5 py-3 text-[15px] break-words">
+            <p className="font-semibold">{question}</p>
+            <div className="flex flex-wrap items-center gap-x-3 text-muted-foreground">
+              {GOES[needs]}
+              {draft.citations.map(
+                (citation, at) =>
+                  citation.question === i + 1 && (
+                    <button
+                      key={at}
+                      type="button"
+                      className="min-h-6 cursor-pointer font-semibold text-foreground underline underline-offset-4"
+                      onClick={() => onProof(at)}
+                    >
+                      Source {at + 1}
+                    </button>
+                  ),
+              )}
+            </div>
+          </li>
+        ))}
+      </ol>
+    </section>
+  )
+}
+
 /** A message that has no draft yet, and what Meera can do about it. */
 export function JobView({ job, onChoose, onRetry, onEdit, onRemove }: {
   job: Job
@@ -287,6 +328,7 @@ export function ConversationView(props: {
             <b className="font-semibold">Account not checked:</b> {notChecked}
           </p>
         )}
+        <Questions result={result} onProof={props.onProof} />
         <div>
           <h3 className="mb-2.5 text-sm font-semibold">{edit === null ? 'Draft reply' : 'Your reply'}</h3>
           {editing ? (
