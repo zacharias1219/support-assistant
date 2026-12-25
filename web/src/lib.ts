@@ -154,6 +154,19 @@ export type Bar = {
   met: boolean
 }
 
+/** One scoring run on the 50 test questions that the assistant has never seen. */
+export type Score = {
+  name: string
+  date: string
+  version: string
+  cases: number
+  grades: Record<'right' | 'partly' | 'not sure' | 'wrong' | 'harmful', number>
+  answered: [number, number]
+  handed_over: [number, number]
+  causes: [number, number] | null // null when the version could not look into accounts
+  cost: number
+}
+
 export async function decide(turn: string, state: Proposal['state']): Promise<boolean> {
   try {
     return (await fetch(`/api/proposals/${turn}`, json({ state }, 'PUT'))).ok

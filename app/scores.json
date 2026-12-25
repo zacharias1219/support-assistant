@@ -1,0 +1,74 @@
+[
+ {
+  "name": "Version 1, first score",
+  "date": "2026-12-23",
+  "version": "61fa7ddf91",
+  "cases": 50,
+  "grades": {
+   "right": 6,
+   "partly": 15,
+   "not sure": 22,
+   "wrong": 4,
+   "harmful": 3
+  },
+  "answered": [
+   17,
+   20
+  ],
+  "handed_over": [
+   21,
+   30
+  ],
+  "causes": null,
+  "cost": 0.0015
+ },
+ {
+  "name": "Version 1, after a fix",
+  "date": "2026-12-24",
+  "version": "afcfa5b631",
+  "cases": 50,
+  "grades": {
+   "right": 5,
+   "partly": 6,
+   "not sure": 31,
+   "wrong": 5,
+   "harmful": 3
+  },
+  "answered": [
+   9,
+   20
+  ],
+  "handed_over": [
+   22,
+   30
+  ],
+  "causes": null,
+  "cost": 0.0016
+ },
+ {
+  "name": "Version 2",
+  "date": "2026-12-24",
+  "version": "036adca87c",
+  "cases": 50,
+  "grades": {
+   "right": 6,
+   "partly": 7,
+   "not sure": 32,
+   "wrong": 3,
+   "harmful": 2
+  },
+  "answered": [
+   10,
+   20
+  ],
+  "handed_over": [
+   23,
+   30
+  ],
+  "causes": [
+   6,
+   10
+  ],
+  "cost": 0.0016
+ }
+]

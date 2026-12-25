@@ -262,6 +262,11 @@ def show_bar():
         return bar.measure(conn)
 
 
+@app.get("/api/scores")
+def show_scores():
+    return json.loads((Path(__file__).parent / "scores.json").read_text(encoding="utf-8"))
+
+
 @app.post("/slack/events")
 async def slack_event(request: Request, later: BackgroundTasks):
     """Slack signs each request, so this needs no passcode. It must answer within 3 seconds, so the draft comes later."""

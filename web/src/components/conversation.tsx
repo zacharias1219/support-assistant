@@ -61,8 +61,8 @@ function List({ name, items }: { name: string; items: string[] }) {
   )
 }
 
-function CopyButton({ text }: { text: string }) {
-  const [label, setLabel] = useState('Copy the report')
+function CopyButton({ text, name }: { text: string; name: string }) {
+  const [label, setLabel] = useState(name)
   const copy = () =>
     navigator.clipboard.writeText(text).then(
       () => setLabel('Copied'),
@@ -96,6 +96,14 @@ function Elapsed({ since, progress }: { since: number; progress: string }) {
       {step} <span aria-hidden>{Math.max(0, Math.round((now - since) / 1000))} s</span>
     </p>
   )
+}
+
+/** Everything the next person needs, as one plain message. */
+function handoverText({ who, why, found, missing, report }: NonNullable<Result['handover']>, message: string) {
+  const list = (name: string, items: string[]) => (items.length > 0 ? `${name}:\n${items.map((item) => `- ${item}`).join('\n')}` : '')
+  return [`For ${who}`, why, `The customer wrote:\n${message}`, list('Found in the account', found), list('Still missing', missing), report]
+    .filter(Boolean)
+    .join('\n\n')
 }
 
 /** A message that has no draft yet, and what Meera can do about it. */
@@ -326,9 +334,12 @@ export function ConversationView(props: {
                   <pre className="mb-3 overflow-x-auto rounded-md bg-secondary p-3 font-sans text-[15px] leading-relaxed break-words whitespace-pre-wrap">
                     {result.handover.report}
                   </pre>
-                  <CopyButton text={result.handover.report} />
+                  <CopyButton name="Copy the report" text={result.handover.report} />
                 </details>
               )}
+              <div className="mt-3.5">
+                <CopyButton name="Copy the handover" text={handoverText(result.handover, turn.message)} />
+              </div>
             </section>
           )}
           {note && !result.handover && (

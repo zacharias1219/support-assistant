@@ -1,5 +1,6 @@
 import { Page, useRead } from '@/components/page'
-import type { Bar } from '@/lib'
+import { Scores } from '@/components/scores'
+import type { Bar, Score } from '@/lib'
 
 function Measure({ name, value, goal, met }: { name: string; value: string; goal: string; met: boolean }) {
   return (
@@ -15,6 +16,7 @@ function Measure({ name, value, goal, met }: { name: string; value: string; goal
 
 export function ResultsPage({ onClosed }: { onClosed: () => void }) {
   const [bar] = useRead<Bar>('/api/bar', onClosed)
+  const [scores] = useRead<Score[]>('/api/scores', onClosed)
   return (
     <Page
       title={bar?.met ? 'The bar is met' : 'Not ready to answer alone'}
@@ -41,6 +43,12 @@ export function ResultsPage({ onClosed }: { onClosed: () => void }) {
       <p className="mt-6 max-w-[62ch] text-[15px] text-muted-foreground">
         Meeting the bar changes nothing by itself. A person still has to turn answering on, and only in a test Slack workspace.
       </p>
+      <h2 className="mt-12 mb-1.5 text-2xl font-semibold tracking-tight">The test on 50 real questions</h2>
+      <p className="mb-5 max-w-[62ch] text-muted-foreground">
+        These questions are kept out of the knowledge base. Another AI model grades the drafts.
+      </p>
+      {scores === null && <p role="alert">The scores are unavailable. Try again in a minute.</p>}
+      {scores && <Scores scores={scores} />}
     </Page>
   )
 }

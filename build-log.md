@@ -374,3 +374,10 @@ Still unsure:  these 40 were used for tuning. The next 40 were used for the labe
 Changed:       the page asks the server every 0.7 seconds which step the draft is at: reading, account, search, writing, checking.
 Result:        seen in a browser against a stand-in server; the real order is tested in tests/test_proof.py.
 Still unsure:  not watched on the live site yet, because today's free model requests are used up.
+
+## 2026-12-25 · D-T3, first part · the scores and the handover on the screen
+Changed:       the Results page shows the three final scoring runs side by side, each number with its goal and "Met" or "Not met".
+               `python -m evals.publish` writes them from the saved runs, and a test fails when they differ. One button copies
+               the whole handover: who, why, the customer's words, what was found and what is missing.
+Left out:      seconds per draft. Two runs waited for the free limits, so their time says nothing about the app.
+Still open:    each question of a message on its own, which needs Q-T5.
