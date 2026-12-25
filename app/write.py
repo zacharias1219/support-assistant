@@ -5,6 +5,7 @@ from collections.abc import Sequence
 from datetime import date
 
 from app import checks, claims, llm, progress, trace
+from app.masking import masked
 
 log = logging.getLogger("uvicorn.error")
 
@@ -35,6 +36,7 @@ LOOKED = """Support looked into this customer's account, and these findings are 
 You may state a finding as what we found, in plain words, without ids, field names or stored values such as \
 "bounce_rate_high". Say nothing else about the account. Cite each finding you use by its "id", with a quote copied from \
 its text. Then say what the customer can do, from the pieces. \
+{resume} \
 needs is "account", or "ops" or "bug" when a person at Larkline must act. confidence is "high" or "medium" only when a \
 finding explains what this customer describes."""
 
@@ -173,7 +175,15 @@ def looked(account: dict) -> str:
         left += "The cause of what they asked was not found. Say that the team will look further. "
     if account["unknown"]:
         left += f"Not known: {account['unknown']}"
-    return LOOKED.format(now=account["now"], findings=json.dumps(found, ensure_ascii=False), open=left)
+    return LOOKED.format(now=account["now"], findings=json.dumps(found, ensure_ascii=False), open=left, resume=resume(account))
+
+
+def resume(account: dict) -> str:
+    """Only a paused campaign can be resumed. The help pages say "press Resume" for most causes."""
+    paused = json.dumps(masked(account["paused"]), ensure_ascii=False)
+    if paused == "[]":
+        return "No campaign of theirs is paused, so do not tell them to press Resume. A running one goes on by itself."
+    return f"Only these campaigns are paused: {paused}. Tell them to press Resume only for these, after the cause is solved."
 
 
 def customer_words(message: str, earlier: Sequence[dict]) -> str:

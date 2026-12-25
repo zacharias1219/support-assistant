@@ -2,7 +2,8 @@
 
 import pytest
 
-from app.understand import split
+from app import llm
+from app.understand import split, understand
 
 TWO = ["Can I get a refund for the second charge?", "How do I add a colleague?"]
 SOURCES = [{"id": "spf", "quote": "SPF is missing", "question": 2}]
@@ -45,3 +46,16 @@ def test_an_unclear_split_shows_no_questions(conn, groq, client):
 )
 def test_each_question_agrees_with_the_whole_message(each, needs, count, expected):
     assert split(each, needs, count) == expected
+
+
+@pytest.mark.parametrize("lost, needs", [(1, "ops"), (2, None)])
+def test_a_lost_reading_is_asked_for_once_more(monkeypatch, lost, needs):
+    answers = [llm.Unavailable("TypeError")] * lost + [({"needs": "ops", "queries": TWO[:1]}, {"in": 1, "out": 1})]
+
+    def ask(*_, **__):
+        if isinstance(answers[0], Exception):
+            raise answers.pop(0)
+        return answers.pop(0)
+
+    monkeypatch.setattr(llm, "complete_json", ask)
+    assert understand("refund please")[1] == needs

@@ -5,7 +5,7 @@ import pytest
 
 from app import accounts
 
-LOOKED = {"findings": [], "unknown": "", "stopped": None, "now": "2026-11-30", "cost": 0}
+LOOKED = {"findings": [], "unknown": "", "stopped": None, "paused": [], "now": "2026-11-30", "cost": 0}
 SEVERAL = "ops@northwind-sales.example"
 
 

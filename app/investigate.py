@@ -247,6 +247,7 @@ def investigate(conn: psycopg.Connection, workspace: str, message: str) -> dict:
         "now": overview["now"].isoformat() if overview["now"] else None,
         "findings": findings,
         "unknown": unknown,
+        "paused": [campaign["name"] for campaign in overview["campaigns"] if campaign["status"] == "paused"],
         "stopped": stopped,
         "not_checked": not_checked,
         "steps": steps,

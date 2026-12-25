@@ -15,7 +15,7 @@ def finding(text=SAYS, about="asked", evidence=("campaigns:cmp_1",), problems=()
 @pytest.fixture
 def looked(monkeypatch, groq):
     """What the investigation says, for the next draft."""
-    found = {"now": "2026-11-30", "findings": [finding()], "unknown": "", "stopped": None, "evidence": EVIDENCE, "cost": 0.004}
+    found = {"now": "2026-11-30", "findings": [finding()], "unknown": "", "stopped": None, "paused": [], "evidence": EVIDENCE, "cost": 0.004}
     groq.reply = {"needs": "account", "queries": ["SPF missing"]}
     groq.draft = {
         "reply": "Your campaign paused because its LinkedIn sender needs a new login.",
@@ -88,3 +88,11 @@ def test_a_promise_about_a_finding_still_fails(conn, groq, client, looked):
 )
 def test_every_source_must_have_been_read(evidence, wrong):
     assert len(checks.unsupported(evidence, {"logs:1": {}})) == wrong
+
+
+@pytest.mark.parametrize("paused, told", [([], "do not tell them to press Resume"), (["Agencies"], 'only for these')])
+def test_resume_is_only_for_a_campaign_that_is_paused(conn, groq, client, looked, paused, told):
+    looked["paused"] = paused
+    ask(client)
+    sent = groq.sent["messages"][1]["content"]
+    assert told in sent and all(name in sent for name in paused)
