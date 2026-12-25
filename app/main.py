@@ -17,7 +17,7 @@ from fastapi.responses import JSONResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field, ValidationError
 
-from app import accounts, bar, contradictions, conversations, db, embedding, facts, gate, handover, llm, proposals, slack, trace
+from app import accounts, bar, contradictions, conversations, db, embedding, facts, gate, handover, llm, progress, proposals, slack, trace
 from app.search import search
 from app.understand import understand
 from app.write import write_checked
@@ -98,12 +98,13 @@ class Message(BaseModel):
     conversation: UUID | None = None  # none starts a new conversation
     email: str = Field(default="", max_length=320)  # the customer's, typed by Meera; without it no account is checked
     workspace: str | None = Field(default=None, max_length=50)  # her choice, when the email has several
+    progress: UUID | None = None  # the page's own id, to ask which step the draft is at
 
 
 @app.post("/api/draft")
 def draft(body: Message, request: Request):
     conversation = body.conversation or uuid4()
-    with trace.step("draft", "chain", input=body.message) as span:
+    with progress.track(body.progress), trace.step("draft", "chain", input=body.message) as span:
         result = make_draft(body, request)
         if "choose" in result:  # nothing is drafted until Meera picks a workspace
             span.update(output="asked which workspace")
@@ -119,6 +120,11 @@ def draft(body: Message, request: Request):
     return {"id": turn, "conversation": conversation, "result": result}
 
 
+@app.get("/api/progress/{id}")
+def draft_progress(id: UUID):
+    return {"step": progress.read(id)}
+
+
 def make_draft(body: Message, request: Request) -> dict:
     state = request.app.state
     unavailable = f"The knowledge base is unavailable, so nothing was drafted. {KEPT}"
@@ -127,20 +133,24 @@ def make_draft(body: Message, request: Request) -> dict:
         with store(unavailable) as conn:
             earlier = conversations.history(conn, body.conversation)
     started = time.perf_counter()
+    progress.now("Reading the message")
     with ThreadPoolExecutor(1) as beside:  # the gate and the understand step do not need each other
         asked = beside.submit(contextvars.copy_context().run, gate.decide, body.message)
         queries, first, understand_tokens = understand(body.message, earlier)
         gated, gate_tokens = asked.result()
     understood = time.perf_counter()
+    progress.now("Checking the account")
     account = accounts.check(gated, first, body.email, body.workspace, body.message)
     if account["status"] == "choose":
         return {"choose": account["workspaces"]}
     looked = time.perf_counter()
     investigation = account.get("investigation")
+    progress.now("Searching the knowledge base")
     with trace.step("search", "retriever", input=queries) as span, store(unavailable) as conn:
         pieces = search(conn, state.embedder, queries)
         span.update(output=[{key: piece[key] for key in ("id", "source", "date")} for piece in pieces])
     searched = time.perf_counter()
+    progress.now("Writing the reply")
     try:
         written, write_tokens = write_checked(
             body.message, pieces, state.facts, state.unconfirmed, earlier, first, investigation

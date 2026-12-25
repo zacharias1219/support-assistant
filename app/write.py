@@ -4,7 +4,7 @@ import time
 from collections.abc import Sequence
 from datetime import date
 
-from app import checks, claims, llm, trace
+from app import checks, claims, llm, progress, trace
 
 log = logging.getLogger("uvicorn.error")
 
@@ -129,6 +129,7 @@ def check_claims(draft: dict, said: str, sources: dict[str, str], results: dict[
     or flagged anyway."""
     if problems(results):
         return [], 0
+    progress.now("Checking every sentence")
     try:
         judged, cost = claims.check(draft["reply"], said, sources)
     except llm.Unavailable as error:
@@ -140,6 +141,7 @@ def check_claims(draft: dict, said: str, sources: dict[str, str], results: dict[
 
 def write_again(*args) -> tuple[dict, dict]:
     """The second try. A draft and its second try together often pass Groq's minute limit, so a short wait is worth it."""
+    progress.now("Writing it again, because a check failed")
     try:
         return write(*args)
     except llm.RateLimited as error:

@@ -369,3 +369,8 @@ Result:        kb cases right or partly: 13 of 15, 7 before. Handed over: 19 of 
 Changed:       a sentence that still promises something after the second try is taken out by the code. When a person must act, it
                becomes "Our team will look into this." The failed check still says what was taken out.
 Still unsure:  these 40 were used for tuning. The next 40 were used for the labels only, so they are the better test.
+
+## 2026-12-25 · D-T2 · each step shows while a draft is written
+Changed:       the page asks the server every 0.7 seconds which step the draft is at: reading, account, search, writing, checking.
+Result:        seen in a browser against a stand-in server; the real order is tested in tests/test_proof.py.
+Still unsure:  not watched on the live site yet, because today's free model requests are used up.

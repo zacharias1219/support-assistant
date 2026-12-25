@@ -164,10 +164,20 @@ export async function decide(turn: string, state: Proposal['state']): Promise<bo
 
 export type Asked = { message: string; conversation: string | null; email: string; workspace: string | null }
 
-export async function requestDraft(asked: Asked): Promise<Answer> {
+/** Which step the server is at with a draft, or null when it does not say. */
+export async function stepOf(progress: string): Promise<string | null> {
+  try {
+    const r = await fetch(`/api/progress/${progress}`)
+    return r.ok ? (await r.json()).step : null
+  } catch {
+    return null
+  }
+}
+
+export async function requestDraft(asked: Asked, progress: string): Promise<Answer> {
   const { message } = asked
   try {
-    const r = await fetch('/api/draft', json(asked))
+    const r = await fetch('/api/draft', json({ ...asked, progress }))
     if (r.ok) {
       const { choose, id, conversation, result } = await r.json()
       if (choose) return { choose }

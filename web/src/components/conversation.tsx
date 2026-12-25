@@ -4,7 +4,7 @@ import { Key } from '@/components/header'
 import { NAMES, TONES } from '@/components/queue'
 import { Button } from '@/components/ui/button'
 import { Textarea } from '@/components/ui/textarea'
-import { judged, stateOf, type AccountStatus, type Result, type Turn } from '@/lib'
+import { judged, stateOf, stepOf, type AccountStatus, type Result, type Turn } from '@/lib'
 import type { Job } from '@/components/desk'
 
 const NOT_CHECKED: Partial<Record<AccountStatus, string>> = {
@@ -75,16 +75,25 @@ function CopyButton({ text }: { text: string }) {
   )
 }
 
-function Elapsed({ since }: { since: number }) {
+function Elapsed({ since, progress }: { since: number; progress: string }) {
   const [now, setNow] = useState(since)
+  const [step, setStep] = useState('Reading the message')
   useEffect(() => {
     const tick = setInterval(() => setNow(Date.now()), 1000)
     return () => clearInterval(tick)
   }, [])
+  useEffect(() => {
+    let gone = false
+    const ask = setInterval(() => void stepOf(progress).then((at) => at && !gone && setStep(at)), 700)
+    return () => {
+      gone = true
+      clearInterval(ask)
+    }
+  }, [progress])
   return (
-    <p aria-hidden className="mt-3 flex items-center gap-2 font-mono text-[15px]">
+    <p className="mt-3 flex items-center gap-2 font-mono text-[15px]">
       <span className="size-2.5 animate-pulse rounded-full bg-current" />
-      {Math.max(0, Math.round((now - since) / 1000))} s
+      {step} <span aria-hidden>{Math.max(0, Math.round((now - since) / 1000))} s</span>
     </p>
   )
 }
@@ -103,7 +112,7 @@ export function JobView({ job, onChoose, onRetry, onEdit, onRemove }: {
     <section aria-label="Conversation" className="min-h-0 overflow-y-auto">
       <div role={state === 'failed' ? 'alert' : 'status'}>
         <Verdict title={titles[state]} about={note} tone={state === 'choose' || state === 'failed' ? TONES.check : TONES.person}>
-          {state === 'writing' && <Elapsed since={job.since} />}
+          {state === 'writing' && <Elapsed key={job.progress} since={job.since} progress={job.progress} />}
           {state === 'failed' && (
             <>
               <Button className={ACT} onClick={onRetry}>

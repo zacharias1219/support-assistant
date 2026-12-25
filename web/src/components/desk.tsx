@@ -32,6 +32,7 @@ export type Job = {
   state: 'writing' | 'waiting' | 'choose' | 'failed' | 'unsaved'
   note: string
   since: number // when the writing started
+  progress: string // names this attempt, to ask the server which step it is at
   choices: Workspace[]
   turn?: Turn // when the draft came but could not be saved
 }
@@ -116,23 +117,25 @@ export function Desk({ onClosed }: { onClosed: () => void }) {
 
   function start(asked: Asked) {
     const key = `job-${++count.current}`
-    setJobs((before) => [{ key, asked, state: 'writing', note: WRITING, since: Date.now(), choices: [] }, ...before])
+    setJobs((before) => [{ key, asked, state: 'writing', note: WRITING, since: Date.now(), progress: '', choices: [] }, ...before])
     setView('desk')
     pick(key)
     void run(key, asked)
   }
 
   async function run(key: string, asked: Asked) {
-    change(key, { asked, state: 'writing', note: WRITING, since: Date.now() })
-    let answer = await requestDraft(asked)
+    let progress: string = crypto.randomUUID()
+    change(key, { asked, state: 'writing', note: WRITING, since: Date.now(), progress })
+    let answer = await requestDraft(asked, progress)
     if (answer !== 'closed' && 'wait' in answer && answer.wait <= MINUTE_LIMIT) {
       for (let left = answer.wait; left > 0 && !removed.current.has(key); left--) {
         change(key, { state: 'waiting', note: `Groq's limit clears in ${left} s. Then it tries once more.` })
         await new Promise((done) => setTimeout(done, 1000))
       }
       if (removed.current.has(key)) return
-      change(key, { state: 'writing', note: WRITING, since: Date.now() })
-      answer = await requestDraft(asked)
+      progress = crypto.randomUUID()
+      change(key, { state: 'writing', note: WRITING, since: Date.now(), progress })
+      answer = await requestDraft(asked, progress)
     }
     if (answer === 'closed') return onClosed()
     if ('choose' in answer) {
