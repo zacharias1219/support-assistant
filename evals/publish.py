@@ -11,6 +11,7 @@ RUNS = [  # what the page calls it, when it was scored, and the version in the f
     ("Version 1, first score", "2026-12-23", "61fa7ddf91"),
     ("Version 1, after a fix", "2026-12-24", "afcfa5b631"),
     ("Version 2", "2026-12-24", "036adca87c"),
+    ("Version 3", "2026-12-25", "2bfb48e799"),
 ]
 
 

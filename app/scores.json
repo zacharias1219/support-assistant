@@ -70,5 +70,31 @@
    10
   ],
   "cost": 0.0016
+ },
+ {
+  "name": "Version 3",
+  "date": "2026-12-25",
+  "version": "2bfb48e799",
+  "cases": 50,
+  "grades": {
+   "right": 6,
+   "partly": 9,
+   "not sure": 34,
+   "wrong": 0,
+   "harmful": 1
+  },
+  "answered": [
+   14,
+   20
+  ],
+  "handed_over": [
+   29,
+   30
+  ],
+  "causes": [
+   7,
+   10
+  ],
+  "cost": 0.0072
  }
 ]

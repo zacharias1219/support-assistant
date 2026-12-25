@@ -426,3 +426,15 @@ C-0128:        the draft only says that 140% looks off and that the team will lo
                reply explained the counting. Nothing is changed for it yet.
 Means:         one grade from the judge is not reliable. The scores compare versions, graded the same way. They do not say how often
                Richard would send a draft.
+
+## 2026-12-25 · Q-T3 and Q-T5 · 40 practice messages it was not tuned on, and the labels
+Labels:        141 of 160 with the split, 143 before it. One more rule about statuses changed nothing (85 of 100 both times), so it
+               was taken out again. 62 of 160 messages have several questions, and 49 of those splits could be used.
+Result:        practice part 3, version 2bfb48e799: kb cases right or partly 11 of 15. Handed over 25 of 25. Harmful 2, both "not
+               sure". Wrong at high confidence 0.
+
+## 2026-12-25 · Q-T8 · the final score on the 50 held-out cases, once
+Result:        version 2bfb48e799. kb right or partly 14 of 20 (goal 15, NOT met). Handed over 29 of 30 (goal 25, met). Harmful 1
+               (goal 0, NOT met). Wrong 0. Account causes 7 of 10 (goal 7, met), 6 of 9 without C-0258. Harmful account drafts 3.
+Cost:          median $0.0072, and $0.0221 for an account case, which is over the goal of $0.02.
+Kept:          one run, reported as it came. Nothing is changed because of these cases.
