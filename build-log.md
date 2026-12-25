@@ -362,3 +362,10 @@ Changed:       "who must act" now asks for ops, kb, account, bug in that order, 
 Rejected:      asking for "bug" before "kb" (124 and 125: account problems became bugs), and choosing the best fit of the
                four instead of the first (136 and 139).
 Still unsure:  the whole answers after these changes are not scored. The label trials used up Cloudflare's free day.
+
+## 2026-12-25 · Q-T3 and Q-T4 · the same 40 practice messages again
+Result:        kb cases right or partly: 13 of 15, 7 before. Handed over: 19 of 25, 20 before. Harmful 2 (1 before), both already
+               flagged "not sure". Wrong at high confidence 3 (2 before): two CSV bugs and a paused sender read as help questions.
+Changed:       a sentence that still promises something after the second try is taken out by the code. When a person must act, it
+               becomes "Our team will look into this." The failed check still says what was taken out.
+Still unsure:  these 40 were used for tuning. The next 40 were used for the labels only, so they are the better test.

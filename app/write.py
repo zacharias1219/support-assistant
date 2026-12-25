@@ -108,6 +108,10 @@ def write_checked(
             results = run_checks(draft, said, sources, facts)
             judged, more = check_claims(draft, said, sources, results)
             checked += more
+    if any(claim["promise"] for claim in judged or []):
+        draft["reply"], kept = claims.without_promises(draft["reply"], judged, draft["needs"] != "kb")
+        results[claims.NAME] = claims.problems(judged)
+        judged = kept
     if account:
         results[checks.FINDINGS] = [problem for finding in account["findings"] for problem in finding["problems"]]
     if problems(results) or (account and account["stopped"]):

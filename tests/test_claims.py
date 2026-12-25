@@ -90,3 +90,24 @@ def test_at_the_first_models_limit_the_spare_one_checks(monkeypatch):
     found, cost = claims.check("It is so.", "is it?", {"a": "It is so."})
     assert asked == [claims.MODEL, claims.SPARE] and found[0]["source"] == "a"
     assert cost == pytest.approx(llm.cost(claims.SPARE, {"in": 1000, "out": 100}))
+
+
+def claim(text, promise=False):
+    return {"text": text, "promise": promise, "source": None, "quote": None, "problem": "promises something" if promise else None}
+
+
+def test_a_promise_that_is_still_there_is_taken_out(conn, spf, client):
+    spf.claims = [{}, {}, {"verdict": "promise", "why": "a date"}]
+    draft = ask(client)["draft"]
+    assert draft["reply"] == "Hi Lars!\nSPF is missing." and len(draft["claims"]) == 2
+    failed = {c["name"]: c["problems"] for c in draft["checks"]}[claims.NAME]
+    assert "48 hours" in failed[0] and failed[0].endswith("It was taken out.") and draft["confidence"] == "not sure"
+
+
+def test_when_a_person_must_act_the_promise_becomes_one_plain_sentence():
+    reply = "Sorry!\n\nWe will refund you. It arrives on Friday. Credits do not roll over."
+    said = [claim("Sorry!"), claim("We will refund you.", True), claim("It arrives on Friday.", True), claim("Credits do not roll over.")]
+    left, kept = claims.without_promises(reply, said, a_person_acts=True)
+    assert left == f"Sorry!\n\n{claims.SAFE} Credits do not roll over."
+    assert [c["text"] for c in kept] == ["Sorry!", claims.SAFE, "Credits do not roll over."]
+    assert claims.without_promises("We will refund you.", [claim("We will refund you.", True)], a_person_acts=False)[0] == claims.SAFE

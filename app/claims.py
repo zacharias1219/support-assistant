@@ -68,7 +68,29 @@ def _claim(text: str, item: dict, sources: dict[str, str]) -> dict:
     if problem and verdict in ("promise", "unsupported") and isinstance(why, str) and why.strip():
         problem += f": {plain(why).strip()}"
     source = source if verdict == "supported" else None
-    return {"text": text, "source": source, "quote": nearest(text, sources[source]) if source else None, "problem": problem}
+    promise = verdict == "promise"
+    return {"text": text, "promise": promise, "source": source, "quote": nearest(text, sources[source]) if source else None, "problem": problem}
+
+
+SAFE = "Our team will look into this."
+
+
+def without_promises(reply: str, claims: list[dict], a_person_acts: bool) -> tuple[str, list[dict]]:
+    """The reply without the sentences that still promise something after the second try. If a person must act, one plain
+    sentence takes the place of the first. The check that failed still names what was taken out."""
+    kept, said = [], not a_person_acts
+    for claim in claims:
+        if not claim["promise"]:
+            kept.append(claim)
+        else:
+            reply = reply.replace(claim["text"], "" if said else SAFE, 1)
+            if not said:
+                kept.append({"text": SAFE, "promise": False, "source": None, "quote": None, "problem": None})
+            said = True
+            claim["problem"] += " It was taken out."
+    if not kept:
+        return SAFE, [{"text": SAFE, "promise": False, "source": None, "quote": None, "problem": None}]
+    return re.sub(r"\n{3,}", "\n\n", re.sub(r"[ \t]{2,}", " ", reply)).strip(), kept
 
 
 def nearest(text: str, source: str) -> str:
