@@ -398,4 +398,5 @@ Changed:       the first reader names who must act on each question. A message w
                agree with who must act on the whole message, it is not shown.
 Result:        a refund plus a how-to gives two questions and one handover (tests/test_split.py, with a stand-in model).
 Still unsure:  not measured with the real model yet. The free limit of the small model is used up.
-Grading:       Richard grades 20 practice drafts of version eb2c52e1a2 on a page, without seeing the judge's verdicts.
+Grading:       Richard gave the grading of 20 practice drafts (version eb2c52e1a2) to a second Claude, which does not see the
+               judge's verdicts. So this will compare two AI graders. It is not a human check, and AC-21 asks for Richard.
