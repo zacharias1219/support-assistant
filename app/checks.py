@@ -99,7 +99,26 @@ def sourced(citation: dict, sources: dict[str, str], facts: dict[str, str]) -> d
     quote, id = citation["quote"], citation["id"]
     if id in facts and exact(quote, facts[id]) is None:
         return {**citation, "quote": facts[id]}  # a fact is one statement, so all of it is the quote
-    return {**citation, "quote": exact(quote, sources.get(id, "")) or nearly(quote, sources.get(id, "")) or quote}
+    return {**citation, "quote": _found(quote, sources.get(id, "")) or quote}
+
+
+def _found(quote: str, text: str) -> str | None:
+    """The source's own words for a quote. Of a quote joined with "...", every part must be there, and the longest stays."""
+    parts = [part for part in re.split(r"\.{3,}|…", quote) if WORD.search(part)]
+    found = [exact(part, text) or nearly(part, text) for part in parts]
+    return max(found, key=len) if found and all(found) else None
+
+
+def priced(citations: list[dict], reply: str, facts: dict[str, str]) -> list[dict]:
+    """The citations, with the fact of each amount that the writer used but did not cite. Only when exactly one fact has
+    that amount, so that the source is certain. Whether the sentence is true is for the sentence check."""
+    cited = amounts(" ".join(facts[c["id"]] for c in citations if c["id"] in facts))
+    added = []
+    for amount in sorted(amounts(plain(reply)) - cited - {OLD_PRICE}):
+        having = [id for id, text in facts.items() if amount in amounts(text)]
+        if len(having) == 1:
+            added.append({"id": having[0], "quote": facts[having[0]]})
+    return citations + added
 
 
 def named_right(citation: dict, sources: dict[str, str]) -> dict:

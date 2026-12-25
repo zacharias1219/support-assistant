@@ -14,15 +14,13 @@ MAX_CITATIONS = 8
 LONGEST_WAIT = 6  # seconds a second try may wait for Groq, so that a draft stays under 10 seconds (NFR-1)
 
 # What the writer is told when the understand step thinks that a person must act.
-UNSURE_CAUSE = (
-    "They think that this needs {who}. Choose \"kb\" only if a fact or piece explains exactly what this customer "
-    "describes. A list of possible causes does not. You may still share one or two things to check."
-)
 FIRST_READER = {
     "ops": "Someone in operations must act on this, so needs is \"ops\". Say that the team will look at it. You may add "
     "what the customer can do on their own.",
-    "account": UNSURE_CAUSE.format(who="a look at this customer's data (\"account\")"),
-    "bug": UNSURE_CAUSE.format(who="an engineer (\"bug\")"),
+    "bug": "An engineer must look at this, so needs is \"bug\". Say that the team will look at it. You may add one thing "
+    "from the pieces to try until then, but do not call it the cause.",
+    "account": "Only this customer's data can show the cause, and nobody has looked at it yet, so needs is \"account\". "
+    "Say that the team will look at it. You may add one or two things to check until then, but do not call them the cause.",
 }
 
 # What the writer is told when the account was looked at. It never sees a finding that failed its check.
@@ -230,10 +228,11 @@ def write(
         user += "\n".join(f"- {problem}" for problem in why)
     answer, usage = llm.complete_json("write", llm.WRITE_MODEL, system, user, max_tokens=1500)
     draft = tidy(answer, looked=bool(account))
-    if first == "ops":  # a person must act, whatever the help pages say
-        draft.update(needs="ops", confidence="not sure")
+    if first == "ops" or (first in FIRST_READER and not account):  # whatever the help pages say
+        draft.update(needs=first, confidence="not sure")
     sources = {**facts, **{piece["id"]: piece["text"] for piece in pieces}, **finding_texts(account)}
     draft["citations"] = [checks.sourced(citation, sources, facts) for citation in draft["citations"]]
+    draft["citations"] = checks.priced(draft["citations"], draft["reply"], facts)
     return draft, usage
 
 

@@ -17,18 +17,11 @@ def ask(client, groq, first, **draft):
     return client.post("/api/draft", json={"message": "hello"}).json()["result"]["draft"]
 
 
-def test_ops_is_handed_over_even_when_the_writer_would_answer(conn, groq, client):
-    draft = ask(client, groq, "ops")
-    assert draft["needs"] == "ops" and draft["confidence"] == "not sure"
-    assert 'needs is "ops"' in groq.sent["messages"][1]["content"]
-
-
-@pytest.mark.parametrize("first", ["account", "bug"])
-def test_the_writer_hears_a_doubt_and_decides(conn, groq, client, first):
-    assert ask(client, groq, first)["needs"] == "kb"
-    assert f'("{first}")' in groq.sent["messages"][1]["content"]
-    draft = ask(client, groq, first, needs=first)
+@pytest.mark.parametrize("first", ["ops", "bug", "account"])
+def test_a_message_for_a_person_is_handed_over_even_when_the_writer_would_answer(conn, groq, client, first):
+    draft = ask(client, groq, first)
     assert draft["needs"] == first and draft["confidence"] == "not sure"
+    assert f'needs is "{first}"' in groq.sent["messages"][1]["content"]
 
 
 @pytest.mark.parametrize("first", ["kb", "sales", None, ["ops"]])

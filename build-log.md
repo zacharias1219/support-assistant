@@ -381,3 +381,13 @@ Changed:       the Results page shows the three final scoring runs side by side,
                the whole handover: who, why, the customer's words, what was found and what is missing.
 Left out:      seconds per draft. Two runs waited for the free limits, so their time says nothing about the app.
 Still open:    each question of a message on its own, which needs Q-T5.
+
+## 2026-12-25 · Q-T3 · 25 practice messages it was not scored on before
+Result:        version eb2c52e1a2, 25 of 40 (the free limit ended). kb cases right or partly: 4 of 9. Handed over: 11 of 16.
+               Harmful 0. Wrong at high confidence 1. So the 13 of 15 on the tuned messages was too kind.
+Causes:        kb: 1 quote joined with "...", 1 amount without its source, 3 read as needing a person. Handover: 4 account
+               questions and 1 ops question answered from the help pages, without a look at the account.
+Changed:       when the first reader says "bug" or "account", and no account was looked at, the draft goes to a person. Before,
+               the writer could overrule that. A quote joined with "..." keeps its longest part if every part is in the source.
+               An amount that is in exactly one fact gets that fact as its source.
+Still unsure:  these changes are tested in code, not scored yet.

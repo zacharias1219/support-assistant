@@ -81,6 +81,7 @@ def draft(question: str, embedder, confirmed: dict[str, str], unconfirmed: list[
             raise llm.Unavailable("the sentence check did not answer")
     return {
         **written,
+        "reader": first,
         "pieces": [piece["id"] for piece in pieces],
         "seconds": understood - started + (investigation or {}).get("seconds", 0) + found - looked + seconds,
         "cost": (investigation or {}).get("cost", 0) + llm.cost(llm.UNDERSTAND_MODEL, asked) + llm.cost(llm.WRITE_MODEL, used) + written["claims_cost"],

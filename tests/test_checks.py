@@ -235,3 +235,20 @@ def test_a_reply_may_not_say_that_someone_looked_when_nobody_did():
     assert not checks.check(draft, "", {"finding.1": "The account is paused"}, {}, date(2026, 12, 24))["No promises"]
     asked = draft | {"reply": "You mentioned that the account is paused. You can see the reason on the campaign page."}
     assert not checks.check(asked, "", {}, {}, date(2026, 12, 24))["No promises"]
+
+
+def test_a_quote_joined_with_dots_keeps_its_longest_part():
+    text = "hey, turn off open tracking for the first cold emails. Also check SPF. Then drop the limit to 30."
+    source = {"C-1": text}
+    joined = {"id": "C-1", "quote": "turn off open tracking for the first cold emails... drop the limit to 30"}
+    assert checks.sourced(joined, source, {})["quote"] == "turn off open tracking for the first cold emails"
+    invented = {"id": "C-1", "quote": "turn off open tracking for the first cold emails... wait for 2 weeks first"}
+    assert checks.sourced(invented, source, {}) == invented
+
+
+def test_an_amount_from_one_fact_gets_its_source():
+    facts = {"seat": "Extra seats cost $25 each.", "a": "$49 per month", "b": "Starter is $49.", checks.OLD_PRICE_FACT: "$99"}
+    assert checks.priced([], "A seat is $25.", facts) == [{"id": "seat", "quote": "Extra seats cost $25 each."}]
+    assert checks.priced([], "It is $49, or $99, or $7.", facts) == []  # two facts, the old price, and no fact
+    cited = [{"id": "seat", "quote": "$25"}]
+    assert checks.priced(cited, "A seat is $25.", facts) == cited
