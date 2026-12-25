@@ -445,3 +445,10 @@ Labels:        the first reader thinks more ("medium"), and the bug rule comes b
                before. The mix changed: help questions 53 of 60 (47 before), others 89 of 100 (94 before). More thinking alone gave 138,
                and the new order without the line on connect windows 141. All tuned on these 160.
 Added:         `evals.practice --accounts N`: the 39 practice cases whose customer is in the account data, looked into by the app.
+Accounts:      22 practice account cases, the same 22 before and after two new plain checks. "Press Resume" fails when no campaign
+               is paused, and "then the campaign will resume sending" fails after "reconnect". Graded drafts: harmful 1 to 0, wrong
+               2 to 1, partly 1 to 4, right 5 to 3, not sure 13 to 14. One run each and few cases, so a difference of one or two
+               is noise. The account data does not match every old conversation, so "right" is judged loosely here.
+Not the app:   Cloudflare's free allowance ran out, so in both runs the larger model on Cerebras read the messages. These numbers
+               say nothing about the first reader.
+Next:          part 4 of the practice set. Its drafts were never scored, but its labels were among the 160 used for the reader.

@@ -24,7 +24,7 @@ def failed(reply="Hi", citations=(("D-1", "Open Senders"),), confidence="high", 
     return [name for name, problems in check(draft, message, SOURCES, FACTS, TODAY).items() if problems]
 
 
-FOUND, EXACT, PROMISES, AMOUNTS, CITED = NAMES
+FOUND, EXACT, PROMISES, AMOUNTS, CITED, RESUME = NAMES
 GROWTH = ("plan.growth.price", "$129 per month")
 
 
@@ -266,5 +266,37 @@ def test_an_amount_from_one_fact_gets_its_source():
     ],
 )
 def test_saying_what_a_person_will_do_is_a_promise(reply, promised):
+    draft = {"reply": reply, "citations": [], "confidence": "not sure"}
+    assert bool(checks.check(draft, "", {}, {}, date(2026, 12, 25))["No promises"]) is promised
+
+
+RUNS = "The campaign says running but nothing was sent since Friday."
+
+
+@pytest.mark.parametrize(
+    "message, paused, wrong",
+    [
+        (RUNS, None, True),
+        ("All my campaigns are paused.", None, False),
+        ("It says running, but yesterday it was paused.", None, False),
+        ("Nothing was sent.", None, False),
+        ("All my campaigns are paused.", [], True),
+        (RUNS, ["Agencies"], False),
+    ],
+)
+def test_resume_is_only_for_a_paused_campaign(message, paused, wrong):
+    draft = {"reply": "Reconnect it in Senders, then press **Resume**.", "citations": [], "confidence": "not sure"}
+    assert bool(checks.check(draft, message, {}, {}, date(2026, 12, 25), paused)["Resume fits"]) is wrong
+
+
+@pytest.mark.parametrize(
+    "reply, promised",
+    [
+        ("Reconnect it in Senders, then the campaign will resume sending.", True),
+        ("Reconnect the sender in Senders.", False),
+        ("Your balance resets at renewal. It will continue on the new plan.", False),
+    ],
+)
+def test_reconnecting_does_not_promise_that_sending_goes_on(reply, promised):
     draft = {"reply": reply, "citations": [], "confidence": "not sure"}
     assert bool(checks.check(draft, "", {}, {}, date(2026, 12, 25))["No promises"]) is promised

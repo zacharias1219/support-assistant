@@ -41,7 +41,7 @@ def test_the_draft_says_what_was_found_and_cites_it(conn, groq, client, looked):
     told = groq.sent["messages"][1]["content"]
     assert SAYS in told and "finding.1" in told and "2026-11-30" in told
     assert (result["draft"]["needs"], result["draft"]["confidence"]) == ("account", "high")
-    assert len(result["draft"]["checks"]) == 7 and not any(verdicts(result).values())
+    assert len(result["draft"]["checks"]) == 8 and not any(verdicts(result).values())
     assert result["account"]["investigation"]["evidence"] == EVIDENCE
     assert result["cost"] > 0.004
 

@@ -74,6 +74,8 @@ stop there.
 For annual billing say "2 months free", never a price.
 - Growth costs $129. The user message says whether you may mention the old $99 price.
 - Every amount in the reply needs a citation of the fact it comes from, by the fact's name.
+- When a piece says that something clears by itself, say that there is nothing to fix.
+- Resume is only for a paused campaign. When the customer says that it shows as running, leave Resume out.
 - Do not state anything about an unconfirmed topic. Say the team will confirm it.
 
 CONFIRMED FACTS
@@ -99,7 +101,7 @@ def write_checked(
     sources = {**facts, **{piece["id"]: piece["text"] for piece in pieces}, **finding_texts(account)}
     said = customer_words(message, earlier)
     draft, usage = write(message, pieces, facts, unconfirmed, earlier, None, first, account, split)
-    results = run_checks(draft, said, sources, facts)
+    results = run_checks(draft, said, sources, facts, account and account["paused"])
     judged, checked = check_claims(draft, said, sources, results)
     first_problems = problems(results)
     retry = None
@@ -112,7 +114,7 @@ def write_checked(
         else:
             draft, retry = again, "done"
             usage = {key: usage[key] + more[key] for key in usage}
-            results = run_checks(draft, said, sources, facts)
+            results = run_checks(draft, said, sources, facts, account and account["paused"])
             judged, more = check_claims(draft, said, sources, results)
             checked += more
     if any(claim["promise"] for claim in judged or []):
@@ -182,7 +184,7 @@ def resume(account: dict) -> str:
     """Only a paused campaign can be resumed. The help pages say "press Resume" for most causes."""
     paused = json.dumps(masked(account["paused"]), ensure_ascii=False)
     if paused == "[]":
-        return "No campaign of theirs is paused, so do not tell them to press Resume. A running one goes on by itself."
+        return "No campaign of theirs is paused, so do not tell them to press Resume, not even in case one is paused."
     return f"Only these campaigns are paused: {paused}. Tell them to press Resume only for these, after the cause is solved."
 
 
@@ -191,9 +193,11 @@ def customer_words(message: str, earlier: Sequence[dict]) -> str:
     return "\n".join([*(turn["customer"] for turn in earlier), message])
 
 
-def run_checks(draft: dict, message: str, sources: dict[str, str], facts: dict[str, str]) -> dict[str, list[str]]:
+def run_checks(
+    draft: dict, message: str, sources: dict[str, str], facts: dict[str, str], paused: list[str] | None = None
+) -> dict[str, list[str]]:
     with trace.step("checks", "evaluator") as span:
-        results = checks.check(draft, message, sources, facts, date.today())
+        results = checks.check(draft, message, sources, facts, date.today(), paused)
         span.update(output=results)
     return results
 

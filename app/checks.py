@@ -1,4 +1,4 @@
-"""Five plain-code checks on every draft (FR-8, FR-9), and one on what was found in an account (FR-26). No model is asked."""
+"""Six plain-code checks on every draft (FR-8, FR-9), and one on what was found in an account (FR-26). No model is asked."""
 
 import re
 from datetime import date
@@ -8,7 +8,7 @@ PRICE_CHANGE = date(2026, 9, 1)
 OLD_PRICE_FACT = "plan.growth.price_change_existing"
 OLD_PRICE = 99.0
 
-NAMES = ("Sources were found", "Quotes are exact", "No promises", "Amounts come from cited facts", "Something is cited")
+NAMES = ("Sources were found", "Quotes are exact", "No promises", "Amounts come from cited facts", "Something is cited", "Resume fits")
 
 FINDINGS = "Findings cite what was read"
 
@@ -30,6 +30,15 @@ PROMISES = re.compile(
     r"\b(?:reset|restore|re-?activate|refund|extend|merge|correct|unlock) (?:the|your|you|it|this|that|them)\b",
     re.I,
 )
+
+# "then the campaign will resume sending": another cause may be left, so nobody knows that
+PROMISES_SENDING = re.compile(
+    r"\b(?:campaigns?|sending|sends|emails|invites|it|they) will (?:then |automatically )?(?:resume|continue|restart|start again)\b", re.I
+)
+RECONNECT = re.compile(r"\bre-?connect", re.I)
+
+RESUME = re.compile(r"\b(?:press|click|hit|select|use) (?:on )?[*\"'`]*resume\b", re.I)
+RUNNING = re.compile(r"\b(?:shows?|says?|still|is|are|as|status|marked) (?:still |as )?[\"']?running\b", re.I)
 
 LOOKED = re.compile(
     r"\b(?:i|we)(?: can|'ve| have)?(?: also| just)? (?:see|checked|looked (?:at|into)|reviewed|found)\b(?! no\b)", re.I
@@ -171,7 +180,15 @@ def unsupported(evidence: list[str], read: dict[str, dict]) -> list[str]:
     return [f"“{source}” was not read in this account" for source in evidence if source not in read]
 
 
-def check(draft: dict, message: str, sources: dict[str, str], facts: dict[str, str], today: date) -> dict[str, list[str]]:
+def resume_fits(reply: str, message: str, paused: list[str] | None) -> list[str]:
+    """Only a paused campaign has something to resume. paused is what the account shows, None when nobody looked."""
+    running = not paused if paused is not None else bool(RUNNING.search(message)) and "paus" not in message.lower()
+    return ["the reply says to press Resume, but no campaign is paused"] if running and RESUME.search(reply) else []
+
+
+def check(
+    draft: dict, message: str, sources: dict[str, str], facts: dict[str, str], today: date, paused: list[str] | None = None
+) -> dict[str, list[str]]:
     """What is wrong with the draft, for each check. An empty list is a pass. sources holds the pieces and the facts."""
     reply, citations = plain(draft["reply"]), draft["citations"]
     cited_facts = {c["id"]: facts[c["id"]] for c in citations if c["id"] in facts}
@@ -185,6 +202,8 @@ def check(draft: dict, message: str, sources: dict[str, str], facts: dict[str, s
     ]
 
     promises = [found[0] for found in PROMISES.finditer(reply)]
+    if RECONNECT.search(reply):
+        promises += [found[0] for found in PROMISES_SENDING.finditer(reply)]
     known = " ".join(facts.values()).lower()
     promises += [found[0] for found in WITHIN.finditer(reply) if found[0].lower() not in known]
 
@@ -201,4 +220,4 @@ def check(draft: dict, message: str, sources: dict[str, str], facts: dict[str, s
     promised = [f"“{words}” is a promise" for words in promises]
     if not any(source.startswith("finding.") for source in sources):
         promised += [f"“{found[0]}” says that someone looked at the account, and nobody did" for found in LOOKED.finditer(reply)]
-    return dict(zip(NAMES, (missing, inexact, promised, money, uncited)))
+    return dict(zip(NAMES, (missing, inexact, promised, money, uncited, resume_fits(reply, plain(message), paused))))
