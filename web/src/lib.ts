@@ -206,3 +206,33 @@ export async function requestDraft(asked: Asked, progress: string): Promise<Answ
   }
   return { problem: NO_ANSWER }
 }
+
+/** Letters on the login page: made-up questions, each with a line from Larkline's own help pages. Anyone can see that
+ *  page, so nothing about a customer or a colleague belongs here. */
+export const LETTERS = [
+  {
+    question: 'Our campaign stopped. Will it start by itself?',
+    proof: 'Campaigns never resume by themselves after an automatic pause.',
+    answer: 'Open the campaign and press Resume.',
+  },
+  {
+    question: 'Can my co-founder be an Owner too?',
+    proof: 'One Owner per workspace.',
+    answer: 'An Admin can do almost everything an Owner can.',
+  },
+  {
+    question: 'Why is my mailbox disconnected?',
+    proof: 'Changing your mailbox password disconnects the sender.',
+    answer: 'Open Senders and press Reconnect.',
+  },
+  {
+    question: 'How big can my file of leads be?',
+    proof: 'Up to 10,000 rows and 5 MB per file.',
+    answer: 'Split a larger file into parts.',
+  },
+  {
+    question: 'When does my upgrade start?',
+    proof: 'Upgrades apply immediately.',
+    answer: 'You pay the prorated difference.',
+  },
+]
