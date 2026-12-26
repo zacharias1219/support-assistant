@@ -442,7 +442,7 @@
 
 ### D-T4 — The login page has the new look: it opens with the right passcode, says when it is wrong or the app does not answer, and works by keyboard, on a phone, in dark mode, with reduced motion and without WebGL
 
-- state/risk: active / low
+- state/risk: done / low
 - requirements: AC-1
 - scope: web, tests, docs, README.md, build-log.md
 - gates: passcode: python -m pytest -q tests/test_shell.py, build: pnpm --dir web build
@@ -458,7 +458,7 @@
 
 ### D-T6 — README.md opens with what the assistant does in plain words, a real example, and the latest scores with every missed goal reachable; the setup steps move to docs/setup.md with nothing lost
 
-- state/risk: queued / low
+- state/risk: active / low
 - requirements: NFR-8
 - scope: README.md, docs/setup.md, docs/images, build-log.md, tests/test_readme.py
 - gates: readme: python -m pytest -q tests/test_readme.py
