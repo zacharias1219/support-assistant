@@ -14,8 +14,8 @@ const NOT_CHECKED: Partial<Record<AccountStatus, string>> = {
   unavailable: 'data unavailable.',
 }
 
-const ACT = 'h-11 bg-white text-[15px] text-[#16181d] hover:bg-white/85'
-const ALT = 'h-11 border border-current bg-transparent text-[15px] text-inherit hover:bg-black/10'
+export const ACT = 'h-11 bg-white text-[15px] text-[#16181d] hover:bg-white/85'
+export const ALT = 'h-11 border border-current bg-transparent text-[15px] text-inherit hover:bg-black/10'
 
 function reason({ draft, account }: Result, changed: boolean) {
   if (judged({ draft } as Result).failed && changed) return 'The original draft failed a check. Your version has not been checked.'
