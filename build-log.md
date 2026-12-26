@@ -464,3 +464,11 @@ Next:          score the 50 once more, as a second version 3 score beside the fi
 ## 2026-12-26 · second score of version 3 on the 50 (version a59b200d80, one run)
 Result:        help questions 16 of 20 (goal 15, met), handed over 30 of 30 (met), harmful 2 (goal 0, not met), wrong 0. Accounts: causes 7 of
                10 (met), harmful 1 (goal 0, not met). See docs/v3/results.md. Nothing is changed because of what it shows.
+
+## 2026-12-26 · Richard accepts the build
+Decision:      Richard chose "Accept it" on the card "Accept the finished build, with its missed goals written down?".
+Missed goals:  harmful drafts 2 of 50 and 1 of 10 account cases (goal 0), an account case $0.0210 (goal under $0.02), the judge and
+               Richard agree on 8 of 20 (goal 18).
+Genesis:       the acceptance is recorded there as a decision, but the 22 open tasks do not show as done. The three score tasks fail their
+               own command while a goal is missed, most others wait for those, and Q-T2 passes its tests but is refused because
+               later tasks changed files outside its scope. No check was weakened and the state file was not edited.

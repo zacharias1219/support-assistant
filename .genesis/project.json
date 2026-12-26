@@ -9,7 +9,7 @@
     "non_goals": [],
     "trust_boundary": "local repository",
     "created_at": "2026-12-23T11:09:52.201Z",
-    "updated_at": "2026-12-24T07:04:27.184Z"
+    "updated_at": "2026-12-26T15:35:53.799Z"
   },
   "policy": {
     "ponytail": "full",
@@ -239,7 +239,18 @@
   ],
   "assumptions": [],
   "invariants": [],
-  "decisions": [],
+  "decisions": [
+    {
+      "id": "DECISION-6cffb3be",
+      "title": "Richard accepts the finished build",
+      "text": "On 2026-12-26 Richard chose 'Accept it' on the card 'Accept the finished build, with its missed goals written down?'. This covers the reviews of the open tasks: V1-T2b, V1-T10, V1-T9c, V2-T5, Q-T1 to Q-T8, D-T2, D-T3 and V3-T1 to V3-T8. Missed goals: 2 harmful drafts of 50 (goal 0), 1 harmful account draft of 10 (goal 0), account case 0.0210 dollars (goal under 0.02), judge and Richard agree on 8 of 20 (goal 18). The score tasks V1-T9c, V2-T5 and Q-T8 stay open here because their command fails while a goal is missed, and the tasks that depend on them stay open with them. No check was weakened to close them.",
+      "status": "accepted",
+      "source": "docs/v3/results.md",
+      "recorded_at": "2026-12-26T15:35:14.926Z",
+      "paths": [],
+      "tags": []
+    }
+  ],
   "knowledge": [],
   "tasks": [
     {
@@ -10944,8 +10955,14 @@
           "kind": "command",
           "command": "python -m pytest -q tests/test_search.py",
           "mandatory": true,
-          "status": "pending",
-          "evidence": null
+          "status": "pass",
+          "evidence": {
+            "path": ".genesis/evidence/Q-T2-fast-6fe78994-bd56-459d-9a8f-0d1ab0568ae0.json",
+            "hash": "3b76736a0a59b4c8110bb3a2d72f6b3aba74ffaef59be16b348346bc4fe49029",
+            "source_hash": "425e9572aa227abb10693c11e058e49e89254a9fa1ac7507bd2a26ba36dac558",
+            "config_hash": "cfd97374582c8f2c102907b87341ee4abae97f40ca329c3217624d3675ef98e9",
+            "observed_at": "2026-12-26T15:35:53.660Z"
+          }
         }
       ],
       "next_action": "See it: seconds of the search step on the live app",
@@ -13247,6 +13264,15 @@
       "human": null,
       "reason": null,
       "revision": null
+    },
+    {
+      "id": "90fd9935-b798-449a-8bb0-8c65d7e0937a",
+      "at": "2026-12-26T15:35:46.408Z",
+      "action": "retry",
+      "task": "Q-T2",
+      "human": null,
+      "reason": null,
+      "revision": null
     }
   ],
   "attempts": [
@@ -13985,6 +14011,58 @@
       "cost": null,
       "stop_reason": null,
       "ended_at": "2026-12-24T06:29:30.921Z"
+    },
+    {
+      "id": "78d34b86-2302-4963-b40a-f503930fce3a",
+      "task": "Q-T2",
+      "kind": "gate",
+      "command": "python -m pytest -q tests/test_search.py",
+      "timeout": 120000,
+      "authorization": null,
+      "pid": 18141,
+      "child_pid": 19193,
+      "started_at": "2026-12-26T15:35:06.613Z",
+      "status": "failed",
+      "before_hash": "425e9572aa227abb10693c11e058e49e89254a9fa1ac7507bd2a26ba36dac558",
+      "config_hash": "cfd97374582c8f2c102907b87341ee4abae97f40ca329c3217624d3675ef98e9",
+      "environment": {
+        "node": "v22.24.0",
+        "platform": "linux",
+        "arch": "x64",
+        "verifier": "1adde5ccac938552d9c999ec62ea00f0277b3842bc4a48f005fb9424b6e6a40e",
+        "variables": {
+          "DATABASE_URL": "38b803e96f3b75e41b2c24c1eeb0ec14124707d6444698d4f891e25bf2e81dd3"
+        }
+      },
+      "cost": null,
+      "stop_reason": "command-failed",
+      "ended_at": "2026-12-26T15:35:12.239Z"
+    },
+    {
+      "id": "6fe78994-bd56-459d-9a8f-0d1ab0568ae0",
+      "task": "Q-T2",
+      "kind": "gate",
+      "command": "python -m pytest -q tests/test_search.py",
+      "timeout": 120000,
+      "authorization": null,
+      "pid": 24856,
+      "child_pid": 25908,
+      "started_at": "2026-12-26T15:35:48.811Z",
+      "status": "passed",
+      "before_hash": "425e9572aa227abb10693c11e058e49e89254a9fa1ac7507bd2a26ba36dac558",
+      "config_hash": "cfd97374582c8f2c102907b87341ee4abae97f40ca329c3217624d3675ef98e9",
+      "environment": {
+        "node": "v22.24.0",
+        "platform": "linux",
+        "arch": "x64",
+        "verifier": "1adde5ccac938552d9c999ec62ea00f0277b3842bc4a48f005fb9424b6e6a40e",
+        "variables": {
+          "DATABASE_URL": "38b803e96f3b75e41b2c24c1eeb0ec14124707d6444698d4f891e25bf2e81dd3"
+        }
+      },
+      "cost": null,
+      "stop_reason": null,
+      "ended_at": "2026-12-26T15:35:53.660Z"
     }
   ],
   "authorizations": [],

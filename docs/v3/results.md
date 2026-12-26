@@ -1,6 +1,6 @@
 # V3 results, against V1 and V2
 
-Scored twice. This table is the first score, on 2026-12-25, version 2bfb48e799. The second is below it. Most calls ran on Cerebras and Cloudflare: the same open models.
+Richard accepted the build with the goals it missed on 2026-12-26. Scored twice. This table is the first score, on 2026-12-25, version 2bfb48e799. The second is below it. Most calls ran on Cerebras and Cloudflare: the same open models.
 
 | | Goal | V1, first | V2 | V3 | |
 |---|---|---|---|---|---|
