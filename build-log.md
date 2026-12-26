@@ -477,3 +477,8 @@ Genesis:       the acceptance is recorded there as a decision, but the 22 open t
 Change:        when a look into the account found no cause, the check told the writer that nobody had looked. Now it says that no cause was
                found. Seen on practice cases C-0084 and C-0227.
 Decision:      Richard asked for a small pull request, so that the automatic score runs for the first time.
+
+## 2026-12-26 · a new login page joins the plan (task D-T4)
+Asked by:      Richard, who also approved the task on a card. It is built on its own branch and comes as its own pull request.
+Genesis:       only one task can be open, so Q-T2 was set aside. The tool cannot reopen a plan while a task is paused, so Q-T2 is back in
+               the queue instead. Its work is built and live. A first try ran in the wrong order and was undone before anything was saved.

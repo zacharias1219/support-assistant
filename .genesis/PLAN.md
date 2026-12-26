@@ -4,7 +4,7 @@
 
 - workflow: new-product
 - phase: build
-- plan approval: Richard at 2026-12-24T07:04:27.112Z
+- plan approval: Richard at 2026-12-26T17:06:10.038Z
 
 ## Tasks
 
@@ -298,7 +298,7 @@
 
 ### Q-T2 — Search is fast: an open connection and one trip
 
-- state/risk: active / low
+- state/risk: queued / low
 - requirements: AC-22, NFR-1
 - scope: app, web, evals, tests, scripts, docs, SPEC.md, mock, README.md, requirements.txt, requirements-dev.txt, build-log.md
 - gates: fast: python -m pytest -q tests/test_search.py
@@ -439,4 +439,12 @@
 - scope: app, web, evals, tests, scripts, docs, SPEC.md, README.md, requirements.txt, requirements-dev.txt, build-log.md
 - gates: tests: python -m pytest -q tests/test_proposals.py
 - next: Run the task pre-flight.
+
+### D-T4 — The login page has the new look: it opens with the right passcode, says when it is wrong or the app does not answer, and works by keyboard, on a phone, in dark mode, with reduced motion and without WebGL
+
+- state/risk: active / low
+- requirements: AC-1
+- scope: web, tests, docs, README.md, build-log.md
+- gates: passcode: python -m pytest -q tests/test_shell.py, build: pnpm --dir web build
+- next: See it: open the login page on a phone and a laptop, type a wrong passcode, then the right one
 
