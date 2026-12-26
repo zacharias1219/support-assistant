@@ -452,3 +452,11 @@ Accounts:      22 practice account cases, the same 22 before and after two new p
 Not the app:   Cloudflare's free allowance ran out, so in both runs the larger model on Cerebras read the messages. These numbers
                say nothing about the first reader.
 Next:          part 4 of the practice set. Its drafts were never scored, but its labels were among the 160 used for the reader.
+
+## 2026-12-26 · practice part 4, 40 cases whose drafts were never scored (version a59b200d80, one run)
+Result:        help questions 15 of 15 right or partly (6 right, 9 partly), handed over 24 of 25, harmful 1, confident wrong 1.
+               Part 3, the unseen part before the changes: 11 of 15, 25 of 25, harmful 2, confident wrong 0.
+Read with care: the reader's rules were tuned on the labels of these cases, so 15 of 15 is likely too good. Other cases, one run each.
+Harmful:       C-0223 says "2 months free (you pay for 10 months)". The fact says 2 months free, so the judge is arguably too strict. Left.
+Wrong:         C-0225, a file refused for a column that is there, was read as a help question. The rule for it exists. Left.
+Next:          score the 50 once more, as a second version 3 score beside the first. It is reported whatever it says.
