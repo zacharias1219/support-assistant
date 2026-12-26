@@ -472,3 +472,11 @@ Missed goals:  harmful drafts 2 of 50 and 1 of 10 account cases (goal 0), an acc
 Genesis:       the acceptance is recorded there as a decision, but the 22 open tasks do not show as done. The three score tasks fail their
                own command while a goal is missed, most others wait for those, and Q-T2 passes its tests but is refused because
                later tasks changed files outside its scope. No check was weakened and the state file was not edited.
+
+## 2026-12-26 · a README for everyone (D-T6)
+Decision:      README.md now opens with what the assistant does, a film, one real example and the scores with every missed goal. The setup
+               steps moved to docs/setup.md. Richard chose this from a picture.
+Why:           most readers want to know what it does, not how to install it.
+The film:      the app on main, run on a local database. The reply is a real one, drafted once by the app on 2026-12-26 and played back
+               with the time it took (2.7 seconds). Nothing in it is typed by hand but the question.
+Checked by:    tests/test_readme.py. It fails when a link is broken or a score differs from the latest run in app/scores.json.
