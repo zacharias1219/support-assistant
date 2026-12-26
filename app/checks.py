@@ -219,5 +219,6 @@ def check(
     uncited = [] if citations or draft["confidence"] == "not sure" else ["the reply cites nothing"]
     promised = [f"“{words}” is a promise" for words in promises]
     if not any(source.startswith("finding.") for source in sources):
-        promised += [f"“{found[0]}” says that someone looked at the account, and nobody did" for found in LOOKED.finditer(reply)]
+        why = "nobody did" if paused is None else "that look found no cause"
+        promised += [f"“{found[0]}” says that someone looked at the account, and {why}" for found in LOOKED.finditer(reply)]
     return dict(zip(NAMES, (missing, inexact, promised, money, uncited, resume_fits(reply, plain(message), paused))))

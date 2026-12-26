@@ -1,5 +1,5 @@
 # Ten practice cases before and after a change to what the models read. It needs GROQ_API_KEY in the repository's secrets,
-# and uses about 20 to 40 of Groq's 100 free requests a day, which the live app shares if it has the same key.
+# and uses at least 20 of the 100 free requests a day of each Groq model, which the live app shares if it has the same key.
 name: Practice score
 
 on:

@@ -472,3 +472,8 @@ Missed goals:  harmful drafts 2 of 50 and 1 of 10 account cases (goal 0), an acc
 Genesis:       the acceptance is recorded there as a decision, but the 22 open tasks do not show as done. The three score tasks fail their
                own command while a goal is missed, most others wait for those, and Q-T2 passes its tests but is refused because
                later tasks changed files outside its scope. No check was weakened and the state file was not edited.
+
+## 2026-12-26 · the first pull request that is scored (step 67)
+Change:        when a look into the account found no cause, the check told the writer that nobody had looked. Now it says that no cause was
+               found. Seen on practice cases C-0084 and C-0227.
+Decision:      Richard asked for a small pull request, so that the automatic score runs for the first time.
