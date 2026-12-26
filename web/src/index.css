@@ -82,6 +82,39 @@
   }
 }
 
+/* The login page: white paper on cobalt, or on ink in the dark. */
+.door {
+  --sky: #2340e0;
+  --paper-light: 1;
+  background: var(--sky);
+}
+:root[data-theme='dark'] .door {
+  --sky: #11131a;
+  --paper-light: 0.86;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) .door {
+    --sky: #11131a;
+    --paper-light: 0.86;
+  }
+}
+
+.greeting {
+  font-size: min(18.5vw, 31svh);
+  line-height: 0.86;
+  letter-spacing: -0.06em;
+}
+
+/* Each character of the passcode gets its piece of marker, right under the browser's own dots and caret. */
+.passcode {
+  letter-spacing: 6px;
+  color: #16181d;
+  caret-color: var(--foreground);
+  background: linear-gradient(var(--highlight), var(--highlight)) no-repeat content-box left center;
+  background-size: min(100%, calc(var(--typed) * (1ch + 6px))) 64%;
+  transition: background-size 0.25s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
 @media (prefers-reduced-motion: reduce) {
   * {
     animation: none !important;
