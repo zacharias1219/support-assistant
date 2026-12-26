@@ -5,8 +5,8 @@
 | Live URL | https://support-assistant-production-cae5fbce.up.railway.app | Send the passcode in a private message only |
 | Build log | `build-log.md` | ready |
 | Data report | `docs/v0/data-report.md` | ready |
-| All results | `docs/results-all.md` | waits for the scores |
-| Own answers | `answers.md` | only Richard can write them |
+| All results | `docs/results-all.md` | ready |
+| Own answers | `answers.md` | drafted by the agent, adopted by Richard |
 | Break report | `docs/v2/break-report.md` | see that file for what is open |
 | What V3 leaves out | `docs/v3/why-i-skipped.md` | ready |
 | Pull requests | https://github.com/zacharias1219/support-assistant/pulls | one pull request holds everything, not one per task |
