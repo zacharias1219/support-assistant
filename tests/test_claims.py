@@ -77,13 +77,14 @@ def test_what_it_costs_is_counted(conn, spf, client):
     assert result["draft"]["claims_cost"] > 0 and result["cost"] > result["draft"]["claims_cost"]
 
 
-def test_at_the_first_models_limit_the_spare_one_checks(monkeypatch):
+@pytest.mark.parametrize("trouble", [llm.RateLimited(30), llm.Unavailable("HTTP 400")])
+def test_when_the_first_model_fails_the_spare_one_checks(monkeypatch, trouble):
     asked = []
 
     def answer(name, model, *_):
         asked.append(model)
         if model == claims.MODEL:
-            raise llm.RateLimited(30)
+            raise trouble
         return {"sentences": [{"n": 1, "verdict": "supported", "source": "a"}]}, {"in": 1000, "out": 100}
 
     monkeypatch.setattr(llm, "complete_json", answer)

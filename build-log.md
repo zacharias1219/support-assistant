@@ -518,3 +518,11 @@ Genesis:       D-T5 is done. D-T6 passes its check but stays open: the tool coun
 Result:        nothing harmful: 3 right, 1 partly, 5 not sure. It is still red, because C-0244 got no answer from the model that checks each
                sentence. In both runs that check failed once on C-0244, once before and once after the change, so it is not this change.
 Fix:           the score tries a case without a grade once more at the end. A case that has a grade, a bad one too, is never tried again.
+
+## 2026-12-26 · the third automatic score, and why one case got no answer
+Result:        nothing harmful: 3 right, 1 partly, 5 not sure. C-0244 got no answer from the sentence check again. Then GitHub's Groq key met
+               its limit, so the version before the change was not scored.
+Likely cause:  the model that checks each sentence had room for 1,200 tokens. Six sentences used 1,192 in one trial and 2,054 in another
+               with more room. An answer that breaks off is no answer. The live app has the same limit: it then shows the draft as "not sure".
+Fix:           room for 2,500 tokens, and the spare model now checks when the first one fails for any reason, not only at its limit.
+Next:          the score again when Groq's free requests are back.

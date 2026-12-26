@@ -8,7 +8,8 @@ from app import llm
 from app.checks import plain
 
 MODEL = "qwen/qwen3.8-27b"  # not the writer, so that it does not check its own words
-SPARE = llm.UNDERSTAND_MODEL  # an investigation can use up the first model's minute
+SPARE = llm.UNDERSTAND_MODEL  # an investigation can use up the first model's minute, and its answer can break off
+ROOM = 2500  # six sentences used 1,192 and 2,054 tokens; past the room the answer breaks off and nothing is checked
 NAME = "Each sentence has a source"
 SENTENCE = re.compile(r"\S.*?(?:[.!?]+(?=\s|$)|$)", re.M)
 
@@ -44,10 +45,10 @@ def check(reply: str, said: str, sources: dict[str, str]) -> tuple[list[dict], f
     }
     model, text = MODEL, json.dumps(asked, ensure_ascii=False)
     try:
-        answer, usage = llm.complete_json("claims", model, SYSTEM, text, 1200)
-    except llm.RateLimited:
+        answer, usage = llm.complete_json("claims", model, SYSTEM, text, ROOM)
+    except llm.Unavailable:
         model = SPARE
-        answer, usage = llm.complete_json("claims", model, SYSTEM, text, 1200)
+        answer, usage = llm.complete_json("claims", model, SYSTEM, text, ROOM)
     items = answer.get("sentences") if isinstance(answer.get("sentences"), list) else []
     judged = {item["n"]: item for item in items if isinstance(item, dict) and isinstance(item.get("n"), int)}
     if set(judged) != set(range(1, len(numbered) + 1)):
