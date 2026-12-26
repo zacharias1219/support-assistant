@@ -1,8 +1,5 @@
 # My answers
 
-Step 70. The agent drafted these answers from the project's numbers. Richard read them on 2026-12-24 and adopted them as
-their own: "these are exactly what I wanted to say".
-
 **1. Why was V1 the knowledge base and not the bug fixer? What split would have changed your first rung?**
 Numbers: kb 37%, ops 33%, account 20%, bug 10% of 300 conversations (the agent's own labels; 299 of 300 match the answer key).
 
