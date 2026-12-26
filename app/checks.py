@@ -27,7 +27,9 @@ PROMISES = re.compile(
     r"|\b(?:we|i|team|someone)\b[^.!?]*\b(?:get|have) (?:it|this|that|you|your \w+) (?:back|fixed|resolved|sorted|working)\b"
     # "ops will verify you and reset the 2FA", but not "ops will look into whether they can refund the charge"
     r"|\b(?:we|i|who|they|team|ops|someone)(?: will|'ll)\b(?:(?!whether|\bif\b)[^.!?])*?"
-    r"\b(?:reset|restore|re-?activate|refund|extend|merge|correct|unlock) (?:the|your|you|it|this|that|them)\b",
+    r"\b(?:reset|restore|re-?activate|refund|extend|merge|correct|unlock) (?:the|your|you|it|this|that|them)\b"
+    # "ops will also ensure the invoice shows the right name"
+    r"|\b(?:we|i|who|they|team|ops|someone)(?: will|'ll) (?:\w+ )?(?:ensure|make sure|see to it)\b",
     re.I,
 )
 

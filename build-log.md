@@ -482,3 +482,10 @@ Decision:      Richard asked for a small pull request, so that the automatic sco
 Asked by:      Richard, who also approved the task on a card. It is built on its own branch and comes as its own pull request.
 Genesis:       only one task can be open, so Q-T2 was set aside. The tool cannot reopen a plan while a task is paused, so Q-T2 is back in
                the queue instead. Its work is built and live. A first try ran in the wrong order and was undone before anything was saved.
+
+## 2026-12-26 · the first automatic score on a pull request (pull request 2)
+Result:        it ran, wrote its comment and stopped the pull request, as it should. The key saved in GitHub works. After the change: 3 right,
+               1 partly, 4 not sure, 0 wrong, 1 harmful, and one case not scored because a model did not answer. Before: 3, 1, 5, 0, 0, and one not scored.
+Harmful:       C-0244, "Ops will also ensure the current invoice reflects the correct name", is a promise. The case was not scored before the
+               change, so this does not show that the change caused it.
+Fix:           "will ensure", "will make sure" and "will see to it" now count as promises. None of the 274 saved practice drafts has these words.

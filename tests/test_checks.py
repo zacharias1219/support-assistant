@@ -260,6 +260,8 @@ def test_an_amount_from_one_fact_gets_its_source():
         ("Our operations team will verify your identity and reset the 2FA for you.", True),
         ("I've told ops, who will refund the charge.", True),
         ("We'll extend your trial.", True),
+        ("Ops will also ensure the current invoice shows the right name.", True),
+        ("Ops will check that the invoice shows the right name.", False),
         ("Ops will look into whether they can refund the charge.", False),
         ("Our team will review your refund request.", False),
         ("Our team will look at the reset link. You can restore the lead yourself.", False),
