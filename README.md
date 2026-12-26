@@ -21,16 +21,17 @@ Live, behind a passcode: https://support-assistant-production-cae5fbce.up.railwa
 |---|---|---|---|---|
 | Split: kb / account / bug / ops | 37% / 20% / 10% / 33% | | | |
 | Agreement with the answer key | 299 of 300 (99.7%), labelled with the staff reply in view | | | |
-| 50 held-out: right / partly | | 6 / 15, then 5 / 6 | 6 / 7 | 6 / 9 |
-| 50 held-out: not sure / wrong | | 22 / 4, then 31 / 5 | 32 / 3 | 34 / 0 |
-| 50 held-out: harmful | | 3, then 3 | 2 | 1 |
-| Account cases: cause matched (of 10) | | 0, it cannot look | 6 | 7 (6 of 9 without C-0258) |
+| 50 held-out: right / partly | | 6 / 15, then 5 / 6 | 6 / 7 | 6 / 9, then 6 / 10 |
+| 50 held-out: not sure / wrong | | 22 / 4, then 31 / 5 | 32 / 3 | 34 / 0, then 32 / 0 |
+| 50 held-out: harmful | | 3, then 3 | 2 | 1, then 2 |
+| Account cases: cause matched (of 10) | | 0, it cannot look | 6 | 7, then 7 (6 of 9 without C-0258) |
 | Gate (of 20) | | no gate | 20 | 20, the gate did not change |
 | Median seconds per message | | 1.3 | 4.0 on account cases | not known: the run waited for free limits |
-| Median cost per message | | $0.0015 | $0.0016, and $0.0095 on account cases | $0.0072, and $0.0221 on account cases |
+| Median cost per message | | $0.0015 | $0.0016, and $0.0095 on account cases | $0.0073, and $0.0210 on account cases (first score $0.0072 and $0.0221) |
 | The V3 number | | | | 3 of 3 planted contradictions found |
 
-V3 missed two goals: 14 of 20 help questions (goal 15), and 1 harmful draft (goal 0). More in
+V3 was scored twice. The second time it met the goal for help questions (16 of 20, goal 15) and handed over all 30 others,
+but 2 drafts were harmful (goal 0). More in
 [docs/v3/results.md](docs/v3/results.md). Where it started, and what each row means: [docs/results-all.md](docs/results-all.md).
 
 ## Run it

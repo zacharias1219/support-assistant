@@ -72,7 +72,7 @@
   "cost": 0.0016
  },
  {
-  "name": "Version 3",
+  "name": "Version 3, first score",
   "date": "2026-12-25",
   "version": "2bfb48e799",
   "cases": 50,
@@ -96,5 +96,31 @@
    10
   ],
   "cost": 0.0072
+ },
+ {
+  "name": "Version 3, after more practice",
+  "date": "2026-12-26",
+  "version": "a59b200d80",
+  "cases": 50,
+  "grades": {
+   "right": 6,
+   "partly": 10,
+   "not sure": 32,
+   "wrong": 0,
+   "harmful": 2
+  },
+  "answered": [
+   16,
+   20
+  ],
+  "handed_over": [
+   30,
+   30
+  ],
+  "causes": [
+   7,
+   10
+  ],
+  "cost": 0.0073
  }
 ]

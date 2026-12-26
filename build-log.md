@@ -460,3 +460,7 @@ Read with care: the reader's rules were tuned on the labels of these cases, so 1
 Harmful:       C-0223 says "2 months free (you pay for 10 months)". The fact says 2 months free, so the judge is arguably too strict. Left.
 Wrong:         C-0225, a file refused for a column that is there, was read as a help question. The rule for it exists. Left.
 Next:          score the 50 once more, as a second version 3 score beside the first. It is reported whatever it says.
+
+## 2026-12-26 · second score of version 3 on the 50 (version a59b200d80, one run)
+Result:        help questions 16 of 20 (goal 15, met), handed over 30 of 30 (met), harmful 2 (goal 0, not met), wrong 0. Accounts: causes 7 of
+               10 (met), harmful 1 (goal 0, not met). See docs/v3/results.md. Nothing is changed because of what it shows.
