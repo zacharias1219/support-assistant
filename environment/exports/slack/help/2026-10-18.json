@@ -1,0 +1,65 @@
+[
+    {
+        "client_msg_id": "28019f4db2e4ed6eb5951c17fc91d6aa",
+        "type": "message",
+        "text": "Reconnected and resumed, the campaign is sending again. Thank you Rohan, and Meera for the quick triage!",
+        "user": "U03B81F7CA",
+        "ts": "1792285979.776456",
+        "team": "T0LARK001",
+        "thread_ts": "1792144852.581066",
+        "parent_user_id": "U03B81F7CA",
+        "user_profile": {
+            "avatar_hash": "1f8be40ad40a",
+            "image_72": "https://avatars.larkline.example/U03B81F7CA_72.png",
+            "first_name": "Ingrid",
+            "real_name": "Ingrid Ortiz",
+            "display_name": "ingrid",
+            "team": "T0LARK001",
+            "name": "ingridortiz",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "c06beac03ebe5488efaf50ee88661b73",
+        "type": "message",
+        "text": "sorry emeka, slow on this. no, unused plan credits dont roll over: the balance resets to the plan amount at renewal (5,000 on Growth). if you need more in the meantime, top-ups are $20 per 1,000 credits. on the upgrade: it applies immediately and you only pay the prorated difference, not the full Agency price again",
+        "user": "U072C6BBE6",
+        "ts": "1792299386.450724",
+        "team": "T0LARK001",
+        "thread_ts": "1792146342.587850",
+        "parent_user_id": "U01739586D",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "df23f90d2b8d950dfe47286ea5091db4",
+        "type": "message",
+        "text": "clear, thanks",
+        "user": "U01739586D",
+        "ts": "1792303608.890428",
+        "team": "T0LARK001",
+        "thread_ts": "1792146342.587850",
+        "parent_user_id": "U01739586D",
+        "user_profile": {
+            "avatar_hash": "f323caa4c2df",
+            "image_72": "https://avatars.larkline.example/U01739586D_72.png",
+            "first_name": "Emeka",
+            "real_name": "Emeka Lindgren",
+            "display_name": "emeka",
+            "team": "T0LARK001",
+            "name": "emeka",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

@@ -1,0 +1,177 @@
+[
+    {
+        "client_msg_id": "a7338a1fe2abb5e4260d57bdc96618fc",
+        "type": "message",
+        "text": "Hello, since 2 days my LinkedIn steps are not going anymore. emails is working normal but linkedin nothing, 0 invite sended. the sender in Senders list have a orange label. my colleague Piotr (piotr@zephyrlabs.example) says maybe is blocked by LinkedIn? my phone +44 7700 900318 if you want call.",
+        "user": "U05EB37464",
+        "ts": "1792054238.462681",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "95ce573e74e7",
+            "image_72": "https://avatars.larkline.example/U05EB37464_72.png",
+            "first_name": "Yara",
+            "real_name": "Yara Halvorsen",
+            "display_name": "yara",
+            "team": "T0LARK001",
+            "name": "yarahalvorsen",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1792054238.462681",
+        "reply_count": 4,
+        "reply_users_count": 3,
+        "latest_reply": "1792242724.333650",
+        "reply_users": [
+            "U072C6BBE6",
+            "U0ED8C00C7",
+            "U05EB37464"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1792060243.762463"
+            },
+            {
+                "user": "U0ED8C00C7",
+                "ts": "1792150266.140140"
+            },
+            {
+                "user": "U072C6BBE6",
+                "ts": "1792152713.799543"
+            },
+            {
+                "user": "U05EB37464",
+                "ts": "1792242724.333650"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "03f1df051332f03f502519e71506314b",
+        "type": "message",
+        "text": "ok follow up on last time. 1) cant find where to add linkedin 2) when i click it a window opens for 1 sec and closes. chrome shows `Pop-up blocked: app.larkline.example`",
+        "user": "U04E88FEF3",
+        "ts": "1792056923.645545",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "08558ee65b2d",
+            "image_72": "https://avatars.larkline.example/U04E88FEF3_72.png",
+            "first_name": "Sofia",
+            "real_name": "Sofia Dubois",
+            "display_name": "sofia",
+            "team": "T0LARK001",
+            "name": "sofiadubois",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1792056923.645545",
+        "reply_count": 2,
+        "reply_users_count": 2,
+        "latest_reply": "1792070752.555637",
+        "reply_users": [
+            "U072C6BBE6",
+            "U04E88FEF3"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1792067729.014027"
+            },
+            {
+                "user": "U04E88FEF3",
+                "ts": "1792070752.555637"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "b9feaeca7e3659e9804cb632b1b9f7bf",
+        "type": "message",
+        "text": "hi Yara, don't worry, probably not blocked. asking <@U0ED8C00C7> to check the sender logs",
+        "user": "U072C6BBE6",
+        "ts": "1792060243.762463",
+        "team": "T0LARK001",
+        "thread_ts": "1792054238.462681",
+        "parent_user_id": "U05EB37464",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "40ea61db22949db3a1f89a3bdf6ba218",
+        "type": "message",
+        "text": "hi sofia. Senders > Add sender > LinkedIn. the pop-up thing is the cause: allow pop-ups for app.larkline.example in chrome (icon on the right of the address bar), reload and try again. you log in inside the secure window, add the 2FA code if linkedin asks. one linkedin profile per sender and Starter allows 2 senders, Growth 10, Agency 50",
+        "user": "U072C6BBE6",
+        "ts": "1792067729.014027",
+        "team": "T0LARK001",
+        "thread_ts": "1792056923.645545",
+        "parent_user_id": "U04E88FEF3",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "b291fedd2cc2a9cbc54c01c07100b521",
+        "type": "message",
+        "text": "worked!",
+        "user": "U04E88FEF3",
+        "ts": "1792070752.555637",
+        "team": "T0LARK001",
+        "thread_ts": "1792056923.645545",
+        "parent_user_id": "U04E88FEF3",
+        "user_profile": {
+            "avatar_hash": "08558ee65b2d",
+            "image_72": "https://avatars.larkline.example/U04E88FEF3_72.png",
+            "first_name": "Sofia",
+            "real_name": "Sofia Dubois",
+            "display_name": "sofia",
+            "team": "T0LARK001",
+            "name": "sofiadubois",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "758196a01f2f3071a666721741886d57",
+        "type": "message",
+        "text": "i emailed 2 days ago still locked out. this is ridiculous",
+        "user": "U09C257F33",
+        "ts": "1792073499.130006",
+        "team": "T0LARK001",
+        "thread_ts": "1791885018.717125",
+        "parent_user_id": "U09C257F33",
+        "user_profile": {
+            "avatar_hash": "63a4a9fc3f3b",
+            "image_72": "https://avatars.larkline.example/U09C257F33_72.png",
+            "first_name": "Anton",
+            "real_name": "Anton Diallo",
+            "display_name": "anton",
+            "team": "T0LARK001",
+            "name": "anton",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

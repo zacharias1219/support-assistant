@@ -1,0 +1,65 @@
+[
+    {
+        "client_msg_id": "1e278c2252b43423e4c5cb81b068bdac",
+        "type": "message",
+        "text": "hi malik. short answer: not available today. working hours follow the campaign's own timezone, not the lead's. there's no per-lead setting right now and i can't give you a date for it. what works as a workaround: split your leads by region into separate campaigns (US, UK, Singapore) and set each campaign's timezone to match, with the usual 9 to 17 window. same sequence, just duplicated.",
+        "user": "U03D9BD474",
+        "ts": "1780748207.725079",
+        "team": "T0LARK001",
+        "thread_ts": "1780568403.346927",
+        "parent_user_id": "U0483039D2",
+        "user_profile": {
+            "avatar_hash": "39a3ad9f376b",
+            "image_72": "https://avatars.larkline.example/U03D9BD474_72.png",
+            "first_name": "Kabir",
+            "real_name": "Kabir Sethi",
+            "display_name": "Kabir",
+            "team": "T0LARK001",
+            "name": "kabir",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "f8613c8784673ebadb88f4fbeb49dcf3",
+        "type": "message",
+        "text": "adding that duplicating a campaign keeps the steps so it's not much work. i'll log this under feature requests with your name on it",
+        "user": "U072C6BBE6",
+        "ts": "1780751818.624686",
+        "team": "T0LARK001",
+        "thread_ts": "1780568403.346927",
+        "parent_user_id": "U0483039D2",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "e7e8aee0c5c1cf668f10bc666cf0b900",
+        "type": "message",
+        "text": "That makes sense, thank you both. We will split the list by region this week. Appreciate the clear answer.",
+        "user": "U0483039D2",
+        "ts": "1780777058.642171",
+        "team": "T0LARK001",
+        "thread_ts": "1780568403.346927",
+        "parent_user_id": "U0483039D2",
+        "user_profile": {
+            "avatar_hash": "048567d5afd8",
+            "image_72": "https://avatars.larkline.example/U0483039D2_72.png",
+            "first_name": "Malik",
+            "real_name": "Malik Lindgren",
+            "display_name": "malik",
+            "team": "T0LARK001",
+            "name": "malik",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

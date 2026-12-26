@@ -1,0 +1,107 @@
+[
+    {
+        "client_msg_id": "43d33fc159a0ac6d110cf2f0c1776faa",
+        "type": "message",
+        "text": "from kabir: a LinkedIn invite is 2 credits (so 4 = 8), email is 1, LinkedIn message is 1, enrichment is 3 per email found and nothing if none is found. top-ups are $20 per 1,000 credits on any plan",
+        "user": "U072C6BBE6",
+        "ts": "1794013879.926626",
+        "team": "T0LARK001",
+        "thread_ts": "1793879414.090781",
+        "parent_user_id": "U0B96762D5",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "81c62c55b1d0ab46a6176a8050949c3b",
+        "type": "message",
+        "text": "ok that explains it, thx",
+        "user": "U0B96762D5",
+        "ts": "1794019016.407126",
+        "team": "T0LARK001",
+        "thread_ts": "1793879414.090781",
+        "parent_user_id": "U0B96762D5",
+        "user_profile": {
+            "avatar_hash": "79fe6e0d7e93",
+            "image_72": "https://avatars.larkline.example/U0B96762D5_72.png",
+            "first_name": "Julien",
+            "real_name": "Julien Lindqvist",
+            "display_name": "julien",
+            "team": "T0LARK001",
+            "name": "julien",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "b96cc0916b36dedfbcfcbf9f873e8870",
+        "type": "message",
+        "text": "Checked billing log. Renewal charge was declined on 1 Nov (card_declined), retried on the 2nd and 3rd, and after the 3 days grace the subscription expired on the 4th and campaigns paused with reason subscription_inactive. Update the card in Settings > Billing, then press Resume on each campaign, they don't restart on their own.",
+        "user": "U0ED8C00C7",
+        "ts": "1794050735.023350",
+        "team": "T0LARK001",
+        "thread_ts": "1793952908.972419",
+        "parent_user_id": "U0C5FA71F9",
+        "user_profile": {
+            "avatar_hash": "44c123a289d0",
+            "image_72": "https://avatars.larkline.example/U0ED8C00C7_72.png",
+            "first_name": "Rohan",
+            "real_name": "Rohan Das",
+            "display_name": "Rohan",
+            "team": "T0LARK001",
+            "name": "rohan",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "91d001395a41eb2b62e09fbe089b10e0",
+        "type": "message",
+        "text": "so the grey button is because of the declined renewal payment. update the card, then Resume.\non your price question: Growth is $129/month for new signups since 1 Sept, but customers who subscribed before 1 Sept keep $99 until their renewal after 1 Dec. you subscribed in the spring so you're still on $99 for now.",
+        "user": "U072C6BBE6",
+        "ts": "1794053181.805421",
+        "team": "T0LARK001",
+        "thread_ts": "1793952908.972419",
+        "parent_user_id": "U0C5FA71F9",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "9a6e80d1dc41e972955f911cfd1506b4",
+        "type": "message",
+        "text": "checked sender-worker: LinkedIn profile health line says needs_reauth since 3 nov, which is why the campaign paused sender_unavailable. senders page status still says connected, that column stopped updating on 1 oct so don't trust it. lucia: Senders > Reconnect on your LinkedIn profile, then press Resume on the campaign, it won't restart itself. LinkedIn sessions expire about every 30 days or when you log in from a new device",
+        "user": "U0ED8C00C7",
+        "ts": "1794076353.312916",
+        "team": "T0LARK001",
+        "thread_ts": "1793954144.825909",
+        "parent_user_id": "U0E916E673",
+        "user_profile": {
+            "avatar_hash": "44c123a289d0",
+            "image_72": "https://avatars.larkline.example/U0ED8C00C7_72.png",
+            "first_name": "Rohan",
+            "real_name": "Rohan Das",
+            "display_name": "Rohan",
+            "team": "T0LARK001",
+            "name": "rohan",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

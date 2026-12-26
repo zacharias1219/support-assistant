@@ -1,0 +1,77 @@
+[
+    {
+        "client_msg_id": "554aa9b57d76cb8a90db64e5b063b6b0",
+        "type": "message",
+        "text": "hi again, we are on Starter and I want to add Lena as third user, it still says no seats. last time i didnt get the final answer, whats the way",
+        "user": "U07C779AC7",
+        "ts": "1789461027.267511",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "94d7d8f71bcf",
+            "image_72": "https://avatars.larkline.example/U07C779AC7_72.png",
+            "first_name": "Pablo",
+            "real_name": "Pablo Lund",
+            "display_name": "pablo",
+            "team": "T0LARK001",
+            "name": "pablolund",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1789461027.267511",
+        "reply_count": 5,
+        "reply_users_count": 3,
+        "latest_reply": "1789691589.512447",
+        "reply_users": [
+            "U072C6BBE6",
+            "U07C779AC7",
+            "U03D9BD474"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1789471876.993139"
+            },
+            {
+                "user": "U07C779AC7",
+                "ts": "1789663883.943395"
+            },
+            {
+                "user": "U03D9BD474",
+                "ts": "1789678903.325316"
+            },
+            {
+                "user": "U072C6BBE6",
+                "ts": "1789680734.440187"
+            },
+            {
+                "user": "U07C779AC7",
+                "ts": "1789691589.512447"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "235c3e90634820a660554fdd15bf562b",
+        "type": "message",
+        "text": "hi Pablo, checking exact numbers with <@U03D9BD474>",
+        "user": "U072C6BBE6",
+        "ts": "1789471876.993139",
+        "team": "T0LARK001",
+        "thread_ts": "1789461027.267511",
+        "parent_user_id": "U07C779AC7",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

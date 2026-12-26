@@ -1,0 +1,69 @@
+[
+    {
+        "client_msg_id": "f677ed6699c375b45ff5a3487a59c592",
+        "type": "message",
+        "text": "Good afternoon team,\n\nWe have connected the CRM webhook to our internal system and noticed two issues with the payloads. First, for leads that came in through LinkedIn only (no email), the lead.email field arrives empty even though we do have an email on file for some of them. Second, we received campaign_ended twice for the 'Spring Outbound' campaign, about 40 seconds apart. Could you take a look when you have a moment? I can paste the raw payloads if that helps. Thanks in advance.",
+        "user": "U0BF76A440",
+        "ts": "1786109436.439665",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "2fb5c3941312",
+            "image_72": "https://avatars.larkline.example/U0BF76A440_72.png",
+            "first_name": "Daniel",
+            "real_name": "Daniel Nakamura",
+            "display_name": "daniel",
+            "team": "T0LARK001",
+            "name": "danielnakamura",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1786109436.439665",
+        "reply_count": 3,
+        "reply_users_count": 3,
+        "latest_reply": "1786320678.283503",
+        "reply_users": [
+            "U072C6BBE6",
+            "U0ED8C00C7",
+            "U0BF76A440"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1786134638.114606"
+            },
+            {
+                "user": "U0ED8C00C7",
+                "ts": "1786284661.100495"
+            },
+            {
+                "user": "U0BF76A440",
+                "ts": "1786320678.283503"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "490a61c662de2f81672e7c9c3ab14407",
+        "type": "message",
+        "text": "hi daniel, thanks for the clear report. both look like real bugs, i can see the duplicate campaign_ended in the delivery log. <@U0ED8C00C7>",
+        "user": "U072C6BBE6",
+        "ts": "1786134638.114606",
+        "team": "T0LARK001",
+        "thread_ts": "1786109436.439665",
+        "parent_user_id": "U0BF76A440",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

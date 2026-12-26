@@ -1,0 +1,44 @@
+[
+    {
+        "client_msg_id": "b660b9231af48ed877c740baaded00c2",
+        "type": "message",
+        "text": "Order: 1) connect a sender (Senders), 2) import leads by CSV, 3) create the campaign, 4) add the sequence steps, 5) set working hours and the daily limit, 6) Launch. The Getting started page has the same list.",
+        "user": "U03D9BD474",
+        "ts": "1790916677.605231",
+        "team": "T0LARK001",
+        "thread_ts": "1790766606.831860",
+        "parent_user_id": "U04E88FEF3",
+        "user_profile": {
+            "avatar_hash": "39a3ad9f376b",
+            "image_72": "https://avatars.larkline.example/U03D9BD474_72.png",
+            "first_name": "Kabir",
+            "real_name": "Kabir Sethi",
+            "display_name": "Kabir",
+            "team": "T0LARK001",
+            "name": "kabir",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "c28c5108ae2a9912c0703c9f1b69500a",
+        "type": "message",
+        "text": "perfect, thank you both",
+        "user": "U04E88FEF3",
+        "ts": "1790922385.156286",
+        "team": "T0LARK001",
+        "thread_ts": "1790766606.831860",
+        "parent_user_id": "U04E88FEF3",
+        "user_profile": {
+            "avatar_hash": "08558ee65b2d",
+            "image_72": "https://avatars.larkline.example/U04E88FEF3_72.png",
+            "first_name": "Sofia",
+            "real_name": "Sofia Dubois",
+            "display_name": "sofia",
+            "team": "T0LARK001",
+            "name": "sofiadubois",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

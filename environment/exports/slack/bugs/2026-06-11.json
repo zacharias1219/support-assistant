@@ -1,0 +1,44 @@
+[
+    {
+        "client_msg_id": "14b1d3c9970c40265191a0f78bd360d5",
+        "type": "message",
+        "text": "analytics counts every reply message instead of distinct replying leads. leads who answered twice get counted twice. fix queued for the next release, numbers will recompute after",
+        "user": "U0ED8C00C7",
+        "ts": "1781208969.359581",
+        "team": "T0LARK001",
+        "thread_ts": "1781090421.332969",
+        "parent_user_id": "U0998D6181",
+        "user_profile": {
+            "avatar_hash": "44c123a289d0",
+            "image_72": "https://avatars.larkline.example/U0ED8C00C7_72.png",
+            "first_name": "Rohan",
+            "real_name": "Rohan Das",
+            "display_name": "Rohan",
+            "team": "T0LARK001",
+            "name": "rohan",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "40606785ff2da4540cf5e4aa67346112",
+        "type": "message",
+        "text": "so the real number is under 100%, it's just counting wrong for now. sorry about the confusion pablo",
+        "user": "U072C6BBE6",
+        "ts": "1781211373.601858",
+        "team": "T0LARK001",
+        "thread_ts": "1781090421.332969",
+        "parent_user_id": "U0998D6181",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

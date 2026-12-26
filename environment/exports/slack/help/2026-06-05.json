@@ -1,0 +1,85 @@
+[
+    {
+        "client_msg_id": "88562b5d5ba0fee4725cad6d4c55cead",
+        "type": "message",
+        "text": "where is the hubspot integration i cant find it anywhere in settings, we pay for this and sales guy told me crm sync is there. wasted 40 min already",
+        "user": "U08BD49EE2",
+        "ts": "1780647338.928739",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "ea94e6450c85",
+            "image_72": "https://avatars.larkline.example/U08BD49EE2_72.png",
+            "first_name": "Bruno",
+            "real_name": "Bruno Castillo",
+            "display_name": "bruno",
+            "team": "T0LARK001",
+            "name": "brunocastillo",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1780647338.928739",
+        "reply_count": 2,
+        "reply_users_count": 2,
+        "latest_reply": "1780655808.988977",
+        "reply_users": [
+            "U072C6BBE6",
+            "U08BD49EE2"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1780650356.532479"
+            },
+            {
+                "user": "U08BD49EE2",
+                "ts": "1780655808.988977"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "d8ff0c6e517de409d1139f333bbf6479",
+        "type": "message",
+        "text": "sorry about the lost time Bruno. native HubSpot sync is only on Growth and Agency, and your workspace is on Starter so the option is not shown. you can still get leads/replies into HubSpot with Zapier, that works on every plan (trigger on reply, action create/update contact in HubSpot). or upgrade to Growth, upgrades apply right away and you pay only the prorated difference.",
+        "user": "U072C6BBE6",
+        "ts": "1780650356.532479",
+        "team": "T0LARK001",
+        "thread_ts": "1780647338.928739",
+        "parent_user_id": "U08BD49EE2",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "e81d829cbd52863a39d5eb1dd9537fda",
+        "type": "message",
+        "text": "ok zapier is fine for now. will try it",
+        "user": "U08BD49EE2",
+        "ts": "1780655808.988977",
+        "team": "T0LARK001",
+        "thread_ts": "1780647338.928739",
+        "parent_user_id": "U08BD49EE2",
+        "user_profile": {
+            "avatar_hash": "ea94e6450c85",
+            "image_72": "https://avatars.larkline.example/U08BD49EE2_72.png",
+            "first_name": "Bruno",
+            "real_name": "Bruno Castillo",
+            "display_name": "bruno",
+            "team": "T0LARK001",
+            "name": "brunocastillo",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

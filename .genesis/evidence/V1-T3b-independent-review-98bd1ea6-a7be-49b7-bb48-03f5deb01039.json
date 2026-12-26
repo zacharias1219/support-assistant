@@ -1,0 +1,13 @@
+{
+  "task": "V1-T3b",
+  "gate": "independent-review",
+  "kind": "review",
+  "attempt": "98bd1ea6-a7be-49b7-bb48-03f5deb01039",
+  "human": "Richard",
+  "reason": "Chose 'Approve task 3' on the decision card in the project thread, 2026-12-23",
+  "observed_at": "2026-12-23T12:31:49.387Z",
+  "source_hash": "9881715a5c6b06dce47b407a86ac5df6de8288bc07d374f90b57d2fe991f25a1",
+  "config_hash": "74028a09fc25dd1ced04ad7a9403546b095f2350a517d199db5a5dae1584e83b",
+  "reviewed_proofs": "26c1919aa6dc1166fe872ffc7544e14d7478bdcb6653a62daf7ffb3f47920544",
+  "hash": "af976cba2c44377ecfee50969fe7f2740ccf34b0b6d69b52ce0ad2f123a19657"
+}

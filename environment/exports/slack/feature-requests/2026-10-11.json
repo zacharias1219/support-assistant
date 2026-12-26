@@ -1,0 +1,47 @@
+[
+    {
+        "client_msg_id": "2fb0b8e3d73773805ebbfaad4ed7fe4a",
+        "type": "message",
+        "text": "Feature request: Salesforce sync. we live in Salesforce and exporting csvs is painful",
+        "user": "U026111C19",
+        "ts": "1791728419.201887",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "8e3138d14607",
+            "image_72": "https://avatars.larkline.example/U026111C19_72.png",
+            "first_name": "Lucia",
+            "real_name": "Lucia Weber",
+            "display_name": "lucia",
+            "team": "T0LARK001",
+            "name": "luciaweber",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1791728419.201887",
+        "reply_count": 3,
+        "reply_users_count": 2,
+        "latest_reply": "1791946893.367624",
+        "reply_users": [
+            "U026111C19",
+            "U072C6BBE6"
+        ],
+        "replies": [
+            {
+                "user": "U026111C19",
+                "ts": "1791896430.669555"
+            },
+            {
+                "user": "U072C6BBE6",
+                "ts": "1791932438.113003"
+            },
+            {
+                "user": "U026111C19",
+                "ts": "1791946893.367624"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    }
+]

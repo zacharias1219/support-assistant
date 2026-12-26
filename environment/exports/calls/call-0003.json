@@ -1,0 +1,126 @@
+{
+  "id": "call-0003",
+  "title": "Larkline <> Harrow Digital: campaigns stopped",
+  "date": "2026-06-26T11:30:38Z",
+  "duration_min": 12,
+  "participants": [
+    {
+      "name": "Meera Joshi",
+      "email": "meera@larkline.example"
+    },
+    {
+      "name": "Beatriz Lindgren",
+      "email": "beatriz.lindgren@harrowdigital.example"
+    },
+    {
+      "name": "Rohan Das",
+      "email": "rohan@larkline.example"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Meera Joshi",
+      "text": "Hi Beatriz, hello. Can you hear me?"
+    },
+    {
+      "speaker": "Beatriz Lindgren",
+      "text": "Hello Meera yes, I hear. Thank you for the call. Sorry my English is not perfect"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "no, it's fine, you're doing great. So, your message said all your campaigns are stopped. Tell me what you see."
+    },
+    {
+      "speaker": "Beatriz Lindgren",
+      "text": "Yes. Yesterday morning I open the app and all campaigns, they are paused. All of them, five campaigns. I did not press pause. Nobody in my team pressed, I ask them"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "okay. Um, quick question before I look anything. When you open one campaign, is there a text near the status saying why it's paused? Like a reason?"
+    },
+    {
+      "speaker": "Beatriz Lindgren",
+      "text": "Hm. Wait. I open one now. Yes there is small grey text, it says... out of credits? \"out_of_credits\", with underscores"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "ah okay, that already tells us a lot. And do you know how many credits you had left, roughly? In the top right there should be the balance."
+    },
+    {
+      "speaker": "Beatriz Lindgren",
+      "text": "Top right is zero. It says 0 credits"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "okay. so that fits. But I'd like Rohan to check the billing log so we know exactly when it went to zero, because you said it was all at once. Rohan, can you join?"
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "Hey. Here. Give me a sec, pulling up the Harrow Digital billing log."
+    },
+    {
+      "speaker": "Beatriz Lindgren",
+      "text": "Hello Rohan"
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "Hi. Okay. Growth plan, 5,000 credits per month. Renewal is on the 14th, so next renewal is in about two weeks. Log shows balance hit 0 on the 24th at 16:42 UTC. Last debit was an email send batch. All running campaigns got paused by the system right after, reason out_of_credits."
+    },
+    {
+      "speaker": "Beatriz Lindgren",
+      "text": "But 5000 credits finish in 10 days?? We send more this month, yes, but I did not think so much"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "a quick way to see it, one email is 1 credit, a LinkedIn invite is 2, and enrichment is 3 credits for each email found. So with five campaigns and a few hundred a day it goes quick."
+    },
+    {
+      "speaker": "Beatriz Lindgren",
+      "text": "Ah. Ok. I understand. And what I do now? Wait until 14th?"
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "Two ways. Wait for renewal, the balance resets to the plan amount, unused ones don't roll over but you've used all so no loss. Or top up, $20 per 1,000 credits, any time, in Billing."
+    },
+    {
+      "speaker": "Beatriz Lindgren",
+      "text": "I top up now. 2000 credits maybe"
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "That's fine, $40. One thing, and people miss this. After credits come back the campaigns do not start by themselves. You have to press Resume on each campaign."
+    },
+    {
+      "speaker": "Beatriz Lindgren",
+      "text": "Each one? Five times?"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "yes, each one. It's a safety thing, so nothing sends by surprise."
+    },
+    {
+      "speaker": "Beatriz Lindgren",
+      "text": "ok ok. I do it today. Thank you. If I have problem I can call you? My phone is +44 7700 900318"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "email is best, we're on help@larkline.example, but I'll note the number."
+    },
+    {
+      "speaker": "Beatriz Lindgren",
+      "text": "Good. I top up and I press Resume, five times. Thank you Rohan, thank you Meera"
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "np. ping if the resume doesn't stick."
+    }
+  ],
+  "summary": {
+    "overview": "All five of Beatriz's campaigns were paused with reason out_of_credits after her balance reached zero on the 24th. Rohan confirmed from the billing log. She will top up and press Resume on each campaign.",
+    "action_items": [
+      "Beatriz: Top up credits in Billing ($20 per 1,000)",
+      "Beatriz: Press Resume on each of the 5 campaigns",
+      "Meera: Note her phone number on the ticket"
+    ]
+  }
+}

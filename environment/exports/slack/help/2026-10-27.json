@@ -1,0 +1,44 @@
+[
+    {
+        "client_msg_id": "91baa6bd02fad2ce16150d20ca160515",
+        "type": "message",
+        "text": "talked it through and i can't approve a refund for this one. cancel in Settings > Billing > Cancel plan so it doesn't renew again, the plan stays active until the period ends.",
+        "user": "U010FE57FF",
+        "ts": "1793114820.071018",
+        "team": "T0LARK001",
+        "thread_ts": "1792754735.813435",
+        "parent_user_id": "U059A5118D",
+        "user_profile": {
+            "avatar_hash": "304795ab3d46",
+            "image_72": "https://avatars.larkline.example/U010FE57FF_72.png",
+            "first_name": "Tara",
+            "real_name": "Tara Lindqvist",
+            "display_name": "Tara",
+            "team": "T0LARK001",
+            "name": "tara",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "527caae8bcda95cde68c5ee5e324fe88",
+        "type": "message",
+        "text": "ok. disappointing",
+        "user": "U059A5118D",
+        "ts": "1793126836.165961",
+        "team": "T0LARK001",
+        "thread_ts": "1792754735.813435",
+        "parent_user_id": "U059A5118D",
+        "user_profile": {
+            "avatar_hash": "23226060ecfa",
+            "image_72": "https://avatars.larkline.example/U059A5118D_72.png",
+            "first_name": "Bruno",
+            "real_name": "Bruno Adeyemi",
+            "display_name": "bruno",
+            "team": "T0LARK001",
+            "name": "bruno",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

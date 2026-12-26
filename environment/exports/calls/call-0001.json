@@ -1,0 +1,142 @@
+{
+  "id": "call-0001",
+  "title": "Larkline <> Granite Recruiting: refund + CSV",
+  "date": "2026-06-01T09:35:30Z",
+  "duration_min": 11,
+  "participants": [
+    {
+      "name": "Meera Joshi",
+      "email": "meera@larkline.example"
+    },
+    {
+      "name": "Bruno Adeyemi",
+      "email": "bruno@graniterecruiting.example"
+    },
+    {
+      "name": "Tara Lindqvist",
+      "email": "tara@larkline.example"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Meera Joshi",
+      "text": "Hi Bruno, can you hear me okay? I'm Meera, I do support here."
+    },
+    {
+      "speaker": "Bruno Adeyemi",
+      "text": "yeah yeah I hear you. hi. sorry I'm in the car park, give me a sec, I'll find a quieter spot"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "no rush. take your time, I've got the ticket open anyway."
+    },
+    {
+      "speaker": "Bruno Adeyemi",
+      "text": "ok. so two things really. first I want my money back, I signed up like 4 days ago and it just isn't what I thought it was. and second the CSV thing, I can't even upload my list so I couldn't try properly"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "okay. let me start with the refund because that one isn't mine to decide. the person who approves refunds is Tara, our ops lead, she's joining us in a minute. is that okay?"
+    },
+    {
+      "speaker": "Bruno Adeyemi",
+      "text": "sure sure. I did the monthly one, not annual"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "right, that matters. Tara, you there?"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "Hey, yes, I'm here. Hi Bruno. I've got your billing page up. So you were charged on the 28th, that's the first monthly charge, correct?"
+    },
+    {
+      "speaker": "Bruno Adeyemi",
+      "text": "yes 28th May"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "Okay. Here's how it works. The first monthly charge can be refunded if it's within 7 days and fewer than 100 credits have been used. You're inside the 7 days. What I need to check is the credits."
+    },
+    {
+      "speaker": "Bruno Adeyemi",
+      "text": "I mean I barely used it"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "Let me look. Um... your workspace shows 112 credits used since you started the plan. Mostly emails, and there's a chunk of enrichment in there, 18 emails found at 3 credits each."
+    },
+    {
+      "speaker": "Bruno Adeyemi",
+      "text": "112?? that's nothing though. I sent like one little test batch"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "I know it feels small. But the cutoff is under 100, and 112 is over it. So I can't approve this as a standard refund, I'm sorry. And Meera, just to be clear, support can't promise these anyway, only I approve."
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "yeah, I haven't promised anything Bruno, that's why I looped her in."
+    },
+    {
+      "speaker": "Bruno Adeyemi",
+      "text": "so that's a no? because of 12 credits. come on"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "On the policy, yes. I'm not going to say I'll make an exception just to get you off the call, because I'd rather be straight with you. What I can do is cancel the plan so it doesn't renew, and it stays active until the period ends, so you can still use what's left."
+    },
+    {
+      "speaker": "Bruno Adeyemi",
+      "text": "that's not really what I wanted. I'm out like a hundred bucks, it hurts. my number is +1-555-0143 if you want to call me after, I'm not happy honestly"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "I understand, and I'll note the call request on the ticket. For a refund though, if it had been under 100 it would've been a refund within 5 to 10 business days after I approve. Over it, I can't."
+    },
+    {
+      "speaker": "Bruno Adeyemi",
+      "text": "ok. fine. let me do the CSV thing at least. should I just ask Meera about that?"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "yeah, go ahead. what happens when you upload?"
+    },
+    {
+      "speaker": "Bruno Adeyemi",
+      "text": "it says the file couldn't be read or something. I exported from Excel, I picked, um, Unicode Text because it looked the most normal"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "ah, that's it. Excel's \"Unicode Text\" saves as UTF-16, and we only read UTF-8. In Excel choose Save As, and pick \"CSV UTF-8 (Comma delimited)\". That one works."
+    },
+    {
+      "speaker": "Bruno Adeyemi",
+      "text": "oh. ok. that's easy at least. thanks"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "and keep it under 10,000 rows and 5 MB. you need an email or linkedin_url column in there too."
+    },
+    {
+      "speaker": "Bruno Adeyemi",
+      "text": "yeah I have email. ok. so I try it again then decide. honestly I might just cancel"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "that's your call. if you cancel it's Settings, Billing, Cancel plan, and it just runs to the end of the period."
+    },
+    {
+      "speaker": "Bruno Adeyemi",
+      "text": "ok. bye then"
+    }
+  ],
+  "summary": {
+    "overview": "Bruno asked for a refund of his first monthly charge made 4 days earlier. Tara found 112 credits used, over the under-100 limit, so it is not refundable under policy. Meera solved the CSV problem (UTF-16 export from Excel). Bruno left unhappy and may cancel.",
+    "action_items": [
+      "Tara: Note Bruno's request to be phoned back on the ticket",
+      "Bruno: Re-export CSV as Excel 'CSV UTF-8' and retry the import",
+      "Bruno: Decide whether to cancel in Settings > Billing > Cancel plan"
+    ]
+  }
+}

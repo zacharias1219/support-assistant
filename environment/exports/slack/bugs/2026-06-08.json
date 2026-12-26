@@ -1,0 +1,119 @@
+[
+    {
+        "client_msg_id": "3d45d28b59ff5f9351cbd6cc28a93253",
+        "type": "message",
+        "text": "Hello, i try import csv and it say email column missing. but column is there, first one named email. i save from excel as CSV UTF-8 like in docs. what is wrong?",
+        "user": "U077655D73",
+        "ts": "1780910118.523915",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "abfbf65c2d98",
+            "image_72": "https://avatars.larkline.example/U077655D73_72.png",
+            "first_name": "Naledi",
+            "real_name": "Naledi Pillai",
+            "display_name": "naledi",
+            "team": "T0LARK001",
+            "name": "naledipillai",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1780910118.523915",
+        "reply_count": 5,
+        "reply_users_count": 3,
+        "latest_reply": "1781051247.289518",
+        "reply_users": [
+            "U072C6BBE6",
+            "U077655D73",
+            "U0ED8C00C7"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1780921551.056882"
+            },
+            {
+                "user": "U077655D73",
+                "ts": "1780923962.255747"
+            },
+            {
+                "user": "U072C6BBE6",
+                "ts": "1780931197.832244"
+            },
+            {
+                "user": "U0ED8C00C7",
+                "ts": "1781033213.258994"
+            },
+            {
+                "user": "U077655D73",
+                "ts": "1781051247.289518"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "e8d19e37829b697f268b7b522a82f2df",
+        "type": "message",
+        "text": "hi naledi. can you share the file (just 3 rows with fake data is fine) or the first line of it? i'll try it here",
+        "user": "U072C6BBE6",
+        "ts": "1780921551.056882",
+        "team": "T0LARK001",
+        "thread_ts": "1780910118.523915",
+        "parent_user_id": "U077655D73",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "b942ebb54d6a3464ce232ee1521f2ed2",
+        "type": "message",
+        "text": "ok i send. first line is: email,first_name,company",
+        "user": "U077655D73",
+        "ts": "1780923962.255747",
+        "team": "T0LARK001",
+        "thread_ts": "1780910118.523915",
+        "parent_user_id": "U077655D73",
+        "user_profile": {
+            "avatar_hash": "abfbf65c2d98",
+            "image_72": "https://avatars.larkline.example/U077655D73_72.png",
+            "first_name": "Naledi",
+            "real_name": "Naledi Pillai",
+            "display_name": "naledi",
+            "team": "T0LARK001",
+            "name": "naledipillai",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "87add5e0c9d83f8dd49e59af434fb2ee",
+        "type": "message",
+        "text": "reproduced it. excel adds a hidden BOM character at the start of the file and our importer reads the first header as '\\ufeffemail' so it doesn't match. thats a bug on our side. <@U0ED8C00C7> can you take it. naledi workaround for now: put another column first (for example first_name) and email second",
+        "user": "U072C6BBE6",
+        "ts": "1780931197.832244",
+        "team": "T0LARK001",
+        "thread_ts": "1780910118.523915",
+        "parent_user_id": "U077655D73",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

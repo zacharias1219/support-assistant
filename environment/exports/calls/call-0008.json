@@ -1,0 +1,114 @@
+{
+  "id": "call-0008",
+  "title": "Larkline <> Tallow Studio: DPA request",
+  "date": "2026-07-07T15:00:45Z",
+  "duration_min": 8,
+  "participants": [
+    {
+      "name": "Meera Joshi",
+      "email": "meera@larkline.example"
+    },
+    {
+      "name": "Tara Lindqvist",
+      "email": "tara@larkline.example"
+    },
+    {
+      "name": "Theo Pillai",
+      "email": "theo.pillai@tallowstudio.example"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Meera Joshi",
+      "text": "hi Theo, thanks for making time. I've got Tara on from our side"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "hello"
+    },
+    {
+      "speaker": "Theo Pillai",
+      "text": "Good afternoon both, and thank you very much for taking the time, I know you must be busy. I'll try to be brief but I want to explain properly. We are a studio of about forty people, and our procurement team has told us that before we can sign anything with a new software vendor we need a signed Data Processing Agreement on file, and ideally a completed security questionnaire, and they would like both before the end of next week"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "ok that makes sense. Tara handles contracts side so I'll hand it to her"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "hi Theo. we do have a DPA, it's available on request. I can send it to you"
+    },
+    {
+      "speaker": "Theo Pillai",
+      "text": "Excellent."
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "do you have your own template or do you want ours"
+    },
+    {
+      "speaker": "Theo Pillai",
+      "text": "Ours would normally be preferred, but procurement said theirs is fine to look at if yours is standard"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "ours is the standard one. send me yours too and I'll compare"
+    },
+    {
+      "speaker": "Theo Pillai",
+      "text": "Will do."
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "and the questionnaire, do you have it as a doc or a link"
+    },
+    {
+      "speaker": "Theo Pillai",
+      "text": "It's a spreadsheet, about sixty questions. Mostly about hosting, subprocessors, retention"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "ok. I'm not going to answer those on the call, I'd rather it go through Tara properly"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "yes send it to help@larkline.example with DPA in the subject and I'll pick it up. I'll send you our DPA from my side"
+    },
+    {
+      "speaker": "Theo Pillai",
+      "text": "When roughly?"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "I'll try to get it to you soon, I don't want to give you a day and miss it"
+    },
+    {
+      "speaker": "Theo Pillai",
+      "text": "Understood. Our deadline is the end of next week, to be clear"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "noted"
+    },
+    {
+      "speaker": "Theo Pillai",
+      "text": "Thanks."
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "anything else Theo?"
+    },
+    {
+      "speaker": "Theo Pillai",
+      "text": "No. Thank you both, very helpful."
+    }
+  ],
+  "summary": {
+    "overview": "Theo asked for a DPA and security questionnaire for procurement. Tara confirmed the DPA is available on request and will send it, but gave no firm date; the questionnaire is to be emailed in. Nothing has been delivered yet.",
+    "action_items": [
+      "Tara: send the DPA to Theo",
+      "Customer: email own DPA template and the questionnaire to help@larkline.example",
+      "Customer: needs documents by end of next week"
+    ]
+  }
+}

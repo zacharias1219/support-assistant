@@ -1,0 +1,65 @@
+[
+    {
+        "type": "message",
+        "text": "Pricing update: Growth is now $129/month for new subscriptions. If you subscribed to Growth before today you keep $99 until your first renewal after 1 Dec. Details on the Plans and credits page.",
+        "user": "U072C6BBE6",
+        "ts": "1788253200.240380",
+        "team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "1f435b2566e460b46f8d54e10b4ddba1",
+        "type": "message",
+        "text": "hi im new, just made my account today. how do i actually send my first campaign, i click around and i cant figure out the order",
+        "user": "U06AF07B27",
+        "ts": "1788258635.749234",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "fb79603ac12f",
+            "image_72": "https://avatars.larkline.example/U06AF07B27_72.png",
+            "first_name": "Luca",
+            "real_name": "Luca Szabo",
+            "display_name": "luca",
+            "team": "T0LARK001",
+            "name": "lucaszabo",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1788258635.749234",
+        "reply_count": 3,
+        "reply_users_count": 2,
+        "latest_reply": "1788433937.152366",
+        "reply_users": [
+            "U06AF07B27",
+            "U072C6BBE6"
+        ],
+        "replies": [
+            {
+                "user": "U06AF07B27",
+                "ts": "1788408680.501695"
+            },
+            {
+                "user": "U072C6BBE6",
+                "ts": "1788426737.844192"
+            },
+            {
+                "user": "U06AF07B27",
+                "ts": "1788433937.152366"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    }
+]

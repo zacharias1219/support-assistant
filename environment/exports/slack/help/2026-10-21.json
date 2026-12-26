@@ -1,0 +1,101 @@
+[
+    {
+        "client_msg_id": "64720ff713c55be96442a1ed15699c5f",
+        "type": "message",
+        "text": "ok did it. works",
+        "user": "U0B162C4C9",
+        "ts": "1792543318.598243",
+        "team": "T0LARK001",
+        "thread_ts": "1792405257.736568",
+        "parent_user_id": "U0B162C4C9",
+        "user_profile": {
+            "avatar_hash": "3981c1d41823",
+            "image_72": "https://avatars.larkline.example/U0B162C4C9_72.png",
+            "first_name": "Rhea",
+            "real_name": "Rhea Kowalski",
+            "display_name": "rhea",
+            "team": "T0LARK001",
+            "name": "rhea",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "e6c19e379ab8b4221d39b9023bc7daf5",
+        "type": "message",
+        "text": "done, Larch Foods is under your agency bill now",
+        "user": "U010FE57FF",
+        "ts": "1792552098.725730",
+        "team": "T0LARK001",
+        "thread_ts": "1792402801.425632",
+        "parent_user_id": "U0587C3890",
+        "user_profile": {
+            "avatar_hash": "304795ab3d46",
+            "image_72": "https://avatars.larkline.example/U010FE57FF_72.png",
+            "first_name": "Tara",
+            "real_name": "Tara Lindqvist",
+            "display_name": "Tara",
+            "team": "T0LARK001",
+            "name": "tara",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "4072ab67632015914b00a6aff5c3d901",
+        "type": "message",
+        "text": "Hello, I try connect my mailbox with SMTP and is red box on top say Authentication failed. I put right password 3 times. mailbox is Microsoft 365. what is wrong?",
+        "user": "U019FAA350",
+        "ts": "1792583452.207527",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "3ceba668369a",
+            "image_72": "https://avatars.larkline.example/U019FAA350_72.png",
+            "first_name": "Theo",
+            "real_name": "Theo Pillai",
+            "display_name": "theo",
+            "team": "T0LARK001",
+            "name": "theopillai",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1792583452.207527",
+        "reply_count": 1,
+        "reply_users_count": 1,
+        "latest_reply": "1792608657.654597",
+        "reply_users": [
+            "U072C6BBE6"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1792608657.654597"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "cd08863b871f700108f1d0615639be7f",
+        "type": "message",
+        "text": "hi theo. for Microsoft 365 (and Google Workspace) you don't need SMTP, use the OAuth button in Senders > Add and sign in with Microsoft, no password to type. SMTP only for other providers, and if the mailbox has 2-step verification you'd need an app password from the provider instead of the normal one. also IMAP has to be enabled or replies won't come to Inbox",
+        "user": "U072C6BBE6",
+        "ts": "1792608657.654597",
+        "team": "T0LARK001",
+        "thread_ts": "1792583452.207527",
+        "parent_user_id": "U019FAA350",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

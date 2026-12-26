@@ -1,0 +1,110 @@
+[
+    {
+        "client_msg_id": "ac7ec3f86ae18a3443683549386b4969",
+        "type": "message",
+        "text": "just signed up and im lost lol. where do i even start?? also i see 200 credits in the corner, is that all i get",
+        "user": "U00DB4C8D0",
+        "ts": "1781521536.658557",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "b7338a9c74db",
+            "image_72": "https://avatars.larkline.example/U00DB4C8D0_72.png",
+            "first_name": "Malik",
+            "real_name": "Malik Haddad",
+            "display_name": "malik",
+            "team": "T0LARK001",
+            "name": "malik",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1781521536.658557",
+        "reply_count": 3,
+        "reply_users_count": 2,
+        "latest_reply": "1781527447.676550",
+        "reply_users": [
+            "U072C6BBE6",
+            "U00DB4C8D0"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1781525777.383751"
+            },
+            {
+                "user": "U072C6BBE6",
+                "ts": "1781526686.976342"
+            },
+            {
+                "user": "U00DB4C8D0",
+                "ts": "1781527447.676550"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "5e2bd44727bb26e1e7397b8e5124af41",
+        "type": "message",
+        "text": "hey malik, welcome. order that works: 1) connect a sender (Senders > Add, Google or Microsoft button is easiest), 2) import leads with a CSV (needs an email or linkedin_url column, first_name is nice to have), 3) create the campaign and add your sequence steps, 4) set working hours and the daily limit, 5) hit Launch. the Getting started page in the app follows the same order.",
+        "user": "U072C6BBE6",
+        "ts": "1781525777.383751",
+        "team": "T0LARK001",
+        "thread_ts": "1781521536.658557",
+        "parent_user_id": "U00DB4C8D0",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "dd8c6f2f2a70adc15efe2841a26c653b",
+        "type": "message",
+        "text": "and yes 200 credits is the trial allowance, 1 credit per email sent so it goes quite far for a test run",
+        "user": "U072C6BBE6",
+        "ts": "1781526686.976342",
+        "team": "T0LARK001",
+        "thread_ts": "1781521536.658557",
+        "parent_user_id": "U00DB4C8D0",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "0e00a9749d6048237e6b90eb44cb862e",
+        "type": "message",
+        "text": "got it thx will try now",
+        "user": "U00DB4C8D0",
+        "ts": "1781527447.676550",
+        "team": "T0LARK001",
+        "thread_ts": "1781521536.658557",
+        "parent_user_id": "U00DB4C8D0",
+        "user_profile": {
+            "avatar_hash": "b7338a9c74db",
+            "image_72": "https://avatars.larkline.example/U00DB4C8D0_72.png",
+            "first_name": "Malik",
+            "real_name": "Malik Haddad",
+            "display_name": "malik",
+            "team": "T0LARK001",
+            "name": "malik",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

@@ -1,0 +1,32 @@
+{
+  "task": "V2-T4",
+  "gate": "findings",
+  "kind": "command",
+  "attempt": "93284676-dde7-41b1-82ac-62f2b0874bcc",
+  "command": "python -m pytest -q tests/test_findings.py",
+  "started_at": "2026-12-24T06:29:26.915Z",
+  "observed_at": "2026-12-24T06:29:30.921Z",
+  "exit_code": 0,
+  "signal": null,
+  "stdout": "...........                                                              [100%]\n11 passed in 0.66s\n",
+  "stderr": "",
+  "failure": null,
+  "receipt": null,
+  "revision": {
+    "commit": "53847f7d89047c4ea82fa4d11970988c8c6ee019504e3e9fe28fd3adf5bd9010",
+    "dirty": true
+  },
+  "source_hash": "9b64317687049c1d1d92c8ff91d771e84e287edc942cda667506bc80c055d001",
+  "before_hash": "9b64317687049c1d1d92c8ff91d771e84e287edc942cda667506bc80c055d001",
+  "config_hash": "1366af31a52356835959fc2783818e2fcefd72427d66e56c38f7489b63b440f9",
+  "environment": {
+    "node": "v22.24.0",
+    "platform": "linux",
+    "arch": "x64",
+    "verifier": "1adde5ccac938552d9c999ec62ea00f0277b3842bc4a48f005fb9424b6e6a40e",
+    "variables": {
+      "DATABASE_URL": "38b803e96f3b75e41b2c24c1eeb0ec14124707d6444698d4f891e25bf2e81dd3"
+    }
+  },
+  "hash": "9dcfa8c12890fe8d32d2a1e035dac2f6ae43c8081f94b1e222801920cb347999"
+}

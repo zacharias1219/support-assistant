@@ -1,0 +1,23 @@
+[
+    {
+        "client_msg_id": "03c9dfb25facbb59ff6b431a1e6a7e53",
+        "type": "message",
+        "text": "Real bug. Excel's UTF-8 CSV starts with a byte-order mark and the importer didn't strip it, so the first header was read as '\\ufeffemail' and didn't match. Workaround: put another column first (e.g. first_name before email) and re-import. Fix is shipped, a plain re-import of the original file should work now.",
+        "user": "U0ED8C00C7",
+        "ts": "1792014499.572513",
+        "team": "T0LARK001",
+        "thread_ts": "1791879919.089856",
+        "parent_user_id": "U025360589",
+        "user_profile": {
+            "avatar_hash": "44c123a289d0",
+            "image_72": "https://avatars.larkline.example/U0ED8C00C7_72.png",
+            "first_name": "Rohan",
+            "real_name": "Rohan Das",
+            "display_name": "Rohan",
+            "team": "T0LARK001",
+            "name": "rohan",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

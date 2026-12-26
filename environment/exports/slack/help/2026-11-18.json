@@ -1,0 +1,119 @@
+[
+    {
+        "client_msg_id": "3a303e87871d9b1afc6f883a7245d279",
+        "type": "message",
+        "text": "Thanks Meera. The summary says 188 skipped but I cannot see a reason, and many of them look like new people to me. I will check again tomorrow but I do not think they are duplicates",
+        "user": "U0238D29DE",
+        "ts": "1794960337.242210",
+        "team": "T0LARK001",
+        "thread_ts": "1794828325.046566",
+        "parent_user_id": "U0238D29DE",
+        "user_profile": {
+            "avatar_hash": "b2ebc2b4ff25",
+            "image_72": "https://avatars.larkline.example/U0238D29DE_72.png",
+            "first_name": "Marco",
+            "real_name": "Marco Marchetti",
+            "display_name": "marco",
+            "team": "T0LARK001",
+            "name": "marcomarchetti",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "bceae1b83a403bc03b9a4838ab83fe5e",
+        "type": "message",
+        "text": "Hi, I uploaded my lead list this morning, the page said uploaded and the campaign shows 0 leads. nothing happened. second thing: one of my senders says needs_reauth, what does that mean",
+        "user": "U07CA0FAA3",
+        "ts": "1794990644.189289",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "0fcb6fd7c6a6",
+            "image_72": "https://avatars.larkline.example/U07CA0FAA3_72.png",
+            "first_name": "Nadia",
+            "real_name": "Nadia Kaur",
+            "display_name": "nadia",
+            "team": "T0LARK001",
+            "name": "nadiakaur",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1794990644.189289",
+        "reply_count": 5,
+        "reply_users_count": 3,
+        "latest_reply": "1795324971.932732",
+        "reply_users": [
+            "U072C6BBE6",
+            "U07CA0FAA3",
+            "U0ED8C00C7"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1794999657.376347"
+            },
+            {
+                "user": "U07CA0FAA3",
+                "ts": "1795197685.641121"
+            },
+            {
+                "user": "U0ED8C00C7",
+                "ts": "1795286523.918278"
+            },
+            {
+                "user": "U072C6BBE6",
+                "ts": "1795288959.194797"
+            },
+            {
+                "user": "U07CA0FAA3",
+                "ts": "1795324971.932732"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "b4e7fa013fee99c214bc6e9de7d2661f",
+        "type": "message",
+        "text": "hi Nadia, a few questions: roughly how many rows is the file, and did it come from Excel? for needs_reauth it means the mailbox login expired, go to Senders and click Reconnect on it.",
+        "user": "U072C6BBE6",
+        "ts": "1794999657.376347",
+        "team": "T0LARK001",
+        "thread_ts": "1794990644.189289",
+        "parent_user_id": "U07CA0FAA3",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "cc86c95df9493ad2f174763a5e86d166",
+        "type": "message",
+        "text": "sender hit LinkedIn's weekly invite cap, status rate_limited. it clears when the week resets and the sender resumes by itself, no action needed. the cap is about 100 invites a week",
+        "user": "U0ED8C00C7",
+        "ts": "1795035108.476819",
+        "team": "T0LARK001",
+        "thread_ts": "1794921041.263359",
+        "parent_user_id": "U001128299",
+        "user_profile": {
+            "avatar_hash": "44c123a289d0",
+            "image_72": "https://avatars.larkline.example/U0ED8C00C7_72.png",
+            "first_name": "Rohan",
+            "real_name": "Rohan Das",
+            "display_name": "Rohan",
+            "team": "T0LARK001",
+            "name": "rohan",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

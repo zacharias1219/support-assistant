@@ -1,0 +1,125 @@
+{
+  "id": "call-0035",
+  "title": "Larkline <> Juniper & Co: lost sending day",
+  "date": "2026-10-18T11:10:30Z",
+  "duration_min": 8,
+  "participants": [
+    {
+      "name": "Meera Joshi",
+      "email": "meera@larkline.example"
+    },
+    {
+      "name": "Zoe Berg",
+      "email": "zoe@juniperco.example"
+    },
+    {
+      "name": "Tara Lindqvist",
+      "email": "tara@larkline.example"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Meera Joshi",
+      "text": "Hi Zoe, thanks for joining. Can you hear me?"
+    },
+    {
+      "speaker": "Zoe Berg",
+      "text": "Yes, hello. I hear you. Good morning to you. I will explain in short, my English is little slow"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "take your time. You said in the ticket that you lost a day of sending?"
+    },
+    {
+      "speaker": "Zoe Berg",
+      "text": "Yes. Tuesday. My campaign is running but nothing is sent whole day. In the evening I see error in the campaign activity. I copy it here, I paste in the chat: \"sender-worker: service temporarily unavailable (503) - will retry\". Many many times, all day"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "okay. yes I see that in your activity log, a lot of those from about 08:00 to the evening on Tuesday. That's on our side, not your mailbox. Rohan had a worker issue that day."
+    },
+    {
+      "speaker": "Zoe Berg",
+      "text": "So it is your problem and not mine, yes?"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "yes, that was on us, I'm sorry. And your sends resumed Wednesday?"
+    },
+    {
+      "speaker": "Zoe Berg",
+      "text": "yes Wednesday it is normal. But Tuesday I lose the whole day, and I have a deadline with my client, I promise 200 emails this week. So I think maybe you can give me some credits, for the lost day? Or for the trouble"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "I can't promise credits myself, that's Tara's call. Let me bring her in, Tara?"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "hi. I'm here. I read the ticket. Hi Zoe."
+    },
+    {
+      "speaker": "Zoe Berg",
+      "text": "Hello Tara"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "First, yes, the outage on Tuesday was ours, the logs show it. Courtesy credits aren't automatic, I look at each case. Here, you lost a full day of sending, you're active and not abusing anything, so I'm happy to add some."
+    },
+    {
+      "speaker": "Zoe Berg",
+      "text": "oh. that is very nice. How many?"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "I'm putting in 300 credits as a courtesy. They go on top of your balance."
+    },
+    {
+      "speaker": "Zoe Berg",
+      "text": "300. thank you. is it good for the extra emails?"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "one email is one credit, so yes it covers about 300 emails. Keep in mind it isn't extending your plan, it's just credits on the balance. And as usual credits reset at renewal, they don't roll over, so use them before the renewal date."
+    },
+    {
+      "speaker": "Zoe Berg",
+      "text": "ok I understand. When is my renewal?"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "29th. so you have time."
+    },
+    {
+      "speaker": "Zoe Berg",
+      "text": "good. And my campaign, I need to do something?"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "no, it's running. the day you lost is just lost, the leads will continue where they were."
+    },
+    {
+      "speaker": "Zoe Berg",
+      "text": "ok. And I can send more per day now, to catch up?"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "it's per sender per day, so just the limit you set, up to 200 emails per mailbox. don't push to the max if the mailbox is new, though"
+    },
+    {
+      "speaker": "Zoe Berg",
+      "text": "yes ok. Thank you both very much"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "you're welcome. you'll see the credits in a few minutes."
+    }
+  ],
+  "summary": {
+    "overview": "Zoe's campaign sent nothing on Tuesday because of 503 worker errors on Larkline's side. Tara agreed to add 300 courtesy credits case by case, and reminded her credits do not roll over at renewal. Sending was back to normal on Wednesday.",
+    "action_items": [
+      "Tara: Add 300 courtesy credits to Juniper & Co",
+      "Zoe: Use the credits before the renewal on the 29th"
+    ]
+  }
+}

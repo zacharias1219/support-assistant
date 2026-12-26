@@ -1,0 +1,125 @@
+{
+  "id": "call-0049",
+  "title": "Larkline <> Cobalt Digital: duplicate replies",
+  "date": "2026-11-23T08:55:57Z",
+  "duration_min": 8,
+  "participants": [
+    {
+      "name": "Meera Joshi",
+      "email": "meera@larkline.example"
+    },
+    {
+      "name": "Maya Demir",
+      "email": "maya.demir@cobaltdigital.example"
+    },
+    {
+      "name": "Rohan Das",
+      "email": "rohan@larkline.example"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Meera Joshi",
+      "text": "Hi Maya. hear me okay?"
+    },
+    {
+      "speaker": "Maya Demir",
+      "text": "yes"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "so your ticket says duplicate replies, short and sweet. show me?"
+    },
+    {
+      "speaker": "Maya Demir",
+      "text": "sharing. see inbox. each reply twice"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "yep. when did it start?"
+    },
+    {
+      "speaker": "Maya Demir",
+      "text": "thursday. I reconnected outlook"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "okay. that's the trigger we know about. Inbox dedupe breaks after a mailbox reconnect. I'll try it here quickly to be sure."
+    },
+    {
+      "speaker": "Maya Demir",
+      "text": "ok"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "... connecting a test mailbox, disconnect, reconnect. wait for the sync. hm, mine isn't duplicating. interesting. Rohan, can you look at hers, I think the fix is already out?"
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "yo. cobalt digital. outlook sender reconnected thursday 14:20 UTC. checked the dedupe job, it logs a collision for each. pasted: \"dedupe: key mismatch thread=AAQk... reconnect_epoch=2 skipped=false\""
+    },
+    {
+      "speaker": "Maya Demir",
+      "text": "that's the same I have in the activity. the same text"
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "yeah. that's the known inbox dedupe bug after mailbox reconnect. fix went out in friday's release. you reconnected thursday, before it. the duplicates you have are from before the fix. i can run the cleanup for your workspace."
+    },
+    {
+      "speaker": "Maya Demir",
+      "text": "ok"
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "running. should clear on the next sync, 5 min max."
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "and while that runs. Maya, is it just you, or does anyone else on the team use that inbox?"
+    },
+    {
+      "speaker": "Maya Demir",
+      "text": "my colleague too. omar.shah@cobaltdigital.example sees it too"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "he'll get cleaned up too, it's the same workspace."
+    },
+    {
+      "speaker": "Maya Demir",
+      "text": "ok. refreshing... still double"
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "give it the sync."
+    },
+    {
+      "speaker": "Maya Demir",
+      "text": "... refreshed. single. gone"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "confirming on my side as well. duplicates are gone and the fix is in, so reconnecting again won't bring them back."
+    },
+    {
+      "speaker": "Maya Demir",
+      "text": "good. thanks"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "shout if it comes back."
+    },
+    {
+      "speaker": "Maya Demir",
+      "text": "ok. bye"
+    }
+  ],
+  "summary": {
+    "overview": "After Maya reconnected Outlook, each reply appeared twice. Rohan matched it to the known inbox dedupe bug after reconnect, fixed in a release that went out after her reconnect, and ran the cleanup. Duplicates disappeared after the next sync and Meera confirmed.",
+    "action_items": [
+      "Maya: Report back if duplicates return",
+      "Rohan: None, cleanup done"
+    ]
+  }
+}

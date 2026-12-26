@@ -1,0 +1,13 @@
+{
+  "task": "V1-T7b",
+  "gate": "independent-review",
+  "kind": "review",
+  "attempt": "f1b79d46-9c8d-4123-8897-443112e9b0ec",
+  "human": "Richard",
+  "reason": "Chose \"Approve task 7\" on the card \"Approve task 7, once you have seen a trace in Langfuse?\" (2026-12-23)",
+  "observed_at": "2026-12-23T14:25:33.756Z",
+  "source_hash": "0221bc763d755cade00e13a6d4eb69f30fdcbab66b4e25e724e4488549173f2c",
+  "config_hash": "1283d6a03a4a5a881e6a854adbb058ce468f6d0698a5abdfda7f362c6356caf1",
+  "reviewed_proofs": "9b35accd1425365303720d65a57b1f18ae52492db70579a5f204c874843e53f4",
+  "hash": "81076fa77c7be26532320aca6e968c578481a92d58dfd79859a28aa77f248848"
+}

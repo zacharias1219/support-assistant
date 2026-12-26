@@ -1,0 +1,151 @@
+[
+    {
+        "client_msg_id": "623b59c749e94b266282e2b306ca25a9",
+        "type": "message",
+        "text": "Dear team,\n\nWe are thinking of moving our five-person sales team onto Larkline and I would like to understand the pricing properly before I take it to my manager. Could you tell me what Growth costs, and how it differs from the Starter and Agency plans (seats, senders, credits)? A short table would be wonderful if possible. Thank you very much.\n\nAisha Mwangi, Larchbridge",
+        "user": "U0FE028E9B",
+        "ts": "1787214619.067219",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "2e581ee525a6",
+            "image_72": "https://avatars.larkline.example/U0FE028E9B_72.png",
+            "first_name": "Aisha",
+            "real_name": "Aisha Mwangi",
+            "display_name": "aisha",
+            "team": "T0LARK001",
+            "name": "aishamwangi",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1787214619.067219",
+        "reply_count": 3,
+        "reply_users_count": 2,
+        "latest_reply": "1787451717.006861",
+        "reply_users": [
+            "U072C6BBE6",
+            "U0FE028E9B"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1787226666.967326"
+            },
+            {
+                "user": "U0FE028E9B",
+                "ts": "1787442685.033156"
+            },
+            {
+                "user": "U072C6BBE6",
+                "ts": "1787451717.006861"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "0edbd7580a17ec07435746882c7a7508",
+        "type": "message",
+        "text": "Hello, our payment failed on the 18th because the company card had expired. I updated the card in Billing yesterday but the campaigns for Sorrel & Co still show as paused and the red banner at the top says the subscription is inactive. Could you please reactivate us as soon as possible, we have a send planned for tomorrow morning. Thank you very much",
+        "user": "U0852309F9",
+        "ts": "1787218528.948286",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "39006b5f5951",
+            "image_72": "https://avatars.larkline.example/U0852309F9_72.png",
+            "first_name": "Thandi",
+            "real_name": "Thandi Duarte",
+            "display_name": "thandi",
+            "team": "T0LARK001",
+            "name": "thandidua82",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1787218528.948286",
+        "reply_count": 2,
+        "reply_users_count": 2,
+        "latest_reply": "1787264169.558319",
+        "reply_users": [
+            "U010FE57FF",
+            "U0852309F9"
+        ],
+        "replies": [
+            {
+                "user": "U010FE57FF",
+                "ts": "1787260548.890920"
+            },
+            {
+                "user": "U0852309F9",
+                "ts": "1787264169.558319"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "37f7b16f75893389b2fd37250199fe97",
+        "type": "message",
+        "text": "hi Aisha, sure. asking <@U03D9BD474> to double check the limits so the table is right",
+        "user": "U072C6BBE6",
+        "ts": "1787226666.967326",
+        "team": "T0LARK001",
+        "thread_ts": "1787214619.067219",
+        "parent_user_id": "U0FE028E9B",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "1707a371883bb0e7381f374a89363709",
+        "type": "message",
+        "text": "Hi Thandi, thanks for updating the card. after a failed charge there are 3 days of grace, then the status becomes past_due and campaigns pause. updating the card should retry on its own but i see it hasn't. i've re-run the charge, it went through and the workspace is active again. you may need to press Resume on the campaigns.",
+        "user": "U010FE57FF",
+        "ts": "1787260548.890920",
+        "team": "T0LARK001",
+        "thread_ts": "1787218528.948286",
+        "parent_user_id": "U0852309F9",
+        "user_profile": {
+            "avatar_hash": "304795ab3d46",
+            "image_72": "https://avatars.larkline.example/U010FE57FF_72.png",
+            "first_name": "Tara",
+            "real_name": "Tara Lindqvist",
+            "display_name": "Tara",
+            "team": "T0LARK001",
+            "name": "tara",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "d5bafdf51e9cfdf1f89b24cf4a25cc72",
+        "type": "message",
+        "text": "all running again, thank you!",
+        "user": "U0852309F9",
+        "ts": "1787264169.558319",
+        "team": "T0LARK001",
+        "thread_ts": "1787218528.948286",
+        "parent_user_id": "U0852309F9",
+        "user_profile": {
+            "avatar_hash": "39006b5f5951",
+            "image_72": "https://avatars.larkline.example/U0852309F9_72.png",
+            "first_name": "Thandi",
+            "real_name": "Thandi Duarte",
+            "display_name": "thandi",
+            "team": "T0LARK001",
+            "name": "thandidua82",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

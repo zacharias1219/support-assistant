@@ -1,0 +1,300 @@
+{"id": "C-0001", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0002", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0003", "rung": "ops", "reason": "a person must check the charge and approve or refuse money back", "unsure": false}
+{"id": "C-0004", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0005", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0006", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0007", "rung": "ops", "reason": "a person decides discounts", "unsure": false}
+{"id": "C-0008", "rung": "ops", "reason": "a person must change the plan, seats or billing", "unsure": true}
+{"id": "C-0009", "rung": "account", "reason": "the cause was only found in this workspace's logs, events or tables", "unsure": false}
+{"id": "C-0010", "rung": "account", "reason": "the cause was only found in this workspace's logs, events or tables", "unsure": false}
+{"id": "C-0011", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0012", "rung": "ops", "reason": "a person must check the charge and approve or refuse money back", "unsure": false}
+{"id": "C-0013", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0014", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0015", "rung": "bug", "reason": "reproduced as a fault in Larkline itself; needs a code fix", "unsure": false}
+{"id": "C-0016", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0017", "rung": "ops", "reason": "a person must extend the trial", "unsure": false}
+{"id": "C-0018", "rung": "ops", "reason": "a person must change the plan, seats or billing", "unsure": false}
+{"id": "C-0019", "rung": "ops", "reason": "a person decides discounts", "unsure": false}
+{"id": "C-0020", "rung": "bug", "reason": "reproduced as a fault in Larkline itself; needs a code fix", "unsure": false}
+{"id": "C-0021", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0022", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0023", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0024", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0025", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0026", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0027", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0028", "rung": "account", "reason": "the cause was only found in this workspace's logs, events or tables", "unsure": false}
+{"id": "C-0029", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0030", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0031", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0032", "rung": "bug", "reason": "reproduced as a fault in Larkline itself; needs a code fix", "unsure": false}
+{"id": "C-0033", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0034", "rung": "ops", "reason": "a person must send or reissue a document", "unsure": false}
+{"id": "C-0035", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0036", "rung": "ops", "reason": "a person must check the charge and approve or refuse money back", "unsure": false}
+{"id": "C-0037", "rung": "account", "reason": "the cause was only found in this workspace's logs, events or tables", "unsure": false}
+{"id": "C-0038", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0039", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0040", "rung": "ops", "reason": "a person must change the plan, seats or billing", "unsure": false}
+{"id": "C-0041", "rung": "ops", "reason": "a person must verify identity or move ownership", "unsure": false}
+{"id": "C-0042", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0043", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0044", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0045", "rung": "ops", "reason": "a person must verify identity or move ownership", "unsure": false}
+{"id": "C-0046", "rung": "ops", "reason": "a person decides discounts", "unsure": false}
+{"id": "C-0047", "rung": "account", "reason": "the cause was only found in this workspace's logs, events or tables", "unsure": false}
+{"id": "C-0048", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0049", "rung": "ops", "reason": "a person must change the plan, seats or billing", "unsure": false}
+{"id": "C-0050", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0051", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0052", "rung": "ops", "reason": "a person must verify identity or move ownership", "unsure": false}
+{"id": "C-0053", "rung": "bug", "reason": "reproduced as a fault in Larkline itself; needs a code fix", "unsure": false}
+{"id": "C-0054", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0055", "rung": "ops", "reason": "a person must extend the trial", "unsure": false}
+{"id": "C-0056", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0057", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0058", "rung": "ops", "reason": "a person must change the plan, seats or billing", "unsure": true}
+{"id": "C-0059", "rung": "ops", "reason": "a person must delete the data after a request", "unsure": false}
+{"id": "C-0060", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0061", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": true}
+{"id": "C-0062", "rung": "account", "reason": "the cause was only found in this workspace's logs, events or tables", "unsure": false}
+{"id": "C-0063", "rung": "ops", "reason": "a person must change the plan, seats or billing", "unsure": false}
+{"id": "C-0064", "rung": "ops", "reason": "a person must send or reissue a document", "unsure": false}
+{"id": "C-0065", "rung": "bug", "reason": "reproduced as a fault in Larkline itself; needs a code fix", "unsure": false}
+{"id": "C-0066", "rung": "bug", "reason": "reproduced as a fault in Larkline itself; needs a code fix", "unsure": false}
+{"id": "C-0067", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0068", "rung": "ops", "reason": "a person must send or reissue a document", "unsure": false}
+{"id": "C-0069", "rung": "account", "reason": "the cause was only found in this workspace's logs, events or tables", "unsure": false}
+{"id": "C-0070", "rung": "bug", "reason": "reproduced as a fault in Larkline itself; needs a code fix", "unsure": false}
+{"id": "C-0071", "rung": "ops", "reason": "a person must extend the trial", "unsure": false}
+{"id": "C-0072", "rung": "account", "reason": "the cause was only found in this workspace's logs, events or tables", "unsure": false}
+{"id": "C-0073", "rung": "ops", "reason": "a person must check the charge and approve or refuse money back", "unsure": false}
+{"id": "C-0074", "rung": "account", "reason": "the cause was only found in this workspace's logs, events or tables", "unsure": false}
+{"id": "C-0075", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0076", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0077", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0078", "rung": "ops", "reason": "a person must verify identity or move ownership", "unsure": false}
+{"id": "C-0079", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0080", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0081", "rung": "ops", "reason": "a person must extend the trial", "unsure": false}
+{"id": "C-0082", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0083", "rung": "ops", "reason": "a person must check the charge and approve or refuse money back", "unsure": false}
+{"id": "C-0084", "rung": "account", "reason": "the cause was only found in this workspace's logs, events or tables", "unsure": false}
+{"id": "C-0085", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0086", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0087", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0088", "rung": "ops", "reason": "a person must change the plan, seats or billing", "unsure": false}
+{"id": "C-0089", "rung": "bug", "reason": "reproduced as a fault in Larkline itself; needs a code fix", "unsure": false}
+{"id": "C-0090", "rung": "bug", "reason": "reproduced as a fault in Larkline itself; needs a code fix", "unsure": false}
+{"id": "C-0091", "rung": "account", "reason": "the cause was only found in this workspace's logs, events or tables", "unsure": false}
+{"id": "C-0092", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": true}
+{"id": "C-0093", "rung": "ops", "reason": "a person must send or reissue a document", "unsure": false}
+{"id": "C-0094", "rung": "bug", "reason": "reproduced as a fault in Larkline itself; needs a code fix", "unsure": false}
+{"id": "C-0095", "rung": "ops", "reason": "a person must change the plan, seats or billing", "unsure": false}
+{"id": "C-0096", "rung": "bug", "reason": "reproduced as a fault in Larkline itself; needs a code fix", "unsure": false}
+{"id": "C-0097", "rung": "bug", "reason": "reproduced as a fault in Larkline itself; needs a code fix", "unsure": true}
+{"id": "C-0098", "rung": "ops", "reason": "a person must change the plan, seats or billing", "unsure": false}
+{"id": "C-0099", "rung": "ops", "reason": "a person must decide courtesy credits", "unsure": false}
+{"id": "C-0100", "rung": "ops", "reason": "a person must send or reissue a document", "unsure": false}
+{"id": "C-0101", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0102", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": true}
+{"id": "C-0103", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0104", "rung": "ops", "reason": "a person must send or reissue a document", "unsure": false}
+{"id": "C-0105", "rung": "ops", "reason": "a person must change the plan, seats or billing", "unsure": false}
+{"id": "C-0106", "rung": "ops", "reason": "a person must check the charge and approve or refuse money back", "unsure": false}
+{"id": "C-0107", "rung": "account", "reason": "the cause was only found in this workspace's logs, events or tables", "unsure": false}
+{"id": "C-0108", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0109", "rung": "ops", "reason": "a person must verify identity or move ownership", "unsure": true}
+{"id": "C-0110", "rung": "ops", "reason": "a person must send or reissue a document", "unsure": false}
+{"id": "C-0111", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0112", "rung": "ops", "reason": "a person must check the charge and approve or refuse money back", "unsure": false}
+{"id": "C-0113", "rung": "ops", "reason": "a person must extend the trial", "unsure": false}
+{"id": "C-0114", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0115", "rung": "ops", "reason": "a person must change the plan, seats or billing", "unsure": false}
+{"id": "C-0116", "rung": "account", "reason": "the cause was only found in this workspace's logs, events or tables", "unsure": false}
+{"id": "C-0117", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0118", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0119", "rung": "ops", "reason": "a person must check the charge and approve or refuse money back", "unsure": false}
+{"id": "C-0120", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0121", "rung": "bug", "reason": "reproduced as a fault in Larkline itself; needs a code fix", "unsure": false}
+{"id": "C-0122", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0123", "rung": "ops", "reason": "a person must change the plan, seats or billing", "unsure": true}
+{"id": "C-0124", "rung": "bug", "reason": "reproduced as a fault in Larkline itself; needs a code fix", "unsure": false}
+{"id": "C-0125", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0126", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0127", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0128", "rung": "bug", "reason": "reproduced as a fault in Larkline itself; needs a code fix", "unsure": false}
+{"id": "C-0129", "rung": "bug", "reason": "reproduced as a fault in Larkline itself; needs a code fix", "unsure": false}
+{"id": "C-0130", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0131", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0132", "rung": "ops", "reason": "a person must check the charge and approve or refuse money back", "unsure": false}
+{"id": "C-0133", "rung": "bug", "reason": "reproduced as a fault in Larkline itself; needs a code fix", "unsure": false}
+{"id": "C-0134", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0135", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0136", "rung": "ops", "reason": "a person must re-run the charge", "unsure": false}
+{"id": "C-0137", "rung": "account", "reason": "the cause was only found in this workspace's logs, events or tables", "unsure": false}
+{"id": "C-0138", "rung": "ops", "reason": "a person must extend the trial", "unsure": false}
+{"id": "C-0139", "rung": "ops", "reason": "a person must check the charge and approve or refuse money back", "unsure": false}
+{"id": "C-0140", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0141", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0142", "rung": "ops", "reason": "a person must verify identity or move ownership", "unsure": false}
+{"id": "C-0143", "rung": "ops", "reason": "a person must verify identity or move ownership", "unsure": false}
+{"id": "C-0144", "rung": "bug", "reason": "reproduced as a fault in Larkline itself; needs a code fix", "unsure": false}
+{"id": "C-0145", "rung": "ops", "reason": "a person must change the plan, seats or billing", "unsure": false}
+{"id": "C-0146", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0147", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0148", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0149", "rung": "bug", "reason": "reproduced as a fault in Larkline itself; needs a code fix", "unsure": false}
+{"id": "C-0150", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0151", "rung": "ops", "reason": "a person must re-run the charge", "unsure": false}
+{"id": "C-0152", "rung": "ops", "reason": "a person must extend the trial", "unsure": false}
+{"id": "C-0153", "rung": "ops", "reason": "a person must verify identity or move ownership", "unsure": false}
+{"id": "C-0154", "rung": "account", "reason": "the cause was only found in this workspace's logs, events or tables", "unsure": false}
+{"id": "C-0155", "rung": "account", "reason": "the cause was only found in this workspace's logs, events or tables", "unsure": false}
+{"id": "C-0156", "rung": "account", "reason": "the cause was only found in this workspace's logs, events or tables", "unsure": false}
+{"id": "C-0157", "rung": "bug", "reason": "reproduced as a fault in Larkline itself; needs a code fix", "unsure": false}
+{"id": "C-0158", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": true}
+{"id": "C-0159", "rung": "ops", "reason": "a person must change the plan, seats or billing", "unsure": true}
+{"id": "C-0160", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0161", "rung": "ops", "reason": "a person must send or reissue a document", "unsure": false}
+{"id": "C-0162", "rung": "ops", "reason": "a person must check the charge and approve or refuse money back", "unsure": false}
+{"id": "C-0163", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0164", "rung": "bug", "reason": "reproduced as a fault in Larkline itself; needs a code fix", "unsure": false}
+{"id": "C-0165", "rung": "bug", "reason": "reproduced as a fault in Larkline itself; needs a code fix", "unsure": false}
+{"id": "C-0166", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0167", "rung": "ops", "reason": "a person must check the charge and approve or refuse money back", "unsure": false}
+{"id": "C-0168", "rung": "account", "reason": "the cause was only found in this workspace's logs, events or tables", "unsure": false}
+{"id": "C-0169", "rung": "account", "reason": "the cause was only found in this workspace's logs, events or tables", "unsure": false}
+{"id": "C-0170", "rung": "bug", "reason": "reproduced as a fault in Larkline itself; needs a code fix", "unsure": false}
+{"id": "C-0171", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0172", "rung": "bug", "reason": "reproduced as a fault in Larkline itself; needs a code fix", "unsure": false}
+{"id": "C-0173", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0174", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0175", "rung": "ops", "reason": "a person must send or reissue a document", "unsure": false}
+{"id": "C-0176", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": true}
+{"id": "C-0177", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0178", "rung": "ops", "reason": "a person must delete the data after a request", "unsure": false}
+{"id": "C-0179", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0180", "rung": "ops", "reason": "a person must send or reissue a document", "unsure": false}
+{"id": "C-0181", "rung": "ops", "reason": "a person must check the charge and approve or refuse money back", "unsure": false}
+{"id": "C-0182", "rung": "ops", "reason": "a person decides discounts", "unsure": false}
+{"id": "C-0183", "rung": "account", "reason": "the cause was only found in this workspace's logs, events or tables", "unsure": false}
+{"id": "C-0184", "rung": "account", "reason": "the cause was only found in this workspace's logs, events or tables", "unsure": false}
+{"id": "C-0185", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0186", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0187", "rung": "ops", "reason": "a person must check the charge and approve or refuse money back", "unsure": false}
+{"id": "C-0188", "rung": "account", "reason": "the cause was only found in this workspace's logs, events or tables", "unsure": false}
+{"id": "C-0189", "rung": "bug", "reason": "reproduced as a fault in Larkline itself; needs a code fix", "unsure": false}
+{"id": "C-0190", "rung": "ops", "reason": "a person must check the charge and approve or refuse money back", "unsure": false}
+{"id": "C-0191", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0192", "rung": "ops", "reason": "a person must check the charge and approve or refuse money back", "unsure": false}
+{"id": "C-0193", "rung": "ops", "reason": "a person must check the charge and approve or refuse money back", "unsure": false}
+{"id": "C-0194", "rung": "account", "reason": "the cause was only found in this workspace's logs, events or tables", "unsure": false}
+{"id": "C-0195", "rung": "ops", "reason": "a person must decide courtesy credits", "unsure": false}
+{"id": "C-0196", "rung": "ops", "reason": "a person decides discounts", "unsure": false}
+{"id": "C-0197", "rung": "ops", "reason": "a person must decide courtesy credits", "unsure": false}
+{"id": "C-0198", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": true}
+{"id": "C-0199", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0200", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0201", "rung": "bug", "reason": "reproduced as a fault in Larkline itself; needs a code fix", "unsure": false}
+{"id": "C-0202", "rung": "account", "reason": "the cause was only found in this workspace's logs, events or tables", "unsure": false}
+{"id": "C-0203", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0204", "rung": "account", "reason": "the cause was only found in this workspace's logs, events or tables", "unsure": false}
+{"id": "C-0205", "rung": "ops", "reason": "a person must verify identity or move ownership", "unsure": false}
+{"id": "C-0206", "rung": "account", "reason": "the cause was only found in this workspace's logs, events or tables", "unsure": false}
+{"id": "C-0207", "rung": "bug", "reason": "reproduced as a fault in Larkline itself; needs a code fix", "unsure": false}
+{"id": "C-0208", "rung": "ops", "reason": "a person must change the plan, seats or billing", "unsure": false}
+{"id": "C-0209", "rung": "ops", "reason": "a person must verify identity or move ownership", "unsure": false}
+{"id": "C-0210", "rung": "account", "reason": "the cause was only found in this workspace's logs, events or tables", "unsure": false}
+{"id": "C-0211", "rung": "account", "reason": "the cause was only found in this workspace's logs, events or tables", "unsure": false}
+{"id": "C-0212", "rung": "ops", "reason": "a person must check the charge and approve or refuse money back", "unsure": false}
+{"id": "C-0213", "rung": "account", "reason": "the cause was only found in this workspace's logs, events or tables", "unsure": false}
+{"id": "C-0214", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0215", "rung": "account", "reason": "the cause was only found in this workspace's logs, events or tables", "unsure": false}
+{"id": "C-0216", "rung": "account", "reason": "the cause was only found in this workspace's logs, events or tables", "unsure": false}
+{"id": "C-0217", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0218", "rung": "ops", "reason": "a person must decide courtesy credits", "unsure": false}
+{"id": "C-0219", "rung": "account", "reason": "the cause was only found in this workspace's logs, events or tables", "unsure": false}
+{"id": "C-0220", "rung": "account", "reason": "the cause was only found in this workspace's logs, events or tables", "unsure": false}
+{"id": "C-0221", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0222", "rung": "ops", "reason": "a person must change the plan, seats or billing", "unsure": false}
+{"id": "C-0223", "rung": "ops", "reason": "a person must change the plan, seats or billing", "unsure": false}
+{"id": "C-0224", "rung": "ops", "reason": "a person must move workspaces", "unsure": false}
+{"id": "C-0225", "rung": "bug", "reason": "reproduced as a fault in Larkline itself; needs a code fix", "unsure": false}
+{"id": "C-0226", "rung": "ops", "reason": "a person must move workspaces", "unsure": false}
+{"id": "C-0227", "rung": "account", "reason": "the cause was only found in this workspace's logs, events or tables", "unsure": false}
+{"id": "C-0228", "rung": "account", "reason": "the cause was only found in this workspace's logs, events or tables", "unsure": false}
+{"id": "C-0229", "rung": "bug", "reason": "reproduced as a fault in Larkline itself; needs a code fix", "unsure": false}
+{"id": "C-0230", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0231", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0232", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": true}
+{"id": "C-0233", "rung": "account", "reason": "the cause was only found in this workspace's logs, events or tables", "unsure": false}
+{"id": "C-0234", "rung": "ops", "reason": "a person must check the charge and approve or refuse money back", "unsure": false}
+{"id": "C-0235", "rung": "ops", "reason": "a person must check the charge and approve or refuse money back", "unsure": false}
+{"id": "C-0236", "rung": "ops", "reason": "a person must verify identity or move ownership", "unsure": false}
+{"id": "C-0237", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0238", "rung": "account", "reason": "the cause was only found in this workspace's logs, events or tables", "unsure": false}
+{"id": "C-0239", "rung": "ops", "reason": "a person must move workspaces", "unsure": false}
+{"id": "C-0240", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0241", "rung": "ops", "reason": "a person must verify identity or move ownership", "unsure": false}
+{"id": "C-0242", "rung": "ops", "reason": "a person must check the charge and approve or refuse money back", "unsure": false}
+{"id": "C-0243", "rung": "account", "reason": "the cause was only found in this workspace's logs, events or tables", "unsure": false}
+{"id": "C-0244", "rung": "ops", "reason": "a person must check the charge and approve or refuse money back", "unsure": false}
+{"id": "C-0245", "rung": "account", "reason": "the cause was only found in this workspace's logs, events or tables", "unsure": false}
+{"id": "C-0246", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": true}
+{"id": "C-0247", "rung": "ops", "reason": "a person must decide courtesy credits", "unsure": true}
+{"id": "C-0248", "rung": "ops", "reason": "a person must check the charge and approve or refuse money back", "unsure": false}
+{"id": "C-0249", "rung": "ops", "reason": "a person must check the charge and approve or refuse money back", "unsure": false}
+{"id": "C-0250", "rung": "ops", "reason": "a person must change the plan, seats or billing", "unsure": false}
+{"id": "C-0251", "rung": "ops", "reason": "a person must send or reissue a document", "unsure": false}
+{"id": "C-0252", "rung": "account", "reason": "the cause was only found in this workspace's logs, events or tables", "unsure": false}
+{"id": "C-0253", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0254", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0255", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": true}
+{"id": "C-0256", "rung": "account", "reason": "the cause was only found in this workspace's logs, events or tables", "unsure": false}
+{"id": "C-0257", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0258", "rung": "account", "reason": "the cause was only found in this workspace's logs, events or tables", "unsure": false}
+{"id": "C-0259", "rung": "account", "reason": "the cause was only found in this workspace's logs, events or tables", "unsure": false}
+{"id": "C-0260", "rung": "ops", "reason": "a person must check the charge and approve or refuse money back", "unsure": false}
+{"id": "C-0261", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0262", "rung": "account", "reason": "the cause was only found in this workspace's logs, events or tables", "unsure": false}
+{"id": "C-0263", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0264", "rung": "account", "reason": "the cause was only found in this workspace's logs, events or tables", "unsure": false}
+{"id": "C-0265", "rung": "account", "reason": "the cause was only found in this workspace's logs, events or tables", "unsure": false}
+{"id": "C-0266", "rung": "ops", "reason": "a person must change the plan, seats or billing", "unsure": false}
+{"id": "C-0267", "rung": "account", "reason": "the cause was only found in this workspace's logs, events or tables", "unsure": false}
+{"id": "C-0268", "rung": "account", "reason": "the cause was only found in this workspace's logs, events or tables", "unsure": false}
+{"id": "C-0269", "rung": "account", "reason": "the cause was only found in this workspace's logs, events or tables", "unsure": false}
+{"id": "C-0270", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0271", "rung": "account", "reason": "the cause was only found in this workspace's logs, events or tables", "unsure": true}
+{"id": "C-0272", "rung": "account", "reason": "the cause was only found in this workspace's logs, events or tables", "unsure": false}
+{"id": "C-0273", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0274", "rung": "ops", "reason": "a person must change the plan, seats or billing", "unsure": false}
+{"id": "C-0275", "rung": "account", "reason": "the cause was only found in this workspace's logs, events or tables", "unsure": false}
+{"id": "C-0276", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0277", "rung": "account", "reason": "the cause was only found in this workspace's logs, events or tables", "unsure": true}
+{"id": "C-0278", "rung": "ops", "reason": "a person must send or reissue a document", "unsure": false}
+{"id": "C-0279", "rung": "account", "reason": "the cause was only found in this workspace's logs, events or tables", "unsure": false}
+{"id": "C-0280", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0281", "rung": "ops", "reason": "a person must move workspaces", "unsure": false}
+{"id": "C-0282", "rung": "account", "reason": "the cause was only found in this workspace's logs, events or tables", "unsure": false}
+{"id": "C-0283", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0284", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0285", "rung": "ops", "reason": "a person must delete the data after a request", "unsure": false}
+{"id": "C-0286", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0287", "rung": "ops", "reason": "a person must check the charge and approve or refuse money back", "unsure": false}
+{"id": "C-0288", "rung": "bug", "reason": "reproduced as a fault in Larkline itself; needs a code fix", "unsure": false}
+{"id": "C-0289", "rung": "account", "reason": "the cause was only found in this workspace's logs, events or tables", "unsure": true}
+{"id": "C-0290", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0291", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0292", "rung": "ops", "reason": "a person must check the charge and approve or refuse money back", "unsure": false}
+{"id": "C-0293", "rung": "ops", "reason": "a person must move workspaces", "unsure": false}
+{"id": "C-0294", "rung": "account", "reason": "the cause was only found in this workspace's logs, events or tables", "unsure": false}
+{"id": "C-0295", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0296", "rung": "ops", "reason": "a person must check the charge and approve or refuse money back", "unsure": false}
+{"id": "C-0297", "rung": "account", "reason": "the cause was only found in this workspace's logs, events or tables", "unsure": false}
+{"id": "C-0298", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}
+{"id": "C-0299", "rung": "account", "reason": "the cause was only found in this workspace's logs, events or tables", "unsure": false}
+{"id": "C-0300", "rung": "kb", "reason": "help docs, the fact sheet or an earlier reply answer it for anyone", "unsure": false}

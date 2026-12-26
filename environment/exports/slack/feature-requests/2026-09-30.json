@@ -1,0 +1,69 @@
+[
+    {
+        "client_msg_id": "57129fab48170e254fbea876c6428a06",
+        "type": "message",
+        "text": "why is there a limit of steps?? i need 15 steps in one sequence for an enterprise motion and the editor wont let me add more. also no way to a/b test subject lines? kind of basic",
+        "user": "U049EC83AE",
+        "ts": "1790764807.287915",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "c14069af463e",
+            "image_72": "https://avatars.larkline.example/U049EC83AE_72.png",
+            "first_name": "Wanjiru",
+            "real_name": "Wanjiru Kaur",
+            "display_name": "wanjiru",
+            "team": "T0LARK001",
+            "name": "wanjiru",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1790764807.287915",
+        "reply_count": 3,
+        "reply_users_count": 3,
+        "latest_reply": "1791024140.568260",
+        "reply_users": [
+            "U072C6BBE6",
+            "U03D9BD474",
+            "U049EC83AE"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1790790049.440256"
+            },
+            {
+                "user": "U03D9BD474",
+                "ts": "1790976086.295582"
+            },
+            {
+                "user": "U049EC83AE",
+                "ts": "1791024140.568260"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "f74813f388aa727dfd159ea371e8ce64",
+        "type": "message",
+        "text": "hi wanjiru, let me confirm the exact limits with kabir",
+        "user": "U072C6BBE6",
+        "ts": "1790790049.440256",
+        "team": "T0LARK001",
+        "thread_ts": "1790764807.287915",
+        "parent_user_id": "U049EC83AE",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

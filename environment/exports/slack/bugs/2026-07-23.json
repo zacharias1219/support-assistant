@@ -1,0 +1,74 @@
+[
+    {
+        "client_msg_id": "fb416bba10685667de071f10a6daafe4",
+        "type": "message",
+        "text": "Hi, two things. 1) credits dropped twice for a single email: lead jt@orchardline.example, i can see 2 deductions in the credit log at the same minute. 2) also the Sent count on the campaign says 212 but the activity export has 209 rows. log line below\n`smtp 451 4.7.0 Temporary System Problem. Try again later. (retry 1/3)`",
+        "user": "U030E42839",
+        "ts": "1784802005.000108",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "c0e2830531a8",
+            "image_72": "https://avatars.larkline.example/U030E42839_72.png",
+            "first_name": "Camille",
+            "real_name": "Camille Jansen",
+            "display_name": "camille",
+            "team": "T0LARK001",
+            "name": "camille",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1784802005.000108",
+        "reply_count": 4,
+        "reply_users_count": 4,
+        "latest_reply": "1785213742.903128",
+        "reply_users": [
+            "U072C6BBE6",
+            "U0ED8C00C7",
+            "U010FE57FF",
+            "U030E42839"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1784817606.858927"
+            },
+            {
+                "user": "U0ED8C00C7",
+                "ts": "1784925639.103713"
+            },
+            {
+                "user": "U010FE57FF",
+                "ts": "1785015694.172756"
+            },
+            {
+                "user": "U030E42839",
+                "ts": "1785213742.903128"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "ed984177ec209d6ce1df4d9954eedfe0",
+        "type": "message",
+        "text": "hmm. that 451 is a temp error so the email was retried, but you shouldn't pay twice. i can see the two deductions on my side as well. <@U0ED8C00C7>",
+        "user": "U072C6BBE6",
+        "ts": "1784817606.858927",
+        "team": "T0LARK001",
+        "thread_ts": "1784802005.000108",
+        "parent_user_id": "U030E42839",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

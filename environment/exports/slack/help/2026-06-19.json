@@ -1,0 +1,85 @@
+[
+    {
+        "client_msg_id": "5dd6b20462a75ea00070ad9613fecdc6",
+        "type": "message",
+        "text": "hi, evaluating Larkline for our recruiting team. what does Growth cost and what is the real difference to Starter and Agency? when i open the pricing page i just get `Error: pricing_unavailable (503)` so can't compare",
+        "user": "U09C257F33",
+        "ts": "1781857511.913050",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "63a4a9fc3f3b",
+            "image_72": "https://avatars.larkline.example/U09C257F33_72.png",
+            "first_name": "Anton",
+            "real_name": "Anton Diallo",
+            "display_name": "anton",
+            "team": "T0LARK001",
+            "name": "anton",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1781857511.913050",
+        "reply_count": 2,
+        "reply_users_count": 2,
+        "latest_reply": "1781867181.514955",
+        "reply_users": [
+            "U072C6BBE6",
+            "U09C257F33"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1781864133.976404"
+            },
+            {
+                "user": "U09C257F33",
+                "ts": "1781867181.514955"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "72cbd3da1944d94fc2952dfaf0f6d574",
+        "type": "message",
+        "text": "hi Anton, sorry about the pricing page, i'll flag it. here's the quick comparison:\n*Starter* $49/mo: 1,000 credits, 2 seats, 2 senders\n*Growth* $99/mo: 5,000 credits, 5 seats, 10 senders\n*Agency* $349/mo: 20,000 credits, 15 seats, 50 senders, up to 10 client workspaces under one bill\nannual billing is 2 months free (pay for 10, get 12). Growth also has the native HubSpot sync and the API, those are not on Starter.",
+        "user": "U072C6BBE6",
+        "ts": "1781864133.976404",
+        "team": "T0LARK001",
+        "thread_ts": "1781857511.913050",
+        "parent_user_id": "U09C257F33",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "18d0967333a562133bf22071a4c00d60",
+        "type": "message",
+        "text": "great that's what i needed, thanks. will probably go growth",
+        "user": "U09C257F33",
+        "ts": "1781867181.514955",
+        "team": "T0LARK001",
+        "thread_ts": "1781857511.913050",
+        "parent_user_id": "U09C257F33",
+        "user_profile": {
+            "avatar_hash": "63a4a9fc3f3b",
+            "image_72": "https://avatars.larkline.example/U09C257F33_72.png",
+            "first_name": "Anton",
+            "real_name": "Anton Diallo",
+            "display_name": "anton",
+            "team": "T0LARK001",
+            "name": "anton",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

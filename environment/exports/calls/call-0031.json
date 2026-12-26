@@ -1,0 +1,121 @@
+{
+  "id": "call-0031",
+  "title": "Larkline <> Harrow Analytics: emails after pause",
+  "date": "2026-10-09T12:20:38Z",
+  "duration_min": 10,
+  "participants": [
+    {
+      "name": "Meera Joshi",
+      "email": "meera@larkline.example"
+    },
+    {
+      "name": "Arjun Tan",
+      "email": "arjun.tan@harrowanalytics.example"
+    },
+    {
+      "name": "Rohan Das",
+      "email": "rohan@larkline.example"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Meera Joshi",
+      "text": "Hi Arjun, can you hear me?"
+    },
+    {
+      "speaker": "Arjun Tan",
+      "text": "yes meera hi. sorry my ticket was bad typed i was angry"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "no worries. tell me what happened"
+    },
+    {
+      "speaker": "Arjun Tan",
+      "text": "ok so yesterday afternoon i pressed pause on my campaign. there was a typo in the second step. i look at the screen it said paused in orange. and then like 9 emails still went. in the activity list on the right i see sent sent sent with time after my pause. i have a screenshot, red box i draw around the lines"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "yeah, I can see it, thanks. let me try to reproduce it in my test workspace"
+    },
+    {
+      "speaker": "Arjun Tan",
+      "text": "ok"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "... start campaign, wait for the window, pause... yes, two went after the pause. Okay. So this is the bug we have on pause. Rohan, can you explain it to Arjun?"
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "hi arjun. yes. race between pause and the send queue. when a window opens, the sender queues the sends for it. emails already queued for the current window still went out after pause."
+    },
+    {
+      "speaker": "Arjun Tan",
+      "text": "but i pressed pause!!"
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "i know. the fix makes pause cancel the queue. it went out this morning. yesterday's pause was before that, so it hit you."
+    },
+    {
+      "speaker": "Arjun Tan",
+      "text": "so now it works?"
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "should. can test with a tiny list."
+    },
+    {
+      "speaker": "Arjun Tan",
+      "text": "ok but 9 emails went to my real leads with a typo in the first line. i email the customer how i explain"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "i'm sorry Arjun. we can't pull sent emails back. what was the typo, if it's small a short follow-up is better than anything dramatic, honestly"
+    },
+    {
+      "speaker": "Arjun Tan",
+      "text": "the typo is the company name wrong. it says Harrow Anlytics. looks bad"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "yeah. I'd just send a one-liner."
+    },
+    {
+      "speaker": "Arjun Tan",
+      "text": "and the credits. 9 credits gone for bad emails"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "that's a billing question, which is Tara's. I'll pass it to her but I can't promise anything, only she decides those."
+    },
+    {
+      "speaker": "Arjun Tan",
+      "text": "ok but this is not ok. i am telling my boss. his email is priya.shah@harrowanalytics.example, put him in the ticket please"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "I'll add him as a contact on the ticket."
+    },
+    {
+      "speaker": "Arjun Tan",
+      "text": "ok. so no solution, just sorry"
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "the fix is live, that part is solved. sorry about the sends."
+    },
+    {
+      "speaker": "Arjun Tan",
+      "text": "ok. bye"
+    }
+  ],
+  "summary": {
+    "overview": "Arjun paused a campaign and nine more emails went out. Meera reproduced it; Rohan explained a race between pause and the send queue where already-queued emails still go out. A fix making pause cancel the queue went live that morning, but the emails already sent cannot be recalled, so Arjun left dissatisfied.",
+    "action_items": [
+      "Meera: Pass the 9-credit question to Tara and add Arjun's boss as a ticket contact",
+      "Arjun: Send a short corrected follow-up to the affected leads"
+    ]
+  }
+}

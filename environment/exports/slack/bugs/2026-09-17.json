@@ -1,0 +1,77 @@
+[
+    {
+        "client_msg_id": "97da0cebc13565e1f741f6d6884f2a08",
+        "type": "message",
+        "text": "reply rate on the dashboard says 140% for Slate Q3. thats not possible right",
+        "user": "U07F6E5322",
+        "ts": "1789648259.727493",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "b2bdcdb1ebcc",
+            "image_72": "https://avatars.larkline.example/U07F6E5322_72.png",
+            "first_name": "Laura",
+            "real_name": "Laura Rahman",
+            "display_name": "laura",
+            "team": "T0LARK001",
+            "name": "laurarahman",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1789648259.727493",
+        "reply_count": 5,
+        "reply_users_count": 3,
+        "latest_reply": "1790116419.534391",
+        "reply_users": [
+            "U072C6BBE6",
+            "U0ED8C00C7",
+            "U07F6E5322"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1789660290.158470"
+            },
+            {
+                "user": "U0ED8C00C7",
+                "ts": "1789852294.448492"
+            },
+            {
+                "user": "U07F6E5322",
+                "ts": "1790002308.100826"
+            },
+            {
+                "user": "U072C6BBE6",
+                "ts": "1790026360.850705"
+            },
+            {
+                "user": "U07F6E5322",
+                "ts": "1790116419.534391"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "29a4a91ed0f1abbe3eb412d6eaf64dd7",
+        "type": "message",
+        "text": "hi laura, yes can repro, shows 140 on yours too. <@U0ED8C00C7>",
+        "user": "U072C6BBE6",
+        "ts": "1789660290.158470",
+        "team": "T0LARK001",
+        "thread_ts": "1789648259.727493",
+        "parent_user_id": "U07F6E5322",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

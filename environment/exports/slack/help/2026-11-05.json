@@ -1,0 +1,152 @@
+[
+    {
+        "client_msg_id": "f323d61f81d08aa5057d4964cabc0f82",
+        "type": "message",
+        "text": "why does my balance go down so fast, 4 linkedin invites burned like 8 credits. and also whats the price of a topup",
+        "user": "U0B96762D5",
+        "ts": "1793879414.090781",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "79fe6e0d7e93",
+            "image_72": "https://avatars.larkline.example/U0B96762D5_72.png",
+            "first_name": "Julien",
+            "real_name": "Julien Lindqvist",
+            "display_name": "julien",
+            "team": "T0LARK001",
+            "name": "julien",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1793879414.090781",
+        "reply_count": 3,
+        "reply_users_count": 2,
+        "latest_reply": "1794019016.407126",
+        "reply_users": [
+            "U072C6BBE6",
+            "U0B96762D5"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1793887871.728698"
+            },
+            {
+                "user": "U072C6BBE6",
+                "ts": "1794013879.926626"
+            },
+            {
+                "user": "U0B96762D5",
+                "ts": "1794019016.407126"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "289c0e5a3bde1792f6f26f7d4d2ea224",
+        "type": "message",
+        "text": "Trial is 7 days with 200 credits, and no card needed to start. Ops can extend a trial once by 7 days on request. When a trial ends without a plan the subscription becomes expired and campaigns pause (reason subscription_inactive), so extend or pick a plan before then.",
+        "user": "U03D9BD474",
+        "ts": "1793884287.944930",
+        "team": "T0LARK001",
+        "thread_ts": "1793781036.307801",
+        "parent_user_id": "U05766F376",
+        "user_profile": {
+            "avatar_hash": "39a3ad9f376b",
+            "image_72": "https://avatars.larkline.example/U03D9BD474_72.png",
+            "first_name": "Kabir",
+            "real_name": "Kabir Sethi",
+            "display_name": "Kabir",
+            "team": "T0LARK001",
+            "name": "kabir",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "c23fd097fbe799078731e835bee7fd45",
+        "type": "message",
+        "text": "so Leila: 7 days, 200 credits, no card. you can get one 7 day extension if you ask. want me to request it for you?",
+        "user": "U072C6BBE6",
+        "ts": "1793886993.315232",
+        "team": "T0LARK001",
+        "thread_ts": "1793781036.307801",
+        "parent_user_id": "U05766F376",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "0c7bfb8199680d17db3468960f39470c",
+        "type": "message",
+        "text": "checking with <@U03D9BD474> so i dont guess",
+        "user": "U072C6BBE6",
+        "ts": "1793887871.728698",
+        "team": "T0LARK001",
+        "thread_ts": "1793879414.090781",
+        "parent_user_id": "U0B96762D5",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "d462da32dc18fe2c6bd291ed6a07f585",
+        "type": "message",
+        "text": "yes pls",
+        "user": "U05766F376",
+        "ts": "1793892404.688877",
+        "team": "T0LARK001",
+        "thread_ts": "1793781036.307801",
+        "parent_user_id": "U05766F376",
+        "user_profile": {
+            "avatar_hash": "76205269e662",
+            "image_72": "https://avatars.larkline.example/U05766F376_72.png",
+            "first_name": "Leila",
+            "real_name": "Leila Jansen",
+            "display_name": "leila",
+            "team": "T0LARK001",
+            "name": "leila",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "9e68d51ec46f05b0fb2c617574f6fcd5",
+        "type": "message",
+        "text": "asked ops, <@U010FE57FF> has extended your trial by 7 days, you should see the new date now. that's the one extension per trial.",
+        "user": "U072C6BBE6",
+        "ts": "1793910409.468448",
+        "team": "T0LARK001",
+        "thread_ts": "1793781036.307801",
+        "parent_user_id": "U05766F376",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

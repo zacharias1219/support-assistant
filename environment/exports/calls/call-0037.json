@@ -1,0 +1,117 @@
+{
+  "id": "call-0037",
+  "title": "Larkline <> Tidebridge: credits used up",
+  "date": "2026-10-21T09:10:49Z",
+  "duration_min": 11,
+  "participants": [
+    {
+      "name": "Meera Joshi",
+      "email": "meera@larkline.example"
+    },
+    {
+      "name": "Lars Duarte",
+      "email": "lars.duarte@tidebridge.example"
+    },
+    {
+      "name": "Rohan Das",
+      "email": "rohan@larkline.example"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Meera Joshi",
+      "text": "Hi Lars, can you hear me?"
+    },
+    {
+      "speaker": "Lars Duarte",
+      "text": "Hello, yes. Hi Meera. I have a problem with credits, they are gone too fast, I don't understand"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "okay, show me?"
+    },
+    {
+      "speaker": "Lars Duarte",
+      "text": "I share screen. Now you see? This is the credits page, there is a graph, a blue line, going down. Yesterday it is a big step down, like a cliff. Before I had 880 and after 470 or so"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "yes, I see it. So around 410 gone in one day. Was that more sending than normal for you?"
+    },
+    {
+      "speaker": "Lars Duarte",
+      "text": "no! I send same, around 30 emails. It is not 400"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "okay. Did you do anything else yesterday? Like import leads, or run enrichment, or send LinkedIn invites?"
+    },
+    {
+      "speaker": "Lars Duarte",
+      "text": "um. I import a list of 120 contacts, and I click \"find emails\" because they didn't have emails. And also my LinkedIn campaign was running"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "ah. that's probably it, but I'd rather look at the actual billing log than guess. I'll get Rohan, he can read the credit ledger. Rohan?"
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "yo. tidebridge workspace, yesterday's debits. ... okay."
+    },
+    {
+      "speaker": "Lars Duarte",
+      "text": "hello"
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "so there's 120 found-email enrichments in the morning, 3 credits each, that's 360. then LinkedIn invites, 25 of them at 2 each, 50. plus 30 emails at 1 each, 30. total comes out to 440 or so. hold on, you said the drop was 410, hm, and 3 of the enrichment didn't find anything so those are free. so 117 found, 351, plus 50, plus about 9 emails... roughly matches 410."
+    },
+    {
+      "speaker": "Lars Duarte",
+      "text": "wait, the enrichment is charged for each?"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "3 credits for each email it finds, and nothing if it doesn't find one."
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "right. 1 credit an email, 2 per linkedin invite, 1 per LinkedIn message, 3 per email found by enrichment. so the enrichment was most of it."
+    },
+    {
+      "speaker": "Lars Duarte",
+      "text": "ok. so it is not a bug, I just did not know the price"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "yeah. it's in the plans page but it's easy to miss, honestly."
+    },
+    {
+      "speaker": "Lars Duarte",
+      "text": "ok. then I think I don't run enrichment again for the big list. I have the emails for the next list"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "that's fine, enrichment is optional. If a list already has emails, skip it."
+    },
+    {
+      "speaker": "Lars Duarte",
+      "text": "and this is Starter, so 1000 per month. I have 470, so I am ok for the month?"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "you're fine for a normal month, as long as you stay near the 30 a day."
+    },
+    {
+      "speaker": "Lars Duarte",
+      "text": "ok. thank you. now I understand, the graph looked scary"
+    }
+  ],
+  "summary": {
+    "overview": "Lars's balance dropped by roughly 410 credits in a day. Rohan read the billing log: a 120-lead enrichment run at 3 credits per email found, plus 25 LinkedIn invites at 2 credits each and some emails, accounted for it. Lars understood there is no bug and will skip enrichment on lists that already have emails.",
+    "action_items": [
+      "Lars: Skip enrichment on lists that already contain emails",
+      "Meera: None"
+    ]
+  }
+}

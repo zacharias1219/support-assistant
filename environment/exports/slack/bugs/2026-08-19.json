@@ -1,0 +1,69 @@
+[
+    {
+        "client_msg_id": "63659f857344d9d452193739b27fe0f3",
+        "type": "message",
+        "text": "two things. invoice PDF for July gives a 404 page when i click download, and the one for June has our old company name (Harrow Media) on it",
+        "user": "U0A3D0257A",
+        "ts": "1787135451.574487",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "e2db1a126914",
+            "image_72": "https://avatars.larkline.example/U0A3D0257A_72.png",
+            "first_name": "Beatriz",
+            "real_name": "Beatriz Lindgren",
+            "display_name": "beatriz",
+            "team": "T0LARK001",
+            "name": "beatrizlindgren",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1787135451.574487",
+        "reply_count": 3,
+        "reply_users_count": 3,
+        "latest_reply": "1787320940.257026",
+        "reply_users": [
+            "U072C6BBE6",
+            "U0ED8C00C7",
+            "U0A3D0257A"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1787140876.013310"
+            },
+            {
+                "user": "U0ED8C00C7",
+                "ts": "1787308908.679938"
+            },
+            {
+                "user": "U0A3D0257A",
+                "ts": "1787320940.257026"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "1f989e4391dd90e786efc420cbc96958",
+        "type": "message",
+        "text": "reproduced the 404 on your workspace. <@U0ED8C00C7> can you take a look? <@U010FE57FF> can email you the PDF in the meantime if you need it today",
+        "user": "U072C6BBE6",
+        "ts": "1787140876.013310",
+        "team": "T0LARK001",
+        "thread_ts": "1787135451.574487",
+        "parent_user_id": "U0A3D0257A",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

@@ -1,0 +1,128 @@
+[
+    {
+        "client_msg_id": "85cbfcd34543727f964b1adf262abc02",
+        "type": "message",
+        "text": "Checked sender-worker. The mailbox is disconnected: OAuth invalid_grant after the password change. campaign-worker skips every run with 'no available sender', that's why the sent count is frozen while status says running. Reconnect the mailbox in Senders and it continues.",
+        "user": "U0ED8C00C7",
+        "ts": "1792495017.733916",
+        "team": "T0LARK001",
+        "thread_ts": "1792398919.362723",
+        "parent_user_id": "U02741C1E7",
+        "user_profile": {
+            "avatar_hash": "44c123a289d0",
+            "image_72": "https://avatars.larkline.example/U0ED8C00C7_72.png",
+            "first_name": "Rohan",
+            "real_name": "Rohan Das",
+            "display_name": "Rohan",
+            "team": "T0LARK001",
+            "name": "rohan",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "244e07529b22bdcdbd57e72de8b1ee09",
+        "type": "message",
+        "text": "so Karol needs to go to Senders, find his mailbox and click Reconnect, log in again with the new password. changing the mailbox password or revoking access always disconnects the sender.",
+        "user": "U072C6BBE6",
+        "ts": "1792496854.194692",
+        "team": "T0LARK001",
+        "thread_ts": "1792398919.362723",
+        "parent_user_id": "U02741C1E7",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "405974e010bb24380a811be701b9dc67",
+        "type": "message",
+        "text": "hi maya. agency can have up to 10 client workspaces under one bill. you have 7 now so there's room. an existing workspace has to be moved under your agency bill, the button won't do that. tell me the workspace name and I'll move it for you, from then it's billed on your agency plan and not separately",
+        "user": "U010FE57FF",
+        "ts": "1792508788.614688",
+        "team": "T0LARK001",
+        "thread_ts": "1792402801.425632",
+        "parent_user_id": "U0587C3890",
+        "user_profile": {
+            "avatar_hash": "304795ab3d46",
+            "image_72": "https://avatars.larkline.example/U010FE57FF_72.png",
+            "first_name": "Tara",
+            "real_name": "Tara Lindqvist",
+            "display_name": "Tara",
+            "team": "T0LARK001",
+            "name": "tara",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "9a779fe7847850ba24d69dccabe28ac0",
+        "type": "message",
+        "text": "its Larch Foods. thanks",
+        "user": "U0587C3890",
+        "ts": "1792516039.018538",
+        "team": "T0LARK001",
+        "thread_ts": "1792402801.425632",
+        "parent_user_id": "U0587C3890",
+        "user_profile": {
+            "avatar_hash": "817bc2b3dfd5",
+            "image_72": "https://avatars.larkline.example/U0587C3890_72.png",
+            "first_name": "Maya",
+            "real_name": "Maya Quinn",
+            "display_name": "maya",
+            "team": "T0LARK001",
+            "name": "mayaquinn",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "dd29bb5b8f2d135f49186e85f8d5446a",
+        "type": "message",
+        "text": "Karol did, sender is green connected and numbers moving. thank you both!",
+        "user": "U02741C1E7",
+        "ts": "1792526879.110847",
+        "team": "T0LARK001",
+        "thread_ts": "1792398919.362723",
+        "parent_user_id": "U02741C1E7",
+        "user_profile": {
+            "avatar_hash": "2103a0e6eb06",
+            "image_72": "https://avatars.larkline.example/U02741C1E7_72.png",
+            "first_name": "Mira",
+            "real_name": "Mira Rowe",
+            "display_name": "mira",
+            "team": "T0LARK001",
+            "name": "mira",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "9a8e612247fc4c021459fa10bb4daa05",
+        "type": "message",
+        "text": "rhea: campaign 'Partners Outreach', paused sender_unavailable. LinkedIn sender log says needs_reauth (senders page still shows connected, status column stale since 1 Oct). reconnect LinkedIn in Senders then Resume",
+        "user": "U0ED8C00C7",
+        "ts": "1792531264.613833",
+        "team": "T0LARK001",
+        "thread_ts": "1792405257.736568",
+        "parent_user_id": "U0B162C4C9",
+        "user_profile": {
+            "avatar_hash": "44c123a289d0",
+            "image_72": "https://avatars.larkline.example/U0ED8C00C7_72.png",
+            "first_name": "Rohan",
+            "real_name": "Rohan Das",
+            "display_name": "Rohan",
+            "team": "T0LARK001",
+            "name": "rohan",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

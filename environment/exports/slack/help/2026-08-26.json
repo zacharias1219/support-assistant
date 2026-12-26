@@ -1,0 +1,119 @@
+[
+    {
+        "client_msg_id": "8d70a0085f177b876e10c63f8536fd77",
+        "type": "message",
+        "text": "Hello, I hope you can help me. I cant login anymore, I got a new phone last week and the old one was lost, so the 2FA code is gone and when i enter the 6 digit it says invalid code. Also I changed my work email since then (my old one was maya@cobaltdigital.example, new one maya.demir@cobaltdigital.example) so reset email is going nowhere. Please can you help, my campaigns are running and I need to check replies. You can call me on +44 7700 900231 if its faster. Thank you so much",
+        "user": "U09682F1B1",
+        "ts": "1787732709.165674",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "62707fb25625",
+            "image_72": "https://avatars.larkline.example/U09682F1B1_72.png",
+            "first_name": "Maya",
+            "real_name": "Maya Demir",
+            "display_name": "maya",
+            "team": "T0LARK001",
+            "name": "mayademir",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1787732709.165674",
+        "reply_count": 5,
+        "reply_users_count": 3,
+        "latest_reply": "1787846222.595125",
+        "reply_users": [
+            "U072C6BBE6",
+            "U010FE57FF",
+            "U09682F1B1"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1787736916.996263"
+            },
+            {
+                "user": "U010FE57FF",
+                "ts": "1787790965.461934"
+            },
+            {
+                "user": "U09682F1B1",
+                "ts": "1787820983.056799"
+            },
+            {
+                "user": "U010FE57FF",
+                "ts": "1787839008.401766"
+            },
+            {
+                "user": "U09682F1B1",
+                "ts": "1787846222.595125"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "6217846bf8d3f9fb0ad72713062084d7",
+        "type": "message",
+        "text": "hi Maya, sorry, i can't reset 2FA from chat, ops has to verify it's really you first. <@U010FE57FF> can you take this one?",
+        "user": "U072C6BBE6",
+        "ts": "1787736916.996263",
+        "team": "T0LARK001",
+        "thread_ts": "1787732709.165674",
+        "parent_user_id": "U09682F1B1",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "99604851df61a26f6ec2305c6dab0b1f",
+        "type": "message",
+        "text": "any update? i still see the $129 on my card",
+        "user": "U0D91B196F",
+        "ts": "1787753839.714854",
+        "team": "T0LARK001",
+        "thread_ts": "1787559353.802713",
+        "parent_user_id": "U0D91B196F",
+        "user_profile": {
+            "avatar_hash": "f3966b9a136a",
+            "image_72": "https://avatars.larkline.example/U0D91B196F_72.png",
+            "first_name": "Maya",
+            "real_name": "Maya Petrov",
+            "display_name": "maya",
+            "team": "T0LARK001",
+            "name": "mayapet74",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "7ecfb82f54cea8e8cbc7e366dacb1e4a",
+        "type": "message",
+        "text": "Hi Maya. Sorry for the delay. You're right: the Growth price goes to $129 from 1 Sept, but customers who subscribed before 1 Sept keep $99 until their renewal after 1 Dec. You were charged the new price too early. I've corrected your plan to $99 and refunded the $30 difference. It takes 5 to 10 business days to show on your card. On your colleague: only Owner and Admin see billing, so make them Admin in Settings > Team, or just forward the invoice from your side.",
+        "user": "U010FE57FF",
+        "ts": "1787777875.811188",
+        "team": "T0LARK001",
+        "thread_ts": "1787559353.802713",
+        "parent_user_id": "U0D91B196F",
+        "user_profile": {
+            "avatar_hash": "304795ab3d46",
+            "image_72": "https://avatars.larkline.example/U010FE57FF_72.png",
+            "first_name": "Tara",
+            "real_name": "Tara Lindqvist",
+            "display_name": "Tara",
+            "team": "T0LARK001",
+            "name": "tara",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

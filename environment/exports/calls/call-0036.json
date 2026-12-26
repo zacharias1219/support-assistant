@@ -1,0 +1,125 @@
+{
+  "id": "call-0036",
+  "title": "Larkline <> Verdantwell: client workspace under agency bill",
+  "date": "2026-10-20T14:00:34Z",
+  "duration_min": 9,
+  "participants": [
+    {
+      "name": "Meera Joshi",
+      "email": "meera@larkline.example"
+    },
+    {
+      "name": "Nadia Kaur",
+      "email": "nadia.kaur@verdantwell.example"
+    },
+    {
+      "name": "Tara Lindqvist",
+      "email": "tara@larkline.example"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Meera Joshi",
+      "text": "hi Nadia, I have Tara in the call, ok"
+    },
+    {
+      "speaker": "Nadia Kaur",
+      "text": "hi hi. ok so we are on agency plan and we have client, they make their own workspace before, and now they want we pay for them and I want put under our bill. how I do that"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "hi Nadia. so it's an existing workspace that your client created, and you want it billed under your Agency account"
+    },
+    {
+      "speaker": "Nadia Kaur",
+      "text": "yes exactly. they are on trial still I think"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "ok"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "Agency can have up to 10 client workspaces under one bill. how many do you have now"
+    },
+    {
+      "speaker": "Nadia Kaur",
+      "text": "six I think. let me see. yes six"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "so you've got room, four free"
+    },
+    {
+      "speaker": "Nadia Kaur",
+      "text": "good. so what I click"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "you can't move an existing one yourself. I do it from my side. I need the workspace name and the email of the owner"
+    },
+    {
+      "speaker": "Nadia Kaur",
+      "text": "name is Marlowe Freight. the owner is dmitri, dmitri@marlowefreight.example"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "and Dmitri knows about this? he agrees to be billed under you"
+    },
+    {
+      "speaker": "Nadia Kaur",
+      "text": "yes yes he asked us. I have email from him"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "ok. can you forward it to help@larkline.example after the call"
+    },
+    {
+      "speaker": "Nadia Kaur",
+      "text": "ok will do today"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "and Tara, is it ok to do it on the call, or after the email"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "I'll do it after I get the email. that's safer. but it should be fast"
+    },
+    {
+      "speaker": "Nadia Kaur",
+      "text": "ok. how long"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "same day if I get the email this morning"
+    },
+    {
+      "speaker": "Nadia Kaur",
+      "text": "ok good. so no extra price per client?"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "the Agency plan covers up to 10 client workspaces under the one bill"
+    },
+    {
+      "speaker": "Nadia Kaur",
+      "text": "ah ok good"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "anything else?"
+    },
+    {
+      "speaker": "Nadia Kaur",
+      "text": "no. thank you. I send email today"
+    }
+  ],
+  "summary": {
+    "overview": "Nadia on Agency wanted an existing client workspace billed under her plan. Tara explained Agency allows up to 10 client workspaces on one bill (she has six), that Tara moves the workspace herself, and asked for the client owner's written agreement by email.",
+    "action_items": [
+      "Customer: forward Dmitri's approval to help@larkline.example",
+      "Tara: move Marlowe Freight under the Agency bill after the email"
+    ]
+  }
+}

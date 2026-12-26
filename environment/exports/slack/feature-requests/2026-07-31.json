@@ -1,0 +1,73 @@
+[
+    {
+        "client_msg_id": "f0b690cd27a97b9ca31815ab2a3650e6",
+        "type": "message",
+        "text": "Request: InMail. We target execs who dont accept connection requests, and we have Sales Navigator, so InMail would be perfect. I tried to add it through the API and got:\n`{\"error\":\"unknown_step_type\",\"type\":\"inmail\"}`\nIs it coming or am i doing it wrong",
+        "user": "U077655D73",
+        "ts": "1785486003.424303",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "abfbf65c2d98",
+            "image_72": "https://avatars.larkline.example/U077655D73_72.png",
+            "first_name": "Naledi",
+            "real_name": "Naledi Pillai",
+            "display_name": "naledi",
+            "team": "T0LARK001",
+            "name": "naledipillai",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1785486003.424303",
+        "reply_count": 4,
+        "reply_users_count": 3,
+        "latest_reply": "1785724960.957160",
+        "reply_users": [
+            "U072C6BBE6",
+            "U077655D73",
+            "U03D9BD474"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1785496825.413295"
+            },
+            {
+                "user": "U077655D73",
+                "ts": "1785694870.928654"
+            },
+            {
+                "user": "U03D9BD474",
+                "ts": "1785712908.912868"
+            },
+            {
+                "user": "U077655D73",
+                "ts": "1785724960.957160"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "6b1548d87a78f1a5f64d17150b42798c",
+        "type": "message",
+        "text": "hi Naledi, let me check with <@U03D9BD474>",
+        "user": "U072C6BBE6",
+        "ts": "1785496825.413295",
+        "team": "T0LARK001",
+        "thread_ts": "1785486003.424303",
+        "parent_user_id": "U077655D73",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

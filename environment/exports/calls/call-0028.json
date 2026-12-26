@@ -1,0 +1,137 @@
+{
+  "id": "call-0028",
+  "title": "Larkline <> Granite Advisory: Growth price",
+  "date": "2026-10-01T09:10:04Z",
+  "duration_min": 8,
+  "participants": [
+    {
+      "name": "Meera Joshi",
+      "email": "meera@larkline.example"
+    },
+    {
+      "name": "Tara Lindqvist",
+      "email": "tara@larkline.example"
+    },
+    {
+      "name": "Omar Romero",
+      "email": "omar@graniteadvisory.example"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Meera Joshi",
+      "text": "hi Omar, I've got Tara with me, she can see billing"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "hi"
+    },
+    {
+      "speaker": "Omar Romero",
+      "text": "hi. so I am not happy I signed up for growth at 99 a month in august and I look at my card statement and I was charged 129 on the 19th of september what is this a price rise on people who already pay thats not ok"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "I hear you. let Tara look"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "Omar, what's the email on the account? omar@graniteadvisory.example?"
+    },
+    {
+      "speaker": "Omar Romero",
+      "text": "yes"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "looking. one moment"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "ok I see it. you subscribed on the 19th of August at $99. the renewal on the 19th of September went through at $129"
+    },
+    {
+      "speaker": "Omar Romero",
+      "text": "yes exactly"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "that shouldn't have happened. anyone who subscribed before the 1st of September keeps $99 until their renewal after the 1st of December. so your September and your November renewals are $99"
+    },
+    {
+      "speaker": "Omar Romero",
+      "text": "so you overcharged me"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "yes. the September charge was $30 too high. I'm setting your plan back to $99 and refunding the $30 difference"
+    },
+    {
+      "speaker": "Omar Romero",
+      "text": "how long"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "refunds take 5 to 10 business days to show on your card"
+    },
+    {
+      "speaker": "Omar Romero",
+      "text": "and then in december what"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "your renewal on the 19th of December is after the 1st of December, so from that one it's $129, same as new customers"
+    },
+    {
+      "speaker": "Omar Romero",
+      "text": "ok so ill pay 129 from december"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "yes. I wanted to be clear on that rather than have a surprise later"
+    },
+    {
+      "speaker": "Omar Romero",
+      "text": "ok. well at least you are honest. I still dont love the increase"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "understood, I'll pass the feedback on."
+    },
+    {
+      "speaker": "Omar Romero",
+      "text": "ok"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "I've changed it. check Billing now, it should say $99"
+    },
+    {
+      "speaker": "Omar Romero",
+      "text": "yes it says 99 per month"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "and I'll email you the refund confirmation"
+    },
+    {
+      "speaker": "Omar Romero",
+      "text": "ok. and if I forget my phone is +1-555-0136 if you need me to confirm anything"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "email is fine, thanks"
+    },
+    {
+      "speaker": "Omar Romero",
+      "text": "ok thanks bye"
+    }
+  ],
+  "summary": {
+    "overview": "Omar signed up for Growth at $99 on 19 August and was charged $129 on 19 September. Tara confirmed pre-September subscribers keep $99 until the renewal after 1 December, reset his price to $99 and refunded the $30 difference (5-10 business days).",
+    "action_items": [
+      "Tara: refund $30 and email confirmation",
+      "Customer: renewal on 19 December will be $129"
+    ]
+  }
+}

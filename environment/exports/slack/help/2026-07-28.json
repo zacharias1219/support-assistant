@@ -1,0 +1,148 @@
+[
+    {
+        "client_msg_id": "0f0a8aad929f3b726ee86d0ff35f0256",
+        "type": "message",
+        "text": "its not working?? campaign paused itself and i didnt touch it. says bounce_rate_high",
+        "user": "U00EC0A80C",
+        "ts": "1785234941.139510",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "89cc26f97270",
+            "image_72": "https://avatars.larkline.example/U00EC0A80C_72.png",
+            "first_name": "Pablo",
+            "real_name": "Pablo Brennan",
+            "display_name": "pablo",
+            "team": "T0LARK001",
+            "name": "pablo",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1785234941.139510",
+        "reply_count": 2,
+        "reply_users_count": 2,
+        "latest_reply": "1785255354.522330",
+        "reply_users": [
+            "U072C6BBE6",
+            "U00EC0A80C"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1785237346.293019"
+            },
+            {
+                "user": "U00EC0A80C",
+                "ts": "1785255354.522330"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "51ac9b904faa3b9addce1ea2ef29a7bf",
+        "type": "message",
+        "text": "hi pablo, thats the auto pause: it kicks in when more than 8% of the last 100 emails bounced. clean or verify the list, remove the bounced leads, then press Resume. worth a look at the sender's domain setup too",
+        "user": "U072C6BBE6",
+        "ts": "1785237346.293019",
+        "team": "T0LARK001",
+        "thread_ts": "1785234941.139510",
+        "parent_user_id": "U00EC0A80C",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "b5ee98ebd43a6d52a78054d8bfe12024",
+        "type": "message",
+        "text": "Trial is 14 days with 200 credits and no card needed to start. The banner is just a reminder for after the trial; ignore it if you aren't ready to pick a plan.",
+        "user": "U03D9BD474",
+        "ts": "1785252386.816148",
+        "team": "T0LARK001",
+        "thread_ts": "1785141322.723665",
+        "parent_user_id": "U070B4E704",
+        "user_profile": {
+            "avatar_hash": "39a3ad9f376b",
+            "image_72": "https://avatars.larkline.example/U03D9BD474_72.png",
+            "first_name": "Kabir",
+            "real_name": "Kabir Sethi",
+            "display_name": "Kabir",
+            "team": "T0LARK001",
+            "name": "kabir",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "0aa5d7d940bf9dab0fa3db92c8cf1c3d",
+        "type": "message",
+        "text": "ok removed 14 bounced ones and resumed, thanks",
+        "user": "U00EC0A80C",
+        "ts": "1785255354.522330",
+        "team": "T0LARK001",
+        "thread_ts": "1785234941.139510",
+        "parent_user_id": "U00EC0A80C",
+        "user_profile": {
+            "avatar_hash": "89cc26f97270",
+            "image_72": "https://avatars.larkline.example/U00EC0A80C_72.png",
+            "first_name": "Pablo",
+            "real_name": "Pablo Brennan",
+            "display_name": "pablo",
+            "team": "T0LARK001",
+            "name": "pablo",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "8fe9726347a9c296999469c8d5968cc5",
+        "type": "message",
+        "text": "so you can ignore the banner Mikkel, 14 days, 200 credits, no card required to begin.",
+        "user": "U072C6BBE6",
+        "ts": "1785256013.959989",
+        "team": "T0LARK001",
+        "thread_ts": "1785141322.723665",
+        "parent_user_id": "U070B4E704",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "20e9fe4d24f9e8c2802440206581d21a",
+        "type": "message",
+        "text": "ok but i tried in another browser and still it showed a card form when i clicked start, so not sure",
+        "user": "U070B4E704",
+        "ts": "1785281220.091528",
+        "team": "T0LARK001",
+        "thread_ts": "1785141322.723665",
+        "parent_user_id": "U070B4E704",
+        "user_profile": {
+            "avatar_hash": "fe0f0d7c78da",
+            "image_72": "https://avatars.larkline.example/U070B4E704_72.png",
+            "first_name": "Mikkel",
+            "real_name": "Mikkel Quinn",
+            "display_name": "mikkel",
+            "team": "T0LARK001",
+            "name": "mikkelquinn",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

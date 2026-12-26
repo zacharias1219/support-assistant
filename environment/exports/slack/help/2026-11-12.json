@@ -1,0 +1,111 @@
+[
+    {
+        "client_msg_id": "a032aa205d3a24590fbb0807ed565e40",
+        "type": "message",
+        "text": "Hello, in my campaign Tide Q4 step 2 is not sent yesterday. I think I put delay 3 days. why it is not going",
+        "user": "U054753B43",
+        "ts": "1794477656.267939",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "d7720750364e",
+            "image_72": "https://avatars.larkline.example/U054753B43_72.png",
+            "first_name": "Clara",
+            "real_name": "Clara Obi",
+            "display_name": "clara",
+            "team": "T0LARK001",
+            "name": "clara",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1794477656.267939",
+        "reply_count": 3,
+        "reply_users_count": 3,
+        "latest_reply": "1794645162.736116",
+        "reply_users": [
+            "U072C6BBE6",
+            "U0ED8C00C7",
+            "U054753B43"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1794483074.121051"
+            },
+            {
+                "user": "U0ED8C00C7",
+                "ts": "1794627106.668591"
+            },
+            {
+                "user": "U054753B43",
+                "ts": "1794645162.736116"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "571cbbedf663cd1570edb7d8963a23b3",
+        "type": "message",
+        "text": "<@U0ED8C00C7> can you check campaign-worker for this one",
+        "user": "U072C6BBE6",
+        "ts": "1794483074.121051",
+        "team": "T0LARK001",
+        "thread_ts": "1794477656.267939",
+        "parent_user_id": "U054753B43",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "7c7d2f26a06c583f810734d1e37ab3d1",
+        "type": "message",
+        "text": "Checked sender-worker. IMAP auth is failing for that mailbox, the stored credentials are the old app password. Update the app password in the sender settings (Senders > the mailbox > edit), and make sure IMAP is enabled in Gmail. Once it logs in, sync runs every 5 minutes and the missed replies will appear.",
+        "user": "U0ED8C00C7",
+        "ts": "1794497457.885889",
+        "team": "T0LARK001",
+        "thread_ts": "1794386424.079361",
+        "parent_user_id": "U0C08D8AEE",
+        "user_profile": {
+            "avatar_hash": "44c123a289d0",
+            "image_72": "https://avatars.larkline.example/U0ED8C00C7_72.png",
+            "first_name": "Rohan",
+            "real_name": "Rohan Das",
+            "display_name": "Rohan",
+            "team": "T0LARK001",
+            "name": "rohan",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "1f6b13e0093da84e20480dfcd9f4edeb",
+        "type": "message",
+        "text": "I updated app password and now the reply is here in Inbox. Thank you very much",
+        "user": "U0C08D8AEE",
+        "ts": "1794522681.382794",
+        "team": "T0LARK001",
+        "thread_ts": "1794386424.079361",
+        "parent_user_id": "U0C08D8AEE",
+        "user_profile": {
+            "avatar_hash": "803236c68709",
+            "image_72": "https://avatars.larkline.example/U0C08D8AEE_72.png",
+            "first_name": "Ravi",
+            "real_name": "Ravi Rossi",
+            "display_name": "ravi",
+            "team": "T0LARK001",
+            "name": "ravirossi",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

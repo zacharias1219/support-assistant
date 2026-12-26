@@ -1,0 +1,23 @@
+[
+    {
+        "client_msg_id": "287230dd448993cca19654ebf1c009b8",
+        "type": "message",
+        "text": "checked this morning. campaign_ended still came twice for \"Autumn push\". Tomasz says he sees 2 deliveries 40 sec apart. not fixed",
+        "user": "U00C6D97C7",
+        "ts": "1788610293.006074",
+        "team": "T0LARK001",
+        "thread_ts": "1788337842.066415",
+        "parent_user_id": "U00C6D97C7",
+        "user_profile": {
+            "avatar_hash": "d1037bad42d5",
+            "image_72": "https://avatars.larkline.example/U00C6D97C7_72.png",
+            "first_name": "Elena",
+            "real_name": "Elena Demir",
+            "display_name": "elena",
+            "team": "T0LARK001",
+            "name": "elenademir",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

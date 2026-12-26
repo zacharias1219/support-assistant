@@ -1,0 +1,23 @@
+[
+    {
+        "client_msg_id": "e91ded90d30a010070c68f783c8745f7",
+        "type": "message",
+        "text": "Order: 1) connect a sender, 2) import your leads (CSV), 3) create the campaign, 4) add the sequence steps, 5) set working hours and daily limit, 6) press Launch. The Getting started page lists the same order.",
+        "user": "U03D9BD474",
+        "ts": "1788559592.783788",
+        "team": "T0LARK001",
+        "thread_ts": "1788426956.510138",
+        "parent_user_id": "U0BBCF89A9",
+        "user_profile": {
+            "avatar_hash": "39a3ad9f376b",
+            "image_72": "https://avatars.larkline.example/U03D9BD474_72.png",
+            "first_name": "Kabir",
+            "real_name": "Kabir Sethi",
+            "display_name": "Kabir",
+            "team": "T0LARK001",
+            "name": "kabir",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

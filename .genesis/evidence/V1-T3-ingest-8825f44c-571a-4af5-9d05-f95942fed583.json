@@ -1,0 +1,32 @@
+{
+  "task": "V1-T3",
+  "gate": "ingest",
+  "kind": "command",
+  "attempt": "8825f44c-571a-4af5-9d05-f95942fed583",
+  "command": "python -m pytest -q tests/test_ingest.py",
+  "started_at": "2026-12-23T11:36:33.424Z",
+  "observed_at": "2026-12-23T11:36:35.546Z",
+  "exit_code": 0,
+  "signal": null,
+  "stdout": "...............                                                          [100%]\n15 passed in 0.75s\n",
+  "stderr": "",
+  "failure": null,
+  "receipt": null,
+  "revision": {
+    "commit": "ac57b3dc03e378023c596e71228912509b5329ddef4c29b7c00c364f4cf58caf",
+    "dirty": true
+  },
+  "source_hash": "7bdc6f13dc1924ef4c6374b56dd600e5cf94f15842749859188191a01d60488d",
+  "before_hash": "7bdc6f13dc1924ef4c6374b56dd600e5cf94f15842749859188191a01d60488d",
+  "config_hash": "307b444202be657660c0519ac55c619e736c54432deb8066cdbc2d11077bb9df",
+  "environment": {
+    "node": "v22.24.0",
+    "platform": "linux",
+    "arch": "x64",
+    "verifier": "1adde5ccac938552d9c999ec62ea00f0277b3842bc4a48f005fb9424b6e6a40e",
+    "variables": {
+      "DATABASE_URL": "e72f87d3d2329ef4bb5dcd2434902a80e0055fe9ef38f1685bcd73aadf39e087"
+    }
+  },
+  "hash": "ffaba8f50bc14e634f7d1b3d33c3a29bd7153ed01d9695049cf02d515cab6499"
+}

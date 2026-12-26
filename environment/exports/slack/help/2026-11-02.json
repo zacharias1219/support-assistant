@@ -1,0 +1,110 @@
+[
+    {
+        "client_msg_id": "029209abf928a02082150bcaadc9f429",
+        "type": "message",
+        "text": "campaign Indigo Digital Q4 paused yesterday. events say\n`sender_unavailable: worker timeout`\nfor like 20 hours, we lost a whole day of sends. can we get some credits back for that? dont want to pay for something that wasnt working",
+        "user": "U0393A41FD",
+        "ts": "1793611802.646947",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "261e5e359a85",
+            "image_72": "https://avatars.larkline.example/U0393A41FD_72.png",
+            "first_name": "Kofi",
+            "real_name": "Kofi Castillo",
+            "display_name": "kofi",
+            "team": "T0LARK001",
+            "name": "koficastillo",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1793611802.646947",
+        "reply_count": 3,
+        "reply_users_count": 3,
+        "latest_reply": "1793762768.942617",
+        "reply_users": [
+            "U072C6BBE6",
+            "U010FE57FF",
+            "U0393A41FD"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1793619041.235268"
+            },
+            {
+                "user": "U010FE57FF",
+                "ts": "1793757043.594275"
+            },
+            {
+                "user": "U0393A41FD",
+                "ts": "1793762768.942617"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "e3ddc9d0de7e447bea5dc37c52244a6d",
+        "type": "message",
+        "text": "Hello,\n\nI noticed this morning that my card was charged twice for the November Starter plan, two identical charges of $49 a few minutes apart on 1 November. I would appreciate it if you could check and reverse the duplicate. I have the bank notification screenshots if they help. Thank you in advance for your help.",
+        "user": "U01059CFAF",
+        "ts": "1793617217.484515",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "61d773ee85ce",
+            "image_72": "https://avatars.larkline.example/U01059CFAF_72.png",
+            "first_name": "Marta",
+            "real_name": "Marta Sorensen",
+            "display_name": "marta",
+            "team": "T0LARK001",
+            "name": "martasorensen",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1793617217.484515",
+        "reply_count": 2,
+        "reply_users_count": 2,
+        "latest_reply": "1794112280.911404",
+        "reply_users": [
+            "U010FE57FF",
+            "U01059CFAF"
+        ],
+        "replies": [
+            {
+                "user": "U010FE57FF",
+                "ts": "1793722266.651541"
+            },
+            {
+                "user": "U01059CFAF",
+                "ts": "1794112280.911404"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "d54eeafcdea41320978aefcc32623cb4",
+        "type": "message",
+        "text": "hi kofi, sorry about that. i can't promise credits, <@U010FE57FF> decides case by case. flagged it for her",
+        "user": "U072C6BBE6",
+        "ts": "1793619041.235268",
+        "team": "T0LARK001",
+        "thread_ts": "1793611802.646947",
+        "parent_user_id": "U0393A41FD",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

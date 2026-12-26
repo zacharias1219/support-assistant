@@ -1,0 +1,149 @@
+[
+    {
+        "client_msg_id": "aec7e9661fbefe8ed96323b436fb4cc3",
+        "type": "message",
+        "text": "ok thank you, today it is working again, invites are going",
+        "user": "U05EB37464",
+        "ts": "1792242724.333650",
+        "team": "T0LARK001",
+        "thread_ts": "1792054238.462681",
+        "parent_user_id": "U05EB37464",
+        "user_profile": {
+            "avatar_hash": "95ce573e74e7",
+            "image_72": "https://avatars.larkline.example/U05EB37464_72.png",
+            "first_name": "Yara",
+            "real_name": "Yara Halvorsen",
+            "display_name": "yara",
+            "team": "T0LARK001",
+            "name": "yarahalvorsen",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "b5891edd358a7f5cfe956a1c1d2794f4",
+        "type": "message",
+        "text": "Checked campaign-worker. Step 2 for 'Webinar follow-up' has a 5 day delay, so it is scheduled for Saturday 17 Oct, and because it falls on a weekend it waits for the next working-hours window: Monday 19 Oct, 09:00 in the campaign timezone. Not a bug, nothing stuck.",
+        "user": "U0ED8C00C7",
+        "ts": "1792251375.293250",
+        "team": "T0LARK001",
+        "thread_ts": "1792140300.703093",
+        "parent_user_id": "U000681481",
+        "user_profile": {
+            "avatar_hash": "44c123a289d0",
+            "image_72": "https://avatars.larkline.example/U0ED8C00C7_72.png",
+            "first_name": "Rohan",
+            "real_name": "Rohan Das",
+            "display_name": "Rohan",
+            "team": "T0LARK001",
+            "name": "rohan",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "aa9e08b5a51e8e825fa4883905e412e5",
+        "type": "message",
+        "text": "so Sofia: delay is 5 days not 2, delays are calendar days and a due step waits for the next working-hours window (Mon-Fri by default), so it goes out Monday morning. if you want a shorter gap, edit the delay in the sequence. nothing is broken.",
+        "user": "U072C6BBE6",
+        "ts": "1792254396.522556",
+        "team": "T0LARK001",
+        "thread_ts": "1792140300.703093",
+        "parent_user_id": "U000681481",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "e013dc3f36accc095720244309d49c45",
+        "type": "message",
+        "text": "ah i see, I must have typed 5. thanks, will leave it for Monday",
+        "user": "U000681481",
+        "ts": "1792265219.803905",
+        "team": "T0LARK001",
+        "thread_ts": "1792140300.703093",
+        "parent_user_id": "U000681481",
+        "user_profile": {
+            "avatar_hash": "349f132faff6",
+            "image_72": "https://avatars.larkline.example/U000681481_72.png",
+            "first_name": "Sofia",
+            "real_name": "Sofia Brandt",
+            "display_name": "sofia",
+            "team": "T0LARK001",
+            "name": "sofia",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "eb40dbe42d6308217222a34066ef1808",
+        "type": "message",
+        "text": "checked sender-worker log. latest health line for her LinkedIn profile says needs_reauth. the Senders table status still shows connected because that column stopped updating on 1 Oct, known issue, log is the source of truth. ingrid: Senders > Reconnect on the LinkedIn profile, then Resume the campaign",
+        "user": "U0ED8C00C7",
+        "ts": "1792270360.803385",
+        "team": "T0LARK001",
+        "thread_ts": "1792144852.581066",
+        "parent_user_id": "U03B81F7CA",
+        "user_profile": {
+            "avatar_hash": "44c123a289d0",
+            "image_72": "https://avatars.larkline.example/U0ED8C00C7_72.png",
+            "first_name": "Rohan",
+            "real_name": "Rohan Das",
+            "display_name": "Rohan",
+            "team": "T0LARK001",
+            "name": "rohan",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "4935af49d1c186e08d9a88661975302a",
+        "type": "message",
+        "text": "that doesnt add up, we didnt run enrichment",
+        "user": "U0CF55F91A",
+        "ts": "1792277272.266643",
+        "team": "T0LARK001",
+        "thread_ts": "1791969922.613444",
+        "parent_user_id": "U0CF55F91A",
+        "user_profile": {
+            "avatar_hash": "7b50832ef4fd",
+            "image_72": "https://avatars.larkline.example/U0CF55F91A_72.png",
+            "first_name": "Dana",
+            "real_name": "Dana Whitlock",
+            "display_name": "dana",
+            "team": "T0LARK001",
+            "name": "ops",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "c9201434cfc5d429fae169ffc3ffc900",
+        "type": "message",
+        "text": "any update?",
+        "user": "U01739586D",
+        "ts": "1792278346.226015",
+        "team": "T0LARK001",
+        "thread_ts": "1792146342.587850",
+        "parent_user_id": "U01739586D",
+        "user_profile": {
+            "avatar_hash": "f323caa4c2df",
+            "image_72": "https://avatars.larkline.example/U01739586D_72.png",
+            "first_name": "Emeka",
+            "real_name": "Emeka Lindgren",
+            "display_name": "emeka",
+            "team": "T0LARK001",
+            "name": "emeka",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

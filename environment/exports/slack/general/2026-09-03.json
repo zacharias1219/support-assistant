@@ -1,0 +1,132 @@
+[
+    {
+        "client_msg_id": "3f0b597e9e73b86c4701ce11d7e23ded",
+        "type": "message",
+        "text": "any update?",
+        "user": "U06AF07B27",
+        "ts": "1788408680.501695",
+        "team": "T0LARK001",
+        "thread_ts": "1788258635.749234",
+        "parent_user_id": "U06AF07B27",
+        "user_profile": {
+            "avatar_hash": "fb79603ac12f",
+            "image_72": "https://avatars.larkline.example/U06AF07B27_72.png",
+            "first_name": "Luca",
+            "real_name": "Luca Szabo",
+            "display_name": "luca",
+            "team": "T0LARK001",
+            "name": "lucaszabo",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "21f4fccb1794e1cd791c423ef57d2b52",
+        "type": "message",
+        "text": "hi luca, sorry, busy week on our side. the order is: connect a sender (Senders page), import your leads with a CSV, create the campaign and add the sequence steps, set working hours and the daily limit, then press Launch. the Getting started page has the same list. if you tell me where you get stuck i can be more specific",
+        "user": "U072C6BBE6",
+        "ts": "1788426737.844192",
+        "team": "T0LARK001",
+        "thread_ts": "1788258635.749234",
+        "parent_user_id": "U06AF07B27",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "ffc35f485549723186337988e7e148e9",
+        "type": "message",
+        "text": "hi everyone just signed up completely lost where do i start. if someone can just call me thats easier +1-555-0173",
+        "user": "U0BBCF89A9",
+        "ts": "1788426956.510138",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "a6533f450612",
+            "image_72": "https://avatars.larkline.example/U0BBCF89A9_72.png",
+            "first_name": "Tomas",
+            "real_name": "Tomas Lindqvist",
+            "display_name": "tomas",
+            "team": "T0LARK001",
+            "name": "tomaslindqvist",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1788426956.510138",
+        "reply_count": 3,
+        "reply_users_count": 3,
+        "latest_reply": "1788570418.020321",
+        "reply_users": [
+            "U072C6BBE6",
+            "U03D9BD474",
+            "U0BBCF89A9"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1788439560.946005"
+            },
+            {
+                "user": "U03D9BD474",
+                "ts": "1788559592.783788"
+            },
+            {
+                "user": "U0BBCF89A9",
+                "ts": "1788570418.020321"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "4e599d8f57b690d4d766e64ae0777d64",
+        "type": "message",
+        "text": "ahh i skipped the sender part. thank you",
+        "user": "U06AF07B27",
+        "ts": "1788433937.152366",
+        "team": "T0LARK001",
+        "thread_ts": "1788258635.749234",
+        "parent_user_id": "U06AF07B27",
+        "user_profile": {
+            "avatar_hash": "fb79603ac12f",
+            "image_72": "https://avatars.larkline.example/U06AF07B27_72.png",
+            "first_name": "Luca",
+            "real_name": "Luca Szabo",
+            "display_name": "luca",
+            "team": "T0LARK001",
+            "name": "lucaszabo",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "723e75f29ed4193b39cb7535055af09b",
+        "type": "message",
+        "text": "hi tomas, welcome. i'll keep it in the thread so others can find it too. (maybe remove the phone number from your post, its a public channel). checking the order with <@U03D9BD474>",
+        "user": "U072C6BBE6",
+        "ts": "1788439560.946005",
+        "team": "T0LARK001",
+        "thread_ts": "1788426956.510138",
+        "parent_user_id": "U0BBCF89A9",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

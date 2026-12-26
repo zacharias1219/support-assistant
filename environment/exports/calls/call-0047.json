@@ -1,0 +1,125 @@
+{
+  "id": "call-0047",
+  "title": "Larkline <> Harrow Analytics: nothing sends",
+  "date": "2026-11-10T15:00:36Z",
+  "duration_min": 12,
+  "participants": [
+    {
+      "name": "Meera Joshi",
+      "email": "meera@larkline.example"
+    },
+    {
+      "name": "Arjun Tan",
+      "email": "arjun.tan@harrowanalytics.example"
+    },
+    {
+      "name": "Rohan Das",
+      "email": "rohan@larkline.example"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Meera Joshi",
+      "text": "Hi Arjun, can you hear me?"
+    },
+    {
+      "speaker": "Arjun Tan",
+      "text": "Hello Meera yes. I am sorry my english, I will try"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "no problem. Tell me what you see."
+    },
+    {
+      "speaker": "Arjun Tan",
+      "text": "My campaign, the status is Running, green. But nothing is sent, three days now. No emails, no LinkedIn. I check the working hours, is Monday to Friday 9 to 5, is correct. The sender is connected. Credits I have 3000"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "okay, you've checked the main things. Quick question. Does the campaign show any reason, or any warning near the top?"
+    },
+    {
+      "speaker": "Arjun Tan",
+      "text": "no warning. Only Running"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "okay. And did anything change on the campaign recently? Edits to the settings?"
+    },
+    {
+      "speaker": "Arjun Tan",
+      "text": "I don't think. I don't change"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "hm okay. I'm going to ask Rohan to look at the campaign events. He can see what changed and when. Rohan?"
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "hey. harrow analytics, which campaign"
+    },
+    {
+      "speaker": "Arjun Tan",
+      "text": "the one called Q4 Analytics Leads"
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "ok pulling events... right. found it. daily limit is 0."
+    },
+    {
+      "speaker": "Arjun Tan",
+      "text": "what is this"
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "daily limit per sender per day. 0 means the campaign sends nothing. it's set to 0, status stays running, which is why there's no warning. the events log says it was changed from 50 to 0 on Nov 6 at 18:12 UTC, by priya.shah@harrowanalytics.example."
+    },
+    {
+      "speaker": "Arjun Tan",
+      "text": "Priya? she is my colleague, but why she does this"
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "no idea. maybe edited the wrong field. set it back to 50 or something. in campaign settings, daily limit."
+    },
+    {
+      "speaker": "Arjun Tan",
+      "text": "but I did not ask Priya. I don't believe, maybe the system is doing this. Last time you have bug also, with pause"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "the events log shows who changed it, Arjun, it's recorded as her user. you could ask her, maybe a typo while editing something else."
+    },
+    {
+      "speaker": "Arjun Tan",
+      "text": "ok. I set 50 now. ... saved. now it is 17:40 here, I think no sending today because the hours"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "right, working hours end at 17:00 in the campaign timezone, so nothing before tomorrow 9. you'd see sends from then"
+    },
+    {
+      "speaker": "Arjun Tan",
+      "text": "hm. ok but I still think something is wrong. 3 days no sending, no warning. I don't trust. my number is +44 7700 900371, if tomorrow still not sending I want you to call me"
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "fair. if nothing goes out tomorrow after 09:00 ping us and i'll check the sender-worker logs"
+    },
+    {
+      "speaker": "Arjun Tan",
+      "text": "ok. we see tomorrow"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "okay Arjun. email us tomorrow either way."
+    }
+  ],
+  "summary": {
+    "overview": "Arjun's campaign showed Running but sent nothing for three days. After Meera's questions, Rohan found the events log showing the daily limit was changed from 50 to 0 on Nov 6 by a colleague. Arjun set it back to 50 but did not accept the explanation, could not see sending until the next working window, and asked for a call if it still fails.",
+    "action_items": [
+      "Arjun: Check tomorrow after 09:00 whether sends start and email support either way",
+      "Rohan: Check sender-worker logs if nothing sends"
+    ]
+  }
+}

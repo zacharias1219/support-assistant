@@ -1,0 +1,44 @@
+[
+    {
+        "client_msg_id": "ec3dc516764a2cb7112b1f1807efb26b",
+        "type": "message",
+        "text": "checked app logs: bug in invoice links for workspaces that changed company details, the link resolved to the old company record, so 404 or old name. fixed, retry the download",
+        "user": "U0ED8C00C7",
+        "ts": "1787308908.679938",
+        "team": "T0LARK001",
+        "thread_ts": "1787135451.574487",
+        "parent_user_id": "U0A3D0257A",
+        "user_profile": {
+            "avatar_hash": "44c123a289d0",
+            "image_72": "https://avatars.larkline.example/U0ED8C00C7_72.png",
+            "first_name": "Rohan",
+            "real_name": "Rohan Das",
+            "display_name": "Rohan",
+            "team": "T0LARK001",
+            "name": "rohan",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "04cc62f75c46cd9a6dfc8c503e335ee8",
+        "type": "message",
+        "text": "retried, July downloads and shows Harrow Digital now. thanks",
+        "user": "U0A3D0257A",
+        "ts": "1787320940.257026",
+        "team": "T0LARK001",
+        "thread_ts": "1787135451.574487",
+        "parent_user_id": "U0A3D0257A",
+        "user_profile": {
+            "avatar_hash": "e2db1a126914",
+            "image_72": "https://avatars.larkline.example/U0A3D0257A_72.png",
+            "first_name": "Beatriz",
+            "real_name": "Beatriz Lindgren",
+            "display_name": "beatriz",
+            "team": "T0LARK001",
+            "name": "beatrizlindgren",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

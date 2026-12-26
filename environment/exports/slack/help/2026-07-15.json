@@ -1,0 +1,156 @@
+[
+    {
+        "client_msg_id": "2d7c7cedf3b730c97a5c55e03d300306",
+        "type": "message",
+        "text": "any update?",
+        "user": "U09BC84084",
+        "ts": "1784094039.856349",
+        "team": "T0LARK001",
+        "thread_ts": "1783938016.109784",
+        "parent_user_id": "U09BC84084",
+        "user_profile": {
+            "avatar_hash": "420a51f58ca3",
+            "image_72": "https://avatars.larkline.example/U09BC84084_72.png",
+            "first_name": "Owen",
+            "real_name": "Owen Brandt",
+            "display_name": "owen",
+            "team": "T0LARK001",
+            "name": "owen",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "139e91df9055f46fabcd1dfa0a64c10e",
+        "type": "message",
+        "text": "signed up yesterday for trial and now i dont know when it ends or if you will charge my card. nobody told me. how long is the trial and is a card needed",
+        "user": "U08EF35F89",
+        "ts": "1784103909.113013",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "077acc07ff2f",
+            "image_72": "https://avatars.larkline.example/U08EF35F89_72.png",
+            "first_name": "Isak",
+            "real_name": "Isak Chukwu",
+            "display_name": "isak",
+            "team": "T0LARK001",
+            "name": "isak",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1784103909.113013",
+        "reply_count": 4,
+        "reply_users_count": 2,
+        "latest_reply": "1784292992.787200",
+        "reply_users": [
+            "U072C6BBE6",
+            "U08EF35F89"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1784111123.038986"
+            },
+            {
+                "user": "U08EF35F89",
+                "ts": "1784285148.787662"
+            },
+            {
+                "user": "U072C6BBE6",
+                "ts": "1784290588.406417"
+            },
+            {
+                "user": "U08EF35F89",
+                "ts": "1784292992.787200"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "d8d9262f6a2ed0404c8f29068374d977",
+        "type": "message",
+        "text": "sorry owen, missed this. asked <@U03D9BD474>, he'll explain",
+        "user": "U072C6BBE6",
+        "ts": "1784104890.200644",
+        "team": "T0LARK001",
+        "thread_ts": "1783938016.109784",
+        "parent_user_id": "U09BC84084",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "469818310d362311f6b99000e03045fd",
+        "type": "message",
+        "text": "hi Isak, let me check the details with <@U03D9BD474> and come right back",
+        "user": "U072C6BBE6",
+        "ts": "1784111123.038986",
+        "team": "T0LARK001",
+        "thread_ts": "1784103909.113013",
+        "parent_user_id": "U08EF35F89",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "0205a6bb96cced7c3440adf2936c413b",
+        "type": "message",
+        "text": "hi priya. i can extend the trial once by 7 days. done, it'll now run 7 days past tomorrow's date. that's a one time thing so use it well. you'll keep the trial credits you have left",
+        "user": "U010FE57FF",
+        "ts": "1784142727.734456",
+        "team": "T0LARK001",
+        "thread_ts": "1784026239.456236",
+        "parent_user_id": "U07CDFE42A",
+        "user_profile": {
+            "avatar_hash": "304795ab3d46",
+            "image_72": "https://avatars.larkline.example/U010FE57FF_72.png",
+            "first_name": "Tara",
+            "real_name": "Tara Lindqvist",
+            "display_name": "Tara",
+            "team": "T0LARK001",
+            "name": "tara",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "81bab4248802cd5c12ff94aedc7daff9",
+        "type": "message",
+        "text": "ok thanks, that helps",
+        "user": "U07CDFE42A",
+        "ts": "1784146375.466008",
+        "team": "T0LARK001",
+        "thread_ts": "1784026239.456236",
+        "parent_user_id": "U07CDFE42A",
+        "user_profile": {
+            "avatar_hash": "326724581b38",
+            "image_72": "https://avatars.larkline.example/U07CDFE42A_72.png",
+            "first_name": "Priya",
+            "real_name": "Priya Szabo",
+            "display_name": "priya",
+            "team": "T0LARK001",
+            "name": "priyasza74",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

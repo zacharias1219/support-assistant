@@ -1,0 +1,115 @@
+[
+    {
+        "client_msg_id": "fcfedc75a995393b0106eb5f1d1ac095",
+        "type": "message",
+        "text": "its not working?? uploaded csv and it says email column missing but the file HAS email column",
+        "user": "U025360589",
+        "ts": "1791879919.089856",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "d0268117785b",
+            "image_72": "https://avatars.larkline.example/U025360589_72.png",
+            "first_name": "Lina",
+            "real_name": "Lina Lindgren",
+            "display_name": "lina",
+            "team": "T0LARK001",
+            "name": "lina",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1791879919.089856",
+        "reply_count": 4,
+        "reply_users_count": 3,
+        "latest_reply": "1792014499.572513",
+        "reply_users": [
+            "U072C6BBE6",
+            "U025360589",
+            "U0ED8C00C7"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1791888965.222039"
+            },
+            {
+                "user": "U025360589",
+                "ts": "1791894413.695797"
+            },
+            {
+                "user": "U072C6BBE6",
+                "ts": "1791918452.116188"
+            },
+            {
+                "user": "U0ED8C00C7",
+                "ts": "1792014499.572513"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "9434d1aa781c8091007d61fe5e8e79ae",
+        "type": "message",
+        "text": "hi Lina, can you tell me how you saved the csv, was it from Excel? i'm trying a file like that on my side",
+        "user": "U072C6BBE6",
+        "ts": "1791888965.222039",
+        "team": "T0LARK001",
+        "thread_ts": "1791879919.089856",
+        "parent_user_id": "U025360589",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "bd9aa6d70c150d4d3b3d73b24e47fe7a",
+        "type": "message",
+        "text": "excel yes. CSV UTF-8",
+        "user": "U025360589",
+        "ts": "1791894413.695797",
+        "team": "T0LARK001",
+        "thread_ts": "1791879919.089856",
+        "parent_user_id": "U025360589",
+        "user_profile": {
+            "avatar_hash": "d0268117785b",
+            "image_72": "https://avatars.larkline.example/U025360589_72.png",
+            "first_name": "Lina",
+            "real_name": "Lina Lindgren",
+            "display_name": "lina",
+            "team": "T0LARK001",
+            "name": "lina",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "0b335f146740b2cdff1744f6c83babfb",
+        "type": "message",
+        "text": "reproduced. a CSV UTF-8 file from Excel gives the same error here, even though email is the first column. <@U0ED8C00C7>",
+        "user": "U072C6BBE6",
+        "ts": "1791918452.116188",
+        "team": "T0LARK001",
+        "thread_ts": "1791879919.089856",
+        "parent_user_id": "U025360589",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

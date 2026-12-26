@@ -1,0 +1,133 @@
+{
+  "id": "call-0014",
+  "title": "Larkline <> Indigo & Co: two workspaces",
+  "date": "2026-07-30T08:30:41Z",
+  "duration_min": 8,
+  "participants": [
+    {
+      "name": "Meera Joshi",
+      "email": "meera@larkline.example"
+    },
+    {
+      "name": "Keiko Iyer",
+      "email": "keiko.iyer@indigoco.example"
+    },
+    {
+      "name": "Tara Lindqvist",
+      "email": "tara@larkline.example"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Meera Joshi",
+      "text": "hi Keiko, how are you"
+    },
+    {
+      "speaker": "Keiko Iyer",
+      "text": "good thanks! ok so I made a mess. I made two workspaces, one on Monday and I think I forgot and made another yesterday on my other email and the campaigns are split and also where do I find invoices my accountant is asking"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "ok two things. workspaces first. which is the one you want to keep?"
+    },
+    {
+      "speaker": "Keiko Iyer",
+      "text": "the first one, Indigo & Co. the second one is called Indigo Co 2 or something, I used keiko@indigoco.example for one and my gmail for the other"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "ok. so you have campaigns and leads in both?"
+    },
+    {
+      "speaker": "Keiko Iyer",
+      "text": "yes about three campaigns in the first and two in the second plus leads imported to both"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "right. so honestly there's no self serve way to merge workspaces. I'll bring in Tara, she can move stuff"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "hi Keiko"
+    },
+    {
+      "speaker": "Keiko Iyer",
+      "text": "hello!"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "so no, you can't merge them yourself. Ops can move campaigns and leads from one workspace to the other. that's me"
+    },
+    {
+      "speaker": "Keiko Iyer",
+      "text": "oh great. so I do nothing?"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "first I need to see what's where. is anyone else a member of the second one"
+    },
+    {
+      "speaker": "Keiko Iyer",
+      "text": "my colleague Dario, dario.fontana@indigoco.example, I invited him on the wrong one"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "ok good to know"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "is the second one paid or still on a trial"
+    },
+    {
+      "speaker": "Keiko Iyer",
+      "text": "I think I put a card in on the second one. or both? I don't remember"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "I'll check billing on both before I touch anything. I don't want to move things and leave you with two subscriptions"
+    },
+    {
+      "speaker": "Keiko Iyer",
+      "text": "ok yes"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "invoices are the easier part. Settings > Billing > Invoices, you can download each as PDF"
+    },
+    {
+      "speaker": "Keiko Iyer",
+      "text": "ahh found it. just the one invoice there, ok"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "that's the first workspace I guess. the other one will have its own"
+    },
+    {
+      "speaker": "Keiko Iyer",
+      "text": "ok"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "I'll look and come back to you by email on the move"
+    },
+    {
+      "speaker": "Keiko Iyer",
+      "text": "ok when?"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "once I've checked both"
+    },
+    {
+      "speaker": "Keiko Iyer",
+      "text": "ok thanks. I'll hold off adding more leads"
+    }
+  ],
+  "summary": {
+    "overview": "Keiko accidentally set up two workspaces with campaigns in each. Tara said there is no self-serve merge and Ops can move campaigns and leads, but she first needs to check billing on both; no date given. Invoice location was shown.",
+    "action_items": [
+      "Tara: review both workspaces and billing, then email about the move",
+      "Customer: hold off adding leads until then"
+    ]
+  }
+}

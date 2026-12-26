@@ -1,0 +1,130 @@
+{
+  "id": "call-0021",
+  "title": "Larkline <> Basalt Studio: webhook to CRM",
+  "date": "2026-09-08T13:00:31Z",
+  "duration_min": 8,
+  "participants": [
+    {
+      "name": "Meera Joshi",
+      "email": "meera@larkline.example"
+    },
+    {
+      "name": "Pablo Lund",
+      "email": "pablo.lund@basaltstudio.example"
+    },
+    {
+      "name": "Rohan Das",
+      "email": "rohan@larkline.example"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Meera Joshi",
+      "text": "Hi Pablo, can you hear me?"
+    },
+    {
+      "speaker": "Pablo Lund",
+      "text": "yes hi Meera. I hear. one moment I put the headphones"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "sure. so your email says replies not going to your CRM. Before I get Rohan, a couple of questions. Which CRM, and is this webhook you set up, or one of the integrations?"
+    },
+    {
+      "speaker": "Pablo Lund",
+      "text": "is the webhook. we have our own CRM, like in house. my colleague Marek made the endpoint. Larkline send json when a reply arrive, and it was working in august, now no"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "okay. And when did you last see a reply land in your CRM, roughly?"
+    },
+    {
+      "speaker": "Pablo Lund",
+      "text": "I think friday, the fifth. After this nothing. But in Larkline inbox replies are there, I see them"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "good, so replies are coming in fine on our side, it's just the delivery to you. Let me get Rohan to look at the delivery log. Rohan?"
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "hey. on it. basalt studio, webhook... ok. posts to crm.basaltstudio.example/hooks/larkline. event type reply_received."
+    },
+    {
+      "speaker": "Pablo Lund",
+      "text": "yes is this"
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "checked the delivery log. since Sept 5 every attempt to your endpoint gets a 502 or times out after 10 sec. we retry 3 times with backoff and then give up. so lots of events show failed, retries exhausted. it's not firing wrong on our side, your server isn't answering."
+    },
+    {
+      "speaker": "Pablo Lund",
+      "text": "ahh. 502. Hmm. this is the nginx I think. Marek said he moved the server to new machine last week"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "that would fit. do you want to ask him now? give me his email and I can send the log lines"
+    },
+    {
+      "speaker": "Pablo Lund",
+      "text": "yes marek.lund@basaltstudio.example. he is the one who know"
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "sure, i'll attach the timestamps and the status codes."
+    },
+    {
+      "speaker": "Pablo Lund",
+      "text": "thank you. so we need to fix on our endpoint, not in Larkline"
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "right. fix the endpoint, make it return 200 quickly. once it responds, new events go through again straight away, nothing to change in Larkline."
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "the events that already failed, three retries is all we do, so those aren't resent automatically. but the replies themselves are still in your Inbox and you can export the activity to CSV if you need to backfill."
+    },
+    {
+      "speaker": "Pablo Lund",
+      "text": "ok good. ok I call Marek now, I be back"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "take your time, we'll wait a minute."
+    },
+    {
+      "speaker": "Pablo Lund",
+      "text": "... ok Marek say, yes the new machine had the wrong port in the proxy. he fix it now"
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "can you reply to one of your test leads, or trigger a test? i'll watch the log"
+    },
+    {
+      "speaker": "Pablo Lund",
+      "text": "I send a test reply from my other mail"
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "... got it. reply_received, 200 in 180ms. delivered."
+    },
+    {
+      "speaker": "Pablo Lund",
+      "text": "yes I see in CRM also!! perfect. thank you Rohan"
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "np."
+    }
+  ],
+  "summary": {
+    "overview": "Replies stopped reaching Pablo's in-house CRM after Sept 5. Rohan found the delivery log showing 502s and timeouts from Pablo's endpoint with the 3 retries exhausted. Marek fixed a proxy port on their new server and a test reply was delivered with a 200.",
+    "action_items": [
+      "Pablo: Backfill missed replies from Inbox or a CSV activity export",
+      "Rohan: Send log timestamps and status codes to Marek",
+      "Meera: None"
+    ]
+  }
+}

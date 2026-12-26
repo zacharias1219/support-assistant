@@ -1,0 +1,13 @@
+{
+  "task": "V2-T1",
+  "gate": "independent-review",
+  "kind": "review",
+  "attempt": "bb2cdd4a-0742-4f46-b387-3339c55aba85",
+  "human": "Richard",
+  "reason": "Chose \"Approve the guard\" on the card \"Approve the guard that checks each message before any account is opened?\"",
+  "observed_at": "2026-12-24T05:07:45.672Z",
+  "source_hash": "e3cacf019da0065c42f96318207da0b2d227ef7696d4abec758c5eb93940b69d",
+  "config_hash": "c9985dc2435cd7471241d6ff61288ffd7a3767f4a071c1413c0f0d6b8eb096c7",
+  "reviewed_proofs": "1c5e5b2c547c069889d403d2dc0eb5586f6a8200934c785af1050083a4f7919f",
+  "hash": "61ed2396f5b49253f386db7e25125c871ad9219420880da0e009e96f47fe3977"
+}

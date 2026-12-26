@@ -1,0 +1,74 @@
+[
+    {
+        "client_msg_id": "13413b42feb4971cf2342d07b33cbd92",
+        "type": "message",
+        "text": "posting for my colleague Dan Okafor who is stuck: Embergate campaign has daily limit 100, we have 2 senders and 200 emails went out in one day. he is furious, thinks its a bug",
+        "user": "U01E7F63C5",
+        "ts": "1790946613.445721",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "e89d861b61a1",
+            "image_72": "https://avatars.larkline.example/U01E7F63C5_72.png",
+            "first_name": "Sofia",
+            "real_name": "Sofia Varga",
+            "display_name": "sofia",
+            "team": "T0LARK001",
+            "name": "sofia",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1790946613.445721",
+        "reply_count": 4,
+        "reply_users_count": 4,
+        "latest_reply": "1791073917.983684",
+        "reply_users": [
+            "U072C6BBE6",
+            "U03D9BD474",
+            "U0AE74AED2",
+            "U01E7F63C5"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1790962237.242873"
+            },
+            {
+                "user": "U03D9BD474",
+                "ts": "1791064269.315037"
+            },
+            {
+                "user": "U0AE74AED2",
+                "ts": "1791071511.904258"
+            },
+            {
+                "user": "U01E7F63C5",
+                "ts": "1791073917.983684"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "4928887eb49fab95fc19f472f132c8f6",
+        "type": "message",
+        "text": "hi sofia, i think this is by design but let me confirm with <@U03D9BD474>",
+        "user": "U072C6BBE6",
+        "ts": "1790962237.242873",
+        "team": "T0LARK001",
+        "thread_ts": "1790946613.445721",
+        "parent_user_id": "U01E7F63C5",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

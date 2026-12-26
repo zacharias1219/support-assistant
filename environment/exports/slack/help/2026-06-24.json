@@ -1,0 +1,239 @@
+[
+    {
+        "client_msg_id": "231f3957cdd628e00fa10c803e96b0f3",
+        "type": "message",
+        "text": "trying to add a 3rd person to our team and getting this:\n`Seat limit reached for your plan (2/2)`\nwe are on Starter. how do i buy another seat",
+        "user": "U0B96762D5",
+        "ts": "1782289257.815798",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "79fe6e0d7e93",
+            "image_72": "https://avatars.larkline.example/U0B96762D5_72.png",
+            "first_name": "Julien",
+            "real_name": "Julien Lindqvist",
+            "display_name": "julien",
+            "team": "T0LARK001",
+            "name": "julien",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1782289257.815798",
+        "reply_count": 4,
+        "reply_users_count": 2,
+        "latest_reply": "1782320830.063399",
+        "reply_users": [
+            "U072C6BBE6",
+            "U0B96762D5"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1782293758.526918"
+            },
+            {
+                "user": "U0B96762D5",
+                "ts": "1782303365.134418"
+            },
+            {
+                "user": "U072C6BBE6",
+                "ts": "1782315379.863820"
+            },
+            {
+                "user": "U0B96762D5",
+                "ts": "1782320830.063399"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "2bf01f023344b6204ccb08c23248f162",
+        "type": "message",
+        "text": "hi Julien. Starter includes 2 seats and unfortunately it can't buy extra ones, the $25/seat add-on only exists on Growth and Agency. Growth is 5 seats included (+$25/seat/month after that). so to add a third person you'd need to upgrade, it applies immediately and you pay only the prorated difference.",
+        "user": "U072C6BBE6",
+        "ts": "1782293758.526918",
+        "team": "T0LARK001",
+        "thread_ts": "1782289257.815798",
+        "parent_user_id": "U0B96762D5",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "b334fc539fd1d91be8849f2ec8c14d1d",
+        "type": "message",
+        "text": "hm. that's $129 vs $49 for one more person. my boss will not approve that this month. any other way?",
+        "user": "U0B96762D5",
+        "ts": "1782303365.134418",
+        "team": "T0LARK001",
+        "thread_ts": "1782289257.815798",
+        "parent_user_id": "U0B96762D5",
+        "user_profile": {
+            "avatar_hash": "79fe6e0d7e93",
+            "image_72": "https://avatars.larkline.example/U0B96762D5_72.png",
+            "first_name": "Julien",
+            "real_name": "Julien Lindqvist",
+            "display_name": "julien",
+            "team": "T0LARK001",
+            "name": "julien",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "42c14c68113e7b98255bb8567a38c44c",
+        "type": "message",
+        "text": "Hello team, thank you for all your help so far. i have a problem and im not sure who can fix it. our colleague Marcus who set up the Granite Advisory workspace left the company last month and he was the Owner. the rest of us are only Members, so nobody can open the billing page and our invoice is due soon. is there any way to make one of us the Owner. thank you very much in advance",
+        "user": "U05766F376",
+        "ts": "1782306602.392006",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "76205269e662",
+            "image_72": "https://avatars.larkline.example/U05766F376_72.png",
+            "first_name": "Leila",
+            "real_name": "Leila Jansen",
+            "display_name": "leila",
+            "team": "T0LARK001",
+            "name": "leila",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1782306602.392006",
+        "reply_count": 2,
+        "reply_users_count": 2,
+        "latest_reply": "1782568226.937586",
+        "reply_users": [
+            "U072C6BBE6",
+            "U010FE57FF"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1782322207.546039"
+            },
+            {
+                "user": "U010FE57FF",
+                "ts": "1782568226.937586"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "0a86fa0f9981c1cdc6c33a346e380ed2",
+        "type": "message",
+        "text": "not on Starter, sorry. the only workaround is to remove someone who no longer needs a seat and invite the new person instead (Settings > Team). upgrading later is always an option.",
+        "user": "U072C6BBE6",
+        "ts": "1782315379.863820",
+        "team": "T0LARK001",
+        "thread_ts": "1782289257.815798",
+        "parent_user_id": "U0B96762D5",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "63515e8d6619e9009d46d213d19d0142",
+        "type": "message",
+        "text": "ok. we have nobody to remove so still stuck, will ask boss again next month",
+        "user": "U0B96762D5",
+        "ts": "1782320830.063399",
+        "team": "T0LARK001",
+        "thread_ts": "1782289257.815798",
+        "parent_user_id": "U0B96762D5",
+        "user_profile": {
+            "avatar_hash": "79fe6e0d7e93",
+            "image_72": "https://avatars.larkline.example/U0B96762D5_72.png",
+            "first_name": "Julien",
+            "real_name": "Julien Lindqvist",
+            "display_name": "julien",
+            "team": "T0LARK001",
+            "name": "julien",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "779737f1c9d372e9ebc195170d4ee516",
+        "type": "message",
+        "text": "hi leila, thanks for the detail. normally only the current Owner can transfer ownership (Settings > Team), but if the Owner is gone Ops can do it manually. <@U010FE57FF> can you pick this up?",
+        "user": "U072C6BBE6",
+        "ts": "1782322207.546039",
+        "team": "T0LARK001",
+        "thread_ts": "1782306602.392006",
+        "parent_user_id": "U05766F376",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "641a4335bb83113462e4164f2b88850f",
+        "type": "message",
+        "text": "Hi Hanna. Yes, I can move it. Send me the workspace name exactly as it shows and the email of its current owner, and I will do the move.",
+        "user": "U010FE57FF",
+        "ts": "1782324065.858389",
+        "team": "T0LARK001",
+        "thread_ts": "1782126001.922442",
+        "parent_user_id": "U0A1E0068C",
+        "user_profile": {
+            "avatar_hash": "304795ab3d46",
+            "image_72": "https://avatars.larkline.example/U010FE57FF_72.png",
+            "first_name": "Tara",
+            "real_name": "Tara Lindqvist",
+            "display_name": "Tara",
+            "team": "T0LARK001",
+            "name": "tara",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "b868316e4b77212d9f1746b76f86234f",
+        "type": "message",
+        "text": "hi grace, looked. you subscribed before the price change so you stay on $99 until your renewal after 1 Dec. the $129 shouldn't have gone through, my mistake on the system side. i'm fixing it and refunding the $30 difference now. it takes 5 to 10 business days to show on your card",
+        "user": "U010FE57FF",
+        "ts": "1782338157.889781",
+        "team": "T0LARK001",
+        "thread_ts": "1782208253.286195",
+        "parent_user_id": "U034A9F7DB",
+        "user_profile": {
+            "avatar_hash": "304795ab3d46",
+            "image_72": "https://avatars.larkline.example/U010FE57FF_72.png",
+            "first_name": "Tara",
+            "real_name": "Tara Lindqvist",
+            "display_name": "Tara",
+            "team": "T0LARK001",
+            "name": "tara",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

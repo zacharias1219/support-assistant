@@ -1,0 +1,32 @@
+{
+  "task": "V1-T8b",
+  "gate": "memory",
+  "kind": "command",
+  "attempt": "a2ff823a-61d5-4053-8875-c7d891fb2e88",
+  "command": "python -m pytest -q tests/test_memory.py",
+  "started_at": "2026-12-23T14:15:29.934Z",
+  "observed_at": "2026-12-23T14:15:36.865Z",
+  "exit_code": 0,
+  "signal": null,
+  "stdout": "...............                                                          [100%]\n15 passed in 3.33s\n",
+  "stderr": "",
+  "failure": null,
+  "receipt": null,
+  "revision": {
+    "commit": "1fa95a18b089da75196401accb5a4c63fed9a535b04620aa45ce76ae9de162c2",
+    "dirty": true
+  },
+  "source_hash": "fb7a6c975fc0a9494fe2264cb7ab360f23eef5149e63756708ff21a84e38c471",
+  "before_hash": "fb7a6c975fc0a9494fe2264cb7ab360f23eef5149e63756708ff21a84e38c471",
+  "config_hash": "1f86404a343b3a320abc2292ce8f9c5f49ddc356047395e53d73b5287220c8c7",
+  "environment": {
+    "node": "v22.24.0",
+    "platform": "linux",
+    "arch": "x64",
+    "verifier": "1adde5ccac938552d9c999ec62ea00f0277b3842bc4a48f005fb9424b6e6a40e",
+    "variables": {
+      "DATABASE_URL": "38b803e96f3b75e41b2c24c1eeb0ec14124707d6444698d4f891e25bf2e81dd3"
+    }
+  },
+  "hash": "d390d1e4303f71016f1ea14b6434ccafc3dd01c51e027dffdca07a7cff676bb9"
+}

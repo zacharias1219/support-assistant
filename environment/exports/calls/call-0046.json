@@ -1,0 +1,125 @@
+{
+  "id": "call-0046",
+  "title": "Larkline <> Umber Analytics: LinkedIn campaign paused",
+  "date": "2026-11-05T09:15:00Z",
+  "duration_min": 9,
+  "participants": [
+    {
+      "name": "Meera Joshi",
+      "email": "meera@larkline.example"
+    },
+    {
+      "name": "Vikram Ncube",
+      "email": "vikram@umberanalytics.example"
+    },
+    {
+      "name": "Rohan Das",
+      "email": "rohan@larkline.example"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Meera Joshi",
+      "text": "hi Vikram, thanks for joining. how can we help"
+    },
+    {
+      "speaker": "Vikram Ncube",
+      "text": "Good morning Meera. Thank you for making the time. I'll try to explain the situation as clearly as I can. We have a LinkedIn campaign called Data Leaders Outreach, which has been running without any trouble since September, and as of about ten days ago it has stopped sending connection invites. The campaign status is paused, and when I look at our Senders page the LinkedIn profile is shown as connected, in green, so I don't understand why it would be paused."
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "ok. thanks, that's clear. does it say a reason on the campaign?"
+    },
+    {
+      "speaker": "Vikram Ncube",
+      "text": "sender_unavailable."
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "ah. and the sender page says connected. which LinkedIn profile is it, yours or someone else's"
+    },
+    {
+      "speaker": "Vikram Ncube",
+      "text": "It belongs to our head of sales, Priya."
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "ok. has she logged into LinkedIn from a new device lately, or changed anything"
+    },
+    {
+      "speaker": "Vikram Ncube",
+      "text": "I don't know."
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "ok. Rohan, can you check the sender-worker log for Umber Analytics, the LinkedIn sender"
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "checking"
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "latest health line for that sender says needs_reauth, 31st of October. the senders table still says connected. that status stopped updating on the 1st of October, so it's stale"
+    },
+    {
+      "speaker": "Vikram Ncube",
+      "text": "so the page is wrong?"
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "the page is behind, yes. the log has the real state. LinkedIn session expired"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "they do that. LinkedIn sessions expire about every 30 days, or when you log in from a new device"
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "so reconnect it. Senders > Reconnect on that LinkedIn sender, then Resume the campaign"
+    },
+    {
+      "speaker": "Vikram Ncube",
+      "text": "I see. The difficulty is that I cannot do that myself, it needs Priya to log in with her own LinkedIn credentials."
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "she needs to do the reconnect herself, yes"
+    },
+    {
+      "speaker": "Vikram Ncube",
+      "text": "She's travelling, back next week."
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "ok. or you can ask her to do it from her phone? it just has to be done from the Larkline side while she's logged in"
+    },
+    {
+      "speaker": "Vikram Ncube",
+      "text": "I'll ask."
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "once reconnected, campaign should pick up after you press Resume"
+    },
+    {
+      "speaker": "Vikram Ncube",
+      "text": "ok. I'll message her. Thank you both."
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "let us know how it goes"
+    },
+    {
+      "speaker": "Vikram Ncube",
+      "text": "will do"
+    }
+  ],
+  "summary": {
+    "overview": "The campaign paused while Senders showed the LinkedIn profile as connected. Rohan found the latest sender-worker health line says needs_reauth and the status field has been stale since 1 October; the fix is Senders > Reconnect then Resume, but the profile owner is travelling so it is unresolved.",
+    "action_items": [
+      "Customer: ask Priya to reconnect the LinkedIn sender and then Resume the campaign",
+      "Rohan: stale sender status is a known issue to look at"
+    ]
+  }
+}

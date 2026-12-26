@@ -1,0 +1,136 @@
+[
+    {
+        "client_msg_id": "d2f9c1178ad308380ba4d4249585ebae",
+        "type": "message",
+        "text": "cant connect gmail via smtp. screenshot: red bar `535 Authentication failed`. password correct",
+        "user": "U023E3DCED",
+        "ts": "1795077939.573934",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "671f2011fb04",
+            "image_72": "https://avatars.larkline.example/U023E3DCED_72.png",
+            "first_name": "Elias",
+            "real_name": "Elias Bianchi",
+            "display_name": "elias",
+            "team": "T0LARK001",
+            "name": "elias",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1795077939.573934",
+        "reply_count": 3,
+        "reply_users_count": 3,
+        "latest_reply": "1795244260.213462",
+        "reply_users": [
+            "U072C6BBE6",
+            "U03D9BD474",
+            "U023E3DCED"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1795090597.429406"
+            },
+            {
+                "user": "U03D9BD474",
+                "ts": "1795240641.180011"
+            },
+            {
+                "user": "U023E3DCED",
+                "ts": "1795244260.213462"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "151a879e818a1e2b89cc2642ffee8321",
+        "type": "message",
+        "text": "LinkedIn invites in campaign 'EMEA Heads of Sales' stuck at 0 yesterday and today, email steps still fine. senders page says the linkedin one is connected, so no idea. also can i export the replies to csv?",
+        "user": "U0D84723C4",
+        "ts": "1795083609.911394",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "6e61d6621ff7",
+            "image_72": "https://avatars.larkline.example/U0D84723C4_72.png",
+            "first_name": "Kwame",
+            "real_name": "Kwame Asante",
+            "display_name": "kwame",
+            "team": "T0LARK001",
+            "name": "kwame",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1795083609.911394",
+        "reply_count": 3,
+        "reply_users_count": 3,
+        "latest_reply": "1795269968.600248",
+        "reply_users": [
+            "U072C6BBE6",
+            "U0ED8C00C7",
+            "U0D84723C4"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1795088735.746644"
+            },
+            {
+                "user": "U0ED8C00C7",
+                "ts": "1795262765.186096"
+            },
+            {
+                "user": "U0D84723C4",
+                "ts": "1795269968.600248"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "d56369dabec2966951485de775c80d23",
+        "type": "message",
+        "text": "hi kwame, <@U0ED8C00C7> can you check the sender? and yes, CSV export of leads and activity is on every plan so replies can go out that way",
+        "user": "U072C6BBE6",
+        "ts": "1795088735.746644",
+        "team": "T0LARK001",
+        "thread_ts": "1795083609.911394",
+        "parent_user_id": "U0D84723C4",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "d0fda413ae9b5c220ebf67d9ededd22c",
+        "type": "message",
+        "text": "<@U03D9BD474> can you take this one",
+        "user": "U072C6BBE6",
+        "ts": "1795090597.429406",
+        "team": "T0LARK001",
+        "thread_ts": "1795077939.573934",
+        "parent_user_id": "U023E3DCED",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

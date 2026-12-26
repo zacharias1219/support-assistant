@@ -1,0 +1,94 @@
+[
+    {
+        "client_msg_id": "4029bc68877697c054aff71b1a71a8a9",
+        "type": "message",
+        "text": "yes it works now!! thank you both",
+        "user": "U077655D73",
+        "ts": "1781051247.289518",
+        "team": "T0LARK001",
+        "thread_ts": "1780910118.523915",
+        "parent_user_id": "U077655D73",
+        "user_profile": {
+            "avatar_hash": "abfbf65c2d98",
+            "image_72": "https://avatars.larkline.example/U077655D73_72.png",
+            "first_name": "Naledi",
+            "real_name": "Naledi Pillai",
+            "display_name": "naledi",
+            "team": "T0LARK001",
+            "name": "naledipillai",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "eefe3d716470638eaee1b8ab1bc914e3",
+        "type": "message",
+        "text": "Hi all,\n\nI hope you are well. I was looking at the dashboard for our campaign 'Ops Leaders Q2' and the reply rate shows 140%, which can't be right. At the top of the page the card says 'Reply rate 140%' in green, and below it 'Replies 56 / Contacted 40'. We only contacted 40 people. I wanted to flag it in case it is a display problem. Thank you!",
+        "user": "U0998D6181",
+        "ts": "1781090421.332969",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "4380ba6f8a8c",
+            "image_72": "https://avatars.larkline.example/U0998D6181_72.png",
+            "first_name": "Pablo",
+            "real_name": "Pablo Novak",
+            "display_name": "pablo",
+            "team": "T0LARK001",
+            "name": "pablo",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1781090421.332969",
+        "reply_count": 4,
+        "reply_users_count": 3,
+        "latest_reply": "1781373431.483768",
+        "reply_users": [
+            "U072C6BBE6",
+            "U0ED8C00C7",
+            "U0998D6181"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1781094968.440487"
+            },
+            {
+                "user": "U0ED8C00C7",
+                "ts": "1781208969.359581"
+            },
+            {
+                "user": "U072C6BBE6",
+                "ts": "1781211373.601858"
+            },
+            {
+                "user": "U0998D6181",
+                "ts": "1781373431.483768"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "dd79114ff907385a9ae4877f83484948",
+        "type": "message",
+        "text": "hi pablo thanks for flagging. checking now... yeah i see it on your workspace too, 56 replies vs 40 leads. <@U0ED8C00C7> can you look",
+        "user": "U072C6BBE6",
+        "ts": "1781094968.440487",
+        "team": "T0LARK001",
+        "thread_ts": "1781090421.332969",
+        "parent_user_id": "U0998D6181",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

@@ -1,0 +1,38 @@
+[
+    {
+        "client_msg_id": "6b98a1d0ef8254793ced69b6b9e948d0",
+        "type": "message",
+        "text": "Hello Tara and team, thank you for all the help over the past months. we've decided to stop using Larkline after this billing cycle because our team is moving to a different process, nothing to do with the product. could you tell me how to cancel and what happens with our lead data? my colleague paula.reyes@graniteadvisory.example handles our invoices so please include her on anything billing related, and you can reach me on +44 7700 900214 if easier. thanks again",
+        "user": "U05766F376",
+        "ts": "1786450219.174397",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "76205269e662",
+            "image_72": "https://avatars.larkline.example/U05766F376_72.png",
+            "first_name": "Leila",
+            "real_name": "Leila Jansen",
+            "display_name": "leila",
+            "team": "T0LARK001",
+            "name": "leila",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1786450219.174397",
+        "reply_count": 1,
+        "reply_users_count": 1,
+        "latest_reply": "1786540225.201967",
+        "reply_users": [
+            "U010FE57FF"
+        ],
+        "replies": [
+            {
+                "user": "U010FE57FF",
+                "ts": "1786540225.201967"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    }
+]

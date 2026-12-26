@@ -1,0 +1,23 @@
+[
+    {
+        "client_msg_id": "6ec614accf02a0c78bc22b248c57da30",
+        "type": "message",
+        "text": "any update? still sending at 8:30 this morning",
+        "user": "U01D64F0BB",
+        "ts": "1789065095.790512",
+        "team": "T0LARK001",
+        "thread_ts": "1788855656.218141",
+        "parent_user_id": "U01D64F0BB",
+        "user_profile": {
+            "avatar_hash": "d6f604fb11a7",
+            "image_72": "https://avatars.larkline.example/U01D64F0BB_72.png",
+            "first_name": "Mateo",
+            "real_name": "Mateo Rowe",
+            "display_name": "mateo",
+            "team": "T0LARK001",
+            "name": "mateorow71",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

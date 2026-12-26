@@ -1,0 +1,69 @@
+[
+    {
+        "client_msg_id": "2279c8e6f4fa2e0d13c586373454f98e",
+        "type": "message",
+        "text": "Hello Larkline team,\n\nI hope you are well. I am trying to import a CSV of about 900 leads, exported from Excel as \"CSV UTF-8\", and the importer tells me the email column is missing, although it is clearly there, it is the first column of the file. I tried twice and then I changed the header from \"email\" to \"Email\" with the same result. I would be really grateful for any help, as we need to launch this campaign this week.\n\nBest regards,\nNadia Takahashi\nPloverleaf",
+        "user": "U0C7C80146",
+        "ts": "1792485609.481332",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "9a26ef298798",
+            "image_72": "https://avatars.larkline.example/U0C7C80146_72.png",
+            "first_name": "Nadia",
+            "real_name": "Nadia Takahashi",
+            "display_name": "nadia",
+            "team": "T0LARK001",
+            "name": "nadiatakahashi",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1792485609.481332",
+        "reply_count": 3,
+        "reply_users_count": 3,
+        "latest_reply": "1792791737.625146",
+        "reply_users": [
+            "U072C6BBE6",
+            "U0ED8C00C7",
+            "U0C7C80146"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1792503654.183517"
+            },
+            {
+                "user": "U0ED8C00C7",
+                "ts": "1792599712.675930"
+            },
+            {
+                "user": "U0C7C80146",
+                "ts": "1792791737.625146"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "3c23ff029b1799ff7cdae1cc63c27f68",
+        "type": "message",
+        "text": "hi Nadia, i reproduced this with a CSV UTF-8 file from Excel, same error. it looks like a bug in the importer, passing it to <@U0ED8C00C7>. workaround for now: put another column before email (first_name for example) and import again.",
+        "user": "U072C6BBE6",
+        "ts": "1792503654.183517",
+        "team": "T0LARK001",
+        "thread_ts": "1792485609.481332",
+        "parent_user_id": "U0C7C80146",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

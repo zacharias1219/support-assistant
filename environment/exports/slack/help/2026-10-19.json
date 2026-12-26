@@ -1,0 +1,294 @@
+[
+    {
+        "client_msg_id": "f0c48a7cfec95bf9027cfbac8166fe77",
+        "type": "message",
+        "text": "hi, asking for my colleague Karol, he is not in slack. our campaign show running but sent number is not moving since 2 days, always same. he changed password of his email last week, can it be this?",
+        "user": "U02741C1E7",
+        "ts": "1792398919.362723",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "2103a0e6eb06",
+            "image_72": "https://avatars.larkline.example/U02741C1E7_72.png",
+            "first_name": "Mira",
+            "real_name": "Mira Rowe",
+            "display_name": "mira",
+            "team": "T0LARK001",
+            "name": "mira",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1792398919.362723",
+        "reply_count": 4,
+        "reply_users_count": 3,
+        "latest_reply": "1792526879.110847",
+        "reply_users": [
+            "U072C6BBE6",
+            "U0ED8C00C7",
+            "U02741C1E7"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1792406162.039342"
+            },
+            {
+                "user": "U0ED8C00C7",
+                "ts": "1792495017.733916"
+            },
+            {
+                "user": "U072C6BBE6",
+                "ts": "1792496854.194692"
+            },
+            {
+                "user": "U02741C1E7",
+                "ts": "1792526879.110847"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "4c022eb22aef79e8efc82b1318c81112",
+        "type": "message",
+        "text": "hi we are on agency and i try to add a client workspace we already have, it says something and the add button is grey in the screenshot, a grey Add workspace button and a small line under it. its not working??",
+        "user": "U0587C3890",
+        "ts": "1792402801.425632",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "817bc2b3dfd5",
+            "image_72": "https://avatars.larkline.example/U0587C3890_72.png",
+            "first_name": "Maya",
+            "real_name": "Maya Quinn",
+            "display_name": "maya",
+            "team": "T0LARK001",
+            "name": "mayaquinn",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1792402801.425632",
+        "reply_count": 4,
+        "reply_users_count": 3,
+        "latest_reply": "1792552098.725730",
+        "reply_users": [
+            "U072C6BBE6",
+            "U010FE57FF",
+            "U0587C3890"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1792406737.015574"
+            },
+            {
+                "user": "U010FE57FF",
+                "ts": "1792508788.614688"
+            },
+            {
+                "user": "U0587C3890",
+                "ts": "1792516039.018538"
+            },
+            {
+                "user": "U010FE57FF",
+                "ts": "1792552098.725730"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "e88ac3f6d3413b4fd15cf7d0a5a2e6ec",
+        "type": "message",
+        "text": "campaign not sending, its not working??",
+        "user": "U0B162C4C9",
+        "ts": "1792405257.736568",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "3981c1d41823",
+            "image_72": "https://avatars.larkline.example/U0B162C4C9_72.png",
+            "first_name": "Rhea",
+            "real_name": "Rhea Kowalski",
+            "display_name": "rhea",
+            "team": "T0LARK001",
+            "name": "rhea",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1792405257.736568",
+        "reply_count": 3,
+        "reply_users_count": 3,
+        "latest_reply": "1792543318.598243",
+        "reply_users": [
+            "U072C6BBE6",
+            "U0ED8C00C7",
+            "U0B162C4C9"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1792429260.848946"
+            },
+            {
+                "user": "U0ED8C00C7",
+                "ts": "1792531264.613833"
+            },
+            {
+                "user": "U0B162C4C9",
+                "ts": "1792543318.598243"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "f29bb81cb2f9f3ff15db12a2c889259d",
+        "type": "message",
+        "text": "hi Mira, yes that could well be it. i'll ask <@U0ED8C00C7> to check the sender",
+        "user": "U072C6BBE6",
+        "ts": "1792406162.039342",
+        "team": "T0LARK001",
+        "thread_ts": "1792398919.362723",
+        "parent_user_id": "U02741C1E7",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "e9558ab026e104461b9fe16009d7ee4e",
+        "type": "message",
+        "text": "hi maya. i think this is a billing question, <@U010FE57FF>",
+        "user": "U072C6BBE6",
+        "ts": "1792406737.015574",
+        "team": "T0LARK001",
+        "thread_ts": "1792402801.425632",
+        "parent_user_id": "U0587C3890",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "83839cdf1991c384d4bafad564a91409",
+        "type": "message",
+        "text": "<@U072C6BBE6> how do we get replies into our crm. asking for my colleague Joel (joel.park@cobaltstudio.example)",
+        "user": "U023E3DCED",
+        "ts": "1792410034.979986",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "671f2011fb04",
+            "image_72": "https://avatars.larkline.example/U023E3DCED_72.png",
+            "first_name": "Elias",
+            "real_name": "Elias Bianchi",
+            "display_name": "elias",
+            "team": "T0LARK001",
+            "name": "elias",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1792410034.979986",
+        "reply_count": 2,
+        "reply_users_count": 2,
+        "latest_reply": "1792429903.441556",
+        "reply_users": [
+            "U072C6BBE6",
+            "U023E3DCED"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1792428070.448283"
+            },
+            {
+                "user": "U023E3DCED",
+                "ts": "1792429903.441556"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "f920023cf8065d6fad5c20f8476b4271",
+        "type": "message",
+        "text": "hi elias. Settings > Integrations > Webhook, add your URL. it posts JSON on reply_received, lead_interested and campaign_ended, your endpoint should answer with a 2xx, otherwise we retry 3 times with backoff",
+        "user": "U072C6BBE6",
+        "ts": "1792428070.448283",
+        "team": "T0LARK001",
+        "thread_ts": "1792410034.979986",
+        "parent_user_id": "U023E3DCED",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "cb6a6de07c8fdeabc7447a223f4850aa",
+        "type": "message",
+        "text": "hi rhea, which campaign and what does it say on the status? paused or running. <@U0ED8C00C7> could you look at the logs for Larchpath",
+        "user": "U072C6BBE6",
+        "ts": "1792429260.848946",
+        "team": "T0LARK001",
+        "thread_ts": "1792405257.736568",
+        "parent_user_id": "U0B162C4C9",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "f8f01c73c176b47c851d620d148d1ead",
+        "type": "message",
+        "text": "ty",
+        "user": "U023E3DCED",
+        "ts": "1792429903.441556",
+        "team": "T0LARK001",
+        "thread_ts": "1792410034.979986",
+        "parent_user_id": "U023E3DCED",
+        "user_profile": {
+            "avatar_hash": "671f2011fb04",
+            "image_72": "https://avatars.larkline.example/U023E3DCED_72.png",
+            "first_name": "Elias",
+            "real_name": "Elias Bianchi",
+            "display_name": "elias",
+            "team": "T0LARK001",
+            "name": "elias",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

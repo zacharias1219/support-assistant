@@ -1,0 +1,130 @@
+[
+    {
+        "client_msg_id": "b47f08592f4095758f80a785915a353d",
+        "type": "message",
+        "text": "hi how do i get replys into our crm?? tried something in settings its not working. our dev is ben.ward@tallowdigital.example if u need to talk to him",
+        "user": "U075729C0D",
+        "ts": "1782203588.267696",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "5f80734c0abd",
+            "image_72": "https://avatars.larkline.example/U075729C0D_72.png",
+            "first_name": "Nora",
+            "real_name": "Nora Bianchi",
+            "display_name": "nora",
+            "team": "T0LARK001",
+            "name": "norabianchi",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1782203588.267696",
+        "reply_count": 2,
+        "reply_users_count": 1,
+        "latest_reply": "1782398614.914152",
+        "reply_users": [
+            "U072C6BBE6"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1782212588.845718"
+            },
+            {
+                "user": "U072C6BBE6",
+                "ts": "1782398614.914152"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "ec3022d12455269e096ff950c9e324a1",
+        "type": "message",
+        "text": "hi, i was charged 129 usd today for growth but i signed up in may at 99. can you check?? also is there a place to download the invoice i cant find it",
+        "user": "U034A9F7DB",
+        "ts": "1782208253.286195",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "3341938ae483",
+            "image_72": "https://avatars.larkline.example/U034A9F7DB_72.png",
+            "first_name": "Grace",
+            "real_name": "Grace Takahashi",
+            "display_name": "grace",
+            "team": "T0LARK001",
+            "name": "grace",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1782208253.286195",
+        "reply_count": 3,
+        "reply_users_count": 3,
+        "latest_reply": "1782350216.972802",
+        "reply_users": [
+            "U072C6BBE6",
+            "U010FE57FF",
+            "U034A9F7DB"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1782212153.038229"
+            },
+            {
+                "user": "U010FE57FF",
+                "ts": "1782338157.889781"
+            },
+            {
+                "user": "U034A9F7DB",
+                "ts": "1782350216.972802"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "2ebdc9061be54eb08b8e481dd504aa3d",
+        "type": "message",
+        "text": "hi grace, that shouldn't be. <@U010FE57FF> can you look at kilnwell's charge? grace, invoices are in Settings > Billing > Invoices, pdf download on each row",
+        "user": "U072C6BBE6",
+        "ts": "1782212153.038229",
+        "team": "T0LARK001",
+        "thread_ts": "1782208253.286195",
+        "parent_user_id": "U034A9F7DB",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "caf7fda7c2f9ab45289cc1fd5a20cc18",
+        "type": "message",
+        "text": "hi nora, i think you want the webhook under integrations, let me check the exact events with <@U03D9BD474>",
+        "user": "U072C6BBE6",
+        "ts": "1782212588.845718",
+        "team": "T0LARK001",
+        "thread_ts": "1782203588.267696",
+        "parent_user_id": "U075729C0D",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

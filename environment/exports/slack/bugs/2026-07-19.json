@@ -1,0 +1,48 @@
+[
+    {
+        "client_msg_id": "e6212a596a2fb252133838cd90c20770",
+        "type": "message",
+        "text": "Hello,\n\nI paused our campaign \"Q3 Founders\" yesterday evening because we found a wrong link in step 1. The status badge turned to Paused right away, but our sent counter kept going and 11 more emails went out to prospects with the broken link, over the next hour or so. This is quite embarrassing for us, and honestly a bit worrying, since pause is supposed to stop everything. Could you please look into it? I can share the campaign link if helpful.\n\nRegards,\nMei",
+        "user": "U04F8D1D11",
+        "ts": "1784457606.417414",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "e951dc9de79d",
+            "image_72": "https://avatars.larkline.example/U04F8D1D11_72.png",
+            "first_name": "Mei",
+            "real_name": "Mei Ncube",
+            "display_name": "mei",
+            "team": "T0LARK001",
+            "name": "meincube",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1784457606.417414",
+        "reply_count": 3,
+        "reply_users_count": 3,
+        "latest_reply": "1784961676.517168",
+        "reply_users": [
+            "U072C6BBE6",
+            "U0ED8C00C7",
+            "U04F8D1D11"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1784547608.848359"
+            },
+            {
+                "user": "U0ED8C00C7",
+                "ts": "1784649642.051991"
+            },
+            {
+                "user": "U04F8D1D11",
+                "ts": "1784961676.517168"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    }
+]

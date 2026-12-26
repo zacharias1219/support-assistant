@@ -1,0 +1,136 @@
+[
+    {
+        "client_msg_id": "8c86b3aff06ab6da51c70557cd6c16f4",
+        "type": "message",
+        "text": "Hello,\n\nThank you for the product, we gave it a good try, but we have decided to stop using it as we are consolidating tools after the summer. Could you please tell me how to cancel the subscription, and whether I can keep access until the end of the month we already paid for? Also, I will need the August invoice for our accountant, I looked for it but I am not sure where it is.\n\nThank you,\nAnton",
+        "user": "U0911B7A0A",
+        "ts": "1788944417.065621",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "4e3d721852a4",
+            "image_72": "https://avatars.larkline.example/U0911B7A0A_72.png",
+            "first_name": "Anton",
+            "real_name": "Anton Sato",
+            "display_name": "anton",
+            "team": "T0LARK001",
+            "name": "anton",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1788944417.065621",
+        "reply_count": 3,
+        "reply_users_count": 3,
+        "latest_reply": "1789066869.777519",
+        "reply_users": [
+            "U072C6BBE6",
+            "U010FE57FF",
+            "U0911B7A0A"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1788952822.691422"
+            },
+            {
+                "user": "U010FE57FF",
+                "ts": "1789042860.217674"
+            },
+            {
+                "user": "U0911B7A0A",
+                "ts": "1789066869.777519"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "29d452e2316f4fba94ed8a1dfb1dad89",
+        "type": "message",
+        "text": "hi Anton, thanks for trying it. i'll get <@U010FE57FF> to confirm the cancel part. in the meantime the August invoice is under Settings > Billing > Invoices (PDF download).",
+        "user": "U072C6BBE6",
+        "ts": "1788952822.691422",
+        "team": "T0LARK001",
+        "thread_ts": "1788944417.065621",
+        "parent_user_id": "U0911B7A0A",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "953f1245563644bdf1c60669a28d56d4",
+        "type": "message",
+        "text": "posting for our sales lead. he says leads replied but he cant find them anywhere in larkline. inbox page just says `No conversations match your filters.` he sent from 2 mailboxes + a linkedin profile",
+        "user": "U0D96EE3FB",
+        "ts": "1788954028.952885",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "7b6f8ef0dc2d",
+            "image_72": "https://avatars.larkline.example/U0D96EE3FB_72.png",
+            "first_name": "Lina",
+            "real_name": "Lina Achebe",
+            "display_name": "lina",
+            "team": "T0LARK001",
+            "name": "lina",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1788954028.952885",
+        "reply_count": 3,
+        "reply_users_count": 3,
+        "latest_reply": "1789102891.135073",
+        "reply_users": [
+            "U072C6BBE6",
+            "U03D9BD474",
+            "U0D96EE3FB"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1788969655.174565"
+            },
+            {
+                "user": "U03D9BD474",
+                "ts": "1789077689.875777"
+            },
+            {
+                "user": "U0D96EE3FB",
+                "ts": "1789102891.135073"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "eb9dea6403b96f5e64c3b9e3cc9ee77d",
+        "type": "message",
+        "text": "hi lina. first check the filters at the top of Inbox, if a campaign or sender is selected it hides the rest. but i'd rather confirm how it works, <@U03D9BD474>",
+        "user": "U072C6BBE6",
+        "ts": "1788969655.174565",
+        "team": "T0LARK001",
+        "thread_ts": "1788954028.952885",
+        "parent_user_id": "U0D96EE3FB",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

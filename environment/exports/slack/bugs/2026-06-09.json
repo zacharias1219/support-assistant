@@ -1,0 +1,23 @@
+[
+    {
+        "client_msg_id": "0deabc950d15b927a9a1a089745430bc",
+        "type": "message",
+        "text": "confirmed, importer wasn't stripping BOM. fixed and deployed, strip on read. naledi re-upload the original file, should work as is",
+        "user": "U0ED8C00C7",
+        "ts": "1781033213.258994",
+        "team": "T0LARK001",
+        "thread_ts": "1780910118.523915",
+        "parent_user_id": "U077655D73",
+        "user_profile": {
+            "avatar_hash": "44c123a289d0",
+            "image_72": "https://avatars.larkline.example/U0ED8C00C7_72.png",
+            "first_name": "Rohan",
+            "real_name": "Rohan Das",
+            "display_name": "Rohan",
+            "team": "T0LARK001",
+            "name": "rohan",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

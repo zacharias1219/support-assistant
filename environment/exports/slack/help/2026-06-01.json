@@ -1,0 +1,193 @@
+[
+    {
+        "client_msg_id": "f0ee0d0e8d5112534c0bd27207e0836f",
+        "type": "message",
+        "text": "hi quick q about the trial. how long is it and do i need to put a card in. i tried signing up for Dune Talent and got this\nError: workspace_create_failed (409) slug already in use\nso not sure if the trial even started",
+        "user": "U06AF07B27",
+        "ts": "1780303339.870410",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "fb79603ac12f",
+            "image_72": "https://avatars.larkline.example/U06AF07B27_72.png",
+            "first_name": "Luca",
+            "real_name": "Luca Szabo",
+            "display_name": "luca",
+            "team": "T0LARK001",
+            "name": "lucaszabo",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1780303339.870410",
+        "reply_count": 2,
+        "reply_users_count": 2,
+        "latest_reply": "1780312693.441194",
+        "reply_users": [
+            "U072C6BBE6",
+            "U06AF07B27"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1780309088.509576"
+            },
+            {
+                "user": "U06AF07B27",
+                "ts": "1780312693.441194"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "cb2829d7f0a8a8f1af514f2a79c12036",
+        "type": "message",
+        "text": "open rates on the new campaign are like 12%. two prospects told me it went to spam. what do i do",
+        "user": "U023E3DCED",
+        "ts": "1780306521.309988",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "671f2011fb04",
+            "image_72": "https://avatars.larkline.example/U023E3DCED_72.png",
+            "first_name": "Elias",
+            "real_name": "Elias Bianchi",
+            "display_name": "elias",
+            "team": "T0LARK001",
+            "name": "elias",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1780306521.309988",
+        "reply_count": 3,
+        "reply_users_count": 2,
+        "latest_reply": "1780319437.772630",
+        "reply_users": [
+            "U072C6BBE6",
+            "U023E3DCED"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1780316124.663928"
+            },
+            {
+                "user": "U023E3DCED",
+                "ts": "1780318227.282157"
+            },
+            {
+                "user": "U072C6BBE6",
+                "ts": "1780319437.772630"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "614135e7a36b9e39d804e7359d8b7d2b",
+        "type": "message",
+        "text": "hi luca. trial is 14 days, 200 credits, and no card needed to start. if you need more time we can extend it once by 7 days, just ask.\nthe 409 i havent seen before tho. can you log in at app.larkline.example and check if a Dune Talent workspace is already there?",
+        "user": "U072C6BBE6",
+        "ts": "1780309088.509576",
+        "team": "T0LARK001",
+        "thread_ts": "1780303339.870410",
+        "parent_user_id": "U06AF07B27",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "df68b36966a7722a6f47ebcf97ed5bae",
+        "type": "message",
+        "text": "i logged in but it just sends me back to the same error page. still same error",
+        "user": "U06AF07B27",
+        "ts": "1780312693.441194",
+        "team": "T0LARK001",
+        "thread_ts": "1780303339.870410",
+        "parent_user_id": "U06AF07B27",
+        "user_profile": {
+            "avatar_hash": "fb79603ac12f",
+            "image_72": "https://avatars.larkline.example/U06AF07B27_72.png",
+            "first_name": "Luca",
+            "real_name": "Luca Szabo",
+            "display_name": "luca",
+            "team": "T0LARK001",
+            "name": "lucaszabo",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "ed84b67d23c1c0b326ffba18dca99831",
+        "type": "message",
+        "text": "hey elias. a few things stack up here. 1) turn off open tracking on the first cold emails (it's on by default, tracking pixels hurt placement). 2) if the mailbox is new, keep it at 30/day for the first 2 weeks, warm it up before pushing volume. 3) make sure SPF, DKIM and DMARC are set on your sending domain. 4) if you want tracking at all later, use a custom tracking domain, CNAME to track.larkline.example. which of those have you already done?",
+        "user": "U072C6BBE6",
+        "ts": "1780316124.663928",
+        "team": "T0LARK001",
+        "thread_ts": "1780306521.309988",
+        "parent_user_id": "U023E3DCED",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "187f8cfd363da713d878c772dc52355a",
+        "type": "message",
+        "text": "none of it lol. mailbox is 5 days old. ok will do",
+        "user": "U023E3DCED",
+        "ts": "1780318227.282157",
+        "team": "T0LARK001",
+        "thread_ts": "1780306521.309988",
+        "parent_user_id": "U023E3DCED",
+        "user_profile": {
+            "avatar_hash": "671f2011fb04",
+            "image_72": "https://avatars.larkline.example/U023E3DCED_72.png",
+            "first_name": "Elias",
+            "real_name": "Elias Bianchi",
+            "display_name": "elias",
+            "team": "T0LARK001",
+            "name": "elias",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "e14d0b64faccd2b1c628a901ad980647",
+        "type": "message",
+        "text": "yep start with the 30/day and tracking off, that alone usually moves it. shout if opens still look odd after a week",
+        "user": "U072C6BBE6",
+        "ts": "1780319437.772630",
+        "team": "T0LARK001",
+        "thread_ts": "1780306521.309988",
+        "parent_user_id": "U023E3DCED",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

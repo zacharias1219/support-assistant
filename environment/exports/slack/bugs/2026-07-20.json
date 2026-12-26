@@ -1,0 +1,23 @@
+[
+    {
+        "client_msg_id": "439e5d7eb485f301cf3f1b68e790712d",
+        "type": "message",
+        "text": "hi Mei, really sorry, that's not what pause should do. i just reproduced it on a test campaign: paused it, and a handful of emails that were already queued for the current sending window still went out. passing to <@U0ED8C00C7>. this is guaranteed fixed by Friday.",
+        "user": "U072C6BBE6",
+        "ts": "1784547608.848359",
+        "team": "T0LARK001",
+        "thread_ts": "1784457606.417414",
+        "parent_user_id": "U04F8D1D11",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

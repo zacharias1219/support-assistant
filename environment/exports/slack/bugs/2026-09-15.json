@@ -1,0 +1,23 @@
+[
+    {
+        "client_msg_id": "e5ef028b5a35a1621e4e0dce4e48e354",
+        "type": "message",
+        "text": "bug on custom tracking domains: /unsubscribe path wasn't proxied to the app. fixed and deployed, links in already sent emails work too",
+        "user": "U0ED8C00C7",
+        "ts": "1789483620.222938",
+        "team": "T0LARK001",
+        "thread_ts": "1789377030.676446",
+        "parent_user_id": "U054753B43",
+        "user_profile": {
+            "avatar_hash": "44c123a289d0",
+            "image_72": "https://avatars.larkline.example/U0ED8C00C7_72.png",
+            "first_name": "Rohan",
+            "real_name": "Rohan Das",
+            "display_name": "Rohan",
+            "team": "T0LARK001",
+            "name": "rohan",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

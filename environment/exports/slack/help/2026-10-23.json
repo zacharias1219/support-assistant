@@ -1,0 +1,130 @@
+[
+    {
+        "client_msg_id": "c3316d58ebcd730c1bc793f68b241411",
+        "type": "message",
+        "text": "my colleague sana cant log in. she got a new phone and the 2FA code is gone. she tried everything, this is blocking our whole outbound team. why is there no way to just reset it, its so basic",
+        "user": "U0BBCF89A9",
+        "ts": "1792746014.845738",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "a6533f450612",
+            "image_72": "https://avatars.larkline.example/U0BBCF89A9_72.png",
+            "first_name": "Tomas",
+            "real_name": "Tomas Lindqvist",
+            "display_name": "tomas",
+            "team": "T0LARK001",
+            "name": "tomaslindqvist",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1792746014.845738",
+        "reply_count": 5,
+        "reply_users_count": 3,
+        "latest_reply": "1792865838.507692",
+        "reply_users": [
+            "U072C6BBE6",
+            "U010FE57FF",
+            "U0BBCF89A9"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1792753853.217229"
+            },
+            {
+                "user": "U010FE57FF",
+                "ts": "1792843858.099943"
+            },
+            {
+                "user": "U0BBCF89A9",
+                "ts": "1792849277.554156"
+            },
+            {
+                "user": "U010FE57FF",
+                "ts": "1792863728.504230"
+            },
+            {
+                "user": "U0BBCF89A9",
+                "ts": "1792865838.507692"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "501f3c5c2b7c244bfd64519f0b0cef08",
+        "type": "message",
+        "text": "sorry tomas, that's rough. i can't reset 2FA from chat, ops has to verify her identity first. <@U010FE57FF> can you take this",
+        "user": "U072C6BBE6",
+        "ts": "1792753853.217229",
+        "team": "T0LARK001",
+        "thread_ts": "1792746014.845738",
+        "parent_user_id": "U0BBCF89A9",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "53acc03e51efc299117b24cadf886947",
+        "type": "message",
+        "text": "Hi Tara, we forgot to cancel and got charged again for October. we havent used it in over a month. can that be refunded?",
+        "user": "U059A5118D",
+        "ts": "1792754735.813435",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "23226060ecfa",
+            "image_72": "https://avatars.larkline.example/U059A5118D_72.png",
+            "first_name": "Bruno",
+            "real_name": "Bruno Adeyemi",
+            "display_name": "bruno",
+            "team": "T0LARK001",
+            "name": "bruno",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1792754735.813435",
+        "reply_count": 5,
+        "reply_users_count": 2,
+        "latest_reply": "1793126836.165961",
+        "reply_users": [
+            "U010FE57FF",
+            "U059A5118D"
+        ],
+        "replies": [
+            {
+                "user": "U010FE57FF",
+                "ts": "1792832744.693360"
+            },
+            {
+                "user": "U059A5118D",
+                "ts": "1792856783.265791"
+            },
+            {
+                "user": "U059A5118D",
+                "ts": "1793024818.735578"
+            },
+            {
+                "user": "U010FE57FF",
+                "ts": "1793114820.071018"
+            },
+            {
+                "user": "U059A5118D",
+                "ts": "1793126836.165961"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    }
+]

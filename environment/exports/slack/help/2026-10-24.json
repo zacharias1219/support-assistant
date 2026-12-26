@@ -1,0 +1,170 @@
+[
+    {
+        "client_msg_id": "09a01aaeddb7c066842eee4fca9bc89a",
+        "type": "message",
+        "text": "hi bruno, honestly that's outside our policy: only the first monthly charge is refundable (within 7 days, under 100 credits used), later monthly charges aren't. i can look at it case by case. which date was it charged and roughly how many credits did you use?",
+        "user": "U010FE57FF",
+        "ts": "1792832744.693360",
+        "team": "T0LARK001",
+        "thread_ts": "1792754735.813435",
+        "parent_user_id": "U059A5118D",
+        "user_profile": {
+            "avatar_hash": "304795ab3d46",
+            "image_72": "https://avatars.larkline.example/U010FE57FF_72.png",
+            "first_name": "Tara",
+            "real_name": "Tara Lindqvist",
+            "display_name": "Tara",
+            "team": "T0LARK001",
+            "name": "tara",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "6995243222274f31196eccb0e997f940",
+        "type": "message",
+        "text": "hi tomas. correct, support can't reset it here. what i need: sana emails help@larkline.example from the address on her account (sana@verdantstudio.example) saying she lost her device, and includes the workspace name. i verify and reset the 2FA, normally the same day",
+        "user": "U010FE57FF",
+        "ts": "1792843858.099943",
+        "team": "T0LARK001",
+        "thread_ts": "1792746014.845738",
+        "parent_user_id": "U0BBCF89A9",
+        "user_profile": {
+            "avatar_hash": "304795ab3d46",
+            "image_72": "https://avatars.larkline.example/U010FE57FF_72.png",
+            "first_name": "Tara",
+            "real_name": "Tara Lindqvist",
+            "display_name": "Tara",
+            "team": "T0LARK001",
+            "name": "tara",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "520eadc68afea82c2fda959aeb6bc07f",
+        "type": "message",
+        "text": "ok she sent it",
+        "user": "U0BBCF89A9",
+        "ts": "1792849277.554156",
+        "team": "T0LARK001",
+        "thread_ts": "1792746014.845738",
+        "parent_user_id": "U0BBCF89A9",
+        "user_profile": {
+            "avatar_hash": "a6533f450612",
+            "image_72": "https://avatars.larkline.example/U0BBCF89A9_72.png",
+            "first_name": "Tomas",
+            "real_name": "Tomas Lindqvist",
+            "display_name": "tomas",
+            "team": "T0LARK001",
+            "name": "tomaslindqvist",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "7e3c351f38e65e177a54fb3d89747696",
+        "type": "message",
+        "text": "charged on the 20th. used maybe nothing",
+        "user": "U059A5118D",
+        "ts": "1792856783.265791",
+        "team": "T0LARK001",
+        "thread_ts": "1792754735.813435",
+        "parent_user_id": "U059A5118D",
+        "user_profile": {
+            "avatar_hash": "23226060ecfa",
+            "image_72": "https://avatars.larkline.example/U059A5118D_72.png",
+            "first_name": "Bruno",
+            "real_name": "Bruno Adeyemi",
+            "display_name": "bruno",
+            "team": "T0LARK001",
+            "name": "bruno",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "6b887a531c1950185b7971d32304cab4",
+        "type": "message",
+        "text": "hi, just bumping this, any update on the invite limit question?",
+        "user": "U0C058D3E6",
+        "ts": "1792861805.781258",
+        "team": "T0LARK001",
+        "thread_ts": "1792657803.271580",
+        "parent_user_id": "U0C058D3E6",
+        "user_profile": {
+            "avatar_hash": "01e2fb41c3be",
+            "image_72": "https://avatars.larkline.example/U0C058D3E6_72.png",
+            "first_name": "Ravi",
+            "real_name": "Ravi Diallo",
+            "display_name": "ravi",
+            "team": "T0LARK001",
+            "name": "ravi",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "b0957ca03324c0b74f53d23ae6fa468d",
+        "type": "message",
+        "text": "got it, verified and reset. sana can log in and set up 2FA on the new phone",
+        "user": "U010FE57FF",
+        "ts": "1792863728.504230",
+        "team": "T0LARK001",
+        "thread_ts": "1792746014.845738",
+        "parent_user_id": "U0BBCF89A9",
+        "user_profile": {
+            "avatar_hash": "304795ab3d46",
+            "image_72": "https://avatars.larkline.example/U010FE57FF_72.png",
+            "first_name": "Tara",
+            "real_name": "Tara Lindqvist",
+            "display_name": "Tara",
+            "team": "T0LARK001",
+            "name": "tara",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "10b2b116e0704a34a49aacc903c3402e",
+        "type": "message",
+        "text": "she's in. thanks",
+        "user": "U0BBCF89A9",
+        "ts": "1792865838.507692",
+        "team": "T0LARK001",
+        "thread_ts": "1792746014.845738",
+        "parent_user_id": "U0BBCF89A9",
+        "user_profile": {
+            "avatar_hash": "a6533f450612",
+            "image_72": "https://avatars.larkline.example/U0BBCF89A9_72.png",
+            "first_name": "Tomas",
+            "real_name": "Tomas Lindqvist",
+            "display_name": "tomas",
+            "team": "T0LARK001",
+            "name": "tomaslindqvist",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "579abb9f0ca29c6986ad32626b810276",
+        "type": "message",
+        "text": "hi Ravi, sorry for the slow reply. the 25 per day per LinkedIn sender is a hard cap, we can't raise it on any plan. on top of that LinkedIn itself limits invites to about 100 per week per account, and when that's reached the sender shows rate_limited until the week resets. so 100 a day from one account wouldn't work even outside Larkline.\nto scale, add more LinkedIn senders (each sender is one LinkedIn profile, Starter 2, Growth 10, Agency 50 senders) and spread the leads.",
+        "user": "U072C6BBE6",
+        "ts": "1792877438.848487",
+        "team": "T0LARK001",
+        "thread_ts": "1792657803.271580",
+        "parent_user_id": "U0C058D3E6",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

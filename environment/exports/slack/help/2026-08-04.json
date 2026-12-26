@@ -1,0 +1,85 @@
+[
+    {
+        "client_msg_id": "510ed8afbc5b47251f1736be38ad1f37",
+        "type": "message",
+        "text": "Good morning,\n\nOur finance team (Marta) needs the invoices for the last three months for our bookkeeping, and they also need our VAT number to appear on them. Marta tried to open the Billing page and she gets this:\n\n\"You don't have access to this page. Ask a workspace Owner or Admin.\"\n\nCould you please let me know how she can download the invoices and how to get the VAT number added? Thanks a lot for your help.\n\nLucia Chukwu\nOffice Manager, Slate Advisory",
+        "user": "U010BABE58",
+        "ts": "1785834946.090815",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "e225c65f36e3",
+            "image_72": "https://avatars.larkline.example/U010BABE58_72.png",
+            "first_name": "Lucia",
+            "real_name": "Lucia Chukwu",
+            "display_name": "lucia",
+            "team": "T0LARK001",
+            "name": "lucia",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1785834946.090815",
+        "reply_count": 2,
+        "reply_users_count": 2,
+        "latest_reply": "1785865638.521116",
+        "reply_users": [
+            "U072C6BBE6",
+            "U010BABE58"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1785846381.621109"
+            },
+            {
+                "user": "U010BABE58",
+                "ts": "1785865638.521116"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "eab31e601b345f5248b290ffa89e3286",
+        "type": "message",
+        "text": "hi Lucia, that message is right: only Owner and Admin roles see billing. so either you (if you're Owner/Admin) do it, or make Marta an Admin under Settings > Team.\nthen:\n- invoices: Settings > Billing > Invoices, PDF download for each\n- VAT: Settings > Billing > Company details, add the VAT/tax ID. heads up it only shows on invoices issued *after* you add it, so past ones won't change.",
+        "user": "U072C6BBE6",
+        "ts": "1785846381.621109",
+        "team": "T0LARK001",
+        "thread_ts": "1785834946.090815",
+        "parent_user_id": "U010BABE58",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "4574b27f81e6dbd4978ac8ba986cae10",
+        "type": "message",
+        "text": "Thank you Meera. I'm the owner, so I downloaded them myself and added the VAT ID for the future ones. Much appreciated.",
+        "user": "U010BABE58",
+        "ts": "1785865638.521116",
+        "team": "T0LARK001",
+        "thread_ts": "1785834946.090815",
+        "parent_user_id": "U010BABE58",
+        "user_profile": {
+            "avatar_hash": "e225c65f36e3",
+            "image_72": "https://avatars.larkline.example/U010BABE58_72.png",
+            "first_name": "Lucia",
+            "real_name": "Lucia Chukwu",
+            "display_name": "lucia",
+            "team": "T0LARK001",
+            "name": "lucia",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

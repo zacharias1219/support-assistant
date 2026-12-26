@@ -1,0 +1,44 @@
+[
+    {
+        "client_msg_id": "0f1248ef49b5c87b62002b01fd6e4237",
+        "type": "message",
+        "text": "Checked the API log for your webhook. Your endpoint is returning 5xx / timing out on every POST since Tuesday. We retried 3 times with backoff per event and then gave up, so those events are dropped. Fix the endpoint; events after the fix flow again by themselves. Nothing wrong on our side.",
+        "user": "U0ED8C00C7",
+        "ts": "1790771449.565057",
+        "team": "T0LARK001",
+        "thread_ts": "1790671203.047807",
+        "parent_user_id": "U0B16970AF",
+        "user_profile": {
+            "avatar_hash": "44c123a289d0",
+            "image_72": "https://avatars.larkline.example/U0ED8C00C7_72.png",
+            "first_name": "Rohan",
+            "real_name": "Rohan Das",
+            "display_name": "Rohan",
+            "team": "T0LARK001",
+            "name": "rohan",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "963356151b52475bef68bb4070b981c8",
+        "type": "message",
+        "text": "sender-worker: IMAP auth failing for camille@copperbridge.example since 24 sep, app password was changed on the mailbox side. enable IMAP and update the app password in Senders > edit, then it will sync again. missed replies will be fetched",
+        "user": "U0ED8C00C7",
+        "ts": "1790803270.165176",
+        "team": "T0LARK001",
+        "thread_ts": "1790642401.383871",
+        "parent_user_id": "U030E42839",
+        "user_profile": {
+            "avatar_hash": "44c123a289d0",
+            "image_72": "https://avatars.larkline.example/U0ED8C00C7_72.png",
+            "first_name": "Rohan",
+            "real_name": "Rohan Das",
+            "display_name": "Rohan",
+            "team": "T0LARK001",
+            "name": "rohan",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

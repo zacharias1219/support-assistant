@@ -1,0 +1,44 @@
+[
+    {
+        "client_msg_id": "3338e643b1b5f09b26a33b98ba3370ac",
+        "type": "message",
+        "text": "checked sender-worker logs. bug: retry after a temporary SMTP error charged again. fixed in the latest release. Tara credits back the extra credits",
+        "user": "U0ED8C00C7",
+        "ts": "1792733474.881604",
+        "team": "T0LARK001",
+        "thread_ts": "1792580422.207353",
+        "parent_user_id": "U0C7C80146",
+        "user_profile": {
+            "avatar_hash": "44c123a289d0",
+            "image_72": "https://avatars.larkline.example/U0ED8C00C7_72.png",
+            "first_name": "Rohan",
+            "real_name": "Rohan Das",
+            "display_name": "Rohan",
+            "team": "T0LARK001",
+            "name": "rohan",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "ecc371d9210255e2c7e08e2134f23cb1",
+        "type": "message",
+        "text": "Hello, any update? I tried again today after your fix and also with first_name as first column, still says email column missing and now my launch is delayed. Please advise.",
+        "user": "U0C7C80146",
+        "ts": "1792791737.625146",
+        "team": "T0LARK001",
+        "thread_ts": "1792485609.481332",
+        "parent_user_id": "U0C7C80146",
+        "user_profile": {
+            "avatar_hash": "9a26ef298798",
+            "image_72": "https://avatars.larkline.example/U0C7C80146_72.png",
+            "first_name": "Nadia",
+            "real_name": "Nadia Takahashi",
+            "display_name": "nadia",
+            "team": "T0LARK001",
+            "name": "nadiatakahashi",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

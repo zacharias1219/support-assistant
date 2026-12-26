@@ -1,0 +1,157 @@
+{
+  "id": "call-0002",
+  "title": "Larkline <> Tallow Digital: leads not importing",
+  "date": "2026-06-04T11:05:04Z",
+  "duration_min": 12,
+  "participants": [
+    {
+      "name": "Meera Joshi",
+      "email": "meera@larkline.example"
+    },
+    {
+      "name": "Nora Bianchi",
+      "email": "nora.bianchi@tallowdigital.example"
+    },
+    {
+      "name": "Rohan Das",
+      "email": "rohan@larkline.example"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Meera Joshi",
+      "text": "hey Nora, can you hear me ok?"
+    },
+    {
+      "speaker": "Nora Bianchi",
+      "text": "yeah hi, can hear you fine. can you see my screen? I'm sharing the campaign page"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "yep I see it. so what's going on"
+    },
+    {
+      "speaker": "Nora Bianchi",
+      "text": "ok so I uploaded a csv yesterday for the Founders EU campaign and the leads tab is just empty. theres a grey box in the middle that says \"No leads yet\" with a little upload icon, and the counter at the top says Leads: 0"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "hm ok. when you uploaded it, did the screen show anything? a green tick, a red message?"
+    },
+    {
+      "speaker": "Nora Bianchi",
+      "text": "um it went to a spinner for a few seconds and then the box just closed. I thought it worked. no red anything that I saw"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "right. two quick questions, where did you export the file from, and roughly how many rows is it?"
+    },
+    {
+      "speaker": "Nora Bianchi",
+      "text": "its from our own database export, then I opened it in Excel to tidy the columns. rows... let me look. 14,218"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "ok good to know. and you saved it from Excel as csv, not some other format?"
+    },
+    {
+      "speaker": "Nora Bianchi",
+      "text": "just save as csv I think. the one that says CSV"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "ok. I'm going to pull Rohan in, he can look at the import log for your workspace. one sec"
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "hi all"
+    },
+    {
+      "speaker": "Nora Bianchi",
+      "text": "hi Rohan"
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "hey. Nora, workspace is Tallow Digital right? and roughly what time did you upload"
+    },
+    {
+      "speaker": "Nora Bianchi",
+      "text": "yeah Tallow Digital. yesterday afternoon, like 3ish, I'm in Rome so maybe 13:00 UTC"
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "ok looking at the api log"
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "found it. POST to the leads import at 13:07 UTC came back 422. reason in the body is rows over limit, max 10,000 rows per import and yours had 14,218"
+    },
+    {
+      "speaker": "Nora Bianchi",
+      "text": "oh. but it never told me that"
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "yeah the ui closed the dialog without showing the error, I'll flag that. nothing got imported so no half-loaded leads sitting there"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "so the fix is just split the file. each one under 10,000 rows and under 5 MB. and it needs an email or linkedin_url column, first_name is recommended"
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "and leads already in the workspace with the same email get skipped, so if the two files overlap a bit that's harmless"
+    },
+    {
+      "speaker": "Nora Bianchi",
+      "text": "ok so two files, like 7,000 each?"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "yep that works"
+    },
+    {
+      "speaker": "Nora Bianchi",
+      "text": "doing it now... ok first one is 7,109 rows. uploading"
+    },
+    {
+      "speaker": "Nora Bianchi",
+      "text": "spinner... ok! Leads: 7,109"
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "log shows 200, 7,109 rows imported"
+    },
+    {
+      "speaker": "Nora Bianchi",
+      "text": "second one now. ... ok it says 7,109 still, hang on"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "refresh the page"
+    },
+    {
+      "speaker": "Nora Bianchi",
+      "text": "refreshed, 14,218. ok good"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "nice. anything else?"
+    },
+    {
+      "speaker": "Nora Bianchi",
+      "text": "nope thats it, thanks both. fix the silent error thing pls haha"
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "noted"
+    }
+  ],
+  "summary": {
+    "overview": "Nora uploaded a 14,218-row CSV that silently failed and left her campaign at 0 leads. Rohan found a 422 in the API log for exceeding the 10,000-row import limit and she split the file and re-imported successfully.",
+    "action_items": [
+      "Customer: keep files under 10,000 rows and 5 MB each",
+      "Rohan: flag that the import dialog hides the 422 error"
+    ]
+  }
+}

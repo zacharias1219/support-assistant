@@ -1,0 +1,178 @@
+[
+    {
+        "client_msg_id": "42c7f7d8081492fead5d3f988a0ac44a",
+        "type": "message",
+        "text": "hi mira. invoices: Settings > Billing > Invoices, you can download each as PDF. VAT or tax ID: Settings > Billing > Company details. note it only shows on invoices issued after you add it, old invoices keep how they were. billing is only visible to Owner and Admin, so a Member won't see it.",
+        "user": "U03D9BD474",
+        "ts": "1787278259.203412",
+        "team": "T0LARK001",
+        "thread_ts": "1787138415.482396",
+        "parent_user_id": "U02741C1E7",
+        "user_profile": {
+            "avatar_hash": "39a3ad9f376b",
+            "image_72": "https://avatars.larkline.example/U03D9BD474_72.png",
+            "first_name": "Kabir",
+            "real_name": "Kabir Sethi",
+            "display_name": "Kabir",
+            "team": "T0LARK001",
+            "name": "kabir",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "bb851580d29fed4edc427e54a5f6372b",
+        "type": "message",
+        "text": "ok I am admin so I can see. I added VAT number now. thanks",
+        "user": "U02741C1E7",
+        "ts": "1787289077.952182",
+        "team": "T0LARK001",
+        "thread_ts": "1787138415.482396",
+        "parent_user_id": "U02741C1E7",
+        "user_profile": {
+            "avatar_hash": "2103a0e6eb06",
+            "image_72": "https://avatars.larkline.example/U02741C1E7_72.png",
+            "first_name": "Mira",
+            "real_name": "Mira Rowe",
+            "display_name": "mira",
+            "team": "T0LARK001",
+            "name": "mira",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "d1959b2112c9dff2850dea4b1455ec11",
+        "type": "message",
+        "text": "hey launched our campaign 3 hrs ago and nothing sent. 0 sent, status running. also how do i get the results out to excel. you can call me if easier +44 7700 900412",
+        "user": "U050F5EDCC",
+        "ts": "1787300419.564474",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "8960128d869b",
+            "image_72": "https://avatars.larkline.example/U050F5EDCC_72.png",
+            "first_name": "Arjun",
+            "real_name": "Arjun Kariuki",
+            "display_name": "arjun",
+            "team": "T0LARK001",
+            "name": "arjunkariuki",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1787300419.564474",
+        "reply_count": 4,
+        "reply_users_count": 3,
+        "latest_reply": "1787329970.497035",
+        "reply_users": [
+            "U072C6BBE6",
+            "U0ED8C00C7",
+            "U050F5EDCC"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1787304954.354301"
+            },
+            {
+                "user": "U0ED8C00C7",
+                "ts": "1787320606.870513"
+            },
+            {
+                "user": "U050F5EDCC",
+                "ts": "1787324539.233261"
+            },
+            {
+                "user": "U072C6BBE6",
+                "ts": "1787329970.497035"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "a9b4ab902a723745aacfb2e1aa04c0c3",
+        "type": "message",
+        "text": "hi arjun. a few things could cause zero sends (no sender, daily limit 0, outside working hours). <@U0ED8C00C7> can you check the logs for Gablestack's campaign?",
+        "user": "U072C6BBE6",
+        "ts": "1787304954.354301",
+        "team": "T0LARK001",
+        "thread_ts": "1787300419.564474",
+        "parent_user_id": "U050F5EDCC",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "f6fe093724f79e71344d083fe5e60de2",
+        "type": "message",
+        "text": "checked campaign-worker logs, campaign tz is set to America/Los_Angeles, window opens 09:00 PT which is 17:00 UTC. skipping as outside working hours until then. arjun change campaign timezone in Campaign > Settings > Working hours to yours",
+        "user": "U0ED8C00C7",
+        "ts": "1787320606.870513",
+        "team": "T0LARK001",
+        "thread_ts": "1787300419.564474",
+        "parent_user_id": "U050F5EDCC",
+        "user_profile": {
+            "avatar_hash": "44c123a289d0",
+            "image_72": "https://avatars.larkline.example/U0ED8C00C7_72.png",
+            "first_name": "Rohan",
+            "real_name": "Rohan Das",
+            "display_name": "Rohan",
+            "team": "T0LARK001",
+            "name": "rohan",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "e49114a9e3a0dbaa45cf9dd21444ee74",
+        "type": "message",
+        "text": "omg yes it was on LA default. changed to Africa/Nairobi, sends started",
+        "user": "U050F5EDCC",
+        "ts": "1787324539.233261",
+        "team": "T0LARK001",
+        "thread_ts": "1787300419.564474",
+        "parent_user_id": "U050F5EDCC",
+        "user_profile": {
+            "avatar_hash": "8960128d869b",
+            "image_72": "https://avatars.larkline.example/U050F5EDCC_72.png",
+            "first_name": "Arjun",
+            "real_name": "Arjun Kariuki",
+            "display_name": "arjun",
+            "team": "T0LARK001",
+            "name": "arjunkariuki",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "9ad667f9206768fe928aa6f46da10584",
+        "type": "message",
+        "text": "great. for excel: you can export leads and activity as CSV from the campaign, every plan has it. open it with the CSV UTF-8 option in excel if names look odd",
+        "user": "U072C6BBE6",
+        "ts": "1787329970.497035",
+        "team": "T0LARK001",
+        "thread_ts": "1787300419.564474",
+        "parent_user_id": "U050F5EDCC",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

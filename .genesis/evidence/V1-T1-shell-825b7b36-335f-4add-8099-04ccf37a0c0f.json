@@ -1,0 +1,30 @@
+{
+  "task": "V1-T1",
+  "gate": "shell",
+  "kind": "command",
+  "attempt": "825b7b36-335f-4add-8099-04ccf37a0c0f",
+  "command": "python -m pytest -q tests/test_shell.py",
+  "started_at": "2026-12-23T11:32:26.160Z",
+  "observed_at": "2026-12-23T11:32:28.545Z",
+  "exit_code": 0,
+  "signal": null,
+  "stdout": "..........                                                               [100%]\n10 passed in 0.96s\n",
+  "stderr": "",
+  "failure": null,
+  "receipt": null,
+  "revision": {
+    "commit": "b2270122110f02518aa520cfd25917fafde8bf9620f0706722c6f408bb1bacba",
+    "dirty": true
+  },
+  "source_hash": "c218c17501cd41ef08322fb0cc8d8560b6ab401a7b367761162a7005c33e8968",
+  "before_hash": "c218c17501cd41ef08322fb0cc8d8560b6ab401a7b367761162a7005c33e8968",
+  "config_hash": "81be243edfd2dcd1240f00ae3cf1b6bb2a437e15730bcc5d8cfcc3e62d758b1b",
+  "environment": {
+    "node": "v22.24.0",
+    "platform": "linux",
+    "arch": "x64",
+    "verifier": "1adde5ccac938552d9c999ec62ea00f0277b3842bc4a48f005fb9424b6e6a40e",
+    "variables": {}
+  },
+  "hash": "9230de02a33cc5062cea84c86c84711250b415b3180c7b8d2400d88e790afdad"
+}

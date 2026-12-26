@@ -1,0 +1,65 @@
+[
+    {
+        "client_msg_id": "271b6f8a9086933ad56a4cf991f38e86",
+        "type": "message",
+        "text": "good one priya, asking <@U03D9BD474> what the current state is",
+        "user": "U072C6BBE6",
+        "ts": "1782435645.595339",
+        "team": "T0LARK001",
+        "thread_ts": "1782399611.248605",
+        "parent_user_id": "U01D1824B4",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "f0b978ce970bdb98b0dd7574af72396d",
+        "type": "message",
+        "text": "Timezone: not available today. Working hours follow the campaign's own timezone setting, not the lead's. Workaround: split the leads by region into separate campaigns and give each one the timezone you want. Can't give a date for per-lead timezones. Delay: delays are calendar days (minimum 1) and a due step still waits for the next working-hours window, so a step due on Saturday goes out Monday. That's the 'extra day'.",
+        "user": "U03D9BD474",
+        "ts": "1782504942.162436",
+        "team": "T0LARK001",
+        "thread_ts": "1782377101.370514",
+        "parent_user_id": "U0D96EE3FB",
+        "user_profile": {
+            "avatar_hash": "39a3ad9f376b",
+            "image_72": "https://avatars.larkline.example/U03D9BD474_72.png",
+            "first_name": "Kabir",
+            "real_name": "Kabir Sethi",
+            "display_name": "Kabir",
+            "team": "T0LARK001",
+            "name": "kabir",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "56d12e74cf0373d2231a478e70dbf744",
+        "type": "message",
+        "text": "so Lina: 1) no per-lead timezone yet, make one campaign per region (AU, EU, US) each with its own timezone and 9-5 window. 2) the 3rd day is just the working hours, if a follow-up falls on weekend it waits for the next window. noted the request on your workspace.",
+        "user": "U072C6BBE6",
+        "ts": "1782510988.525519",
+        "team": "T0LARK001",
+        "thread_ts": "1782377101.370514",
+        "parent_user_id": "U0D96EE3FB",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

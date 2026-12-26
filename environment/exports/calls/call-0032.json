@@ -1,0 +1,125 @@
+{
+  "id": "call-0032",
+  "title": "Larkline <> Cobalt Studio: sends frozen",
+  "date": "2026-10-10T09:25:23Z",
+  "duration_min": 12,
+  "participants": [
+    {
+      "name": "Meera Joshi",
+      "email": "meera@larkline.example"
+    },
+    {
+      "name": "Elias Bianchi",
+      "email": "elias@cobaltstudio.example"
+    },
+    {
+      "name": "Rohan Das",
+      "email": "rohan@larkline.example"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Meera Joshi",
+      "text": "hi Elias, can you hear me"
+    },
+    {
+      "speaker": "Elias Bianchi",
+      "text": "Hello Meera. Yes, I can hear you very well, thank you. I'm sorry to take your time, but I have a rather strange problem and I'm hoping you can explain it. Our campaign, which is called Spring Intro, shows as Running with a little green dot, everything looks normal, but the number of emails sent has not changed since last Tuesday. It says 412 and it has said 412 for days."
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "ok. that's odd, thanks for explaining. green dot, running, nothing going. is the campaign inside working hours, daily limit not zero?"
+    },
+    {
+      "speaker": "Elias Bianchi",
+      "text": "I checked both. It is Monday to Friday, nine to five, our timezone, and the daily limit is fifty."
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "ok good. and did anything change last Tuesday on your side, mailboxes, passwords?"
+    },
+    {
+      "speaker": "Elias Bianchi",
+      "text": "Hm. Let me think. Not that I... actually, wait. My colleague Anna, anna.keller@cobaltstudio.example, I believe she changed the password of the shared sales mailbox last week, because our IT department required it. Would that matter?"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "it might matter a lot. I'm going to ask Rohan to look at the logs. Rohan"
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "hey. which workspace"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "Cobalt Studio, campaign Spring Intro"
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "checking sender-worker"
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "ok. the mailbox sales@ shows disconnected. last Tuesday 09:12 UTC, oauth invalid_grant. that's what you get when the password changes or access gets revoked on the Google side"
+    },
+    {
+      "speaker": "Elias Bianchi",
+      "text": "I see. But the campaign still says Running?"
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "yeah. campaign-worker is skipping every cycle with no available sender. the campaign itself stays running, it just has nobody to send from"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "which is a bit confusing, I know. does the Senders page show it?"
+    },
+    {
+      "speaker": "Elias Bianchi",
+      "text": "One moment. Yes, there is a red label next to it, Disconnected. I hadn't noticed."
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "so changing the mailbox password or revoking access disconnects the sender. you just reconnect it in Senders"
+    },
+    {
+      "speaker": "Elias Bianchi",
+      "text": "Shall I do that now?"
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "yes. Senders, reconnect on that mailbox"
+    },
+    {
+      "speaker": "Elias Bianchi",
+      "text": "It is asking me to sign in with Google. Anna's password is new, may I use it?"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "use whatever's the current password for that mailbox. the account that owns it"
+    },
+    {
+      "speaker": "Elias Bianchi",
+      "text": "ok. Done. It now says Connected."
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "yep I see it connected. the campaign will pick up in the next working hours window, you don't need to resume it"
+    },
+    {
+      "speaker": "Elias Bianchi",
+      "text": "Excellent. And my colleague's number, in case you need to reach her, +44 7700 900315."
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "email is fine Elias. thanks for the details"
+    }
+  ],
+  "summary": {
+    "overview": "Spring Intro was Running but frozen. Rohan found the sales mailbox disconnected after a password change (oauth invalid_grant) so the campaign-worker had no available sender; Elias reconnected it in Senders and sending resumes in the next working-hours window.",
+    "action_items": [
+      "Customer: warn colleagues that password changes disconnect senders",
+      "Customer: check sent count rises after the next window"
+    ]
+  }
+}

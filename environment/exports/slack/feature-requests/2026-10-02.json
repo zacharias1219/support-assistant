@@ -1,0 +1,23 @@
+[
+    {
+        "client_msg_id": "c05c2e7fd9bac85ca7bdc1c8a8e6c3cd",
+        "type": "message",
+        "text": "max is 12 steps per sequence. for testing, A/B variants per email step are available: open the step and use Add variant. so you can test subject lines there. if you need more than 12 touches, a second campaign for the non responders works.",
+        "user": "U03D9BD474",
+        "ts": "1790976086.295582",
+        "team": "T0LARK001",
+        "thread_ts": "1790764807.287915",
+        "parent_user_id": "U049EC83AE",
+        "user_profile": {
+            "avatar_hash": "39a3ad9f376b",
+            "image_72": "https://avatars.larkline.example/U03D9BD474_72.png",
+            "first_name": "Kabir",
+            "real_name": "Kabir Sethi",
+            "display_name": "Kabir",
+            "team": "T0LARK001",
+            "name": "kabir",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

@@ -1,0 +1,44 @@
+[
+    {
+        "client_msg_id": "005192d4c7c17db8277f50b799362b6b",
+        "type": "message",
+        "text": "80/day on a 5-day-old mailbox is too much. For new mailboxes we recommend 30/day for the first 2 weeks, then ramp up. Other checks: turn off open tracking for first cold emails (it's on by default and the tracking pixel hurts), make sure SPF, DKIM and DMARC are set on the sending domain, and set up a custom tracking domain (CNAME to track.larkline.example) so links don't share a generic domain.",
+        "user": "U03D9BD474",
+        "ts": "1783281412.304678",
+        "team": "T0LARK001",
+        "thread_ts": "1783157743.165888",
+        "parent_user_id": "U0A1E0068C",
+        "user_profile": {
+            "avatar_hash": "39a3ad9f376b",
+            "image_72": "https://avatars.larkline.example/U03D9BD474_72.png",
+            "first_name": "Kabir",
+            "real_name": "Kabir Sethi",
+            "display_name": "Kabir",
+            "team": "T0LARK001",
+            "name": "kabir",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "ce92235d20e47ccdfd1697b05705e29b",
+        "type": "message",
+        "text": "so for Dev: drop the daily limit on that sender to 30, switch open tracking off for the first step, check SPF/DKIM/DMARC with your domain provider, and add the tracking CNAME. should recover as the mailbox warms.",
+        "user": "U072C6BBE6",
+        "ts": "1783286227.074890",
+        "team": "T0LARK001",
+        "thread_ts": "1783157743.165888",
+        "parent_user_id": "U0A1E0068C",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

@@ -1,0 +1,119 @@
+[
+    {
+        "client_msg_id": "c6a80f1b19234ee7a9a822b7abfc2344",
+        "type": "message",
+        "text": "import says no email column. there IS one",
+        "user": "U03A281BE2",
+        "ts": "1782030316.262867",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "08030cd5361f",
+            "image_72": "https://avatars.larkline.example/U03A281BE2_72.png",
+            "first_name": "Laura",
+            "real_name": "Laura Holm",
+            "display_name": "laura",
+            "team": "T0LARK001",
+            "name": "lauraholm",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1782030316.262867",
+        "reply_count": 5,
+        "reply_users_count": 3,
+        "latest_reply": "1782213129.918413",
+        "reply_users": [
+            "U072C6BBE6",
+            "U03A281BE2",
+            "U0ED8C00C7"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1782038134.232679"
+            },
+            {
+                "user": "U03A281BE2",
+                "ts": "1782039334.747749"
+            },
+            {
+                "user": "U072C6BBE6",
+                "ts": "1782045076.225657"
+            },
+            {
+                "user": "U0ED8C00C7",
+                "ts": "1782201122.310187"
+            },
+            {
+                "user": "U03A281BE2",
+                "ts": "1782213129.918413"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "ffb2068346875722c5b562275199ce78",
+        "type": "message",
+        "text": "hi laura, how did you save the file? and is email the first column?",
+        "user": "U072C6BBE6",
+        "ts": "1782038134.232679",
+        "team": "T0LARK001",
+        "thread_ts": "1782030316.262867",
+        "parent_user_id": "U03A281BE2",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "6c8ba2211298e8f18588e896d1488510",
+        "type": "message",
+        "text": "csv utf-8 from excel. yes first",
+        "user": "U03A281BE2",
+        "ts": "1782039334.747749",
+        "team": "T0LARK001",
+        "thread_ts": "1782030316.262867",
+        "parent_user_id": "U03A281BE2",
+        "user_profile": {
+            "avatar_hash": "08030cd5361f",
+            "image_72": "https://avatars.larkline.example/U03A281BE2_72.png",
+            "first_name": "Laura",
+            "real_name": "Laura Holm",
+            "display_name": "laura",
+            "team": "T0LARK001",
+            "name": "lauraholm",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "f3e2fed48cc8cfeedf3a1b9a32a7a303",
+        "type": "message",
+        "text": "ok i can repro on my side with a CSV UTF-8 file. <@U0ED8C00C7> looks like the importer isnt seeing the header",
+        "user": "U072C6BBE6",
+        "ts": "1782045076.225657",
+        "team": "T0LARK001",
+        "thread_ts": "1782030316.262867",
+        "parent_user_id": "U03A281BE2",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

@@ -1,0 +1,111 @@
+[
+    {
+        "client_msg_id": "a756e7919eb2247ae680496c24c2b679",
+        "type": "message",
+        "text": "Checked billing log + campaign-worker. Renewal charge declined on the 24th, 3 days grace, then status went past_due then expired. Campaigns paused with reason subscription_inactive. Update the card in Settings > Billing, then press Resume on each campaign. They don't restart by themselves.",
+        "user": "U0ED8C00C7",
+        "ts": "1785493895.572031",
+        "team": "T0LARK001",
+        "thread_ts": "1785401429.972914",
+        "parent_user_id": "U036B36C42",
+        "user_profile": {
+            "avatar_hash": "44c123a289d0",
+            "image_72": "https://avatars.larkline.example/U0ED8C00C7_72.png",
+            "first_name": "Rohan",
+            "real_name": "Rohan Das",
+            "display_name": "Rohan",
+            "team": "T0LARK001",
+            "name": "rohan",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "fe70f66351c413cc9ba779882cab2d1a",
+        "type": "message",
+        "text": "so Omar: it was a declined renewal payment. update the card under Settings > Billing, then hit Resume on the campaigns. let us know if the button is still grey after.",
+        "user": "U072C6BBE6",
+        "ts": "1785495734.250129",
+        "team": "T0LARK001",
+        "thread_ts": "1785401429.972914",
+        "parent_user_id": "U036B36C42",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "890d30ce65dda90bde0fc37363c81041",
+        "type": "message",
+        "text": "signed up for the monthly plan 3 days ago by mistake, its not a fit for us. want my money back. how do i get a refund??",
+        "user": "U0238D29DE",
+        "ts": "1785497411.986505",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "b2ebc2b4ff25",
+            "image_72": "https://avatars.larkline.example/U0238D29DE_72.png",
+            "first_name": "Marco",
+            "real_name": "Marco Marchetti",
+            "display_name": "marco",
+            "team": "T0LARK001",
+            "name": "marcomarchetti",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1785497411.986505",
+        "reply_count": 3,
+        "reply_users_count": 3,
+        "latest_reply": "1785626819.287808",
+        "reply_users": [
+            "U072C6BBE6",
+            "U010FE57FF",
+            "U0238D29DE"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1785507642.556305"
+            },
+            {
+                "user": "U010FE57FF",
+                "ts": "1785621685.270197"
+            },
+            {
+                "user": "U0238D29DE",
+                "ts": "1785626819.287808"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "8e29b3c800f8781c411aa982bdac0d15",
+        "type": "message",
+        "text": "hi marco, the first monthly charge can be refunded within 7 days if fewer than 100 credits were used. refunds need Ops approval so i cant promise it, looping <@U010FE57FF>",
+        "user": "U072C6BBE6",
+        "ts": "1785507642.556305",
+        "team": "T0LARK001",
+        "thread_ts": "1785497411.986505",
+        "parent_user_id": "U0238D29DE",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

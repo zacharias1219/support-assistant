@@ -1,0 +1,44 @@
+[
+    {
+        "client_msg_id": "7bf678fbd8661d1867322280eedf3cb2",
+        "type": "message",
+        "text": "checked webhook-worker logs. two bugs: payload builder dropped email for LinkedIn-sourced leads (even when we had one), and campaign_ended fired twice. fixed and deployed. dedupe on your side for the ones already sent",
+        "user": "U0ED8C00C7",
+        "ts": "1789292528.830649",
+        "team": "T0LARK001",
+        "thread_ts": "1789116645.152553",
+        "parent_user_id": "U0339E8505",
+        "user_profile": {
+            "avatar_hash": "44c123a289d0",
+            "image_72": "https://avatars.larkline.example/U0ED8C00C7_72.png",
+            "first_name": "Rohan",
+            "real_name": "Rohan Das",
+            "display_name": "Rohan",
+            "team": "T0LARK001",
+            "name": "rohan",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "597997a12f225ba3f5c6fc8b8c9136ae",
+        "type": "message",
+        "text": "ok ty working now",
+        "user": "U0339E8505",
+        "ts": "1789316541.840596",
+        "team": "T0LARK001",
+        "thread_ts": "1789116645.152553",
+        "parent_user_id": "U0339E8505",
+        "user_profile": {
+            "avatar_hash": "288f3407a746",
+            "image_72": "https://avatars.larkline.example/U0339E8505_72.png",
+            "first_name": "Daniel",
+            "real_name": "Daniel Kariuki",
+            "display_name": "daniel",
+            "team": "T0LARK001",
+            "name": "daniel",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

@@ -1,0 +1,23 @@
+[
+    {
+        "client_msg_id": "8d03e4e42bad1de00ce0a65550e921b2",
+        "type": "message",
+        "text": "Thanks for looking into it. Checked again today and it still shows 140%, is the release out yet?",
+        "user": "U0998D6181",
+        "ts": "1781373431.483768",
+        "team": "T0LARK001",
+        "thread_ts": "1781090421.332969",
+        "parent_user_id": "U0998D6181",
+        "user_profile": {
+            "avatar_hash": "4380ba6f8a8c",
+            "image_72": "https://avatars.larkline.example/U0998D6181_72.png",
+            "first_name": "Pablo",
+            "real_name": "Pablo Novak",
+            "display_name": "pablo",
+            "team": "T0LARK001",
+            "name": "pablo",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

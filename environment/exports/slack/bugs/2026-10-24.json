@@ -1,0 +1,23 @@
+[
+    {
+        "client_msg_id": "a52a6c658f344b598fb37a56b8552aeb",
+        "type": "message",
+        "text": "credits still not back",
+        "user": "U0C7C80146",
+        "ts": "1792853485.537430",
+        "team": "T0LARK001",
+        "thread_ts": "1792580422.207353",
+        "parent_user_id": "U0C7C80146",
+        "user_profile": {
+            "avatar_hash": "9a26ef298798",
+            "image_72": "https://avatars.larkline.example/U0C7C80146_72.png",
+            "first_name": "Nadia",
+            "real_name": "Nadia Takahashi",
+            "display_name": "nadia",
+            "team": "T0LARK001",
+            "name": "nadiatakahashi",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

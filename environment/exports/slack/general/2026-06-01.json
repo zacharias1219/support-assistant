@@ -1,0 +1,104 @@
+[
+    {
+        "type": "message",
+        "subtype": "channel_join",
+        "user": "U09C257F33",
+        "text": "<@U09C257F33> has joined the channel",
+        "ts": "1780293600.277274"
+    },
+    {
+        "type": "message",
+        "subtype": "channel_join",
+        "user": "U030E42839",
+        "text": "<@U030E42839> has joined the channel",
+        "ts": "1780293600.369972"
+    },
+    {
+        "type": "message",
+        "subtype": "channel_join",
+        "user": "U0483039D2",
+        "text": "<@U0483039D2> has joined the channel",
+        "ts": "1780293600.436495"
+    },
+    {
+        "type": "message",
+        "subtype": "channel_join",
+        "user": "U023E3DCED",
+        "text": "<@U023E3DCED> has joined the channel",
+        "ts": "1780293600.535628"
+    },
+    {
+        "type": "message",
+        "subtype": "channel_join",
+        "user": "U09682F1B1",
+        "text": "<@U09682F1B1> has joined the channel",
+        "ts": "1780293600.545786"
+    },
+    {
+        "type": "message",
+        "subtype": "channel_join",
+        "user": "U077655D73",
+        "text": "<@U077655D73> has joined the channel",
+        "ts": "1780293600.558662"
+    },
+    {
+        "type": "message",
+        "subtype": "channel_join",
+        "user": "U0CD2D1D57",
+        "text": "<@U0CD2D1D57> has joined the channel",
+        "ts": "1780293600.652507"
+    },
+    {
+        "type": "message",
+        "subtype": "channel_join",
+        "user": "U0802823D4",
+        "text": "<@U0802823D4> has joined the channel",
+        "ts": "1780293600.686781"
+    },
+    {
+        "type": "message",
+        "subtype": "channel_join",
+        "user": "U0DBC76F12",
+        "text": "<@U0DBC76F12> has joined the channel",
+        "ts": "1780293600.947578"
+    },
+    {
+        "type": "message",
+        "subtype": "channel_join",
+        "user": "U04E39FA11",
+        "text": "<@U04E39FA11> has joined the channel",
+        "ts": "1780293600.988143"
+    },
+    {
+        "type": "message",
+        "subtype": "channel_join",
+        "user": "U06AF07B27",
+        "text": "<@U06AF07B27> has joined the channel",
+        "ts": "1780293600.994493"
+    },
+    {
+        "type": "message",
+        "text": "Welcome to the Larkline community! Ask product questions in <#C0LARKHELP|help>, report bugs in <#C0LARKBUGS|bugs>, and tell us what to build in <#C0LARKFEAT|feature-requests>. We answer Mon-Fri 08:00-18:00 UTC.",
+        "user": "U072C6BBE6",
+        "ts": "1780305480.346231",
+        "team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "type": "message",
+        "subtype": "channel_join",
+        "user": "U0998D6181",
+        "text": "<@U0998D6181> has joined the channel",
+        "ts": "1780335321.930665"
+    }
+]

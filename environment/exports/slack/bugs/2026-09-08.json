@@ -1,0 +1,69 @@
+[
+    {
+        "client_msg_id": "3ab200488c174f01172988155fd5f056",
+        "type": "message",
+        "text": "working hours set to 09:00-17:00 Asia/Kolkata and the first emails went out at 08:30 IST today. its half an hour early EVERY day, i checked sent times in activity. my prospects are annoyed it looks automated lol. whats going on",
+        "user": "U01D64F0BB",
+        "ts": "1788855656.218141",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "d6f604fb11a7",
+            "image_72": "https://avatars.larkline.example/U01D64F0BB_72.png",
+            "first_name": "Mateo",
+            "real_name": "Mateo Rowe",
+            "display_name": "mateo",
+            "team": "T0LARK001",
+            "name": "mateorow71",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1788855656.218141",
+        "reply_count": 3,
+        "reply_users_count": 3,
+        "latest_reply": "1789155113.391049",
+        "reply_users": [
+            "U072C6BBE6",
+            "U01D64F0BB",
+            "U0ED8C00C7"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1788867090.924295"
+            },
+            {
+                "user": "U01D64F0BB",
+                "ts": "1789065095.790512"
+            },
+            {
+                "user": "U0ED8C00C7",
+                "ts": "1789155113.391049"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "c85504bb8cf41c6724e99e54c113b26d",
+        "type": "message",
+        "text": "hi Mateo, sorry. i set a test campaign to Asia/Kolkata 09:00 and it saved as 08:30, so i can reproduce. looks like a problem with timezones that have a half hour offset. <@U0ED8C00C7> has the details",
+        "user": "U072C6BBE6",
+        "ts": "1788867090.924295",
+        "team": "T0LARK001",
+        "thread_ts": "1788855656.218141",
+        "parent_user_id": "U01D64F0BB",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

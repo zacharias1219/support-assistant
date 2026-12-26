@@ -1,0 +1,105 @@
+{
+  "id": "call-0045",
+  "title": "Larkline <> Quill Partners: adding LinkedIn",
+  "date": "2026-11-04T08:25:44Z",
+  "duration_min": 11,
+  "participants": [
+    {
+      "name": "Meera Joshi",
+      "email": "meera@larkline.example"
+    },
+    {
+      "name": "Mei Mwangi",
+      "email": "mei@quillpartners.example"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Meera Joshi",
+      "text": "Hi Mei, can you hear me?"
+    },
+    {
+      "speaker": "Mei Mwangi",
+      "text": "yes! finally lol. I emailed Monday and wrote again yesterday, any update? I thought nobody was there"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "sorry about that, we're slow some weeks. okay. you want to add LinkedIn?"
+    },
+    {
+      "speaker": "Mei Mwangi",
+      "text": "yes. I'm new. I only have an email sender now. I go to Senders and I can't find where to add linkedin. also is it safe? I don't want my account banned"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "okay, one at a time. Do you see the Senders page? There's a button top right, Add sender."
+    },
+    {
+      "speaker": "Mei Mwangi",
+      "text": "yes I see it, blue"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "click it, it asks what type. pick LinkedIn. A secure window opens, you log in to LinkedIn inside it, and if LinkedIn asks for a 2FA code you type it in there. One LinkedIn profile per sender."
+    },
+    {
+      "speaker": "Mei Mwangi",
+      "text": "ok. I click... the window opens for one second and closes! it's gone"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "ah. that's the pop-up getting blocked, probably. Which browser?"
+    },
+    {
+      "speaker": "Mei Mwangi",
+      "text": "Chrome. wait I see something up in the address bar. a little icon. it says \"Pop-up blocked: app.larkline.example\""
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "yep that's it. click it and choose always allow pop-ups from app.larkline.example, then press Add sender again."
+    },
+    {
+      "speaker": "Mei Mwangi",
+      "text": "ok done. trying. ... it opened and stayed! linkedin login"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "good. log in there."
+    },
+    {
+      "speaker": "Mei Mwangi",
+      "text": "it asks for the 2FA. i have the code. ... ok. says connected. green"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "great. and your question about safety, we keep the sending within limits, up to 25 connection invites per LinkedIn sender per day, and LinkedIn itself caps at around 100 a week. I can't promise LinkedIn will never flag anything, that's up to them, but stay inside those limits"
+    },
+    {
+      "speaker": "Mei Mwangi",
+      "text": "ok. 25 a day. and how many senders can I have? my boss wants three"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "depends on the plan. Starter is 2 senders, Growth 10, Agency 50. what plan are you on?"
+    },
+    {
+      "speaker": "Mei Mwangi",
+      "text": "starter. so I have 1 email, now 1 linkedin. that's 2. so no more"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "right. for a third you'd need to move to Growth."
+    },
+    {
+      "speaker": "Mei Mwangi",
+      "text": "ok I tell him. thanks!"
+    }
+  ],
+  "summary": {
+    "overview": "Mei, new on Starter, could not add LinkedIn. Meera walked her through Senders > Add sender > LinkedIn, fixed the closing window by allowing pop-ups for app.larkline.example, and explained sender limits per plan and the daily invite cap. She now has one email and one LinkedIn sender and would need Growth for a third.",
+    "action_items": [
+      "Mei: Tell her boss a third sender requires Growth",
+      "Meera: None"
+    ]
+  }
+}

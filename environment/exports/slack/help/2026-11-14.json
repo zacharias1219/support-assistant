@@ -1,0 +1,86 @@
+[
+    {
+        "client_msg_id": "18223a52297063ca5483af4ad743b614",
+        "type": "message",
+        "text": "checked campaign-worker logs. step 2 for her leads is scheduled for Mon Nov 16 09:00 (campaign tz). the delay on step 2 is 7 days, not 3. not a bug. delays are calendar days and a due step still waits for the working-hours window. edit the delay if you want it sooner",
+        "user": "U0ED8C00C7",
+        "ts": "1794627106.668591",
+        "team": "T0LARK001",
+        "thread_ts": "1794477656.267939",
+        "parent_user_id": "U054753B43",
+        "user_profile": {
+            "avatar_hash": "44c123a289d0",
+            "image_72": "https://avatars.larkline.example/U0ED8C00C7_72.png",
+            "first_name": "Rohan",
+            "real_name": "Rohan Das",
+            "display_name": "Rohan",
+            "team": "T0LARK001",
+            "name": "rohan",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "77f640a5e73eabe64192383907920350",
+        "type": "message",
+        "text": "oh yes I see 7. I change to 3, thank you",
+        "user": "U054753B43",
+        "ts": "1794645162.736116",
+        "team": "T0LARK001",
+        "thread_ts": "1794477656.267939",
+        "parent_user_id": "U054753B43",
+        "user_profile": {
+            "avatar_hash": "d7720750364e",
+            "image_72": "https://avatars.larkline.example/U054753B43_72.png",
+            "first_name": "Clara",
+            "real_name": "Clara Obi",
+            "display_name": "clara",
+            "team": "T0LARK001",
+            "name": "clara",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "cfbcf7c86be3569337c859399902d361",
+        "type": "message",
+        "text": "billing log shows credits exhausted overnight, all 3 campaigns paused with reason out_of_credits. balance 0. two days ago there was an enrichment run on a big list, 3 credits per email found, that burned most of it",
+        "user": "U0ED8C00C7",
+        "ts": "1794662491.214467",
+        "team": "T0LARK001",
+        "thread_ts": "1794558050.682319",
+        "parent_user_id": "U03A51A6C5",
+        "user_profile": {
+            "avatar_hash": "44c123a289d0",
+            "image_72": "https://avatars.larkline.example/U0ED8C00C7_72.png",
+            "first_name": "Rohan",
+            "real_name": "Rohan Das",
+            "display_name": "Rohan",
+            "team": "T0LARK001",
+            "name": "rohan",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "a70c3fcc7692daf6331cd56c154838a2",
+        "type": "message",
+        "text": "so mei: you can top up ($20 per 1,000 credits) or wait for renewal when the balance resets to your plan amount (credits don't roll over). after that press Resume on each campaign, they don't restart on their own. for ana: only Owner and Admin see billing, so make her an Admin in Settings > Team",
+        "user": "U072C6BBE6",
+        "ts": "1794669717.578423",
+        "team": "T0LARK001",
+        "thread_ts": "1794558050.682319",
+        "parent_user_id": "U03A51A6C5",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

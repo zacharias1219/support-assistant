@@ -1,0 +1,23 @@
+[
+    {
+        "client_msg_id": "f584d0234e55e7dc40a8bb3374f25177",
+        "type": "message",
+        "text": "still shows 128% for me",
+        "user": "U07F6E5322",
+        "ts": "1790116419.534391",
+        "team": "T0LARK001",
+        "thread_ts": "1789648259.727493",
+        "parent_user_id": "U07F6E5322",
+        "user_profile": {
+            "avatar_hash": "b2bdcdb1ebcc",
+            "image_72": "https://avatars.larkline.example/U07F6E5322_72.png",
+            "first_name": "Laura",
+            "real_name": "Laura Rahman",
+            "display_name": "laura",
+            "team": "T0LARK001",
+            "name": "laurarahman",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

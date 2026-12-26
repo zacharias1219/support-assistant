@@ -1,0 +1,129 @@
+{
+  "id": "call-0004",
+  "title": "Larkline <> Tandemgate: more seats",
+  "date": "2026-06-26T09:00:20Z",
+  "duration_min": 11,
+  "participants": [
+    {
+      "name": "Meera Joshi",
+      "email": "meera@larkline.example"
+    },
+    {
+      "name": "Tara Lindqvist",
+      "email": "tara@larkline.example"
+    },
+    {
+      "name": "Lucia Costa",
+      "email": "lucia@tandemgate.example"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Meera Joshi",
+      "text": "hi Lucia, thanks for jumping on. Tara's here too since it's a plans thing"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "hi Lucia"
+    },
+    {
+      "speaker": "Lucia Costa",
+      "text": "hi both! ok let me share. can you see the Team page?"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "yep"
+    },
+    {
+      "speaker": "Lucia Costa",
+      "text": "so top right theres a purple button that says Invite member, but its greyed out, and right under the title a line says \"5 of 5 seats used\". we need three more people on the team and I cant invite anyone"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "right, that's just the seat count. Growth includes 5 seats, so you're full. extra seats are $25 per seat per month on Growth and Agency"
+    },
+    {
+      "speaker": "Lucia Costa",
+      "text": "ok so three more would be 75 a month?"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "yes, $75 a month for three"
+    },
+    {
+      "speaker": "Lucia Costa",
+      "text": "fine. who's joining?"
+    },
+    {
+      "speaker": "Lucia Costa",
+      "text": "one is our new SDR Carlos, carlos.ruiz@tandemgate.example, the other two are interns, I'll get their emails later"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "do you want him in as a Member? only Owner and Admin see billing"
+    },
+    {
+      "speaker": "Lucia Costa",
+      "text": "yeah Member for all of them"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "good. I can add the seats from my side or you can do it yourself in Billing. up to you"
+    },
+    {
+      "speaker": "Lucia Costa",
+      "text": "can you do it now while I watch? then I know where it is"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "sure. adding three seats on Tandemgate"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "done. refresh your Team page"
+    },
+    {
+      "speaker": "Lucia Costa",
+      "text": "ok... it says 5 of 8 seats used now and the button is purple again"
+    },
+    {
+      "speaker": "Lucia Costa",
+      "text": "do I go to Billing to see the extra seats on my plan?"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "yes Settings > Billing, you'll see the seats line there. next time you can add them yourself there"
+    },
+    {
+      "speaker": "Lucia Costa",
+      "text": "perfect. ok inviting Carlos now"
+    },
+    {
+      "speaker": "Lucia Costa",
+      "text": "sent. he should get the email"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "sounds good. anything else Lucia?"
+    },
+    {
+      "speaker": "Lucia Costa",
+      "text": "no thats all. oh if something goes wrong with Carlos not getting it I can call you on +1-555-0142? thats my mobile"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "email help@ is better, that way Tara and I both see it"
+    },
+    {
+      "speaker": "Lucia Costa",
+      "text": "ok no problem. thanks!"
+    }
+  ],
+  "summary": {
+    "overview": "Lucia's Growth team was at 5 of 5 seats. Tara explained extra seats cost $25 per seat per month and added three seats live, bringing the team to 8 seats.",
+    "action_items": [
+      "Customer: invite Carlos and the two interns as Members",
+      "Customer: use Settings > Billing for future seat changes"
+    ]
+  }
+}

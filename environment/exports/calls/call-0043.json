@@ -1,0 +1,118 @@
+{
+  "id": "call-0043",
+  "title": "Larkline <> Harrow Partners: cancel plan",
+  "date": "2026-11-03T08:35:10Z",
+  "duration_min": 9,
+  "participants": [
+    {
+      "name": "Meera Joshi",
+      "email": "meera@larkline.example"
+    },
+    {
+      "name": "Daniel Hartmann",
+      "email": "daniel.hartmann@harrowpartners.example"
+    },
+    {
+      "name": "Tara Lindqvist",
+      "email": "tara@larkline.example"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Meera Joshi",
+      "text": "Hi Daniel! I've got Tara in with us. Can you hear us?"
+    },
+    {
+      "speaker": "Daniel Hartmann",
+      "text": "hi both, yes I do. I'll try to be quick. two things. one, I want to cancel our subscription, we're closing the outreach side of the business. two, I need the VAT number on the invoices, the accountant has been chasing me for weeks, you can do both i hope"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "Hi Daniel, Tara. Yes, we can do both. Do you want to do cancel first?"
+    },
+    {
+      "speaker": "Daniel Hartmann",
+      "text": "yes"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "Okay. It's self-serve. Settings, Billing, Cancel plan. When you cancel the plan stays active until the end of the current billing period, so you keep using it until then and it won't renew."
+    },
+    {
+      "speaker": "Daniel Hartmann",
+      "text": "ok. and the data? the leads and so on. does it just go"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "before you cancel I'd export. Leads and activity can be exported as CSV, on every plan. Do that first so you have it all."
+    },
+    {
+      "speaker": "Daniel Hartmann",
+      "text": "ok. where"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "on the leads page there's an export, and one in the activity. you can do them while we're here."
+    },
+    {
+      "speaker": "Daniel Hartmann",
+      "text": "doing it... leads exported. activity... ok done."
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "nice. now Settings, Billing, scroll down, Cancel plan."
+    },
+    {
+      "speaker": "Daniel Hartmann",
+      "text": "I'm there. there's a box asking why"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "pick anything, it's just feedback"
+    },
+    {
+      "speaker": "Daniel Hartmann",
+      "text": "ok, \"closing that area\". confirm. ... it says my plan stays active until 3 December"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "right. that's the end of the period. no more charges after."
+    },
+    {
+      "speaker": "Daniel Hartmann",
+      "text": "great. now the VAT number"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "that's in Settings, Billing, Company details. add the VAT or tax ID there. But one catch, it only appears on invoices issued from the moment you add it. old invoices won't change."
+    },
+    {
+      "speaker": "Daniel Hartmann",
+      "text": "hm. that is the thing. the accountant needs it on the October invoice"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "yeah, October's already issued. That's the one Tara can look at."
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "I'd add it first, so at least anything new has it. For the October one, email help with \"for Tara\" and I'll see what I can do. I can't promise it can be reissued."
+    },
+    {
+      "speaker": "Daniel Hartmann",
+      "text": "ok. understood. I add the VAT number now and email. thanks"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "fine, thanks Daniel."
+    }
+  ],
+  "summary": {
+    "overview": "Daniel wanted to cancel the plan and add a VAT number to invoices. Tara walked him through exporting leads and activity, then Settings > Billing > Cancel plan, which keeps the plan active until the period ends on 3 December. Meera explained VAT only appears on invoices issued after it is added; he will email about the October invoice.",
+    "action_items": [
+      "Daniel: Add the VAT number in Settings > Billing > Company details",
+      "Daniel: Email help@larkline.example for Tara about the October invoice",
+      "Tara: Review whether the October invoice can be reissued"
+    ]
+  }
+}

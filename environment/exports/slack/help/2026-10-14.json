@@ -1,0 +1,182 @@
+[
+    {
+        "client_msg_id": "d398c45ae7363cdb714b808c1f87348b",
+        "type": "message",
+        "text": "credits look wrong, can you check",
+        "user": "U0CF55F91A",
+        "ts": "1791969922.613444",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "7b50832ef4fd",
+            "image_72": "https://avatars.larkline.example/U0CF55F91A_72.png",
+            "first_name": "Dana",
+            "real_name": "Dana Whitlock",
+            "display_name": "dana",
+            "team": "T0LARK001",
+            "name": "ops",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1791969922.613444",
+        "reply_count": 5,
+        "reply_users_count": 3,
+        "latest_reply": "1792277272.266643",
+        "reply_users": [
+            "U072C6BBE6",
+            "U0CF55F91A",
+            "U0ED8C00C7"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1791978354.471698"
+            },
+            {
+                "user": "U0CF55F91A",
+                "ts": "1791980186.592889"
+            },
+            {
+                "user": "U072C6BBE6",
+                "ts": "1791983211.151680"
+            },
+            {
+                "user": "U0ED8C00C7",
+                "ts": "1792109221.453457"
+            },
+            {
+                "user": "U0CF55F91A",
+                "ts": "1792277272.266643"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "7c32a80bff5e5027a87017e65c2f1bc4",
+        "type": "message",
+        "text": "hi dana. your email is in 4 workspaces (Northwind US, EMEA, APAC and Labs). which one are you looking at?",
+        "user": "U072C6BBE6",
+        "ts": "1791978354.471698",
+        "team": "T0LARK001",
+        "thread_ts": "1791969922.613444",
+        "parent_user_id": "U0CF55F91A",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "c611f81adebe90667b6567423c67544f",
+        "type": "message",
+        "text": "EMEA obviously. it says 212 and we had like 3000 on monday",
+        "user": "U0CF55F91A",
+        "ts": "1791980186.592889",
+        "team": "T0LARK001",
+        "thread_ts": "1791969922.613444",
+        "parent_user_id": "U0CF55F91A",
+        "user_profile": {
+            "avatar_hash": "7b50832ef4fd",
+            "image_72": "https://avatars.larkline.example/U0CF55F91A_72.png",
+            "first_name": "Dana",
+            "real_name": "Dana Whitlock",
+            "display_name": "dana",
+            "team": "T0LARK001",
+            "name": "ops",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "f8599111b144315eefe3dc6820203875",
+        "type": "message",
+        "text": "ok, thanks. credits are per workspace and don't roll over, the balance resets to the plan amount at renewal. <@U0ED8C00C7> can you look at the EMEA ledger?",
+        "user": "U072C6BBE6",
+        "ts": "1791983211.151680",
+        "team": "T0LARK001",
+        "thread_ts": "1791969922.613444",
+        "parent_user_id": "U0CF55F91A",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "b0f57cc2a209911801183647767d8bdf",
+        "type": "message",
+        "text": "sender-worker: mailbox elena.demir@lumenpartners.example status disconnected, oauth invalid_grant since the password change. campaign-worker skipping 'no available sender'. same for priya.okoro. reconnect both in Senders",
+        "user": "U0ED8C00C7",
+        "ts": "1791990729.294890",
+        "team": "T0LARK001",
+        "thread_ts": "1791881448.385527",
+        "parent_user_id": "U00C6D97C7",
+        "user_profile": {
+            "avatar_hash": "44c123a289d0",
+            "image_72": "https://avatars.larkline.example/U0ED8C00C7_72.png",
+            "first_name": "Rohan",
+            "real_name": "Rohan Das",
+            "display_name": "Rohan",
+            "team": "T0LARK001",
+            "name": "rohan",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "bb31c7cf1808af5bd6f6025514609e1c",
+        "type": "message",
+        "text": "ok reconnected both. is it normal that it doesnt tell us anything",
+        "user": "U00C6D97C7",
+        "ts": "1792005751.028978",
+        "team": "T0LARK001",
+        "thread_ts": "1791881448.385527",
+        "parent_user_id": "U00C6D97C7",
+        "user_profile": {
+            "avatar_hash": "d1037bad42d5",
+            "image_72": "https://avatars.larkline.example/U00C6D97C7_72.png",
+            "first_name": "Elena",
+            "real_name": "Elena Demir",
+            "display_name": "elena",
+            "team": "T0LARK001",
+            "name": "elenademir",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "8b225ef3b1912ef71cdb8269efba4216",
+        "type": "message",
+        "text": "fair point, the campaign shows running but there's no banner for it yet. i'll pass it on as feedback. after reconnect sends should pick back up at the next working-hours window",
+        "user": "U072C6BBE6",
+        "ts": "1792010607.213764",
+        "team": "T0LARK001",
+        "thread_ts": "1791881448.385527",
+        "parent_user_id": "U00C6D97C7",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

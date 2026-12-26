@@ -1,0 +1,69 @@
+[
+    {
+        "client_msg_id": "fee09abac0adf02cb232efeb16e7090e",
+        "type": "message",
+        "text": "theres a typo in step 2 of a live campaign ('Hi {first_name}' says 'Hi {frist_name}'). do i have to pause everything? and also how do i see which leads already got step 2",
+        "user": "U00EC0A80C",
+        "ts": "1787043012.480428",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "89cc26f97270",
+            "image_72": "https://avatars.larkline.example/U00EC0A80C_72.png",
+            "first_name": "Pablo",
+            "real_name": "Pablo Brennan",
+            "display_name": "pablo",
+            "team": "T0LARK001",
+            "name": "pablo",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1787043012.480428",
+        "reply_count": 3,
+        "reply_users_count": 3,
+        "latest_reply": "1787165801.902667",
+        "reply_users": [
+            "U072C6BBE6",
+            "U03D9BD474",
+            "U00EC0A80C"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1787051735.153342"
+            },
+            {
+                "user": "U03D9BD474",
+                "ts": "1787153774.927048"
+            },
+            {
+                "user": "U00EC0A80C",
+                "ts": "1787165801.902667"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "a55a90df095d59cc0a81055881536137",
+        "type": "message",
+        "text": "hmm let me double check with kabir so i dont tell you wrong",
+        "user": "U072C6BBE6",
+        "ts": "1787051735.153342",
+        "team": "T0LARK001",
+        "thread_ts": "1787043012.480428",
+        "parent_user_id": "U00EC0A80C",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

@@ -1,0 +1,85 @@
+[
+    {
+        "client_msg_id": "79cdd00079ae8d25a90f380e3cc2231a",
+        "type": "message",
+        "text": "Hi, quick question. If a lead reply to my first email, he still get second email? i dont want annoy them",
+        "user": "U0911B7A0A",
+        "ts": "1787662827.272023",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "4e3d721852a4",
+            "image_72": "https://avatars.larkline.example/U0911B7A0A_72.png",
+            "first_name": "Anton",
+            "real_name": "Anton Sato",
+            "display_name": "anton",
+            "team": "T0LARK001",
+            "name": "anton",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1787662827.272023",
+        "reply_count": 2,
+        "reply_users_count": 2,
+        "latest_reply": "1787672156.661209",
+        "reply_users": [
+            "U072C6BBE6",
+            "U0911B7A0A"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1787670048.623655"
+            },
+            {
+                "user": "U0911B7A0A",
+                "ts": "1787672156.661209"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "875d16b2f42ca50427704efc594da2b0",
+        "type": "message",
+        "text": "hi anton, no. when a lead replies by email or LinkedIn he leaves the sequence, no more steps. replies sync every 5 min so if someone replies right before a send theres a tiny chance it goes anyway, very rare",
+        "user": "U072C6BBE6",
+        "ts": "1787670048.623655",
+        "team": "T0LARK001",
+        "thread_ts": "1787662827.272023",
+        "parent_user_id": "U0911B7A0A",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "8e7f220315b13986c3518e450a5c9587",
+        "type": "message",
+        "text": "great thanks",
+        "user": "U0911B7A0A",
+        "ts": "1787672156.661209",
+        "team": "T0LARK001",
+        "thread_ts": "1787662827.272023",
+        "parent_user_id": "U0911B7A0A",
+        "user_profile": {
+            "avatar_hash": "4e3d721852a4",
+            "image_72": "https://avatars.larkline.example/U0911B7A0A_72.png",
+            "first_name": "Anton",
+            "real_name": "Anton Sato",
+            "display_name": "anton",
+            "team": "T0LARK001",
+            "name": "anton",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

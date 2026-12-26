@@ -1,0 +1,23 @@
+[
+    {
+        "client_msg_id": "78267a5550b6ac4b67522b4891fa8878",
+        "type": "message",
+        "text": "ok found Add variant. 12 steps is still low but fine",
+        "user": "U049EC83AE",
+        "ts": "1791024140.568260",
+        "team": "T0LARK001",
+        "thread_ts": "1790764807.287915",
+        "parent_user_id": "U049EC83AE",
+        "user_profile": {
+            "avatar_hash": "c14069af463e",
+            "image_72": "https://avatars.larkline.example/U049EC83AE_72.png",
+            "first_name": "Wanjiru",
+            "real_name": "Wanjiru Kaur",
+            "display_name": "wanjiru",
+            "team": "T0LARK001",
+            "name": "wanjiru",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

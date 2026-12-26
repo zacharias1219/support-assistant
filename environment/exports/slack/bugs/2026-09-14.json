@@ -1,0 +1,119 @@
+[
+    {
+        "client_msg_id": "7b61aeda8905733dd2da9f0474bb5447",
+        "type": "message",
+        "text": "a lead said the unsubscribe link in our email goes to a 404 page. its not working??",
+        "user": "U054753B43",
+        "ts": "1789377030.676446",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "d7720750364e",
+            "image_72": "https://avatars.larkline.example/U054753B43_72.png",
+            "first_name": "Clara",
+            "real_name": "Clara Obi",
+            "display_name": "clara",
+            "team": "T0LARK001",
+            "name": "clara",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1789377030.676446",
+        "reply_count": 5,
+        "reply_users_count": 3,
+        "latest_reply": "1789597648.547184",
+        "reply_users": [
+            "U072C6BBE6",
+            "U054753B43",
+            "U0ED8C00C7"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1789387851.423463"
+            },
+            {
+                "user": "U054753B43",
+                "ts": "1789389693.523773"
+            },
+            {
+                "user": "U072C6BBE6",
+                "ts": "1789393612.144544"
+            },
+            {
+                "user": "U0ED8C00C7",
+                "ts": "1789483620.222938"
+            },
+            {
+                "user": "U054753B43",
+                "ts": "1789597648.547184"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "cd57c27a6c11698871946aad92e98b9f",
+        "type": "message",
+        "text": "hi clara. do you use a custom tracking domain by any chance? trying to reproduce",
+        "user": "U072C6BBE6",
+        "ts": "1789387851.423463",
+        "team": "T0LARK001",
+        "thread_ts": "1789377030.676446",
+        "parent_user_id": "U054753B43",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "7d060872c45251ede20b7c933f71a667",
+        "type": "message",
+        "text": "yes track.tidehq.example",
+        "user": "U054753B43",
+        "ts": "1789389693.523773",
+        "team": "T0LARK001",
+        "thread_ts": "1789377030.676446",
+        "parent_user_id": "U054753B43",
+        "user_profile": {
+            "avatar_hash": "d7720750364e",
+            "image_72": "https://avatars.larkline.example/U054753B43_72.png",
+            "first_name": "Clara",
+            "real_name": "Clara Obi",
+            "display_name": "clara",
+            "team": "T0LARK001",
+            "name": "clara",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "3a3e747e7e109368c823640b7b970652",
+        "type": "message",
+        "text": "yep reproduced, the unsubscribe link on that domain 404s. <@U0ED8C00C7>",
+        "user": "U072C6BBE6",
+        "ts": "1789393612.144544",
+        "team": "T0LARK001",
+        "thread_ts": "1789377030.676446",
+        "parent_user_id": "U054753B43",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

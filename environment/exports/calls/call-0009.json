@@ -1,0 +1,121 @@
+{
+  "id": "call-0009",
+  "title": "Larkline <> Tide Advisory: duplicate replies",
+  "date": "2026-07-08T10:00:54Z",
+  "duration_min": 12,
+  "participants": [
+    {
+      "name": "Meera Joshi",
+      "email": "meera@larkline.example"
+    },
+    {
+      "name": "Zoe Rossi",
+      "email": "zoe@tideadvisory.example"
+    },
+    {
+      "name": "Rohan Das",
+      "email": "rohan@larkline.example"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Meera Joshi",
+      "text": "Hi Zoe, hello, can you hear me?"
+    },
+    {
+      "speaker": "Zoe Rossi",
+      "text": "Hello Meera. Yes I hear you good. Thank you for time"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "so you wrote \"its not working??\" in the ticket. Can you show me what, maybe?"
+    },
+    {
+      "speaker": "Zoe Rossi",
+      "text": "Yes I share screen. You see? This is Inbox. Every reply is two times. Same name, same text, same time"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "yeah I see it. Two of the same from Tamsin Holt, identical. When did this start?"
+    },
+    {
+      "speaker": "Zoe Rossi",
+      "text": "Monday. Before that is fine. Monday I disconnect my Gmail and connect again, because it asked to log in again. After this, everything double"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "okay, that's a really good detail. So the reconnect is the trigger. Is it only new replies or the old ones too?"
+    },
+    {
+      "speaker": "Zoe Rossi",
+      "text": "Old ones also. All the replies from the last week."
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "hm. Let me see if I can make it happen in my test workspace. I'll connect a mailbox, then disconnect and reconnect... okay, give it a few mins for sync, it syncs every 5 minutes."
+    },
+    {
+      "speaker": "Zoe Rossi",
+      "text": "yes sure. I wait"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "... okay. There. Yeah. Duplicates in my test inbox too. Right. That's a bug, not you. I'll bring in Rohan."
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "hi. caught up on the ticket. yeah, this is the inbox dedupe bug after a mailbox reconnect. on reconnect the sync re-imported thread ids with a new key so dedupe didn't match."
+    },
+    {
+      "speaker": "Zoe Rossi",
+      "text": "sorry, I don't understand all. is bad?"
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "not bad for your data, nothing lost, they're just shown twice. fix went out in yesterday's release. the dedupe now handles reconnects and cleans existing duplicates on the next sync."
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "so Zoe, can you refresh Inbox? give it a minute, the sync runs every 5."
+    },
+    {
+      "speaker": "Zoe Rossi",
+      "text": "ok I refresh. ... I wait... still double"
+    },
+    {
+      "speaker": "Rohan Das",
+      "text": "next sync should clear it. give it 5 min."
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "let's chat meanwhile. what's the email of your colleague who also uses the inbox? I'll check his view too."
+    },
+    {
+      "speaker": "Zoe Rossi",
+      "text": "Omar. omar.pillai@tideadvisory.example. He also see double"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "okay, he'll get the same fix, it's per workspace."
+    },
+    {
+      "speaker": "Zoe Rossi",
+      "text": "Wait. Now I refresh. Oh! One only! The duplicates are gone"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "nice. confirming on my side too, the test inbox cleaned itself. So that's fixed, the known dedupe bug after reconnect, and Rohan's release took care of it. shout if they come back after another reconnect."
+    },
+    {
+      "speaker": "Zoe Rossi",
+      "text": "Thank you both. Very happy"
+    }
+  ],
+  "summary": {
+    "overview": "After Zoe reconnected her Gmail, every reply showed twice in Inbox. Meera reproduced it; Rohan identified an inbox dedupe bug after mailbox reconnect, already fixed in a release. After the next sync the duplicates disappeared and Meera confirmed the fix.",
+    "action_items": [
+      "Zoe: Tell support if duplicates return after a future reconnect",
+      "Meera: Confirm Omar's view is clean (same workspace)"
+    ]
+  }
+}

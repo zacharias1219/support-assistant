@@ -1,0 +1,152 @@
+[
+    {
+        "client_msg_id": "7cf2f0170b8863e6e1a9c1c02ea0e8c6",
+        "type": "message",
+        "text": "hi im posting for my colleague sam who runs our outbound, hes on holiday. our emails keep going to spam and open rate low like 15%?? 3 mailboxes all new, he set them at 80 per day. what shuold i change",
+        "user": "U03A9B38DB",
+        "ts": "1782462321.006839",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "d4f096e3efdc",
+            "image_72": "https://avatars.larkline.example/U03A9B38DB_72.png",
+            "first_name": "Luca",
+            "real_name": "Luca Engel",
+            "display_name": "luca",
+            "team": "T0LARK001",
+            "name": "lucaeng85",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1782462321.006839",
+        "reply_count": 3,
+        "reply_users_count": 2,
+        "latest_reply": "1782485787.054309",
+        "reply_users": [
+            "U072C6BBE6",
+            "U03A9B38DB"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1782480942.485556"
+            },
+            {
+                "user": "U03A9B38DB",
+                "ts": "1782484272.029486"
+            },
+            {
+                "user": "U072C6BBE6",
+                "ts": "1782485787.054309"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "cddf4719b89745f985690270950e9c31",
+        "type": "message",
+        "text": "hi nadia. was Karim the Owner? normally only the Owner can transfer ownership, but when the Owner is gone I do it from our side. i need to verify first: tell me from your company address who should be the new Owner, and Karim's email",
+        "user": "U010FE57FF",
+        "ts": "1782468935.694229",
+        "team": "T0LARK001",
+        "thread_ts": "1782378911.922941",
+        "parent_user_id": "U0CD2D1D57",
+        "user_profile": {
+            "avatar_hash": "304795ab3d46",
+            "image_72": "https://avatars.larkline.example/U010FE57FF_72.png",
+            "first_name": "Tara",
+            "real_name": "Tara Lindqvist",
+            "display_name": "Tara",
+            "team": "T0LARK001",
+            "name": "tara",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "7822d504bd252214e4bcf023d3cd4bca",
+        "type": "message",
+        "text": "yes he was owner. karim.ostrowski@larchtalent.example. i want to be the owner. my mail is nadia@larchtalent.example",
+        "user": "U0CD2D1D57",
+        "ts": "1782480374.763375",
+        "team": "T0LARK001",
+        "thread_ts": "1782378911.922941",
+        "parent_user_id": "U0CD2D1D57",
+        "user_profile": {
+            "avatar_hash": "d509cc220252",
+            "image_72": "https://avatars.larkline.example/U0CD2D1D57_72.png",
+            "first_name": "Nadia",
+            "real_name": "Nadia Banerjee",
+            "display_name": "nadia",
+            "team": "T0LARK001",
+            "name": "nadia",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "bf3661fc81dcda8933ec10f642950900",
+        "type": "message",
+        "text": "hi luca. new mailboxes should stay around 30 a day for the first 2 weeks, 80 is too fast and thats probably the biggest thing. also turn off open tracking for the first cold emails (default is on). and check SPF, DKIM, DMARC are set for the sending domain. a custom tracking domain via CNAME to track.larkline.example helps too if you keep tracking on",
+        "user": "U072C6BBE6",
+        "ts": "1782480942.485556",
+        "team": "T0LARK001",
+        "thread_ts": "1782462321.006839",
+        "parent_user_id": "U03A9B38DB",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "a6612158ae60c31be5ebb500981a8ca1",
+        "type": "message",
+        "text": "ok thanks will edit the daily limit now. where is it again",
+        "user": "U03A9B38DB",
+        "ts": "1782484272.029486",
+        "team": "T0LARK001",
+        "thread_ts": "1782462321.006839",
+        "parent_user_id": "U03A9B38DB",
+        "user_profile": {
+            "avatar_hash": "d4f096e3efdc",
+            "image_72": "https://avatars.larkline.example/U03A9B38DB_72.png",
+            "first_name": "Luca",
+            "real_name": "Luca Engel",
+            "display_name": "luca",
+            "team": "T0LARK001",
+            "name": "lucaeng85",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "7f6a2027240acd4969586632d1166445",
+        "type": "message",
+        "text": "Campaign > Settings > daily limit. it's per sender per day, so each mailbox gets its own 30",
+        "user": "U072C6BBE6",
+        "ts": "1782485787.054309",
+        "team": "T0LARK001",
+        "thread_ts": "1782462321.006839",
+        "parent_user_id": "U03A9B38DB",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

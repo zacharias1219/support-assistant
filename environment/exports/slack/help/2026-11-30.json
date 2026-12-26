@@ -1,0 +1,85 @@
+[
+    {
+        "client_msg_id": "a0cf8b98e65d4b69e88d855121b05d6d",
+        "type": "message",
+        "text": "Hi, my manager Ewan wants a CSV of all the leads we contacted this quarter and the replies. where do i export? asking on his behalf",
+        "user": "U05CE0FC76",
+        "ts": "1796027431.642046",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "c66b1c921dea",
+            "image_72": "https://avatars.larkline.example/U05CE0FC76_72.png",
+            "first_name": "Clara",
+            "real_name": "Clara Rossi",
+            "display_name": "clara",
+            "team": "T0LARK001",
+            "name": "clararossi",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1796027431.642046",
+        "reply_count": 2,
+        "reply_users_count": 2,
+        "latest_reply": "1796072400.977926",
+        "reply_users": [
+            "U05CE0FC76",
+            "U072C6BBE6"
+        ],
+        "replies": [
+            {
+                "user": "U05CE0FC76",
+                "ts": "1796068007.881081"
+            },
+            {
+                "user": "U072C6BBE6",
+                "ts": "1796072400.977926"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "fbd04150fc1acc5c3c046e4fc1d4ac70",
+        "type": "message",
+        "text": "hello? any update on the export question?",
+        "user": "U05CE0FC76",
+        "ts": "1796068007.881081",
+        "team": "T0LARK001",
+        "thread_ts": "1796027431.642046",
+        "parent_user_id": "U05CE0FC76",
+        "user_profile": {
+            "avatar_hash": "c66b1c921dea",
+            "image_72": "https://avatars.larkline.example/U05CE0FC76_72.png",
+            "first_name": "Clara",
+            "real_name": "Clara Rossi",
+            "display_name": "clara",
+            "team": "T0LARK001",
+            "name": "clararossi",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "8b83a7cd93376ffcce9c068a82f46bc6",
+        "type": "message",
+        "text": "hi Clara, sorry for the silence. two places, on every plan:\n- Leads > Export CSV for the leads\n- Campaign > Activity > Export for sends and replies, per campaign\nso for the quarter do the activity export on each campaign.",
+        "user": "U072C6BBE6",
+        "ts": "1796072400.977926",
+        "team": "T0LARK001",
+        "thread_ts": "1796027431.642046",
+        "parent_user_id": "U05CE0FC76",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

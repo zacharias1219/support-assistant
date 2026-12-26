@@ -1,0 +1,344 @@
+[
+    {
+        "client_msg_id": "62c7e1bef9771d86f68e891352cada3d",
+        "type": "message",
+        "text": "Hi, our campaigns all paused this morning and a red banner at the top of the app says: `Payment failed: your card ending 4821 was declined. Update your payment method.` I did update the card in Billing 20 min ago but its still showing paused. Also can someone send me last months invoice, finance is asking",
+        "user": "U073EF5D84",
+        "ts": "1785400527.440426",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "ba57ccc7b0b9",
+            "image_72": "https://avatars.larkline.example/U073EF5D84_72.png",
+            "first_name": "Zainab",
+            "real_name": "Zainab Holm",
+            "display_name": "zainab",
+            "team": "T0LARK001",
+            "name": "zainab",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1785400527.440426",
+        "reply_count": 3,
+        "reply_users_count": 3,
+        "latest_reply": "1785413768.622898",
+        "reply_users": [
+            "U072C6BBE6",
+            "U010FE57FF",
+            "U073EF5D84"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1785405627.218953"
+            },
+            {
+                "user": "U010FE57FF",
+                "ts": "1785412241.401556"
+            },
+            {
+                "user": "U073EF5D84",
+                "ts": "1785413768.622898"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "abdcabbb347fed823aacd538de618c11",
+        "type": "message",
+        "text": "Hi, our campaigns are all paused and the Resume button is grey. There's a red bar at the top saying \"Subscription inactive\" and under Billing the plan status says expired. We didn't cancel anything! Need this running asap.",
+        "user": "U036B36C42",
+        "ts": "1785401429.972914",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "cf3849c5da6c",
+            "image_72": "https://avatars.larkline.example/U036B36C42_72.png",
+            "first_name": "Omar",
+            "real_name": "Omar Romero",
+            "display_name": "omar",
+            "team": "T0LARK001",
+            "name": "omar",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1785401429.972914",
+        "reply_count": 3,
+        "reply_users_count": 2,
+        "latest_reply": "1785495734.250129",
+        "reply_users": [
+            "U072C6BBE6",
+            "U0ED8C00C7"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1785405070.712191"
+            },
+            {
+                "user": "U0ED8C00C7",
+                "ts": "1785493895.572031"
+            },
+            {
+                "user": "U072C6BBE6",
+                "ts": "1785495734.250129"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "7c9127f3b2e3eddf515e5541c1c39aa1",
+        "type": "message",
+        "text": "hi Omar, looking. i'm asking <@U0ED8C00C7> to check the logs on your workspace",
+        "user": "U072C6BBE6",
+        "ts": "1785405070.712191",
+        "team": "T0LARK001",
+        "thread_ts": "1785401429.972914",
+        "parent_user_id": "U036B36C42",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "349bba835f5301a9a8f82b671a91f4f0",
+        "type": "message",
+        "text": "hi zainab. when a charge fails there's a 3 day grace and then campaigns pause (reason subscription_inactive), which is what you're seeing. let me get <@U010FE57FF> to re-run the charge on the new card",
+        "user": "U072C6BBE6",
+        "ts": "1785405627.218953",
+        "team": "T0LARK001",
+        "thread_ts": "1785400527.440426",
+        "parent_user_id": "U073EF5D84",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "6a660be44f7100248b5e5f994efb1010",
+        "type": "message",
+        "text": "hi zainab, re-ran the charge on the new card, it went through and the subscription is active again. press Resume on each paused campaign, they don't restart on their own. last month's invoice is in Settings > Billing > Invoices, pdf download",
+        "user": "U010FE57FF",
+        "ts": "1785412241.401556",
+        "team": "T0LARK001",
+        "thread_ts": "1785400527.440426",
+        "parent_user_id": "U073EF5D84",
+        "user_profile": {
+            "avatar_hash": "304795ab3d46",
+            "image_72": "https://avatars.larkline.example/U010FE57FF_72.png",
+            "first_name": "Tara",
+            "real_name": "Tara Lindqvist",
+            "display_name": "Tara",
+            "team": "T0LARK001",
+            "name": "tara",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "57f8bdbe863fd271ec53c75bc83a431a",
+        "type": "message",
+        "text": "resumed all 3, sending now. got the invoice. thanks!!",
+        "user": "U073EF5D84",
+        "ts": "1785413768.622898",
+        "team": "T0LARK001",
+        "thread_ts": "1785400527.440426",
+        "parent_user_id": "U073EF5D84",
+        "user_profile": {
+            "avatar_hash": "ba57ccc7b0b9",
+            "image_72": "https://avatars.larkline.example/U073EF5D84_72.png",
+            "first_name": "Zainab",
+            "real_name": "Zainab Holm",
+            "display_name": "zainab",
+            "team": "T0LARK001",
+            "name": "zainab",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "ce38da6fba836d2bdde41b35f826ed3c",
+        "type": "message",
+        "text": "hi niko. yes, Growth includes 5 seats and you've filled them. extra seats are $25 per extra seat per month, so 3 more is $75 a month on top of your plan. an Owner or Admin can add them in Settings > Billing, or just say 'go' here and i'll add the 3 for you. (Starter can't add seats, but you're on Growth so fine.)",
+        "user": "U010FE57FF",
+        "ts": "1785423112.421802",
+        "team": "T0LARK001",
+        "thread_ts": "1785322843.901518",
+        "parent_user_id": "U01E769054",
+        "user_profile": {
+            "avatar_hash": "304795ab3d46",
+            "image_72": "https://avatars.larkline.example/U010FE57FF_72.png",
+            "first_name": "Tara",
+            "real_name": "Tara Lindqvist",
+            "display_name": "Tara",
+            "team": "T0LARK001",
+            "name": "tara",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "5af692efe3d4e2717107a599aac118e5",
+        "type": "message",
+        "text": "ok where is the hubspot thing?? docs say theres a HubSpot sync and i cant find it anywhere in Settings > Integrations. i only see Webhook and Zapier on the page. so annoying",
+        "user": "U03A281BE2",
+        "ts": "1785423651.594459",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "08030cd5361f",
+            "image_72": "https://avatars.larkline.example/U03A281BE2_72.png",
+            "first_name": "Laura",
+            "real_name": "Laura Holm",
+            "display_name": "laura",
+            "team": "T0LARK001",
+            "name": "lauraholm",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1785423651.594459",
+        "reply_count": 2,
+        "reply_users_count": 2,
+        "latest_reply": "1785431553.686115",
+        "reply_users": [
+            "U072C6BBE6",
+            "U03A281BE2"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1785426997.724590"
+            },
+            {
+                "user": "U03A281BE2",
+                "ts": "1785431553.686115"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "3e503456f6497cbc059117f977fe1c42",
+        "type": "message",
+        "text": "hi laura, which plan are you on? the native HubSpot sync is only on Growth and Agency, so on Starter you wont see it. on Starter use Zapier (works on all plans) to push leads and replies into HubSpot. or upgrade to Growth, $99/month at the moment",
+        "user": "U072C6BBE6",
+        "ts": "1785426997.724590",
+        "team": "T0LARK001",
+        "thread_ts": "1785423651.594459",
+        "parent_user_id": "U03A281BE2",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "f77761c714cdd08f20c962c4d59bfe74",
+        "type": "message",
+        "text": "ok go please add 3",
+        "user": "U01E769054",
+        "ts": "1785428533.779571",
+        "team": "T0LARK001",
+        "thread_ts": "1785322843.901518",
+        "parent_user_id": "U01E769054",
+        "user_profile": {
+            "avatar_hash": "d83fadd0351a",
+            "image_72": "https://avatars.larkline.example/U01E769054_72.png",
+            "first_name": "Niko",
+            "real_name": "Niko Marchetti",
+            "display_name": "niko",
+            "team": "T0LARK001",
+            "name": "niko",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "301bb398c0fbad0b2bf20792b537eaff",
+        "type": "message",
+        "text": "Starter yeah. ok zapier then",
+        "user": "U03A281BE2",
+        "ts": "1785431553.686115",
+        "team": "T0LARK001",
+        "thread_ts": "1785423651.594459",
+        "parent_user_id": "U03A281BE2",
+        "user_profile": {
+            "avatar_hash": "08030cd5361f",
+            "image_72": "https://avatars.larkline.example/U03A281BE2_72.png",
+            "first_name": "Laura",
+            "real_name": "Laura Holm",
+            "display_name": "laura",
+            "team": "T0LARK001",
+            "name": "lauraholm",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "05786846936393f333d2f2d081fc4165",
+        "type": "message",
+        "text": "done, 3 extra seats added. invites should work now, try again and tell me if it still errors",
+        "user": "U010FE57FF",
+        "ts": "1785442972.825230",
+        "team": "T0LARK001",
+        "thread_ts": "1785322843.901518",
+        "parent_user_id": "U01E769054",
+        "user_profile": {
+            "avatar_hash": "304795ab3d46",
+            "image_72": "https://avatars.larkline.example/U010FE57FF_72.png",
+            "first_name": "Tara",
+            "real_name": "Tara Lindqvist",
+            "display_name": "Tara",
+            "team": "T0LARK001",
+            "name": "tara",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "b4c680a36550cd9af98d18e5a7de3805",
+        "type": "message",
+        "text": "works, thx",
+        "user": "U01E769054",
+        "ts": "1785444826.176887",
+        "team": "T0LARK001",
+        "thread_ts": "1785322843.901518",
+        "parent_user_id": "U01E769054",
+        "user_profile": {
+            "avatar_hash": "d83fadd0351a",
+            "image_72": "https://avatars.larkline.example/U01E769054_72.png",
+            "first_name": "Niko",
+            "real_name": "Niko Marchetti",
+            "display_name": "niko",
+            "team": "T0LARK001",
+            "name": "niko",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

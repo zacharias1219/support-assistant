@@ -1,0 +1,80 @@
+[
+    {
+        "client_msg_id": "cacb1bb52c53ca17cfdfc80a997a27cc",
+        "type": "message",
+        "text": "set the daily limit to 100 on the Copper Studio outbound campaign, i have 2 senders, and it sent 200 yesterday. thats double what i wanted??",
+        "user": "U063C85A9C",
+        "ts": "1784201152.209383",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "f06de7556bf3",
+            "image_72": "https://avatars.larkline.example/U063C85A9C_72.png",
+            "first_name": "Zainab",
+            "real_name": "Zainab Hartmann",
+            "display_name": "zainab",
+            "team": "T0LARK001",
+            "name": "zainab",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1784201152.209383",
+        "reply_count": 1,
+        "reply_users_count": 1,
+        "latest_reply": "1784210198.101893",
+        "reply_users": [
+            "U072C6BBE6"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1784210198.101893"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "e3ae1fd8f556d5323f3366c46b88934f",
+        "type": "message",
+        "text": "hi zainab, the daily limit is per sender per day, not for the whole campaign. so 100 x 2 senders = 200. for 100 total set it to 50 per sender. fyi new campaigns start at 50 per sender, and a mailbox cant go over 200 a day anyway",
+        "user": "U072C6BBE6",
+        "ts": "1784210198.101893",
+        "team": "T0LARK001",
+        "thread_ts": "1784201152.209383",
+        "parent_user_id": "U063C85A9C",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "5e941af8dd92df2bf6feb4b34a6cd3ab",
+        "type": "message",
+        "text": "owen, for Google Workspace and Microsoft 365 don't use SMTP at all, use the OAuth button ('Connect with Google') in Senders > Add. no password needed. if dara does need SMTP for some reason and has 2-step verification on, the normal password will always fail with 'authentication failed', she needs an app password from Google. also IMAP must be enabled on the mailbox or replies won't sync into Inbox.",
+        "user": "U03D9BD474",
+        "ts": "1784236931.957801",
+        "team": "T0LARK001",
+        "thread_ts": "1783938016.109784",
+        "parent_user_id": "U09BC84084",
+        "user_profile": {
+            "avatar_hash": "39a3ad9f376b",
+            "image_72": "https://avatars.larkline.example/U03D9BD474_72.png",
+            "first_name": "Kabir",
+            "real_name": "Kabir Sethi",
+            "display_name": "Kabir",
+            "team": "T0LARK001",
+            "name": "kabir",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

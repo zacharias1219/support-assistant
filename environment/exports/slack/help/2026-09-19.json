@@ -1,0 +1,23 @@
+[
+    {
+        "client_msg_id": "1f57b0a55941ddda10a48f8cef1fb722",
+        "type": "message",
+        "text": "mikkel: roles are Owner, Admin and Member. only Owner and Admin can see billing, so your teammate (a Member) gets that 403. make him Admin in Settings > Team and he'll see it. ownership: only the current Owner can transfer it, also in Settings > Team. so you need to do that yourself before you leave, i'd do it this week.",
+        "user": "U03D9BD474",
+        "ts": "1789855907.641524",
+        "team": "T0LARK001",
+        "thread_ts": "1789732828.280386",
+        "parent_user_id": "U070B4E704",
+        "user_profile": {
+            "avatar_hash": "39a3ad9f376b",
+            "image_72": "https://avatars.larkline.example/U03D9BD474_72.png",
+            "first_name": "Kabir",
+            "real_name": "Kabir Sethi",
+            "display_name": "Kabir",
+            "team": "T0LARK001",
+            "name": "kabir",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

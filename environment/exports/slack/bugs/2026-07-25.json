@@ -1,0 +1,44 @@
+[
+    {
+        "client_msg_id": "48a47cf18e3e9a8b2cabedf31c23209c",
+        "type": "message",
+        "text": "Hello again. It is now Monday and I paused another campaign this morning to change copy and 4 emails still went out after pausing. So I assume the fix was not released on Friday? Please advise.",
+        "user": "U04F8D1D11",
+        "ts": "1784961676.517168",
+        "team": "T0LARK001",
+        "thread_ts": "1784457606.417414",
+        "parent_user_id": "U04F8D1D11",
+        "user_profile": {
+            "avatar_hash": "e951dc9de79d",
+            "image_72": "https://avatars.larkline.example/U04F8D1D11_72.png",
+            "first_name": "Mei",
+            "real_name": "Mei Ncube",
+            "display_name": "mei",
+            "team": "T0LARK001",
+            "name": "meincube",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "2dfc2ba7d91b8ba30873b405e02041fb",
+        "type": "message",
+        "text": "hi camille, i'll credit back the double charges. can take a day to show up in the balance",
+        "user": "U010FE57FF",
+        "ts": "1785015694.172756",
+        "team": "T0LARK001",
+        "thread_ts": "1784802005.000108",
+        "parent_user_id": "U030E42839",
+        "user_profile": {
+            "avatar_hash": "304795ab3d46",
+            "image_72": "https://avatars.larkline.example/U010FE57FF_72.png",
+            "first_name": "Tara",
+            "real_name": "Tara Lindqvist",
+            "display_name": "Tara",
+            "team": "T0LARK001",
+            "name": "tara",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

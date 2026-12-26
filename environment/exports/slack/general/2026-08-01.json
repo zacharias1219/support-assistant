@@ -1,0 +1,20 @@
+[
+    {
+        "type": "message",
+        "text": "Heads up: from today new free trials are 7 days (was 14). Existing trials are not affected.",
+        "user": "U072C6BBE6",
+        "ts": "1785576720.975845",
+        "team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

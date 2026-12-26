@@ -1,0 +1,65 @@
+[
+    {
+        "client_msg_id": "6f9cc43b67577af3c7848418b0a9b8d7",
+        "type": "message",
+        "text": "Checked sender-worker. Mailbox is disconnected, OAuth invalid_grant after the password change. campaign-worker skips with 'no available sender', so sent count is frozen though status is running. Reconnect the mailbox in Senders.",
+        "user": "U0ED8C00C7",
+        "ts": "1793259674.864965",
+        "team": "T0LARK001",
+        "thread_ts": "1793002853.488849",
+        "parent_user_id": "U0B96762D5",
+        "user_profile": {
+            "avatar_hash": "44c123a289d0",
+            "image_72": "https://avatars.larkline.example/U0ED8C00C7_72.png",
+            "first_name": "Rohan",
+            "real_name": "Rohan Das",
+            "display_name": "Rohan",
+            "team": "T0LARK001",
+            "name": "rohan",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "5e7c575e8ddffbe4c14f0e47542b0051",
+        "type": "message",
+        "text": "so Julien, Senders > the disconnected mailbox > Reconnect, sign in to Google with the new password and it picks up again.",
+        "user": "U072C6BBE6",
+        "ts": "1793261213.460307",
+        "team": "T0LARK001",
+        "thread_ts": "1793002853.488849",
+        "parent_user_id": "U0B96762D5",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "d733b085c076db970f9d7cbfaeb3cd4b",
+        "type": "message",
+        "text": "reconnected, sending again. thanks both",
+        "user": "U0B96762D5",
+        "ts": "1793273255.536219",
+        "team": "T0LARK001",
+        "thread_ts": "1793002853.488849",
+        "parent_user_id": "U0B96762D5",
+        "user_profile": {
+            "avatar_hash": "79fe6e0d7e93",
+            "image_72": "https://avatars.larkline.example/U0B96762D5_72.png",
+            "first_name": "Julien",
+            "real_name": "Julien Lindqvist",
+            "display_name": "julien",
+            "team": "T0LARK001",
+            "name": "julien",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

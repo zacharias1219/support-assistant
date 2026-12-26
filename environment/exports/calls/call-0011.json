@@ -1,0 +1,113 @@
+{
+  "id": "call-0011",
+  "title": "Larkline <> Cobaltbridge: renewal charge",
+  "date": "2026-07-15T15:10:34Z",
+  "duration_min": 9,
+  "participants": [
+    {
+      "name": "Meera Joshi",
+      "email": "meera@larkline.example"
+    },
+    {
+      "name": "Tara Lindqvist",
+      "email": "tara@larkline.example"
+    },
+    {
+      "name": "Aisha Ortiz",
+      "email": "aisha@cobaltbridge.example"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Meera Joshi",
+      "text": "Hi Aisha, thanks for joining. I've got Tara here with me as well, since it's about billing."
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "Hi Aisha. Tara, I'm in ops."
+    },
+    {
+      "speaker": "Aisha Ortiz",
+      "text": "hello hello. thank you both. my english is not so good, I try"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "That's fine, go ahead and tell me the situation."
+    },
+    {
+      "speaker": "Aisha Ortiz",
+      "text": "yes. so we use Larkline in April, May. Then we stop campaigns because the client finish. I forget to cancel. Now two days ago, I get this email from the card. I paste: \"Payment received: $99.00 USD, Larkline Growth, monthly renewal\". I did not use anything in June"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "so she was charged on the 13th, I'm looking at it, and yeah the workspace shows zero activity since mid June."
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "Okay. Thanks for that. Aisha, I'll be honest about the rule first. The first monthly charge can be refunded within 7 days if under 100 credits were used. This is not your first charge, it's a renewal. And later monthly charges aren't refunded by policy."
+    },
+    {
+      "speaker": "Aisha Ortiz",
+      "text": "oh. so no"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "The policy is no. But I decide those cases one at a time, and a few things count here: you wrote to us two days after the charge, and I can see zero credits used this period, and there are no sends. So I'm looking at it as a genuine miss, not someone using the product for a month."
+    },
+    {
+      "speaker": "Aisha Ortiz",
+      "text": "yes exactly, I just forget!"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "I get it, it happens a lot. Give me one second... okay. I'll approve this one. I'll file the refund for the $99 as a one-off. It'll go back to the same card, and it takes 5 to 10 business days to show up after I approve. So don't panic if you don't see it tomorrow."
+    },
+    {
+      "speaker": "Aisha Ortiz",
+      "text": "really? oh thank you, thank you. ok 5 to 10. and I need cancel so it does not happen in July?"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "Yes, important. Settings, Billing, Cancel plan. The plan stays active until the period ends, so do it now so it doesn't renew again."
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "do it while we're on the call, Aisha, I'll tell you where to click. Settings, then Billing."
+    },
+    {
+      "speaker": "Aisha Ortiz",
+      "text": "ok I am in. I see Cancel plan at the bottom, grey"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "yep, that one. confirm."
+    },
+    {
+      "speaker": "Aisha Ortiz",
+      "text": "done. it says ends 13 August"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "Good. I'll see it on my side too. Anything you want to export first? Leads and activity export as CSV on every plan."
+    },
+    {
+      "speaker": "Aisha Ortiz",
+      "text": "yes I export the leads, thanks. Also my phone if you need, +1-555-0187"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "email is fine for the refund confirmation. I'll write you today."
+    },
+    {
+      "speaker": "Aisha Ortiz",
+      "text": "thank you very much"
+    }
+  ],
+  "summary": {
+    "overview": "Aisha was charged $99 for a renewal after pausing her campaigns in June. A renewal charge is outside the refund policy, but Tara reviewed it case by case, saw zero credit use and quick reporting, and approved a one-off refund. Aisha cancelled the plan during the call.",
+    "action_items": [
+      "Tara: Process the one-off refund and email Aisha confirmation (5-10 business days to appear)",
+      "Aisha: Export leads and activity CSV before the plan ends"
+    ]
+  }
+}

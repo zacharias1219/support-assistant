@@ -1,0 +1,85 @@
+[
+    {
+        "client_msg_id": "31dec2a478adfcf06e0ec769058b6238",
+        "type": "message",
+        "text": "Hi, writing for my boss Ines who is on a flight. our card got declined and the account shows past due, campaigns not sending. she says the new card is added already. can you fix? we have a launch tomorrow",
+        "user": "U05F7734A9",
+        "ts": "1788428131.507165",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "f60a6eb32e87",
+            "image_72": "https://avatars.larkline.example/U05F7734A9_72.png",
+            "first_name": "Maya",
+            "real_name": "Maya Haddad",
+            "display_name": "maya",
+            "team": "T0LARK001",
+            "name": "mayahaddad",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1788428131.507165",
+        "reply_count": 2,
+        "reply_users_count": 2,
+        "latest_reply": "1788443245.344345",
+        "reply_users": [
+            "U010FE57FF",
+            "U05F7734A9"
+        ],
+        "replies": [
+            {
+                "user": "U010FE57FF",
+                "ts": "1788440788.849134"
+            },
+            {
+                "user": "U05F7734A9",
+                "ts": "1788443245.344345"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "751f92d91c24327ece63391ed4e1a384",
+        "type": "message",
+        "text": "hi maya. i can see the failed charge and the new card on file. re-ran the charge, it went through and the account is active again. the campaigns that paused for subscription_inactive don't restart on their own, someone needs to press Resume on each one",
+        "user": "U010FE57FF",
+        "ts": "1788440788.849134",
+        "team": "T0LARK001",
+        "thread_ts": "1788428131.507165",
+        "parent_user_id": "U05F7734A9",
+        "user_profile": {
+            "avatar_hash": "304795ab3d46",
+            "image_72": "https://avatars.larkline.example/U010FE57FF_72.png",
+            "first_name": "Tara",
+            "real_name": "Tara Lindqvist",
+            "display_name": "Tara",
+            "team": "T0LARK001",
+            "name": "tara",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "e4d0249f2b0642ef5e771c8454a28937",
+        "type": "message",
+        "text": "resumed, they're sending. thank you!",
+        "user": "U05F7734A9",
+        "ts": "1788443245.344345",
+        "team": "T0LARK001",
+        "thread_ts": "1788428131.507165",
+        "parent_user_id": "U05F7734A9",
+        "user_profile": {
+            "avatar_hash": "f60a6eb32e87",
+            "image_72": "https://avatars.larkline.example/U05F7734A9_72.png",
+            "first_name": "Maya",
+            "real_name": "Maya Haddad",
+            "display_name": "maya",
+            "team": "T0LARK001",
+            "name": "mayahaddad",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

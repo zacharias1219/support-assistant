@@ -1,0 +1,23 @@
+[
+    {
+        "client_msg_id": "12f428b996cfc72e58513f2c854fa325",
+        "type": "message",
+        "text": "Hi Priya, yes the DPA is available on request. I'll email it to you today.",
+        "user": "U010FE57FF",
+        "ts": "1783774929.051228",
+        "team": "T0LARK001",
+        "thread_ts": "1783504857.495128",
+        "parent_user_id": "U07CDFE42A",
+        "user_profile": {
+            "avatar_hash": "304795ab3d46",
+            "image_72": "https://avatars.larkline.example/U010FE57FF_72.png",
+            "first_name": "Tara",
+            "real_name": "Tara Lindqvist",
+            "display_name": "Tara",
+            "team": "T0LARK001",
+            "name": "tara",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

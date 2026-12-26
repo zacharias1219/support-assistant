@@ -1,0 +1,8 @@
+.env
+tmp/
+__pycache__/
+.venv/
+node_modules/
+environment/answers/
+.genesis/local/
+.genesis/index/

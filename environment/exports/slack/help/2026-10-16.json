@@ -1,0 +1,323 @@
+[
+    {
+        "client_msg_id": "a3615dbd6eca2bfdb36903db14ef4f53",
+        "type": "message",
+        "text": "northwind emea ledger since mon: 1,790 emails sent, 2 linkedin invites batches (~600 credits), enrichment on 2 lists ~400. adds up to the drop, nothing double charged that i can see",
+        "user": "U0ED8C00C7",
+        "ts": "1792109221.453457",
+        "team": "T0LARK001",
+        "thread_ts": "1791969922.613444",
+        "parent_user_id": "U0CF55F91A",
+        "user_profile": {
+            "avatar_hash": "44c123a289d0",
+            "image_72": "https://avatars.larkline.example/U0ED8C00C7_72.png",
+            "first_name": "Rohan",
+            "real_name": "Rohan Das",
+            "display_name": "Rohan",
+            "team": "T0LARK001",
+            "name": "rohan",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "bc6e0ad2f85c673fc0f79572a262a24e",
+        "type": "message",
+        "text": "Hi, launched \"Webinar follow-up\" on Monday 12 Oct. Step 1 email went out fine. Step 2 is a follow-up email that I set to go 2 days later and nothing has gone out, it's Friday now. In the campaign page, step 2 shows `Scheduled` and the counter says `0 sent` (the grey pill next to the step). I think the sequence is broken?",
+        "user": "U000681481",
+        "ts": "1792140300.703093",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "349f132faff6",
+            "image_72": "https://avatars.larkline.example/U000681481_72.png",
+            "first_name": "Sofia",
+            "real_name": "Sofia Brandt",
+            "display_name": "sofia",
+            "team": "T0LARK001",
+            "name": "sofia",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1792140300.703093",
+        "reply_count": 6,
+        "reply_users_count": 3,
+        "latest_reply": "1792265219.803905",
+        "reply_users": [
+            "U072C6BBE6",
+            "U000681481",
+            "U0ED8C00C7"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1792152336.070763"
+            },
+            {
+                "user": "U000681481",
+                "ts": "1792157767.221664"
+            },
+            {
+                "user": "U072C6BBE6",
+                "ts": "1792161368.182354"
+            },
+            {
+                "user": "U0ED8C00C7",
+                "ts": "1792251375.293250"
+            },
+            {
+                "user": "U072C6BBE6",
+                "ts": "1792254396.522556"
+            },
+            {
+                "user": "U000681481",
+                "ts": "1792265219.803905"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "4e8d75eba5fdb277414270425843ccff",
+        "type": "message",
+        "text": "Hi everyone,\n\nI hope this finds you well. One of our campaigns ('Hiring Managers Berlin') has stopped sending since earlier this week, and the status shows paused. What puzzles me is that when I open the Senders page, our LinkedIn profile is listed as Connected with a green tag, so I assumed it was fine. We changed nothing on our side. I would be grateful if someone could take a look when possible. Thank you so much in advance.",
+        "user": "U03B81F7CA",
+        "ts": "1792144852.581066",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "1f8be40ad40a",
+            "image_72": "https://avatars.larkline.example/U03B81F7CA_72.png",
+            "first_name": "Ingrid",
+            "real_name": "Ingrid Ortiz",
+            "display_name": "ingrid",
+            "team": "T0LARK001",
+            "name": "ingridortiz",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1792144852.581066",
+        "reply_count": 4,
+        "reply_users_count": 3,
+        "latest_reply": "1792285979.776456",
+        "reply_users": [
+            "U072C6BBE6",
+            "U03B81F7CA",
+            "U0ED8C00C7"
+        ],
+        "replies": [
+            {
+                "user": "U072C6BBE6",
+                "ts": "1792156877.728725"
+            },
+            {
+                "user": "U03B81F7CA",
+                "ts": "1792162318.973150"
+            },
+            {
+                "user": "U0ED8C00C7",
+                "ts": "1792270360.803385"
+            },
+            {
+                "user": "U03B81F7CA",
+                "ts": "1792285979.776456"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "5c9f1b2c40fb70b319fc0c6c0ae63596",
+        "type": "message",
+        "text": "two things. my renewal is in 4 days and i still have about 2k credits left on Growth, do they carry over? also if i upgrade to Agency mid month do i pay the full price again",
+        "user": "U01739586D",
+        "ts": "1792146342.587850",
+        "team": "T0LARK001",
+        "user_team": "T0LARK001",
+        "source_team": "T0LARK001",
+        "user_profile": {
+            "avatar_hash": "f323caa4c2df",
+            "image_72": "https://avatars.larkline.example/U01739586D_72.png",
+            "first_name": "Emeka",
+            "real_name": "Emeka Lindgren",
+            "display_name": "emeka",
+            "team": "T0LARK001",
+            "name": "emeka",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        },
+        "thread_ts": "1792146342.587850",
+        "reply_count": 3,
+        "reply_users_count": 2,
+        "latest_reply": "1792303608.890428",
+        "reply_users": [
+            "U01739586D",
+            "U072C6BBE6"
+        ],
+        "replies": [
+            {
+                "user": "U01739586D",
+                "ts": "1792278346.226015"
+            },
+            {
+                "user": "U072C6BBE6",
+                "ts": "1792299386.450724"
+            },
+            {
+                "user": "U01739586D",
+                "ts": "1792303608.890428"
+            }
+        ],
+        "is_locked": false,
+        "subscribed": false
+    },
+    {
+        "client_msg_id": "98861c97520b25750134486194976ecf",
+        "type": "message",
+        "text": "Checked sender-worker. LinkedIn sender hit LinkedIn's weekly invite cap (about 100 per week) and is rate_limited. The orange label is that status. It resumes by itself when the week resets, no action needed. Per-day cap on our side is 25 invites per sender.",
+        "user": "U0ED8C00C7",
+        "ts": "1792150266.140140",
+        "team": "T0LARK001",
+        "thread_ts": "1792054238.462681",
+        "parent_user_id": "U05EB37464",
+        "user_profile": {
+            "avatar_hash": "44c123a289d0",
+            "image_72": "https://avatars.larkline.example/U0ED8C00C7_72.png",
+            "first_name": "Rohan",
+            "real_name": "Rohan Das",
+            "display_name": "Rohan",
+            "team": "T0LARK001",
+            "name": "rohan",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "449879a88925362698e777907e08ea81",
+        "type": "message",
+        "text": "hi Sofia, don't think it's broken, but can you open step 2 and tell me what number is in the delay field? just want to see what you see",
+        "user": "U072C6BBE6",
+        "ts": "1792152336.070763",
+        "team": "T0LARK001",
+        "thread_ts": "1792140300.703093",
+        "parent_user_id": "U000681481",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "2749820dbb744cd69c355f955373aca1",
+        "type": "message",
+        "text": "so Yara: nothing is broken, the sender is just resting until LinkedIn's week resets, then invites continue by themselves. emails are not affected.",
+        "user": "U072C6BBE6",
+        "ts": "1792152713.799543",
+        "team": "T0LARK001",
+        "thread_ts": "1792054238.462681",
+        "parent_user_id": "U05EB37464",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "a324e956a66e31f40f6545d13570cf99",
+        "type": "message",
+        "text": "hi ingrid. thanks. just so we look at the right thing, is the pause reason on the campaign page 'sender_unavailable'? and is it only a LinkedIn sender in that campaign or also a mailbox?",
+        "user": "U072C6BBE6",
+        "ts": "1792156877.728725",
+        "team": "T0LARK001",
+        "thread_ts": "1792144852.581066",
+        "parent_user_id": "U03B81F7CA",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "0083ce7ae43e4964680421f237acd4a9",
+        "type": "message",
+        "text": "it says delay: 5 days. i was sure i put 2",
+        "user": "U000681481",
+        "ts": "1792157767.221664",
+        "team": "T0LARK001",
+        "thread_ts": "1792140300.703093",
+        "parent_user_id": "U000681481",
+        "user_profile": {
+            "avatar_hash": "349f132faff6",
+            "image_72": "https://avatars.larkline.example/U000681481_72.png",
+            "first_name": "Sofia",
+            "real_name": "Sofia Brandt",
+            "display_name": "sofia",
+            "team": "T0LARK001",
+            "name": "sofia",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "7aec933a54d2778036dc9aa962f4535d",
+        "type": "message",
+        "text": "ok. <@U0ED8C00C7> can you confirm what the worker has for this campaign?",
+        "user": "U072C6BBE6",
+        "ts": "1792161368.182354",
+        "team": "T0LARK001",
+        "thread_ts": "1792140300.703093",
+        "parent_user_id": "U000681481",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "724de21d269cd00b64942efae993e83a",
+        "type": "message",
+        "text": "Yes it says sender_unavailable. Only the LinkedIn sender, no mailbox.",
+        "user": "U03B81F7CA",
+        "ts": "1792162318.973150",
+        "team": "T0LARK001",
+        "thread_ts": "1792144852.581066",
+        "parent_user_id": "U03B81F7CA",
+        "user_profile": {
+            "avatar_hash": "1f8be40ad40a",
+            "image_72": "https://avatars.larkline.example/U03B81F7CA_72.png",
+            "first_name": "Ingrid",
+            "real_name": "Ingrid Ortiz",
+            "display_name": "ingrid",
+            "team": "T0LARK001",
+            "name": "ingridortiz",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

@@ -1,0 +1,107 @@
+[
+    {
+        "client_msg_id": "2f589d0bc4d4eefd37c918e55aa0d90e",
+        "type": "message",
+        "text": "any update?",
+        "user": "U03ADFCCE9",
+        "ts": "1786183325.481802",
+        "team": "T0LARK001",
+        "thread_ts": "1786021255.726753",
+        "parent_user_id": "U03ADFCCE9",
+        "user_profile": {
+            "avatar_hash": "cba813aa5a6a",
+            "image_72": "https://avatars.larkline.example/U03ADFCCE9_72.png",
+            "first_name": "Kofi",
+            "real_name": "Kofi Romero",
+            "display_name": "kofi",
+            "team": "T0LARK001",
+            "name": "kofi",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "c3cfbc2d81d2137c27614048b00fcfae",
+        "type": "message",
+        "text": "Starter includes 2 seats and can't buy extra ones. Growth includes 5 seats, and you can add more for $25 per seat per month. so to add a third person you'd upgrade; upgrades apply immediately and you pay the prorated difference.",
+        "user": "U03D9BD474",
+        "ts": "1786207342.974917",
+        "team": "T0LARK001",
+        "thread_ts": "1786021255.726753",
+        "parent_user_id": "U03ADFCCE9",
+        "user_profile": {
+            "avatar_hash": "39a3ad9f376b",
+            "image_72": "https://avatars.larkline.example/U03D9BD474_72.png",
+            "first_name": "Kabir",
+            "real_name": "Kabir Sethi",
+            "display_name": "Kabir",
+            "team": "T0LARK001",
+            "name": "kabir",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "79835a87c6ad842820fb5ed530043cf2",
+        "type": "message",
+        "text": "Growth is $99 right? we're 3 people total, thats too much for us right now. thanks anyway",
+        "user": "U03ADFCCE9",
+        "ts": "1786226597.827064",
+        "team": "T0LARK001",
+        "thread_ts": "1786021255.726753",
+        "parent_user_id": "U03ADFCCE9",
+        "user_profile": {
+            "avatar_hash": "cba813aa5a6a",
+            "image_72": "https://avatars.larkline.example/U03ADFCCE9_72.png",
+            "first_name": "Kofi",
+            "real_name": "Kofi Romero",
+            "display_name": "kofi",
+            "team": "T0LARK001",
+            "name": "kofi",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "a58eca6e8499a685ef7ea4009fd69ca4",
+        "type": "message",
+        "text": "yes $99/month for Growth at the moment. ok, shout if that changes",
+        "user": "U072C6BBE6",
+        "ts": "1786232049.546708",
+        "team": "T0LARK001",
+        "thread_ts": "1786021255.726753",
+        "parent_user_id": "U03ADFCCE9",
+        "user_profile": {
+            "avatar_hash": "acd0f5d2b6fc",
+            "image_72": "https://avatars.larkline.example/U072C6BBE6_72.png",
+            "first_name": "Meera",
+            "real_name": "Meera Joshi",
+            "display_name": "Meera",
+            "team": "T0LARK001",
+            "name": "meera",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    },
+    {
+        "client_msg_id": "b0dafdbdd350b29693171ac56d456a82",
+        "type": "message",
+        "text": "did that, still blocked, same 2/2 message. and company name edited ok but old invoices still old name",
+        "user": "U08EF35F89",
+        "ts": "1786232558.845329",
+        "team": "T0LARK001",
+        "thread_ts": "1786092053.702853",
+        "parent_user_id": "U08EF35F89",
+        "user_profile": {
+            "avatar_hash": "077acc07ff2f",
+            "image_72": "https://avatars.larkline.example/U08EF35F89_72.png",
+            "first_name": "Isak",
+            "real_name": "Isak Chukwu",
+            "display_name": "isak",
+            "team": "T0LARK001",
+            "name": "isak",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

@@ -1,0 +1,23 @@
+[
+    {
+        "client_msg_id": "da96ac87793e18fbf8b37c32c7692d0d",
+        "type": "message",
+        "text": "That is clear, thank you. We will connect the other two profiles from the team.",
+        "user": "U0C058D3E6",
+        "ts": "1792895478.829250",
+        "team": "T0LARK001",
+        "thread_ts": "1792657803.271580",
+        "parent_user_id": "U0C058D3E6",
+        "user_profile": {
+            "avatar_hash": "01e2fb41c3be",
+            "image_72": "https://avatars.larkline.example/U0C058D3E6_72.png",
+            "first_name": "Ravi",
+            "real_name": "Ravi Diallo",
+            "display_name": "ravi",
+            "team": "T0LARK001",
+            "name": "ravi",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]

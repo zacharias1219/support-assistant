@@ -1,0 +1,109 @@
+{
+  "id": "call-0019",
+  "title": "Larkline <> Copperfold: trial question",
+  "date": "2026-09-05T08:20:57Z",
+  "duration_min": 12,
+  "participants": [
+    {
+      "name": "Meera Joshi",
+      "email": "meera@larkline.example"
+    },
+    {
+      "name": "Bruno Castillo",
+      "email": "bruno.castillo@copperfold.example"
+    },
+    {
+      "name": "Tara Lindqvist",
+      "email": "tara@larkline.example"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Meera Joshi",
+      "text": "Hi Bruno! Can you hear me alright?"
+    },
+    {
+      "speaker": "Bruno Castillo",
+      "text": "Hello, yes, hello Meera, I can hear you very clearly, thank you so much for making the time for me today, I really do appreciate it, I know you must be very busy"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "ha, no problem at all. So you wrote in that it's \"not working??\", and I wasn't sure what you meant. what's going on?"
+    },
+    {
+      "speaker": "Bruno Castillo",
+      "text": "Yes, I'm sorry about that message, it was very vague of me. What I meant is that my trial is about to finish and I have not been able to get anything working in the way that I wanted, so it feels like it is not working. I connected my mailbox on the first day, and then I got pulled into a customer project for most of the week, and now I see in the corner that there are only a couple of days left, and I would be very grateful if there was any possibility of some more time to try it properly"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "okay, that's a clear ask, thanks. So you want more trial time. I'm not the one who can do that, it's Tara in ops. Let me bring her in. Tara?"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "hi, I'm here. hello Bruno. looking at Copperfold. trial started on the 30th, so it ends on the 6th, tomorrow, and you've used around 15 credits."
+    },
+    {
+      "speaker": "Bruno Castillo",
+      "text": "Yes that sounds right. Really not much"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "That's fine. We extend a trial once by 7 days if you ask. You haven't had one before, so I can do it right now."
+    },
+    {
+      "speaker": "Bruno Castillo",
+      "text": "Oh that is wonderful, thank you so much, that is very kind of you"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "okay it's applied. refresh your billing page when you can and you should see the end date has moved by a week."
+    },
+    {
+      "speaker": "Bruno Castillo",
+      "text": "Let me do that now. Yes! I see it, it says a new date, the 13th. Thank you"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "right. just so you know it's one extension, so after the 13th you'd need to pick a plan to keep going."
+    },
+    {
+      "speaker": "Bruno Castillo",
+      "text": "Understood, completely. May I ask, as a different thing, do I need a credit card for the trial to continue?"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "no card needed to start or continue, you only add it when you pick a plan."
+    },
+    {
+      "speaker": "Bruno Castillo",
+      "text": "Oh good. And I think the trial has some credits for me, how many were there?"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "200 credits for the trial. so you've got the rest of those."
+    },
+    {
+      "speaker": "Bruno Castillo",
+      "text": "Perfect. Then I will try to send a first small campaign tomorrow morning, to some friendly contacts of mine, to see how things work"
+    },
+    {
+      "speaker": "Meera Joshi",
+      "text": "good plan, start small. and if anything's weird, send us a note."
+    },
+    {
+      "speaker": "Bruno Castillo",
+      "text": "I will, absolutely. Thank you both again, truly, you have been so helpful"
+    },
+    {
+      "speaker": "Tara Lindqvist",
+      "text": "no problem. bye Bruno."
+    }
+  ],
+  "summary": {
+    "overview": "Bruno's 7-day trial was about to end after he barely used it. Tara extended the trial once by 7 days during the call, confirmed this is a one-time extension, and Meera confirmed no card is needed and the remaining trial credits stay.",
+    "action_items": [
+      "Bruno: Send a small first campaign tomorrow",
+      "Bruno: Pick a plan before the new trial end date on the 13th"
+    ]
+  }
+}

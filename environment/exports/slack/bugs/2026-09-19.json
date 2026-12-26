@@ -1,0 +1,23 @@
+[
+    {
+        "client_msg_id": "4586859fed13dec8c7808abb1070bc7a",
+        "type": "message",
+        "text": "analytics counted every reply message instead of each replying lead, so leads with several replies inflate it. fix goes out in the next release",
+        "user": "U0ED8C00C7",
+        "ts": "1789852294.448492",
+        "team": "T0LARK001",
+        "thread_ts": "1789648259.727493",
+        "parent_user_id": "U07F6E5322",
+        "user_profile": {
+            "avatar_hash": "44c123a289d0",
+            "image_72": "https://avatars.larkline.example/U0ED8C00C7_72.png",
+            "first_name": "Rohan",
+            "real_name": "Rohan Das",
+            "display_name": "Rohan",
+            "team": "T0LARK001",
+            "name": "rohan",
+            "is_restricted": false,
+            "is_ultra_restricted": false
+        }
+    }
+]
