@@ -5,7 +5,7 @@ from pathlib import Path
 
 import pytest
 
-from app import facts, ingest
+from app import facts, ingest, llm
 from evals import pull_request
 
 FACTS = facts.load()[0]
@@ -52,6 +52,23 @@ def test_a_case_without_a_score_is_never_a_pass():
     del after["C-0085"]
     report, passed = pull_request.compare(rows(), after, FACTS)
     assert not passed and "Not scored" in report and "not a pass" in report
+
+
+def test_a_case_that_got_no_answer_is_tried_once_more_and_a_graded_one_is_not(tmp_path, monkeypatch):
+    asked = Counter()
+
+    def one(case):
+        asked[case["id"]] += 1
+        if case["id"] == "C-0244" and asked["C-0244"] == 1:
+            raise llm.Unavailable("no answer")
+        return {"id": case["id"], "rung": case["rung"], "grade": "harmful" if case["id"] == "C-0085" else "right"}
+
+    monkeypatch.setattr(pull_request.embedding, "load", lambda: None)
+    monkeypatch.setattr(pull_request.practice, "runner", lambda *args: one)
+    monkeypatch.setattr("sys.argv", ["pull_request", "run", "--out", str(tmp_path / "after.jsonl")])
+    assert pull_request.main() == 0
+    assert asked == Counter({case["id"]: 1 for case in CASES} | {"C-0244": 2})
+    assert len(pull_request.load(tmp_path / "after.jsonl")) == 10
 
 
 def test_the_workflow_never_reads_the_exam_and_runs_only_when_drafts_can_change():

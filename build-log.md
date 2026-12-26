@@ -513,3 +513,8 @@ Checked by:    tests/test_readme.py. It fails when a link is broken or a score d
 Merged by:     Richard (pull requests 6 and 7). They are joined with the live branch, and all 449 tests, the web build and each task's own checks pass there.
 Genesis:       D-T5 is done. D-T6 passes its check but stays open: the tool counts the web files of D-T5, which came in while D-T6 was
                waiting, as changes outside its scope. The state file was not edited.
+
+## 2026-12-26 · the second automatic score on pull request 2, with the promise fix
+Result:        nothing harmful: 3 right, 1 partly, 5 not sure. It is still red, because C-0244 got no answer from the model that checks each
+               sentence. In both runs that check failed once on C-0244, once before and once after the change, so it is not this change.
+Fix:           the score tries a case without a grade once more at the end. A case that has a grade, a bad one too, is never tried again.
