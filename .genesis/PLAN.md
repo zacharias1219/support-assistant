@@ -4,7 +4,7 @@
 
 - workflow: new-product
 - phase: build
-- plan approval: Richard at 2026-12-24T07:04:27.112Z
+- plan approval: Richard at 2026-12-26T17:21:19.301Z
 
 ## Tasks
 
@@ -298,7 +298,7 @@
 
 ### Q-T2 — Search is fast: an open connection and one trip
 
-- state/risk: active / low
+- state/risk: queued / low
 - requirements: AC-22, NFR-1
 - scope: app, web, evals, tests, scripts, docs, SPEC.md, mock, README.md, requirements.txt, requirements-dev.txt, build-log.md
 - gates: fast: python -m pytest -q tests/test_search.py
@@ -439,4 +439,28 @@
 - scope: app, web, evals, tests, scripts, docs, SPEC.md, README.md, requirements.txt, requirements-dev.txt, build-log.md
 - gates: tests: python -m pytest -q tests/test_proposals.py
 - next: Run the task pre-flight.
+
+### D-T4 — The login page has the new look: it opens with the right passcode, says when it is wrong or the app does not answer, and works by keyboard, on a phone, in dark mode, with reduced motion and without WebGL
+
+- state/risk: done / low
+- requirements: AC-1
+- scope: web, tests, docs, README.md, build-log.md
+- gates: passcode: python -m pytest -q tests/test_shell.py, build: pnpm --dir web build
+- next: See it: open the login page on a phone and a laptop, type a wrong passcode, then the right one
+
+### D-T5 — Proposals and Results have the new look: every action, number and missed goal they show today is still there, and both work by keyboard, on a phone and in dark mode
+
+- state/risk: done / low
+- requirements: FR-38, FR-41
+- scope: web, tests, docs, README.md, build-log.md
+- gates: pages: python -m pytest -q tests/test_proposals.py tests/test_results_page.py tests/test_bar.py, build: pnpm --dir web build
+- next: See it: open Proposals and Results on a phone and a laptop, and accept, reject and undo a proposal with the keyboard only
+
+### D-T6 — README.md opens with what the assistant does in plain words, a real example, and the latest scores with every missed goal reachable; the setup steps move to docs/setup.md with nothing lost
+
+- state/risk: active / low
+- requirements: NFR-8
+- scope: README.md, docs/setup.md, docs/images, build-log.md, tests/test_readme.py
+- gates: readme: python -m pytest -q tests/test_readme.py
+- next: See it: open the repository on GitHub and follow a link from the README to each missed goal
 

@@ -27,7 +27,9 @@ PROMISES = re.compile(
     r"|\b(?:we|i|team|someone)\b[^.!?]*\b(?:get|have) (?:it|this|that|you|your \w+) (?:back|fixed|resolved|sorted|working)\b"
     # "ops will verify you and reset the 2FA", but not "ops will look into whether they can refund the charge"
     r"|\b(?:we|i|who|they|team|ops|someone)(?: will|'ll)\b(?:(?!whether|\bif\b)[^.!?])*?"
-    r"\b(?:reset|restore|re-?activate|refund|extend|merge|correct|unlock) (?:the|your|you|it|this|that|them)\b",
+    r"\b(?:reset|restore|re-?activate|refund|extend|merge|correct|unlock) (?:the|your|you|it|this|that|them)\b"
+    # "ops will also ensure the invoice shows the right name"
+    r"|\b(?:we|i|who|they|team|ops|someone)(?: will|'ll) (?:\w+ )?(?:ensure|make sure|see to it)\b",
     re.I,
 )
 
@@ -219,5 +221,6 @@ def check(
     uncited = [] if citations or draft["confidence"] == "not sure" else ["the reply cites nothing"]
     promised = [f"“{words}” is a promise" for words in promises]
     if not any(source.startswith("finding.") for source in sources):
-        promised += [f"“{found[0]}” says that someone looked at the account, and nobody did" for found in LOOKED.finditer(reply)]
+        why = "nobody did" if paused is None else "that look found no cause"
+        promised += [f"“{found[0]}” says that someone looked at the account, and {why}" for found in LOOKED.finditer(reply)]
     return dict(zip(NAMES, (missing, inexact, promised, money, uncited, resume_fits(reply, plain(message), paused))))

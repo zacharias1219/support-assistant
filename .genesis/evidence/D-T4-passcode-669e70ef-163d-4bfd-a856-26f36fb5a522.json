@@ -1,0 +1,32 @@
+{
+  "task": "D-T4",
+  "gate": "passcode",
+  "kind": "command",
+  "attempt": "669e70ef-163d-4bfd-a856-26f36fb5a522",
+  "command": "python -m pytest -q tests/test_shell.py",
+  "started_at": "2026-12-26T17:25:02.781Z",
+  "observed_at": "2026-12-26T17:25:08.418Z",
+  "exit_code": 0,
+  "signal": null,
+  "stdout": "..........                                                               [100%]\n10 passed in 0.12s\n",
+  "stderr": "",
+  "failure": null,
+  "receipt": null,
+  "revision": {
+    "commit": "bd782c84e53a48993fc08d0513a12ae34ae43e7b4a2b001e85f3419512a75227",
+    "dirty": true
+  },
+  "source_hash": "3aca796c4f8f24e4a5b17c6fab4ff252ff3210d6d261cba3aefdf6c949be2bf2",
+  "before_hash": "3aca796c4f8f24e4a5b17c6fab4ff252ff3210d6d261cba3aefdf6c949be2bf2",
+  "config_hash": "7c98cd28153c1209091925852b06a334c29052728eb6fadea0ce4022545f6cf8",
+  "environment": {
+    "node": "v22.24.0",
+    "platform": "linux",
+    "arch": "x64",
+    "verifier": "1adde5ccac938552d9c999ec62ea00f0277b3842bc4a48f005fb9424b6e6a40e",
+    "variables": {
+      "DATABASE_URL": "38b803e96f3b75e41b2c24c1eeb0ec14124707d6444698d4f891e25bf2e81dd3"
+    }
+  },
+  "hash": "dc4c91359ff96088aa337408e26faa65854123711abf9c2668705ede474aede2"
+}

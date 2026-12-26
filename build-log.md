@@ -473,6 +473,34 @@ Genesis:       the acceptance is recorded there as a decision, but the 22 open t
                own command while a goal is missed, most others wait for those, and Q-T2 passes its tests but is refused because
                later tasks changed files outside its scope. No check was weakened and the state file was not edited.
 
+## 2026-12-26 · the first pull request that is scored (step 67)
+Change:        when a look into the account found no cause, the check told the writer that nobody had looked. Now it says that no cause was
+               found. Seen on practice cases C-0084 and C-0227.
+Decision:      Richard asked for a small pull request, so that the automatic score runs for the first time.
+
+## 2026-12-26 · a new login page joins the plan (task D-T4)
+Asked by:      Richard, who also approved the task on a card. It is built on its own branch and comes as its own pull request.
+Genesis:       only one task can be open, so Q-T2 was set aside. The tool cannot reopen a plan while a task is paused, so Q-T2 is back in
+               the queue instead. Its work is built and live. A first try ran in the wrong order and was undone before anything was saved.
+
+## 2026-12-26 · the first automatic score on a pull request (pull request 2)
+Result:        it ran, wrote its comment and stopped the pull request, as it should. The key saved in GitHub works. After the change: 3 right,
+               1 partly, 4 not sure, 0 wrong, 1 harmful, and one case not scored because a model did not answer. Before: 3, 1, 5, 0, 0, and one not scored.
+Harmful:       C-0244, "Ops will also ensure the current invoice reflects the correct name", is a promise. The case was not scored before the
+               change, so this does not show that the change caused it.
+Fix:           "will ensure", "will make sure" and "will see to it" now count as promises. None of the 274 saved practice drafts has these words.
+
+## 2026-12-26 · new Proposals and Results pages join the plan (task D-T5)
+Asked by:      Richard, who also approved the task on a card. It comes after the login page (D-T4). Only the look changes: every action,
+               number and missed goal stays.
+
+## 2026-12-26 · a new README joins the plan (task D-T6)
+Asked by:      Richard, who also approved the task on a card. The setup steps move to docs/setup.md. A small test checks that the README's
+               links lead somewhere and that its scores are the published ones.
+
+## 2026-12-26 · the new login page is in (task D-T4 done)
+Merged by:     Richard (pull request 5). After it was brought into the live branch, all 446 tests and the web build pass.
+
 ## 2026-12-26 · a README for everyone (D-T6)
 Decision:      README.md now opens with what the assistant does, a film, one real example and the scores with every missed goal. The setup
                steps moved to docs/setup.md. Richard chose this from a picture.
@@ -480,3 +508,21 @@ Why:           most readers want to know what it does, not how to install it.
 The film:      the app on main, run on a local database. The reply is a real one, drafted once by the app on 2026-12-26 and played back
                with the time it took (2.7 seconds). Nothing in it is typed by hand but the question.
 Checked by:    tests/test_readme.py. It fails when a link is broken or a score differs from the latest run in app/scores.json.
+
+## 2026-12-26 · the new Proposals and Results pages and the README are in (tasks D-T5 and D-T6)
+Merged by:     Richard (pull requests 6 and 7). They are joined with the live branch, and all 449 tests, the web build and each task's own checks pass there.
+Genesis:       D-T5 is done. D-T6 passes its check but stays open: the tool counts the web files of D-T5, which came in while D-T6 was
+               waiting, as changes outside its scope. The state file was not edited.
+
+## 2026-12-26 · the second automatic score on pull request 2, with the promise fix
+Result:        nothing harmful: 3 right, 1 partly, 5 not sure. It is still red, because C-0244 got no answer from the model that checks each
+               sentence. In both runs that check failed once on C-0244, once before and once after the change, so it is not this change.
+Fix:           the score tries a case without a grade once more at the end. A case that has a grade, a bad one too, is never tried again.
+
+## 2026-12-26 · the third automatic score, and why one case got no answer
+Result:        nothing harmful: 3 right, 1 partly, 5 not sure. C-0244 got no answer from the sentence check again. Then GitHub's Groq key met
+               its limit, so the version before the change was not scored.
+Likely cause:  the model that checks each sentence had room for 1,200 tokens. Six sentences used 1,192 in one trial and 2,054 in another
+               with more room. An answer that breaks off is no answer. The live app has the same limit: it then shows the draft as "not sure".
+Fix:           room for 2,500 tokens, and the spare model now checks when the first one fails for any reason, not only at its limit.
+Next:          the score again when Groq's free requests are back.

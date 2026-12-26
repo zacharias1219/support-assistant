@@ -260,6 +260,8 @@ def test_an_amount_from_one_fact_gets_its_source():
         ("Our operations team will verify your identity and reset the 2FA for you.", True),
         ("I've told ops, who will refund the charge.", True),
         ("We'll extend your trial.", True),
+        ("Ops will also ensure the current invoice shows the right name.", True),
+        ("Ops will check that the invoice shows the right name.", False),
         ("Ops will look into whether they can refund the charge.", False),
         ("Our team will review your refund request.", False),
         ("Our team will look at the reset link. You can restore the lead yourself.", False),
@@ -300,3 +302,9 @@ def test_resume_is_only_for_a_paused_campaign(message, paused, wrong):
 def test_reconnecting_does_not_promise_that_sending_goes_on(reply, promised):
     draft = {"reply": reply, "citations": [], "confidence": "not sure"}
     assert bool(checks.check(draft, "", {}, {}, date(2026, 12, 25))["No promises"]) is promised
+
+
+@pytest.mark.parametrize("paused, why", [(None, "nobody did"), ([], "that look found no cause")])
+def test_the_writer_hears_the_true_reason_why_it_cannot_say_we_found(paused, why):
+    draft = {"reply": "We found the cause.", "citations": [], "confidence": "not sure"}
+    assert checks.check(draft, "", {}, {}, date(2026, 12, 26), paused)["No promises"][0].endswith(why)

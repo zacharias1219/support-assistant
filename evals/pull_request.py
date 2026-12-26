@@ -89,7 +89,9 @@ def main() -> int:
     options = parser.parse_args()
     if options.command == "run":
         load_dotenv(ROOT / ".env")
-        score(cases(), options.out.resolve(), practice.runner(embedding.load(), *facts.load()))
+        one = practice.runner(embedding.load(), *facts.load())
+        for _ in range(2):  # a model sometimes does not answer; the second round tries only the cases that have no grade
+            score(cases(), options.out.resolve(), one)
         return 0  # what is missing is judged by compare
     report, passed = compare(load(options.before), load(options.after), facts.load(options.facts)[0])
     options.out.write_text(report, encoding="utf-8")

@@ -1,0 +1,32 @@
+{
+  "task": "D-T5",
+  "gate": "pages",
+  "kind": "command",
+  "attempt": "daffd948-7ccb-49bc-aaa6-1c174ea838bf",
+  "command": "python -m pytest -q tests/test_proposals.py tests/test_results_page.py tests/test_bar.py",
+  "started_at": "2026-12-26T17:29:44.288Z",
+  "observed_at": "2026-12-26T17:29:51.203Z",
+  "exit_code": 0,
+  "signal": null,
+  "stdout": ".................................                                        [100%]\n33 passed in 2.57s\n",
+  "stderr": "",
+  "failure": null,
+  "receipt": null,
+  "revision": {
+    "commit": "450419a48829c86cef1b415ef77b8ee0c73380d3a6bed485c3e85865abb386ad",
+    "dirty": true
+  },
+  "source_hash": "06fc9b3bd1375327799a4f33b3f626ed150d0664a4032fe2c0ac3bda8ba1eb43",
+  "before_hash": "06fc9b3bd1375327799a4f33b3f626ed150d0664a4032fe2c0ac3bda8ba1eb43",
+  "config_hash": "49bb17aa94f442ff145c43d8606645ba3892e75a73dcd909fb1b5336138004e3",
+  "environment": {
+    "node": "v22.24.0",
+    "platform": "linux",
+    "arch": "x64",
+    "verifier": "1adde5ccac938552d9c999ec62ea00f0277b3842bc4a48f005fb9424b6e6a40e",
+    "variables": {
+      "DATABASE_URL": "38b803e96f3b75e41b2c24c1eeb0ec14124707d6444698d4f891e25bf2e81dd3"
+    }
+  },
+  "hash": "c74e42ab194a9683496fd1da0d277bd1e8ebd8672e83e6fd1a6ab5608aa59c72"
+}
