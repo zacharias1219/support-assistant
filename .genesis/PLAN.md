@@ -4,7 +4,7 @@
 
 - workflow: new-product
 - phase: build
-- plan approval: Richard at 2026-12-26T17:15:30.933Z
+- plan approval: Richard at 2026-12-26T17:21:19.301Z
 
 ## Tasks
 
@@ -455,4 +455,12 @@
 - scope: web, tests, docs, README.md, build-log.md
 - gates: pages: python -m pytest -q tests/test_proposals.py tests/test_results_page.py tests/test_bar.py, build: pnpm --dir web build
 - next: See it: open Proposals and Results on a phone and a laptop, and accept, reject and undo a proposal with the keyboard only
+
+### D-T6 — README.md opens with what the assistant does in plain words, a real example, and the latest scores with every missed goal reachable; the setup steps move to docs/setup.md with nothing lost
+
+- state/risk: queued / low
+- requirements: NFR-8
+- scope: README.md, docs/setup.md, docs/images, build-log.md, tests/test_readme.py
+- gates: readme: python -m pytest -q tests/test_readme.py
+- next: See it: open the repository on GitHub and follow a link from the README to each missed goal
 

@@ -493,3 +493,7 @@ Fix:           "will ensure", "will make sure" and "will see to it" now count as
 ## 2026-12-26 · new Proposals and Results pages join the plan (task D-T5)
 Asked by:      Richard, who also approved the task on a card. It comes after the login page (D-T4). Only the look changes: every action,
                number and missed goal stays.
+
+## 2026-12-26 · a new README joins the plan (task D-T6)
+Asked by:      Richard, who also approved the task on a card. The setup steps move to docs/setup.md. A small test checks that the README's
+               links lead somewhere and that its scores are the published ones.

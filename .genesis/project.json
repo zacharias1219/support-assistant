@@ -9,7 +9,7 @@
     "non_goals": [],
     "trust_boundary": "local repository",
     "created_at": "2026-12-23T11:09:52.201Z",
-    "updated_at": "2026-12-26T17:15:31.036Z"
+    "updated_at": "2026-12-26T17:21:19.409Z"
   },
   "policy": {
     "ponytail": "full",
@@ -125,14 +125,14 @@
       ]
     },
     "plan_check": {
-      "at": "2026-12-26T17:15:27.883Z",
-      "source_hash": "5853d8d79bca9a987aec0ec2c9e6967275989cab3456248851130e874a4b76ab"
+      "at": "2026-12-26T17:21:16.337Z",
+      "source_hash": "92360716a01fdaf7258743c9df01fc5fffa8a47e4d57e2458fb08da2f6f849af"
     },
     "plan_approval": {
       "human": "Richard",
-      "reason": "Chose \"Approve the two pages\" on the card \"Approve adding the new Proposals and Results pages to the build plan?\" (Richard, 2026-12-26 17:15 UTC)",
-      "at": "2026-12-26T17:15:30.933Z",
-      "source_hash": "5853d8d79bca9a987aec0ec2c9e6967275989cab3456248851130e874a4b76ab"
+      "reason": "Chose \"Approve the README task\" on the card \"Approve adding the new README to the build plan?\" (Richard, 2026-12-26 17:20 UTC)",
+      "at": "2026-12-26T17:21:19.301Z",
+      "source_hash": "92360716a01fdaf7258743c9df01fc5fffa8a47e4d57e2458fb08da2f6f849af"
     }
   },
   "artifacts": [
@@ -12932,7 +12932,7 @@
         "app/trace.py": "b645f8bb3504a2295bb0c7a45e109aa261d7cba45bf3661974706903b1516fcd",
         "app/understand.py": "ca2778529b6faddf71552f6dc0ad1280dd5528b6a11b320782b0a9f24e8cf935",
         "app/write.py": "54a9e3176b1ccde70a8cc52913455489c3d5c051c905253802fc442072a68e3c",
-        "build-log.md": "9560cb2db07b89898abcbf4074e493f7256aec33bf2d47921c5e0bc343301ed9",
+        "build-log.md": "bc282912ef879adf859e4879861ae6e0924c9dafd744d716235d909d546086df",
         "docs/quality-plan.md": "cd8cefb741c058bb7c7581a7d5551313dc6f2fdcc02cc077e948233faf01f76f",
         "docs/results-all.md": "299ad742c5ebecde0ca9508b0746c9e0dbd2e0786a0b032dbb13600b99c33d33",
         "docs/review-pack.md": "f1bcefafee778c5827c12993c765d18babafcc6098bb34dc31d415fa068443dc",
@@ -13464,6 +13464,46 @@
       "limitations": [],
       "created_at": "2026-12-26T17:15:24.879Z",
       "updated_at": "2026-12-26T17:15:24.879Z"
+    },
+    {
+      "id": "D-T6",
+      "outcome": "README.md opens with what the assistant does in plain words, a real example, and the latest scores with every missed goal reachable; the setup steps move to docs/setup.md with nothing lost",
+      "state": "queued",
+      "risk": "low",
+      "owner": null,
+      "scope": [
+        "README.md",
+        "docs/setup.md",
+        "docs/images",
+        "build-log.md",
+        "tests/test_readme.py"
+      ],
+      "dependencies": [
+        "D-T1"
+      ],
+      "requirements": [
+        "NFR-8"
+      ],
+      "inputs": [],
+      "environment": [],
+      "scenarios": [],
+      "gates": [
+        {
+          "id": "readme",
+          "kind": "command",
+          "command": "python -m pytest -q tests/test_readme.py",
+          "mandatory": true,
+          "status": "pending",
+          "evidence": null
+        }
+      ],
+      "next_action": "See it: open the repository on GitHub and follow a link from the README to each missed goal",
+      "blocker": null,
+      "notes": [],
+      "failures": [],
+      "limitations": [],
+      "created_at": "2026-12-26T17:21:13.289Z",
+      "updated_at": "2026-12-26T17:21:13.289Z"
     }
   ],
   "learning_proposals": [],
@@ -13913,6 +13953,15 @@
     {
       "id": "23d7c0e5-ffed-4758-b0f1-c4343f5d109f",
       "at": "2026-12-26T17:15:18.574Z",
+      "action": "requeue",
+      "task": "D-T4",
+      "human": null,
+      "reason": null,
+      "revision": null
+    },
+    {
+      "id": "30a6469c-ca33-4dad-a958-e31d589ff9f9",
+      "at": "2026-12-26T17:21:07.224Z",
       "action": "requeue",
       "task": "D-T4",
       "human": null,
