@@ -14,8 +14,33 @@ Two biases to know about: the README's expected mix was already known, and the r
 case, which the assistant will not have. 19 labels are marked `unsure` in rungs.jsonl.
 The ten sample labels the workbook asks Richard to check first were not checked by him.
 
-- Two problems in one message: about 49 (counted by a word pattern)
+- Several problems in one conversation: 74, counted by reading (see the next section). The first estimate, about 49, came
+  from a word pattern and was too low.
 - Very vague opening message: about 16 (counted by a word pattern)
+
+## Separate problems
+One label per conversation hides the second question. On 2026-12-26 the agent split all 300 by reading them. The rule was
+committed before the count: [problems-rule.md](problems-rule.md). The split is in [problems.jsonl](problems.jsonl), and
+`python docs/v0/count_problems.py` prints the numbers.
+
+| What | Number |
+|---|---|
+| Separate problems | 376 in 300 conversations |
+| Conversations with several | 74 (24.7%): 72 with two, 2 with three |
+| Problem split | kb 172 (45.7%), ops 109 (29.0%), account 61 (16.2%), bug 34 (9.0%) |
+| Finer count | 412 problems, several in 95 conversations (31.7%) |
+
+- The finer count also splits questions on one topic, such as "how long is the trial, and do I need a card?". The gap
+  between 376 and 412 comes from the rule alone, so totals from two people compare only if their rules match.
+- What it changes: of the 76 extra problems, 60 are help questions. Help questions are 37% of the main labels but 46% of
+  all problems, and 37 of the 74 mixed conversations pair a help question with an account look-up or a job for a person.
+- Second reader: gpt-oss-120b split 60 random conversations, none held out, with the same rule and without seeing this
+  split. It found the same number of problems in 56 of 60 (68 in total, against 71 here). Where the number matched, all
+  labels matched in 42 of 56. Nothing was changed afterwards. This is agreement between two models, not accuracy: the
+  answer key has no split to score against.
+- The main problem keeps its label from rungs.jsonl, with the biases above. The other labels were never scored.
+- The 50 held-out conversations were split from conversations.jsonl, like their labels, and are marked `held_out`. They
+  hold 66 of the 376 problems. Nothing in the app or its scoring reads this file, and it must stay out of tuning.
 
 ## Score against the answer key
 Richard ran docs/v0/score.py on 2026-12-24 and shared only its totals. It compared 300, found no unmatched ids, and
