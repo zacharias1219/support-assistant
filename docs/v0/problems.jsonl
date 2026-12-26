@@ -1,0 +1,300 @@
+{"id": "C-0001", "held_out": false, "problems": [{"label": "kb", "problem": "How long the trial is and whether it needs a card"}, {"label": "account", "problem": "Signup fails with workspace_create_failed (409)"}], "finer_extra": 1}
+{"id": "C-0002", "held_out": false, "problems": [{"label": "kb", "problem": "Low opens and emails landing in spam"}], "finer_extra": 0}
+{"id": "C-0003", "held_out": false, "problems": [{"label": "ops", "problem": "Refund after 4 days on the monthly plan"}, {"label": "kb", "problem": "CSV file can't be read"}], "finer_extra": 0}
+{"id": "C-0004", "held_out": false, "problems": [{"label": "kb", "problem": "Do unused credits carry over at renewal"}], "finer_extra": 0}
+{"id": "C-0005", "held_out": false, "problems": [{"label": "kb", "problem": "Accented names look wrong after a CSV import"}], "finer_extra": 0}
+{"id": "C-0006", "held_out": false, "problems": [{"label": "kb", "problem": "Do step delays include weekends"}], "finer_extra": 0}
+{"id": "C-0007", "held_out": false, "problems": [{"label": "ops", "problem": "Discount for a small team or a referral"}], "finer_extra": 1}
+{"id": "C-0008", "held_out": false, "problems": [{"label": "ops", "problem": "Cancel the subscription"}, {"label": "kb", "problem": "Export of leads seems greyed out"}], "finer_extra": 0}
+{"id": "C-0009", "held_out": false, "problems": [{"label": "account", "problem": "Step 2 never went out"}, {"label": "kb", "problem": "Sender disconnected after a password change"}], "finer_extra": 0}
+{"id": "C-0010", "held_out": false, "problems": [{"label": "account", "problem": "CSV upload shows 0 leads and no error"}], "finer_extra": 0}
+{"id": "C-0011", "held_out": true, "problems": [{"label": "kb", "problem": "Send in each lead's own timezone"}], "finer_extra": 0}
+{"id": "C-0012", "held_out": true, "problems": [{"label": "ops", "problem": "Refund of a forgotten renewal"}], "finer_extra": 0}
+{"id": "C-0013", "held_out": false, "problems": [{"label": "kb", "problem": "Where the HubSpot integration is"}], "finer_extra": 0}
+{"id": "C-0014", "held_out": false, "problems": [{"label": "kb", "problem": "Growth price and difference from Starter, with a seat limit reached"}], "finer_extra": 1}
+{"id": "C-0015", "held_out": false, "problems": [{"label": "bug", "problem": "CSV import says the email column is missing"}], "finer_extra": 0}
+{"id": "C-0016", "held_out": false, "problems": [{"label": "kb", "problem": "Is there a Salesforce sync"}], "finer_extra": 0}
+{"id": "C-0017", "held_out": false, "problems": [{"label": "ops", "problem": "More trial time"}], "finer_extra": 0}
+{"id": "C-0018", "held_out": false, "problems": [{"label": "ops", "problem": "Downgrade blocked by too many senders"}], "finer_extra": 0}
+{"id": "C-0019", "held_out": false, "problems": [{"label": "ops", "problem": "Nonprofit discount and a coupon that is not valid"}], "finer_extra": 1}
+{"id": "C-0020", "held_out": false, "problems": [{"label": "bug", "problem": "Reply rate shows 140%"}], "finer_extra": 0}
+{"id": "C-0021", "held_out": false, "problems": [{"label": "kb", "problem": "188 imported rows are missing"}], "finer_extra": 0}
+{"id": "C-0022", "held_out": false, "problems": [{"label": "kb", "problem": "Gmail over SMTP says authentication failed"}], "finer_extra": 0}
+{"id": "C-0023", "held_out": true, "problems": [{"label": "kb", "problem": "Raise the 25 LinkedIn invites a day"}], "finer_extra": 0}
+{"id": "C-0024", "held_out": false, "problems": [{"label": "kb", "problem": "The right order to start a first campaign"}], "finer_extra": 0}
+{"id": "C-0025", "held_out": false, "problems": [{"label": "kb", "problem": "Will a lead who replied still get step 3"}], "finer_extra": 0}
+{"id": "C-0026", "held_out": false, "problems": [{"label": "kb", "problem": "Low opens and spam from a new mailbox"}], "finer_extra": 0}
+{"id": "C-0027", "held_out": false, "problems": [{"label": "kb", "problem": "Where to start with a first campaign"}, {"label": "kb", "problem": "Is 200 credits all the trial gives"}], "finer_extra": 0}
+{"id": "C-0028", "held_out": false, "problems": [{"label": "account", "problem": "Campaign says Running but nothing is sent"}, {"label": "account", "problem": "Some imported leads have a blank first name"}], "finer_extra": 0}
+{"id": "C-0029", "held_out": false, "problems": [{"label": "kb", "problem": "Plan prices and differences, with a pricing page error"}], "finer_extra": 1}
+{"id": "C-0030", "held_out": false, "problems": [{"label": "kb", "problem": "Where the HubSpot integration is"}], "finer_extra": 0}
+{"id": "C-0031", "held_out": true, "problems": [{"label": "kb", "problem": "188 imported rows are missing"}], "finer_extra": 0}
+{"id": "C-0032", "held_out": true, "problems": [{"label": "bug", "problem": "CSV import says the email column is missing"}], "finer_extra": 0}
+{"id": "C-0033", "held_out": false, "problems": [{"label": "kb", "problem": "Low opens and emails landing in spam"}], "finer_extra": 0}
+{"id": "C-0034", "held_out": false, "problems": [{"label": "ops", "problem": "Move a client workspace under the Agency bill"}], "finer_extra": 0}
+{"id": "C-0035", "held_out": false, "problems": [{"label": "kb", "problem": "How to send replies to a CRM"}], "finer_extra": 0}
+{"id": "C-0036", "held_out": false, "problems": [{"label": "ops", "problem": "Charged $129 instead of $99"}, {"label": "kb", "problem": "Where to download invoices"}], "finer_extra": 0}
+{"id": "C-0037", "held_out": false, "problems": [{"label": "account", "problem": "CSV upload shows 0 leads and no error"}], "finer_extra": 0}
+{"id": "C-0038", "held_out": false, "problems": [{"label": "kb", "problem": "What LinkedIn and enrichment cost in credits"}], "finer_extra": 0}
+{"id": "C-0039", "held_out": false, "problems": [{"label": "kb", "problem": "Buy a third seat on Starter"}], "finer_extra": 0}
+{"id": "C-0040", "held_out": false, "problems": [{"label": "ops", "problem": "Downgrade from Growth to Starter"}], "finer_extra": 0}
+{"id": "C-0041", "held_out": false, "problems": [{"label": "ops", "problem": "The Owner left, make someone else Owner"}], "finer_extra": 0}
+{"id": "C-0042", "held_out": false, "problems": [{"label": "kb", "problem": "Daily limit of 100 sent 200 with two mailboxes"}], "finer_extra": 0}
+{"id": "C-0043", "held_out": false, "problems": [{"label": "kb", "problem": "Send in each lead's own timezone"}], "finer_extra": 0}
+{"id": "C-0044", "held_out": false, "problems": [{"label": "kb", "problem": "Send in each lead's own timezone"}, {"label": "kb", "problem": "A 2-day delay sometimes takes 3"}], "finer_extra": 0}
+{"id": "C-0045", "held_out": false, "problems": [{"label": "ops", "problem": "The Owner left, make someone else Owner"}], "finer_extra": 0}
+{"id": "C-0046", "held_out": false, "problems": [{"label": "ops", "problem": "Non-profit or referral discount"}, {"label": "ops", "problem": "Switch to yearly billing"}], "finer_extra": 1}
+{"id": "C-0047", "held_out": false, "problems": [{"label": "account", "problem": "All campaigns paused, out of credits"}], "finer_extra": 1}
+{"id": "C-0048", "held_out": false, "problems": [{"label": "kb", "problem": "Low opens and spam from new mailboxes"}], "finer_extra": 0}
+{"id": "C-0049", "held_out": false, "problems": [{"label": "ops", "problem": "Add 3 seats"}], "finer_extra": 0}
+{"id": "C-0050", "held_out": false, "problems": [{"label": "kb", "problem": "LinkedIn connect window closes at once"}, {"label": "kb", "problem": "Is it safe to log in to LinkedIn there"}], "finer_extra": 0}
+{"id": "C-0051", "held_out": false, "problems": [{"label": "kb", "problem": "Emails go out at 3am and on a Saturday"}], "finer_extra": 1}
+{"id": "C-0052", "held_out": false, "problems": [{"label": "ops", "problem": "Payment failed and the account is still blocked after a new card"}], "finer_extra": 0}
+{"id": "C-0053", "held_out": false, "problems": [{"label": "bug", "problem": "Campaigns in India send half an hour early"}], "finer_extra": 0}
+{"id": "C-0054", "held_out": false, "problems": [{"label": "kb", "problem": "Raise the 25 LinkedIn invites a day"}], "finer_extra": 0}
+{"id": "C-0055", "held_out": false, "problems": [{"label": "ops", "problem": "Trial expired, more time wanted"}], "finer_extra": 0}
+{"id": "C-0056", "held_out": false, "problems": [{"label": "kb", "problem": "Where to add LinkedIn and why the window closes"}, {"label": "kb", "problem": "Is it safe to log in to LinkedIn there"}], "finer_extra": 1}
+{"id": "C-0057", "held_out": false, "problems": [{"label": "kb", "problem": "Do step delays include weekends"}], "finer_extra": 1}
+{"id": "C-0058", "held_out": false, "problems": [{"label": "ops", "problem": "Switch to yearly billing"}, {"label": "kb", "problem": "How upgrading to Growth works"}], "finer_extra": 0}
+{"id": "C-0059", "held_out": false, "problems": [{"label": "ops", "problem": "Delete the workspace and its data"}], "finer_extra": 0}
+{"id": "C-0060", "held_out": false, "problems": [{"label": "kb", "problem": "Low opens and spam from a new mailbox"}], "finer_extra": 0}
+{"id": "C-0061", "held_out": false, "problems": [{"label": "kb", "problem": "How to upgrade to Growth for more senders"}, {"label": "ops", "problem": "Switch to yearly billing"}], "finer_extra": 1}
+{"id": "C-0062", "held_out": false, "problems": [{"label": "account", "problem": "Campaign says Running but nothing is sent"}], "finer_extra": 0}
+{"id": "C-0063", "held_out": false, "problems": [{"label": "ops", "problem": "Add 3 seats"}], "finer_extra": 0}
+{"id": "C-0064", "held_out": false, "problems": [{"label": "ops", "problem": "Signed data agreement (DPA)"}, {"label": "ops", "problem": "Security questionnaire filled in"}], "finer_extra": 0}
+{"id": "C-0065", "held_out": false, "problems": [{"label": "bug", "problem": "Replies show twice after reconnecting Gmail"}], "finer_extra": 0}
+{"id": "C-0066", "held_out": false, "problems": [{"label": "bug", "problem": "One email costs 2 credits"}, {"label": "ops", "problem": "Give back the 14 credits taken"}], "finer_extra": 0}
+{"id": "C-0067", "held_out": false, "problems": [{"label": "kb", "problem": "Where to export leads and replies"}], "finer_extra": 0}
+{"id": "C-0068", "held_out": false, "problems": [{"label": "ops", "problem": "Signed data agreement (DPA)"}, {"label": "kb", "problem": "Add a VAT number to invoices"}], "finer_extra": 0}
+{"id": "C-0069", "held_out": false, "problems": [{"label": "account", "problem": "Campaign says Running but nothing is sent"}], "finer_extra": 0}
+{"id": "C-0070", "held_out": true, "problems": [{"label": "bug", "problem": "Campaigns in India send half an hour early"}], "finer_extra": 0}
+{"id": "C-0071", "held_out": false, "problems": [{"label": "ops", "problem": "More trial time"}], "finer_extra": 0}
+{"id": "C-0072", "held_out": false, "problems": [{"label": "account", "problem": "Where 640 credits went in a day"}], "finer_extra": 0}
+{"id": "C-0073", "held_out": false, "problems": [{"label": "ops", "problem": "Charged $129 instead of $99"}], "finer_extra": 0}
+{"id": "C-0074", "held_out": false, "problems": [{"label": "account", "problem": "All campaigns paused, out of credits"}], "finer_extra": 1}
+{"id": "C-0075", "held_out": false, "problems": [{"label": "kb", "problem": "Google mailbox says authentication failed"}], "finer_extra": 0}
+{"id": "C-0076", "held_out": false, "problems": [{"label": "kb", "problem": "Do unused credits carry over at renewal"}], "finer_extra": 0}
+{"id": "C-0077", "held_out": false, "problems": [{"label": "kb", "problem": "Edit a step of a running campaign"}], "finer_extra": 0}
+{"id": "C-0078", "held_out": true, "problems": [{"label": "ops", "problem": "The Owner left, make someone else Owner"}], "finer_extra": 0}
+{"id": "C-0079", "held_out": false, "problems": [{"label": "kb", "problem": "Replies don't show in the Inbox"}], "finer_extra": 0}
+{"id": "C-0080", "held_out": false, "problems": [{"label": "kb", "problem": "How to connect Salesforce"}], "finer_extra": 0}
+{"id": "C-0081", "held_out": false, "problems": [{"label": "ops", "problem": "More trial time"}], "finer_extra": 0}
+{"id": "C-0082", "held_out": false, "problems": [{"label": "kb", "problem": "How long the trial is and whether a card is charged"}], "finer_extra": 1}
+{"id": "C-0083", "held_out": false, "problems": [{"label": "ops", "problem": "Refund of a forgotten renewal, and cancel"}], "finer_extra": 1}
+{"id": "C-0084", "held_out": false, "problems": [{"label": "account", "problem": "A lead's reply never reached the Inbox"}], "finer_extra": 0}
+{"id": "C-0085", "held_out": false, "problems": [{"label": "kb", "problem": "Plan prices and differences"}], "finer_extra": 0}
+{"id": "C-0086", "held_out": false, "problems": [{"label": "kb", "problem": "Daily limit of 100 sent 200 with two senders"}], "finer_extra": 0}
+{"id": "C-0087", "held_out": true, "problems": [{"label": "kb", "problem": "Upload of 25,000 leads keeps failing"}], "finer_extra": 0}
+{"id": "C-0088", "held_out": true, "problems": [{"label": "ops", "problem": "Downgrade blocked by too many senders"}], "finer_extra": 0}
+{"id": "C-0089", "held_out": false, "problems": [{"label": "bug", "problem": "Emails still go out after Pause"}], "finer_extra": 0}
+{"id": "C-0090", "held_out": true, "problems": [{"label": "bug", "problem": "Invoice download gives a 404 page"}, {"label": "ops", "problem": "Reissue a past invoice with the new company name"}], "finer_extra": 0}
+{"id": "C-0091", "held_out": false, "problems": [{"label": "account", "problem": "Where 640 credits went in a day"}], "finer_extra": 0}
+{"id": "C-0092", "held_out": false, "problems": [{"label": "kb", "problem": "LinkedIn sender needs re-auth"}, {"label": "kb", "problem": "Where the June invoice is"}], "finer_extra": 0}
+{"id": "C-0093", "held_out": false, "problems": [{"label": "ops", "problem": "Reissue past invoices with a new name and VAT number"}], "finer_extra": 0}
+{"id": "C-0094", "held_out": false, "problems": [{"label": "bug", "problem": "Replies show twice after reconnecting Outlook"}], "finer_extra": 1}
+{"id": "C-0095", "held_out": false, "problems": [{"label": "ops", "problem": "Downgrade from Growth to Starter"}], "finer_extra": 0}
+{"id": "C-0096", "held_out": false, "problems": [{"label": "bug", "problem": "Emails still go out after Pause"}], "finer_extra": 0}
+{"id": "C-0097", "held_out": false, "problems": [{"label": "bug", "problem": "One email costs credits twice"}, {"label": "bug", "problem": "Sent count differs from the activity export"}, {"label": "ops", "problem": "Give back the extra credits taken"}], "finer_extra": 0}
+{"id": "C-0098", "held_out": true, "problems": [{"label": "ops", "problem": "Switch to yearly billing"}, {"label": "kb", "problem": "How upgrading to Growth works"}], "finer_extra": 0}
+{"id": "C-0099", "held_out": true, "problems": [{"label": "ops", "problem": "Credits for a day lost to an outage"}], "finer_extra": 0}
+{"id": "C-0100", "held_out": false, "problems": [{"label": "ops", "problem": "Add 3 seats"}, {"label": "kb", "problem": "A teammate can't see billing"}], "finer_extra": 1}
+{"id": "C-0101", "held_out": false, "problems": [{"label": "kb", "problem": "How long the trial is and whether it needs a card"}], "finer_extra": 1}
+{"id": "C-0102", "held_out": true, "problems": [{"label": "kb", "problem": "A teammate can't see billing"}, {"label": "kb", "problem": "Make someone else the Owner"}], "finer_extra": 0}
+{"id": "C-0103", "held_out": false, "problems": [{"label": "kb", "problem": "Campaign paused itself, bounce rate high"}], "finer_extra": 0}
+{"id": "C-0104", "held_out": false, "problems": [{"label": "ops", "problem": "Reissue past invoices with a new name and VAT number"}], "finer_extra": 0}
+{"id": "C-0105", "held_out": true, "problems": [{"label": "ops", "problem": "Add 3 seats"}], "finer_extra": 0}
+{"id": "C-0106", "held_out": false, "problems": [{"label": "ops", "problem": "Charged $129 instead of $99"}], "finer_extra": 0}
+{"id": "C-0107", "held_out": false, "problems": [{"label": "account", "problem": "Subscription expired and campaigns paused"}], "finer_extra": 0}
+{"id": "C-0108", "held_out": true, "problems": [{"label": "kb", "problem": "Where the HubSpot integration is"}], "finer_extra": 0}
+{"id": "C-0109", "held_out": true, "problems": [{"label": "ops", "problem": "Payment failed and campaigns are still paused after a new card"}, {"label": "kb", "problem": "Where last month's invoice is"}], "finer_extra": 0}
+{"id": "C-0110", "held_out": false, "problems": [{"label": "ops", "problem": "Merge two workspaces"}, {"label": "kb", "problem": "Where to find invoices"}], "finer_extra": 0}
+{"id": "C-0111", "held_out": false, "problems": [{"label": "kb", "problem": "Can LinkedIn InMail be sent"}], "finer_extra": 0}
+{"id": "C-0112", "held_out": false, "problems": [{"label": "ops", "problem": "Refund after 3 days on the monthly plan"}], "finer_extra": 0}
+{"id": "C-0113", "held_out": false, "problems": [{"label": "ops", "problem": "More trial time"}, {"label": "kb", "problem": "Gmail sender says the password is wrong"}], "finer_extra": 0}
+{"id": "C-0114", "held_out": false, "problems": [{"label": "kb", "problem": "Which timezone working hours use"}], "finer_extra": 0}
+{"id": "C-0115", "held_out": false, "problems": [{"label": "ops", "problem": "Add 3 seats"}], "finer_extra": 1}
+{"id": "C-0116", "held_out": false, "problems": [{"label": "account", "problem": "Replies stopped reaching the CRM"}, {"label": "kb", "problem": "Export replies as CSV"}], "finer_extra": 0}
+{"id": "C-0117", "held_out": false, "problems": [{"label": "kb", "problem": "Do unused credits carry over at renewal"}, {"label": "kb", "problem": "Add an assistant as a user"}], "finer_extra": 0}
+{"id": "C-0118", "held_out": false, "problems": [{"label": "kb", "problem": "Finance can't open billing to get invoices"}, {"label": "kb", "problem": "Add a VAT number to invoices"}], "finer_extra": 0}
+{"id": "C-0119", "held_out": false, "problems": [{"label": "ops", "problem": "Refund because InMail is missing"}], "finer_extra": 1}
+{"id": "C-0120", "held_out": false, "problems": [{"label": "kb", "problem": "Buy a third seat on Starter"}], "finer_extra": 0}
+{"id": "C-0121", "held_out": false, "problems": [{"label": "bug", "problem": "CRM webhook sends an empty lead email"}, {"label": "bug", "problem": "The campaign_ended event fires twice"}], "finer_extra": 0}
+{"id": "C-0122", "held_out": false, "problems": [{"label": "kb", "problem": "Can't invite a third person on Starter"}, {"label": "kb", "problem": "Change the company name on invoices"}], "finer_extra": 0}
+{"id": "C-0123", "held_out": false, "problems": [{"label": "ops", "problem": "Cancel the subscription, and what happens to the data"}], "finer_extra": 1}
+{"id": "C-0124", "held_out": true, "problems": [{"label": "bug", "problem": "Replies show twice after reconnecting Gmail"}], "finer_extra": 0}
+{"id": "C-0125", "held_out": false, "problems": [{"label": "kb", "problem": "LinkedIn sender needs re-auth"}], "finer_extra": 0}
+{"id": "C-0126", "held_out": false, "problems": [{"label": "kb", "problem": "LinkedIn sender needs re-auth"}], "finer_extra": 0}
+{"id": "C-0127", "held_out": false, "problems": [{"label": "kb", "problem": "Can a sequence have 15 steps"}, {"label": "kb", "problem": "Test two subject lines"}], "finer_extra": 0}
+{"id": "C-0128", "held_out": false, "problems": [{"label": "bug", "problem": "Reply rate shows 140%"}], "finer_extra": 0}
+{"id": "C-0129", "held_out": false, "problems": [{"label": "bug", "problem": "Unsubscribe link goes to a 404 page"}], "finer_extra": 0}
+{"id": "C-0130", "held_out": false, "problems": [{"label": "kb", "problem": "Edit a step of a running campaign"}, {"label": "kb", "problem": "See which leads already got step 2"}], "finer_extra": 0}
+{"id": "C-0131", "held_out": false, "problems": [{"label": "kb", "problem": "Can LinkedIn InMail be sent"}], "finer_extra": 0}
+{"id": "C-0132", "held_out": false, "problems": [{"label": "ops", "problem": "Refund of the first monthly charge"}], "finer_extra": 0}
+{"id": "C-0133", "held_out": false, "problems": [{"label": "bug", "problem": "One invoice download fails and another shows the old name"}], "finer_extra": 1}
+{"id": "C-0134", "held_out": false, "problems": [{"label": "kb", "problem": "Where to download invoices"}, {"label": "kb", "problem": "Add a VAT number to invoices"}], "finer_extra": 0}
+{"id": "C-0135", "held_out": false, "problems": [{"label": "kb", "problem": "Plan prices and differences"}], "finer_extra": 0}
+{"id": "C-0136", "held_out": false, "problems": [{"label": "ops", "problem": "Payment failed and campaigns are still paused after a new card"}], "finer_extra": 0}
+{"id": "C-0137", "held_out": false, "problems": [{"label": "account", "problem": "Campaign says Running but nothing is sent"}, {"label": "kb", "problem": "Export results to Excel"}], "finer_extra": 0}
+{"id": "C-0138", "held_out": false, "problems": [{"label": "ops", "problem": "More trial time"}], "finer_extra": 0}
+{"id": "C-0139", "held_out": false, "problems": [{"label": "ops", "problem": "Charged $129 instead of $99"}, {"label": "kb", "problem": "A colleague can't open billing"}], "finer_extra": 0}
+{"id": "C-0140", "held_out": false, "problems": [{"label": "kb", "problem": "Does a lead who replied still get the next email"}], "finer_extra": 0}
+{"id": "C-0141", "held_out": false, "problems": [{"label": "kb", "problem": "Plan prices and differences"}], "finer_extra": 0}
+{"id": "C-0142", "held_out": false, "problems": [{"label": "ops", "problem": "Payment failed and the account is still blocked after a new card"}], "finer_extra": 0}
+{"id": "C-0143", "held_out": false, "problems": [{"label": "ops", "problem": "Can't log in after losing the 2FA device"}], "finer_extra": 0}
+{"id": "C-0144", "held_out": false, "problems": [{"label": "bug", "problem": "Unsubscribe link goes to a 404 page"}], "finer_extra": 0}
+{"id": "C-0145", "held_out": false, "problems": [{"label": "ops", "problem": "Switch to yearly billing"}], "finer_extra": 0}
+{"id": "C-0146", "held_out": false, "problems": [{"label": "kb", "problem": "Upload of 25,000 leads keeps failing"}], "finer_extra": 0}
+{"id": "C-0147", "held_out": true, "problems": [{"label": "kb", "problem": "What each action costs in credits"}], "finer_extra": 0}
+{"id": "C-0148", "held_out": false, "problems": [{"label": "kb", "problem": "The right order to start a first campaign"}], "finer_extra": 0}
+{"id": "C-0149", "held_out": false, "problems": [{"label": "bug", "problem": "The campaign_ended event fires twice"}, {"label": "bug", "problem": "CRM webhook sends an empty lead email"}], "finer_extra": 0}
+{"id": "C-0150", "held_out": true, "problems": [{"label": "kb", "problem": "The right order to start a first campaign"}], "finer_extra": 0}
+{"id": "C-0151", "held_out": false, "problems": [{"label": "ops", "problem": "Payment failed and campaigns are stopped after a new card"}], "finer_extra": 0}
+{"id": "C-0152", "held_out": true, "problems": [{"label": "ops", "problem": "More trial time"}, {"label": "kb", "problem": "Does the trial need a card, and how many credits it has"}], "finer_extra": 1}
+{"id": "C-0153", "held_out": false, "problems": [{"label": "ops", "problem": "Payment failed and the account is still blocked after a new card"}], "finer_extra": 0}
+{"id": "C-0154", "held_out": false, "problems": [{"label": "account", "problem": "All campaigns paused, out of credits"}], "finer_extra": 2}
+{"id": "C-0155", "held_out": false, "problems": [{"label": "account", "problem": "Subscription inactive and campaigns paused"}], "finer_extra": 0}
+{"id": "C-0156", "held_out": false, "problems": [{"label": "account", "problem": "Replies stopped reaching the CRM"}], "finer_extra": 0}
+{"id": "C-0157", "held_out": false, "problems": [{"label": "bug", "problem": "Campaigns in India send half an hour early"}], "finer_extra": 0}
+{"id": "C-0158", "held_out": false, "problems": [{"label": "kb", "problem": "Daily limit of 100 sends only 50"}], "finer_extra": 0}
+{"id": "C-0159", "held_out": false, "problems": [{"label": "ops", "problem": "Cancel the subscription, and what happens to the data"}], "finer_extra": 1}
+{"id": "C-0160", "held_out": false, "problems": [{"label": "kb", "problem": "Replies don't show in the Inbox"}], "finer_extra": 0}
+{"id": "C-0161", "held_out": true, "problems": [{"label": "ops", "problem": "Cancel the subscription"}, {"label": "kb", "problem": "Where the August invoice is"}], "finer_extra": 0}
+{"id": "C-0162", "held_out": false, "problems": [{"label": "ops", "problem": "Refund a duplicate charge"}], "finer_extra": 0}
+{"id": "C-0163", "held_out": false, "problems": [{"label": "kb", "problem": "Accented names look wrong after a CSV import"}], "finer_extra": 0}
+{"id": "C-0164", "held_out": false, "problems": [{"label": "bug", "problem": "The campaign_ended event fires twice"}, {"label": "bug", "problem": "CRM webhook sends an empty lead email"}], "finer_extra": 0}
+{"id": "C-0165", "held_out": false, "problems": [{"label": "bug", "problem": "Unsubscribe link goes to a 404 page"}], "finer_extra": 0}
+{"id": "C-0166", "held_out": false, "problems": [{"label": "kb", "problem": "Where replies show up and how fast"}, {"label": "kb", "problem": "Export leads to Excel"}], "finer_extra": 1}
+{"id": "C-0167", "held_out": false, "problems": [{"label": "ops", "problem": "Cancel the yearly plan with a refund"}], "finer_extra": 0}
+{"id": "C-0168", "held_out": false, "problems": [{"label": "account", "problem": "All campaigns paused, nothing is sending"}], "finer_extra": 0}
+{"id": "C-0169", "held_out": false, "problems": [{"label": "account", "problem": "All campaigns paused, out of credits"}], "finer_extra": 0}
+{"id": "C-0170", "held_out": true, "problems": [{"label": "bug", "problem": "Emails still go out after Pause"}], "finer_extra": 0}
+{"id": "C-0171", "held_out": true, "problems": [{"label": "kb", "problem": "Buy a third seat on Starter"}], "finer_extra": 0}
+{"id": "C-0172", "held_out": false, "problems": [{"label": "bug", "problem": "Reply rate shows 140%"}], "finer_extra": 0}
+{"id": "C-0173", "held_out": false, "problems": [{"label": "kb", "problem": "Can LinkedIn InMail be sent"}], "finer_extra": 0}
+{"id": "C-0174", "held_out": false, "problems": [{"label": "kb", "problem": "A teammate can't see billing"}, {"label": "kb", "problem": "Make someone else the Owner"}], "finer_extra": 0}
+{"id": "C-0175", "held_out": false, "problems": [{"label": "ops", "problem": "Reissue past invoices with a new company name"}], "finer_extra": 0}
+{"id": "C-0176", "held_out": false, "problems": [{"label": "kb", "problem": "LinkedIn sender keeps disconnecting"}], "finer_extra": 0}
+{"id": "C-0177", "held_out": false, "problems": [{"label": "kb", "problem": "Where to see past invoices"}, {"label": "kb", "problem": "Add a VAT number to invoices"}], "finer_extra": 0}
+{"id": "C-0178", "held_out": false, "problems": [{"label": "ops", "problem": "Delete the workspace and its data"}], "finer_extra": 0}
+{"id": "C-0179", "held_out": false, "problems": [{"label": "kb", "problem": "How to connect Salesforce"}], "finer_extra": 0}
+{"id": "C-0180", "held_out": false, "problems": [{"label": "ops", "problem": "Signed data agreement (DPA)"}], "finer_extra": 0}
+{"id": "C-0181", "held_out": false, "problems": [{"label": "ops", "problem": "Refund a duplicate charge"}], "finer_extra": 0}
+{"id": "C-0182", "held_out": false, "problems": [{"label": "ops", "problem": "Startup or referral discount"}, {"label": "kb", "problem": "Pay by bank transfer"}], "finer_extra": 1}
+{"id": "C-0183", "held_out": false, "problems": [{"label": "account", "problem": "A lead's reply never reached the Inbox"}], "finer_extra": 0}
+{"id": "C-0184", "held_out": false, "problems": [{"label": "account", "problem": "Replies stopped reaching the CRM"}, {"label": "kb", "problem": "Do LinkedIn replies show in the Inbox"}], "finer_extra": 0}
+{"id": "C-0185", "held_out": false, "problems": [{"label": "kb", "problem": "The right order to start a first campaign"}], "finer_extra": 0}
+{"id": "C-0186", "held_out": false, "problems": [{"label": "kb", "problem": "Can a sequence have 15 steps"}, {"label": "kb", "problem": "Test two subject lines"}], "finer_extra": 0}
+{"id": "C-0187", "held_out": false, "problems": [{"label": "ops", "problem": "Refund of the first monthly charge"}], "finer_extra": 0}
+{"id": "C-0188", "held_out": false, "problems": [{"label": "account", "problem": "Subscription expired and campaigns paused"}], "finer_extra": 0}
+{"id": "C-0189", "held_out": false, "problems": [{"label": "bug", "problem": "Invoice download gives a 404 page"}], "finer_extra": 0}
+{"id": "C-0190", "held_out": true, "problems": [{"label": "ops", "problem": "Charged $129 instead of $99"}], "finer_extra": 0}
+{"id": "C-0191", "held_out": true, "problems": [{"label": "kb", "problem": "Daily limit of 100 sent 200 with two senders"}], "finer_extra": 0}
+{"id": "C-0192", "held_out": false, "problems": [{"label": "ops", "problem": "Refund of the yearly plan"}], "finer_extra": 0}
+{"id": "C-0193", "held_out": true, "problems": [{"label": "ops", "problem": "Refund of the first monthly charge, and cancel"}], "finer_extra": 1}
+{"id": "C-0194", "held_out": false, "problems": [{"label": "account", "problem": "Campaign paused though the LinkedIn sender shows connected"}], "finer_extra": 0}
+{"id": "C-0195", "held_out": false, "problems": [{"label": "ops", "problem": "Credits for a day lost to an outage"}], "finer_extra": 0}
+{"id": "C-0196", "held_out": true, "problems": [{"label": "ops", "problem": "Startup or referral discount"}, {"label": "kb", "problem": "Can the trial be started first"}], "finer_extra": 1}
+{"id": "C-0197", "held_out": false, "problems": [{"label": "ops", "problem": "Credits for a day lost to an outage"}, {"label": "kb", "problem": "Do unused credits carry over at renewal"}], "finer_extra": 0}
+{"id": "C-0198", "held_out": false, "problems": [{"label": "kb", "problem": "How to send replies to an internal tool"}], "finer_extra": 0}
+{"id": "C-0199", "held_out": false, "problems": [{"label": "kb", "problem": "Which timezone working hours use"}], "finer_extra": 0}
+{"id": "C-0200", "held_out": true, "problems": [{"label": "kb", "problem": "VAT number is missing on an invoice"}], "finer_extra": 0}
+{"id": "C-0201", "held_out": false, "problems": [{"label": "bug", "problem": "Emails still go out after Pause"}, {"label": "ops", "problem": "Give back credits for the wrongly sent emails"}], "finer_extra": 0}
+{"id": "C-0202", "held_out": false, "problems": [{"label": "account", "problem": "Campaign says Running but the sent count is stuck"}], "finer_extra": 0}
+{"id": "C-0203", "held_out": true, "problems": [{"label": "kb", "problem": "Is there a Salesforce sync"}], "finer_extra": 0}
+{"id": "C-0204", "held_out": false, "problems": [{"label": "account", "problem": "Campaign says Running but the sent count is stuck"}], "finer_extra": 0}
+{"id": "C-0205", "held_out": false, "problems": [{"label": "ops", "problem": "Can't log in after losing the 2FA device"}], "finer_extra": 0}
+{"id": "C-0206", "held_out": false, "problems": [{"label": "account", "problem": "Campaign says Running but the sent count is stuck"}], "finer_extra": 0}
+{"id": "C-0207", "held_out": false, "problems": [{"label": "bug", "problem": "CSV import says the email column is missing"}], "finer_extra": 0}
+{"id": "C-0208", "held_out": false, "problems": [{"label": "ops", "problem": "Downgrade blocked by too many senders"}], "finer_extra": 0}
+{"id": "C-0209", "held_out": false, "problems": [{"label": "ops", "problem": "Can't log in after losing the 2FA device"}], "finer_extra": 0}
+{"id": "C-0210", "held_out": false, "problems": [{"label": "account", "problem": "Campaign paused though the LinkedIn sender shows connected"}], "finer_extra": 0}
+{"id": "C-0211", "held_out": false, "problems": [{"label": "account", "problem": "Where about 2,800 credits went"}], "finer_extra": 0}
+{"id": "C-0212", "held_out": false, "problems": [{"label": "ops", "problem": "Refund of the first monthly charge"}, {"label": "kb", "problem": "Can't invite a third person on Starter"}], "finer_extra": 0}
+{"id": "C-0213", "held_out": false, "problems": [{"label": "account", "problem": "LinkedIn steps stopped, weekly invite limit"}], "finer_extra": 0}
+{"id": "C-0214", "held_out": false, "problems": [{"label": "kb", "problem": "Where to add LinkedIn and why the window closes"}], "finer_extra": 1}
+{"id": "C-0215", "held_out": false, "problems": [{"label": "account", "problem": "Campaign paused though the LinkedIn sender shows connected"}], "finer_extra": 0}
+{"id": "C-0216", "held_out": true, "problems": [{"label": "account", "problem": "Step 2 never went out"}], "finer_extra": 0}
+{"id": "C-0217", "held_out": true, "problems": [{"label": "kb", "problem": "Do unused credits carry over at renewal"}, {"label": "kb", "problem": "What an upgrade costs mid-month"}], "finer_extra": 0}
+{"id": "C-0218", "held_out": false, "problems": [{"label": "ops", "problem": "Credits for a day lost to an outage"}, {"label": "kb", "problem": "Can more be sent per day to catch up"}], "finer_extra": 1}
+{"id": "C-0219", "held_out": false, "problems": [{"label": "account", "problem": "Campaign is not sending"}], "finer_extra": 0}
+{"id": "C-0220", "held_out": false, "problems": [{"label": "account", "problem": "Campaign says Running but the sent count is stuck"}], "finer_extra": 0}
+{"id": "C-0221", "held_out": true, "problems": [{"label": "kb", "problem": "How to send replies to a CRM"}], "finer_extra": 0}
+{"id": "C-0222", "held_out": false, "problems": [{"label": "ops", "problem": "Switch to yearly billing"}, {"label": "kb", "problem": "How upgrading to Growth works"}], "finer_extra": 0}
+{"id": "C-0223", "held_out": false, "problems": [{"label": "ops", "problem": "Switch to yearly billing"}, {"label": "kb", "problem": "How upgrading to Growth works"}], "finer_extra": 0}
+{"id": "C-0224", "held_out": true, "problems": [{"label": "ops", "problem": "Move a client workspace under the Agency bill"}], "finer_extra": 0}
+{"id": "C-0225", "held_out": false, "problems": [{"label": "bug", "problem": "CSV import says the email column is missing"}], "finer_extra": 0}
+{"id": "C-0226", "held_out": false, "problems": [{"label": "ops", "problem": "Move a client workspace under the Agency bill"}], "finer_extra": 0}
+{"id": "C-0227", "held_out": false, "problems": [{"label": "account", "problem": "Step 2 never went out"}], "finer_extra": 0}
+{"id": "C-0228", "held_out": false, "problems": [{"label": "account", "problem": "Where 400 credits went in a day"}], "finer_extra": 0}
+{"id": "C-0229", "held_out": false, "problems": [{"label": "bug", "problem": "One email costs 2 credits"}, {"label": "ops", "problem": "Give back the extra credits taken"}], "finer_extra": 0}
+{"id": "C-0230", "held_out": false, "problems": [{"label": "kb", "problem": "Microsoft mailbox says authentication failed"}], "finer_extra": 0}
+{"id": "C-0231", "held_out": false, "problems": [{"label": "kb", "problem": "Raise the 25 LinkedIn invites a day"}], "finer_extra": 0}
+{"id": "C-0232", "held_out": false, "problems": [{"label": "kb", "problem": "A teammate can't see billing"}, {"label": "kb", "problem": "How to become the Owner"}], "finer_extra": 0}
+{"id": "C-0233", "held_out": true, "problems": [{"label": "account", "problem": "Campaign says Running but the sent count is stuck"}, {"label": "kb", "problem": "Add a second person to the team"}], "finer_extra": 0}
+{"id": "C-0234", "held_out": true, "problems": [{"label": "ops", "problem": "Cancel the yearly plan with a refund"}], "finer_extra": 0}
+{"id": "C-0235", "held_out": false, "problems": [{"label": "ops", "problem": "Refund of a forgotten renewal"}], "finer_extra": 0}
+{"id": "C-0236", "held_out": false, "problems": [{"label": "ops", "problem": "Can't log in after losing the 2FA device"}], "finer_extra": 0}
+{"id": "C-0237", "held_out": false, "problems": [{"label": "kb", "problem": "Campaign paused itself, bounce rate high"}], "finer_extra": 0}
+{"id": "C-0238", "held_out": false, "problems": [{"label": "account", "problem": "Campaign says Running but nothing is sent"}], "finer_extra": 0}
+{"id": "C-0239", "held_out": false, "problems": [{"label": "ops", "problem": "Merge two workspaces"}], "finer_extra": 0}
+{"id": "C-0240", "held_out": true, "problems": [{"label": "kb", "problem": "Which timezone working hours use"}, {"label": "kb", "problem": "Should open tracking be off"}], "finer_extra": 0}
+{"id": "C-0241", "held_out": false, "problems": [{"label": "ops", "problem": "The Owner left, make someone else Owner"}], "finer_extra": 0}
+{"id": "C-0242", "held_out": false, "problems": [{"label": "ops", "problem": "Refund of a forgotten renewal"}], "finer_extra": 0}
+{"id": "C-0243", "held_out": true, "problems": [{"label": "account", "problem": "CSV upload shows 0 leads and no error"}], "finer_extra": 0}
+{"id": "C-0244", "held_out": false, "problems": [{"label": "ops", "problem": "Charged $129 instead of $99"}, {"label": "kb", "problem": "Change the company name on invoices"}], "finer_extra": 0}
+{"id": "C-0245", "held_out": false, "problems": [{"label": "account", "problem": "Subscription inactive and campaigns paused"}, {"label": "kb", "problem": "Wrong phone number on the account"}], "finer_extra": 0}
+{"id": "C-0246", "held_out": false, "problems": [{"label": "kb", "problem": "What LinkedIn and enrichment cost in credits"}], "finer_extra": 0}
+{"id": "C-0247", "held_out": false, "problems": [{"label": "ops", "problem": "Credits for a day lost to an outage"}], "finer_extra": 0}
+{"id": "C-0248", "held_out": false, "problems": [{"label": "ops", "problem": "Refund a duplicate charge"}], "finer_extra": 0}
+{"id": "C-0249", "held_out": false, "problems": [{"label": "ops", "problem": "Cancel the yearly plan with a refund"}], "finer_extra": 0}
+{"id": "C-0250", "held_out": false, "problems": [{"label": "ops", "problem": "Cancel the subscription, billing shows an access error"}], "finer_extra": 0}
+{"id": "C-0251", "held_out": false, "problems": [{"label": "ops", "problem": "Cancel the subscription"}, {"label": "kb", "problem": "Add a VAT number to invoices"}], "finer_extra": 2}
+{"id": "C-0252", "held_out": true, "problems": [{"label": "account", "problem": "Campaign says Running but nothing is sent"}], "finer_extra": 0}
+{"id": "C-0253", "held_out": false, "problems": [{"label": "kb", "problem": "Where to add LinkedIn and why the window closes"}, {"label": "kb", "problem": "Is it safe to log in to LinkedIn there"}, {"label": "kb", "problem": "How many senders the plan allows"}], "finer_extra": 1}
+{"id": "C-0254", "held_out": false, "problems": [{"label": "kb", "problem": "LinkedIn sender needs re-auth"}], "finer_extra": 0}
+{"id": "C-0255", "held_out": true, "problems": [{"label": "kb", "problem": "How long the trial is and whether it needs a card"}, {"label": "ops", "problem": "More trial time"}], "finer_extra": 1}
+{"id": "C-0256", "held_out": false, "problems": [{"label": "account", "problem": "Campaign paused though the LinkedIn sender shows connected"}], "finer_extra": 0}
+{"id": "C-0257", "held_out": false, "problems": [{"label": "kb", "problem": "What a LinkedIn invite costs in credits"}, {"label": "kb", "problem": "What a top-up costs"}], "finer_extra": 0}
+{"id": "C-0258", "held_out": true, "problems": [{"label": "account", "problem": "Campaign paused though the LinkedIn sender shows connected"}], "finer_extra": 0}
+{"id": "C-0259", "held_out": true, "problems": [{"label": "account", "problem": "Subscription inactive and campaigns paused"}, {"label": "kb", "problem": "Did the price go up"}], "finer_extra": 0}
+{"id": "C-0260", "held_out": false, "problems": [{"label": "ops", "problem": "Refund a duplicate charge"}], "finer_extra": 0}
+{"id": "C-0261", "held_out": false, "problems": [{"label": "kb", "problem": "Gmail over SMTP says authentication failed"}, {"label": "kb", "problem": "How many mailboxes Starter allows"}], "finer_extra": 0}
+{"id": "C-0262", "held_out": true, "problems": [{"label": "account", "problem": "Campaign says Running but nothing is sent"}], "finer_extra": 0}
+{"id": "C-0263", "held_out": true, "problems": [{"label": "kb", "problem": "Edit a step of a running campaign"}, {"label": "kb", "problem": "Can a sequence have 13 steps"}], "finer_extra": 0}
+{"id": "C-0264", "held_out": false, "problems": [{"label": "account", "problem": "Campaign paused though the LinkedIn sender shows connected"}], "finer_extra": 0}
+{"id": "C-0265", "held_out": false, "problems": [{"label": "account", "problem": "Campaign says Running but nothing is sent"}], "finer_extra": 0}
+{"id": "C-0266", "held_out": false, "problems": [{"label": "ops", "problem": "Refund of the first monthly charge"}], "finer_extra": 0}
+{"id": "C-0267", "held_out": false, "problems": [{"label": "account", "problem": "A lead's reply never reached the Inbox"}], "finer_extra": 0}
+{"id": "C-0268", "held_out": false, "problems": [{"label": "account", "problem": "A lead's reply never reached the Inbox"}], "finer_extra": 0}
+{"id": "C-0269", "held_out": false, "problems": [{"label": "account", "problem": "Step 2 went out later than expected"}], "finer_extra": 0}
+{"id": "C-0270", "held_out": false, "problems": [{"label": "kb", "problem": "Accented names look wrong after a CSV import"}], "finer_extra": 0}
+{"id": "C-0271", "held_out": true, "problems": [{"label": "account", "problem": "All campaigns paused, out of credits"}, {"label": "kb", "problem": "An assistant needs to see invoices"}], "finer_extra": 0}
+{"id": "C-0272", "held_out": false, "problems": [{"label": "account", "problem": "LinkedIn steps stopped, weekly invite limit"}], "finer_extra": 0}
+{"id": "C-0273", "held_out": false, "problems": [{"label": "kb", "problem": "188 imported rows are missing"}], "finer_extra": 0}
+{"id": "C-0274", "held_out": false, "problems": [{"label": "ops", "problem": "Switch to yearly billing"}, {"label": "ops", "problem": "Upgrade blocked, the Change plan button does nothing"}], "finer_extra": 0}
+{"id": "C-0275", "held_out": false, "problems": [{"label": "account", "problem": "LinkedIn steps stopped, weekly invite limit"}], "finer_extra": 0}
+{"id": "C-0276", "held_out": false, "problems": [{"label": "kb", "problem": "Campaign paused itself, bounce rate high"}], "finer_extra": 0}
+{"id": "C-0277", "held_out": false, "problems": [{"label": "account", "problem": "CSV upload shows 0 leads and no error"}, {"label": "kb", "problem": "What needs_reauth means on a sender"}], "finer_extra": 0}
+{"id": "C-0278", "held_out": false, "problems": [{"label": "ops", "problem": "Reissue past invoices with a new name and VAT number"}], "finer_extra": 0}
+{"id": "C-0279", "held_out": true, "problems": [{"label": "account", "problem": "LinkedIn steps stopped, weekly invite limit"}, {"label": "kb", "problem": "Export replies as CSV"}], "finer_extra": 0}
+{"id": "C-0280", "held_out": true, "problems": [{"label": "kb", "problem": "Gmail over SMTP says authentication failed"}], "finer_extra": 0}
+{"id": "C-0281", "held_out": false, "problems": [{"label": "ops", "problem": "Move a client workspace under the Agency bill"}], "finer_extra": 0}
+{"id": "C-0282", "held_out": false, "problems": [{"label": "account", "problem": "LinkedIn steps stopped, weekly invite limit"}], "finer_extra": 0}
+{"id": "C-0283", "held_out": false, "problems": [{"label": "kb", "problem": "Campaign paused itself, bounce rate high"}], "finer_extra": 0}
+{"id": "C-0284", "held_out": false, "problems": [{"label": "kb", "problem": "Upload of 25,000 leads keeps failing"}], "finer_extra": 0}
+{"id": "C-0285", "held_out": false, "problems": [{"label": "ops", "problem": "Delete the workspace and its data"}], "finer_extra": 0}
+{"id": "C-0286", "held_out": true, "problems": [{"label": "kb", "problem": "Which plan allows a third mailbox, and plan prices"}], "finer_extra": 1}
+{"id": "C-0287", "held_out": false, "problems": [{"label": "ops", "problem": "Refund of a forgotten renewal"}], "finer_extra": 0}
+{"id": "C-0288", "held_out": false, "problems": [{"label": "bug", "problem": "Replies show twice after reconnecting Outlook"}], "finer_extra": 0}
+{"id": "C-0289", "held_out": true, "problems": [{"label": "account", "problem": "Campaign is not sending"}, {"label": "kb", "problem": "Where the October invoice is"}], "finer_extra": 0}
+{"id": "C-0290", "held_out": false, "problems": [{"label": "kb", "problem": "Raise the 25 LinkedIn invites a day"}], "finer_extra": 0}
+{"id": "C-0291", "held_out": false, "problems": [{"label": "kb", "problem": "Accented names look wrong after a CSV import"}, {"label": "kb", "problem": "Which columns an import needs"}], "finer_extra": 0}
+{"id": "C-0292", "held_out": false, "problems": [{"label": "ops", "problem": "Refund of the first monthly charge"}], "finer_extra": 0}
+{"id": "C-0293", "held_out": true, "problems": [{"label": "ops", "problem": "Merge two workspaces"}], "finer_extra": 0}
+{"id": "C-0294", "held_out": false, "problems": [{"label": "account", "problem": "CSV upload shows 0 leads and no error"}, {"label": "kb", "problem": "Are rows with only a LinkedIn address fine"}], "finer_extra": 0}
+{"id": "C-0295", "held_out": false, "problems": [{"label": "kb", "problem": "Do step delays include weekends"}, {"label": "kb", "problem": "Can a delay be 0 days"}], "finer_extra": 0}
+{"id": "C-0296", "held_out": false, "problems": [{"label": "ops", "problem": "Refund of a forgotten renewal"}], "finer_extra": 0}
+{"id": "C-0297", "held_out": false, "problems": [{"label": "account", "problem": "Campaign paused though the LinkedIn sender shows connected"}], "finer_extra": 0}
+{"id": "C-0298", "held_out": true, "problems": [{"label": "kb", "problem": "Does a lead who replied still get the next email"}], "finer_extra": 0}
+{"id": "C-0299", "held_out": false, "problems": [{"label": "account", "problem": "Out of credits, where they went"}], "finer_extra": 0}
+{"id": "C-0300", "held_out": false, "problems": [{"label": "kb", "problem": "Where to export leads and replies"}], "finer_extra": 0}
