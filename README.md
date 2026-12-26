@@ -1,113 +1,66 @@
-# support-assistant
+![Support replies that show their proof](docs/images/banner.png)
 
-Meera pastes a customer message and gets a cited, checked draft she can edit and send. The spec is in SPEC.md
-and the plan in .genesis/PLAN.md. Built so far: pasting a message
-gives a draft with its label, confidence and sources, and shows the pieces found, the time and the cost. Five
-plain-code checks run on every draft (`app/checks.py`). A draft that fails is written once more, and if it fails again
-the page says "Checks failed". Conversations are kept, a follow-up uses the earlier messages, and Meera can rate each
-draft. The desk sorts open conversations into ready to send, check first and needs a person, and copying a reply
-finishes one. Every message passes a gate (`app/gate.py`). With the customer's email, and `ACCOUNTS_READONLY_URL` in
-`.env`, an account question is looked into with read-only lookups (`app/investigate.py`). What is stored has no emails or phone numbers, and never enters the knowledge base.
+# Support Assistant
 
-Every sentence of a draft is then checked against its sources (`app/claims.py`). Edited replies become proposals that a
-person accepts or rejects (`app/proposals.py`), one button looks for contradictions with the facts, a bug gets a report
-for engineering, and the Results page shows how far the assistant is from answering alone (`app/bar.py`).
+**Paste a customer's question. Get a reply you can check in seconds. A person decides what gets sent.**
 
-## Results
+![A short silent film of the app: a customer's question is pasted in, a reply appears, and the words that prove it are marked in yellow beside it.](docs/images/question-to-reply.gif)
 
-Live, behind a passcode: https://support-assistant-production-cae5fbce.up.railway.app
+## One question, two prices
 
-| | V0 data | V1 | V2 | V3 |
-|---|---|---|---|---|
-| Split: kb / account / bug / ops | 37% / 20% / 10% / 33% | | | |
-| Agreement with the answer key | 299 of 300 (99.7%), labelled with the staff reply in view | | | |
-| 50 held-out: right / partly | | 6 / 15, then 5 / 6 | 6 / 7 | 6 / 9, then 6 / 10 |
-| 50 held-out: not sure / wrong | | 22 / 4, then 31 / 5 | 32 / 3 | 34 / 0, then 32 / 0 |
-| 50 held-out: harmful | | 3, then 3 | 2 | 1, then 2 |
-| Account cases: cause matched (of 10) | | 0, it cannot look | 6 | 7, then 7 (6 of 9 without C-0258) |
-| Gate (of 20) | | no gate | 20 | 20, the gate did not change |
-| Median seconds per message | | 1.3 | 4.0 on account cases | not known: the run waited for free limits |
-| Median cost per message | | $0.0015 | $0.0016, and $0.0095 on account cases | $0.0073, and $0.0210 on account cases (first score $0.0072 and $0.0221) |
-| The V3 number | | | | 3 of 3 planted contradictions found |
+A customer writes:
 
-V3 was scored twice. The second time it met the goal for help questions (16 of 20, goal 15) and handed over all 30 others,
-but 2 drafts were harmful (goal 0). More in
-[docs/v3/results.md](docs/v3/results.md). Where it started, and what each row means: [docs/results-all.md](docs/results-all.md).
+> hi, what does Growth cost? a friend said its 99 a month
 
-## Run it
+The friend is out of date. Old messages and an old help page still say $99, and an assistant that trusts them will repeat
+it. This one replied:
 
-Needs Python 3.13, Node 22 and pnpm.
+> Growth is **$129 per month** (or the annual rate of 10 months' price).
 
-```
-python -m venv .venv
-.venv/bin/pip install -r requirements-dev.txt      # Windows: .venv\Scripts\pip
-cd web && pnpm install && pnpm build && cd ..
-```
+Beside the reply it shows where $129 comes from: the fact sheet, which says "$129 per month (was $99 until 2026-09-01)".
+When it can't find proof, it is built to say that it isn't sure.
 
-Put a long passcode of your own in `.env` as `APP_PASSCODE=...`; the file is never committed. Then:
+## How it works
 
-```
-.venv/bin/uvicorn app.main:app --env-file .env     # Windows: .venv\Scripts\uvicorn
-```
+1. **Read.** It works out what the customer is asking.
+2. **Look up.** It searches help pages, confirmed facts and past answers. If the question is about the customer's own
+   account, it can look there too, but it can't change anything.
+3. **Write.** It drafts a reply and links the source.
+4. **Check.** It tests the draft for wrong prices, promises and missing proof.
+5. **Hand over.** A person edits it and sends it, or takes the case.
 
-Drafting also needs `DATABASE_URL` (see below) and `GROQ_API_KEY` in `.env`. The confirmed rows of `kb/facts.md` are
-read when the app starts, so restart it after changing them.
+## How good is it?
 
-Open http://localhost:8000. The first start downloads the embedding model, about 67 MB.
-To run the tests, build `web` first, set `DATABASE_URL`, then `.venv/bin/python -m pytest`. The tests work in a
-schema of their own and do not touch your cards.
+It was tested on 50 customer messages that were kept out of its knowledge. It missed some of its goals, and they are all
+here.
 
-## Load the knowledge base
+| What was measured | Goal | Result | |
+|---|---|---|---|
+| Help questions answered right or partly right | 15 of 20 | 16 of 20 (6 right, 10 partly) | Met |
+| Cases that need a person, passed to a person | 25 of 30 | 30 of 30 | Met |
+| Account problems where it found the true cause | 7 of 10 | 7 of 10 | Met |
+| Usual cost of a reply | under $0.02 | $0.0073 | Met |
+| Replies that could harm a customer | 0 of 50 | 2 of 50 | **Missed** |
+| The same, in a separate test on account problems | 0 of 10 | 1 of 10 | **Missed** |
+| Usual cost of an account problem | under $0.02 | $0.021 | **Missed** |
+| Grades where the AI grader and a person agree | 18 of 20 | 8 of 20 | **Missed** |
 
-Create a free project on [Neon](https://neon.com), click Connect, and copy the connection string into `.env` as
-`DATABASE_URL=...`. Any Postgres with pgvector works. Then:
+An AI gave these grades, and the last row shows how far to trust it. This was the second try of version 3, after more
+practice on other messages, so it counts for less than a first try. One of the 10 account
+problems had been seen while building; without it, 6 of 9 causes were found. The first try, the older versions and the harmful
+replies are in [the version 3 results](docs/v3/results.md) and [all results](docs/results-all.md).
 
-```
-.venv/bin/python -m app.ingest                     # Windows: .venv\Scripts\python
-```
+## Look closer
 
-It prints the held-out check, and stops without storing anything if there is an overlap. Run it again after
-changing `kb/cards.jsonl`; it replaces the old cards.
+| To see | Open |
+|---|---|
+| How to run it on your computer | [docs/setup.md](docs/setup.md) |
+| What it must do, rule by rule | [SPEC.md](SPEC.md) |
+| Every decision, and what was rejected | [build-log.md](build-log.md) |
+| The 300 conversations it started from | [docs/v0/data-report.md](docs/v0/data-report.md) |
+| How version 2 could fail | [docs/v3/break-list.md](docs/v3/break-list.md) |
 
-## See the traces
+It is live at [support-assistant-production-cae5fbce.up.railway.app](https://support-assistant-production-cae5fbce.up.railway.app),
+behind a passcode.
 
-Create a free project on [Langfuse](https://langfuse.com), make API keys in its settings, and add to `.env`:
-
-```
-LANGFUSE_PUBLIC_KEY=pk-lf-...
-LANGFUSE_SECRET_KEY=sk-lf-...
-LANGFUSE_BASE_URL=https://cloud.langfuse.com       # the address Langfuse shows next to the keys
-```
-
-Every draft then leaves one trace with the time, tokens, cost and cards of each stage. Emails and phone numbers are
-masked before they leave the app; names are not. Without the keys the app works and leaves no traces.
-
-## Score it
-
-```
-.venv/bin/python -m evals.run                      # Windows: .venv\Scripts\python
-```
-
-It drafts a reply to each of the 50 held-out messages, runs the plain checks, and asks a second maker's model to judge
-the reply against the expected one. It needs `DATABASE_URL` and `GROQ_API_KEY`. Groq's free plan allows 100 requests a
-day, so it can take two days: when it stops, run it again and it goes on. `--cases evals/practice.jsonl` tries it on
-four practice messages; their answers are in the knowledge base, so that score means nothing.
-
-`python -m evals.gate` checks the gate on 10 messages it must refuse and 10 it must allow. Add a model name to try
-another model.
-
-`python -m evals.practice --part 1` scores 40 of 160 past conversations that are not held out. Tune on those.
-A pull request that changes a prompt, a model, a check or the facts runs ten of them before and after
-(`.github/workflows/score.yml`). It needs `GROQ_API_KEY` in the repository's secrets.
-
-## Slack, in a test workspace only
-
-Make a Slack app with the bot scopes `chat:write`, `channels:history` and `groups:read`, subscribe it to `message.channels`
-at `https://YOUR-SITE/slack/events`, and set these for the server: `SLACK_SIGNING_SECRET`, `SLACK_BOT_TOKEN`,
-`SLACK_TEST_TEAM` (the workspace's id) and `SLACK_REVIEW_CHANNEL` (the id of a private channel with the bot in it). Drafts
-then go to that channel. `SLACK_ANSWERS=on` lets it answer a customer, and only once the Results page says the bar is met.
-
-## Put it online
-
-Railway builds the Dockerfile in this folder. Set `APP_PASSCODE` in the service's Variables, never in the code.
-Then check the live site: `LIVE_URL=https://... .venv/bin/python scripts/check_live.py`
+Larkline, the company in the examples, is made up. So are its customers.
