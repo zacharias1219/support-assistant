@@ -9,7 +9,7 @@
     "non_goals": [],
     "trust_boundary": "local repository",
     "created_at": "2026-12-23T11:09:52.201Z",
-    "updated_at": "2026-12-26T17:21:19.409Z"
+    "updated_at": "2026-12-26T17:25:19.366Z"
   },
   "policy": {
     "ponytail": "full",
@@ -12877,16 +12877,28 @@
           "kind": "command",
           "command": "python -m pytest -q tests/test_shell.py",
           "mandatory": true,
-          "status": "pending",
-          "evidence": null
+          "status": "pass",
+          "evidence": {
+            "path": ".genesis/evidence/D-T4-passcode-669e70ef-163d-4bfd-a856-26f36fb5a522.json",
+            "hash": "dc4c91359ff96088aa337408e26faa65854123711abf9c2668705ede474aede2",
+            "source_hash": "3aca796c4f8f24e4a5b17c6fab4ff252ff3210d6d261cba3aefdf6c949be2bf2",
+            "config_hash": "7c98cd28153c1209091925852b06a334c29052728eb6fadea0ce4022545f6cf8",
+            "observed_at": "2026-12-26T17:25:08.418Z"
+          }
         },
         {
           "id": "build",
           "kind": "command",
           "command": "pnpm --dir web build",
           "mandatory": true,
-          "status": "pending",
-          "evidence": null
+          "status": "pass",
+          "evidence": {
+            "path": ".genesis/evidence/D-T4-build-57052321-eac5-4cdc-a0c6-723bd0ac0fd8.json",
+            "hash": "cea72721727f1de4268526792ed5f3b509944ad0b74d7456c07d0dfe9d2eea99",
+            "source_hash": "3aca796c4f8f24e4a5b17c6fab4ff252ff3210d6d261cba3aefdf6c949be2bf2",
+            "config_hash": "7c98cd28153c1209091925852b06a334c29052728eb6fadea0ce4022545f6cf8",
+            "observed_at": "2026-12-26T17:25:19.249Z"
+          }
         }
       ],
       "next_action": "See it: open the login page on a phone and a laptop, type a wrong passcode, then the right one",
@@ -14757,6 +14769,58 @@
       "cost": null,
       "stop_reason": null,
       "ended_at": "2026-12-26T15:35:53.660Z"
+    },
+    {
+      "id": "669e70ef-163d-4bfd-a856-26f36fb5a522",
+      "task": "D-T4",
+      "kind": "gate",
+      "command": "python -m pytest -q tests/test_shell.py",
+      "timeout": 120000,
+      "authorization": null,
+      "pid": 5016,
+      "child_pid": 6104,
+      "started_at": "2026-12-26T17:25:02.781Z",
+      "status": "passed",
+      "before_hash": "3aca796c4f8f24e4a5b17c6fab4ff252ff3210d6d261cba3aefdf6c949be2bf2",
+      "config_hash": "7c98cd28153c1209091925852b06a334c29052728eb6fadea0ce4022545f6cf8",
+      "environment": {
+        "node": "v22.24.0",
+        "platform": "linux",
+        "arch": "x64",
+        "verifier": "1adde5ccac938552d9c999ec62ea00f0277b3842bc4a48f005fb9424b6e6a40e",
+        "variables": {
+          "DATABASE_URL": "38b803e96f3b75e41b2c24c1eeb0ec14124707d6444698d4f891e25bf2e81dd3"
+        }
+      },
+      "cost": null,
+      "stop_reason": null,
+      "ended_at": "2026-12-26T17:25:08.418Z"
+    },
+    {
+      "id": "57052321-eac5-4cdc-a0c6-723bd0ac0fd8",
+      "task": "D-T4",
+      "kind": "gate",
+      "command": "pnpm --dir web build",
+      "timeout": 120000,
+      "authorization": null,
+      "pid": 5016,
+      "child_pid": 9684,
+      "started_at": "2026-12-26T17:25:11.446Z",
+      "status": "passed",
+      "before_hash": "3aca796c4f8f24e4a5b17c6fab4ff252ff3210d6d261cba3aefdf6c949be2bf2",
+      "config_hash": "7c98cd28153c1209091925852b06a334c29052728eb6fadea0ce4022545f6cf8",
+      "environment": {
+        "node": "v22.24.0",
+        "platform": "linux",
+        "arch": "x64",
+        "verifier": "1adde5ccac938552d9c999ec62ea00f0277b3842bc4a48f005fb9424b6e6a40e",
+        "variables": {
+          "DATABASE_URL": "38b803e96f3b75e41b2c24c1eeb0ec14124707d6444698d4f891e25bf2e81dd3"
+        }
+      },
+      "cost": null,
+      "stop_reason": null,
+      "ended_at": "2026-12-26T17:25:19.249Z"
     }
   ],
   "authorizations": [],

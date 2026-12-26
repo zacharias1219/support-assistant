@@ -1,0 +1,32 @@
+{
+  "task": "D-T4",
+  "gate": "build",
+  "kind": "command",
+  "attempt": "57052321-eac5-4cdc-a0c6-723bd0ac0fd8",
+  "command": "pnpm --dir web build",
+  "started_at": "2026-12-26T17:25:11.446Z",
+  "observed_at": "2026-12-26T17:25:19.249Z",
+  "exit_code": 0,
+  "signal": null,
+  "stdout": "\n> support-assistant-web@0.0.0 build /home/user/support-assistant/web\n> tsc -b && vite build\n\nvite v8.4.5 building client environment for production...\ntransforming...\n✓ 150 modules transformed.\nrendering chunks...\ncomputing gzip size...\ndist/index.html                                                   0.46 kB │ gzip:   0.30 kB\ndist/assets/geist-mono-symbols2-wght-normal-CO5SzqOn.woff2        5.81 kB\ndist/assets/geist-mono-cyrillic-ext-wght-normal-X_5orZeX.woff2    6.17 kB\ndist/assets/geist-cyrillic-ext-wght-normal-DjL33-gN.woff2         7.42 kB\ndist/assets/geist-mono-vietnamese-wght-normal-DadHysG0.woff2      7.69 kB\ndist/assets/geist-vietnamese-wght-normal-6IgcOCM7.woff2           8.00 kB\ndist/assets/geist-mono-cyrillic-wght-normal-DiZS0aHC.woff2       12.94 kB\ndist/assets/geist-mono-latin-ext-wght-normal-Bwz-egvJ.woff2      14.69 kB\ndist/assets/geist-cyrillic-wght-normal-BEAKL7Jp.woff2            15.08 kB\ndist/assets/geist-latin-ext-wght-normal-DC-KSUi6.woff2           16.51 kB\ndist/assets/geist-mono-latin-wght-normal-XN7g48iV.woff2          23.12 kB\ndist/assets/geist-latin-wght-normal-BgDaEnEv.woff2               29.40 kB\ndist/assets/index-BFStrOo9.css                                   40.35 kB │ gzip:   8.51 kB\ndist/assets/index-B45j39Fh.js                                   306.91 kB │ gzip:  98.80 kB\ndist/assets/letters-Xduig7l2.js                                 612.23 kB │ gzip: 162.61 kB\n\n✓ built in 504ms\n",
+  "stderr": "[plugin builtin:vite-reporter] \n(!) Some chunks are larger than 500 kB after minification. Consider:\n- Using dynamic import() to code-split the application\n- Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting\n- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.\n",
+  "failure": null,
+  "receipt": null,
+  "revision": {
+    "commit": "bd782c84e53a48993fc08d0513a12ae34ae43e7b4a2b001e85f3419512a75227",
+    "dirty": true
+  },
+  "source_hash": "3aca796c4f8f24e4a5b17c6fab4ff252ff3210d6d261cba3aefdf6c949be2bf2",
+  "before_hash": "3aca796c4f8f24e4a5b17c6fab4ff252ff3210d6d261cba3aefdf6c949be2bf2",
+  "config_hash": "7c98cd28153c1209091925852b06a334c29052728eb6fadea0ce4022545f6cf8",
+  "environment": {
+    "node": "v22.24.0",
+    "platform": "linux",
+    "arch": "x64",
+    "verifier": "1adde5ccac938552d9c999ec62ea00f0277b3842bc4a48f005fb9424b6e6a40e",
+    "variables": {
+      "DATABASE_URL": "38b803e96f3b75e41b2c24c1eeb0ec14124707d6444698d4f891e25bf2e81dd3"
+    }
+  },
+  "hash": "cea72721727f1de4268526792ed5f3b509944ad0b74d7456c07d0dfe9d2eea99"
+}

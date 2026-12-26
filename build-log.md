@@ -497,3 +497,6 @@ Asked by:      Richard, who also approved the task on a card. It comes after the
 ## 2026-12-26 · a new README joins the plan (task D-T6)
 Asked by:      Richard, who also approved the task on a card. The setup steps move to docs/setup.md. A small test checks that the README's
                links lead somewhere and that its scores are the published ones.
+
+## 2026-12-26 · the new login page is in (task D-T4 done)
+Merged by:     Richard (pull request 5). After it was brought into the live branch, all 446 tests and the web build pass.
