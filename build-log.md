@@ -509,5 +509,7 @@ The film:      the app on main, run on a local database. The reply is a real one
                with the time it took (2.7 seconds). Nothing in it is typed by hand but the question.
 Checked by:    tests/test_readme.py. It fails when a link is broken or a score differs from the latest run in app/scores.json.
 
-## 2026-12-26 · the new Proposals and Results pages and the README are in (tasks D-T5 and D-T6 done)
-Merged by:     Richard (pull requests 6 and 7). They are joined with the live branch, and each task's own checks pass there.
+## 2026-12-26 · the new Proposals and Results pages and the README are in (tasks D-T5 and D-T6)
+Merged by:     Richard (pull requests 6 and 7). They are joined with the live branch, and all 449 tests, the web build and each task's own checks pass there.
+Genesis:       D-T5 is done. D-T6 passes its check but stays open: the tool counts the web files of D-T5, which came in while D-T6 was
+               waiting, as changes outside its scope. The state file was not edited.

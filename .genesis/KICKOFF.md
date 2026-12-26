@@ -8,7 +8,7 @@
 - blocker: none
 - next action: See it: open the repository on GitHub and follow a link from the README to each missed goal
 - phase instruction: Implement only the active task and prove it against current sources. Check `genesis query . impact PATH` before editing shared code.
-- gates: readme:pending
+- gates: readme:stale
 - recent failures: none
 
 ## Resume
@@ -19,7 +19,7 @@ Fetch full records with `genesis context . --id ID` only when needed. Do not loa
 Ask the index before reading code: `genesis query . search|scope|callers|callees|impact|path` (`--json` for parsing). Run `genesis query . impact PATH` before editing shared code. Answers are advisory static analysis; `ambiguous` means candidates were not ruled out, so confirm in source.
 Run `genesis serve .` for a live map of the repository when structure is unclear; it reindexes on save and is read-only. Run `genesis index .` if the index is stale and nothing is watching.
 When a command, documented flag or instruction does not behave as documented, record it before working around it: `genesis trace . --event papercut --message "tried ...; expected ...; got ...; fix ..."`.
-Context fingerprint: 763bf1a258b1c7d47f474ec5d5f3de43b78d39f7a72aca57604ba36e77aa4a2f. Use --since only after receiving that full packet; kickoff is not the packet.
+Context fingerprint: ad84a219bbcdda11ad65e395387841a61ef6fd2e9134ac268f6c1955a879d283. Use --since only after receiving that full packet; kickoff is not the packet.
 - DECISION-6cffb3be: Richard accepts the finished build
 Applicable invariants, active rules, authorization and proof references are in the packet. Truncated summaries are retrieval pointers, not the full evidence.
 Keep going on authorized work: stop only for a Genesis gate, an unauthorized irreversible or outward action, or a real blocker. Look before asking the human for a fact. A build task ends at an opened pull request unless pushing is restricted.

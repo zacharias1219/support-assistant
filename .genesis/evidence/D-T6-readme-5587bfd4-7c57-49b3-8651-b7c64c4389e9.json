@@ -1,0 +1,30 @@
+{
+  "task": "D-T6",
+  "gate": "readme",
+  "kind": "command",
+  "attempt": "5587bfd4-7c57-49b3-8651-b7c64c4389e9",
+  "command": "python -m pytest -q tests/test_readme.py",
+  "started_at": "2026-12-26T17:30:09.757Z",
+  "observed_at": "2026-12-26T17:30:17.044Z",
+  "exit_code": 0,
+  "signal": null,
+  "stdout": "...                                                                      [100%]\n3 passed in 0.02s\n",
+  "stderr": "",
+  "failure": null,
+  "receipt": null,
+  "revision": {
+    "commit": "450419a48829c86cef1b415ef77b8ee0c73380d3a6bed485c3e85865abb386ad",
+    "dirty": true
+  },
+  "source_hash": "06fc9b3bd1375327799a4f33b3f626ed150d0664a4032fe2c0ac3bda8ba1eb43",
+  "before_hash": "06fc9b3bd1375327799a4f33b3f626ed150d0664a4032fe2c0ac3bda8ba1eb43",
+  "config_hash": "3da14343933fb9aea6cf3d038c16b34063f22cd8a66ee8fbdb095637023fba25",
+  "environment": {
+    "node": "v22.24.0",
+    "platform": "linux",
+    "arch": "x64",
+    "verifier": "1adde5ccac938552d9c999ec62ea00f0277b3842bc4a48f005fb9424b6e6a40e",
+    "variables": {}
+  },
+  "hash": "14475b0c95bd9413d762ff89d2f8cc4e428e72dab6e4b7f789489f0b2060870e"
+}

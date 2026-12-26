@@ -450,7 +450,7 @@
 
 ### D-T5 — Proposals and Results have the new look: every action, number and missed goal they show today is still there, and both work by keyboard, on a phone and in dark mode
 
-- state/risk: queued / low
+- state/risk: done / low
 - requirements: FR-38, FR-41
 - scope: web, tests, docs, README.md, build-log.md
 - gates: pages: python -m pytest -q tests/test_proposals.py tests/test_results_page.py tests/test_bar.py, build: pnpm --dir web build
