@@ -17,7 +17,7 @@ function ago(time: string) {
   return minutes < 48 * 60 ? `${Math.round(minutes / 60)} h` : `${Math.round(minutes / 1440)} days`
 }
 
-function Item({ title, about, when, on, pick }: { title: string; about?: string | null; when?: string; on: boolean; pick: () => void }) {
+export function Item({ title, about, when, on, pick }: { title: string; about?: string | null; when?: string; on: boolean; pick: () => void }) {
   const row = useRef<HTMLLIElement>(null)
   useEffect(() => {
     if (on) row.current?.scrollIntoView({ block: 'nearest', inline: 'nearest' })
@@ -40,7 +40,7 @@ function Item({ title, about, when, on, pick }: { title: string; about?: string 
   )
 }
 
-function Group({ name, tone, children }: { name: string; tone: string; children: React.ReactNode }) {
+export function Group({ name, tone, children }: { name: string; tone: string; children: React.ReactNode }) {
   return (
     <div className="mb-3.5 flex-none">
       <h2 className="flex items-center gap-2 px-3 pb-1.5 text-sm font-semibold whitespace-nowrap">

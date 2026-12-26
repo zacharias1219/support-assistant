@@ -500,3 +500,14 @@ Asked by:      Richard, who also approved the task on a card. The setup steps mo
 
 ## 2026-12-26 · the new login page is in (task D-T4 done)
 Merged by:     Richard (pull request 5). After it was brought into the live branch, all 446 tests and the web build pass.
+
+## 2026-12-26 · a README for everyone (D-T6)
+Decision:      README.md now opens with what the assistant does, a film, one real example and the scores with every missed goal. The setup
+               steps moved to docs/setup.md. Richard chose this from a picture.
+Why:           most readers want to know what it does, not how to install it.
+The film:      the app on main, run on a local database. The reply is a real one, drafted once by the app on 2026-12-26 and played back
+               with the time it took (2.7 seconds). Nothing in it is typed by hand but the question.
+Checked by:    tests/test_readme.py. It fails when a link is broken or a score differs from the latest run in app/scores.json.
+
+## 2026-12-26 · the new Proposals and Results pages and the README are in (tasks D-T5 and D-T6 done)
+Merged by:     Richard (pull requests 6 and 7). They are joined with the live branch, and each task's own checks pass there.

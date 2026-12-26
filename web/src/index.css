@@ -23,6 +23,11 @@
   --person: light-dark(#16181d, #e4e5e8);
   --person-foreground: light-dark(#fff, #16181d);
   --highlight: light-dark(#ffe95c, #f3dc55);
+  /* The grades of the test, from good to harmful. */
+  --right: light-dark(#2340e0, #5b73ff);
+  --partly: light-dark(#8c9cf2, #a9b5ff);
+  --unsure: light-dark(#d3d5d9, #474c57);
+  --harmful: light-dark(#b3261e, #d9483b);
   --ring: var(--foreground);
 }
 
