@@ -9,7 +9,7 @@
     "non_goals": [],
     "trust_boundary": "local repository",
     "created_at": "2026-12-23T11:09:52.201Z",
-    "updated_at": "2026-12-26T17:06:10.130Z"
+    "updated_at": "2026-12-26T17:15:31.036Z"
   },
   "policy": {
     "ponytail": "full",
@@ -125,14 +125,14 @@
       ]
     },
     "plan_check": {
-      "at": "2026-12-26T17:06:07.469Z",
-      "source_hash": "3127e01a89c6ce5cec9eb76a5a744fea5a8f62919cce2b9ebad7f7af9e8f1322"
+      "at": "2026-12-26T17:15:27.883Z",
+      "source_hash": "5853d8d79bca9a987aec0ec2c9e6967275989cab3456248851130e874a4b76ab"
     },
     "plan_approval": {
       "human": "Richard",
-      "reason": "Chose \"Approve the login page task\" on the card \"Approve adding the new login page to the build plan?\" (Richard, 2026-12-26 17:05 UTC)",
-      "at": "2026-12-26T17:06:10.038Z",
-      "source_hash": "3127e01a89c6ce5cec9eb76a5a744fea5a8f62919cce2b9ebad7f7af9e8f1322"
+      "reason": "Chose \"Approve the two pages\" on the card \"Approve adding the new Proposals and Results pages to the build plan?\" (Richard, 2026-12-26 17:15 UTC)",
+      "at": "2026-12-26T17:15:30.933Z",
+      "source_hash": "5853d8d79bca9a987aec0ec2c9e6967275989cab3456248851130e874a4b76ab"
     }
   },
   "artifacts": [
@@ -12910,7 +12910,7 @@
         "app/accounts.py": "4bcab290c2c44406485281c55f5d0b1d4eb4ef8e28997f84f7eef5a00cc436bd",
         "app/bar.py": "ab68c2c3e1a5b017fcb5253936f89356220ee862cc853adecdcd94736a3f61b5",
         "app/bug_report.py": "16b4ae1cd7969f58287347049613a45bbaab4f9ac87bebc57db279b3d160f11a",
-        "app/checks.py": "dcf64aec5c34e4606ecfe274741a644ee1bc113282c758f7df2a23060c6a7124",
+        "app/checks.py": "2d807fbb3db5637077f4953efbb249a9b952f1e3a299e6c9e7c8946f45033ecc",
         "app/claims.py": "377915eea82de89ecf5878792cd43e1699d1be536d43de963e655fe2a739fc3a",
         "app/contradictions.py": "58c8ba13925b72a8dc368e0598a29e339a811feea7f2eb0d8e6c43d99ad09cac",
         "app/conversations.py": "e4e1e4a16709ddb3266dbcbf986c09c8a58dd05ac475035d1223e62aa35b0f0d",
@@ -12932,7 +12932,7 @@
         "app/trace.py": "b645f8bb3504a2295bb0c7a45e109aa261d7cba45bf3661974706903b1516fcd",
         "app/understand.py": "ca2778529b6faddf71552f6dc0ad1280dd5528b6a11b320782b0a9f24e8cf935",
         "app/write.py": "54a9e3176b1ccde70a8cc52913455489c3d5c051c905253802fc442072a68e3c",
-        "build-log.md": "9a2c5c70231a918c51640a069ba69f38bf65ee338392b0e349c2b4f2abda07b3",
+        "build-log.md": "9560cb2db07b89898abcbf4074e493f7256aec33bf2d47921c5e0bc343301ed9",
         "docs/quality-plan.md": "cd8cefb741c058bb7c7581a7d5551313dc6f2fdcc02cc077e948233faf01f76f",
         "docs/results-all.md": "299ad742c5ebecde0ca9508b0746c9e0dbd2e0786a0b032dbb13600b99c33d33",
         "docs/review-pack.md": "f1bcefafee778c5827c12993c765d18babafcc6098bb34dc31d415fa068443dc",
@@ -13354,7 +13354,7 @@
         "tests/conftest.py": "b0c59395feea475a3aff1e995dd64788be4802b4f544bde29dda5513e892248c",
         "tests/test_bar.py": "664a9ef6f4acdfc4f530120bedf9cba40209ef12264ffecc640e5fdfbd246269",
         "tests/test_bug_report.py": "34bc4c8eded22360f2e0a19364817fad81f5d4c00777cee9f977cd9a2bbe362e",
-        "tests/test_checks.py": "4da670c5b90996643b3db8a8f1697814869cdf7d17b1b15921ec92d8aa82cc6c",
+        "tests/test_checks.py": "f9ca1d5212c16a097b480544de24de25beeaab8c78e9eb2b96a37f5b4d304c65",
         "tests/test_claims.py": "a7294db0e9d356599f72600d25c2f756490e407fbf0289c9c7d49f8cd06fce8b",
         "tests/test_contradictions.py": "1bec0c77f85bb1f4086b9bdedceeee1f06a4837a3ea192316a9e2675f767ab7a",
         "tests/test_customer.py": "78828cc01443a5abe984fec43e90377a743572d6a413a2b0430f200b345dd2a6",
@@ -13413,6 +13413,57 @@
         "web/tsconfig.node.json": "95995c2dfbd5252c3994d302710c15f78d21e25dcb0712fdddd36d511075c051",
         "web/vite.config.ts": "9cc5477783aeb6af4bc1e7c2e46534748116944e91c21af417254bd0948444dc"
       }
+    },
+    {
+      "id": "D-T5",
+      "outcome": "Proposals and Results have the new look: every action, number and missed goal they show today is still there, and both work by keyboard, on a phone and in dark mode",
+      "state": "queued",
+      "risk": "low",
+      "owner": null,
+      "scope": [
+        "web",
+        "tests",
+        "docs",
+        "README.md",
+        "build-log.md"
+      ],
+      "dependencies": [
+        "D-T4"
+      ],
+      "requirements": [
+        "FR-38",
+        "FR-41"
+      ],
+      "inputs": [],
+      "environment": [
+        "DATABASE_URL"
+      ],
+      "scenarios": [],
+      "gates": [
+        {
+          "id": "pages",
+          "kind": "command",
+          "command": "python -m pytest -q tests/test_proposals.py tests/test_results_page.py tests/test_bar.py",
+          "mandatory": true,
+          "status": "pending",
+          "evidence": null
+        },
+        {
+          "id": "build",
+          "kind": "command",
+          "command": "pnpm --dir web build",
+          "mandatory": true,
+          "status": "pending",
+          "evidence": null
+        }
+      ],
+      "next_action": "See it: open Proposals and Results on a phone and a laptop, and accept, reject and undo a proposal with the keyboard only",
+      "blocker": null,
+      "notes": [],
+      "failures": [],
+      "limitations": [],
+      "created_at": "2026-12-26T17:15:24.879Z",
+      "updated_at": "2026-12-26T17:15:24.879Z"
     }
   ],
   "learning_proposals": [],
@@ -13855,6 +13906,15 @@
       "at": "2026-12-26T17:05:59.479Z",
       "action": "requeue",
       "task": "Q-T2",
+      "human": null,
+      "reason": null,
+      "revision": null
+    },
+    {
+      "id": "23d7c0e5-ffed-4758-b0f1-c4343f5d109f",
+      "at": "2026-12-26T17:15:18.574Z",
+      "action": "requeue",
+      "task": "D-T4",
       "human": null,
       "reason": null,
       "revision": null

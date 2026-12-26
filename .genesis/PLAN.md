@@ -4,7 +4,7 @@
 
 - workflow: new-product
 - phase: build
-- plan approval: Richard at 2026-12-26T17:06:10.038Z
+- plan approval: Richard at 2026-12-26T17:15:30.933Z
 
 ## Tasks
 
@@ -447,4 +447,12 @@
 - scope: web, tests, docs, README.md, build-log.md
 - gates: passcode: python -m pytest -q tests/test_shell.py, build: pnpm --dir web build
 - next: See it: open the login page on a phone and a laptop, type a wrong passcode, then the right one
+
+### D-T5 — Proposals and Results have the new look: every action, number and missed goal they show today is still there, and both work by keyboard, on a phone and in dark mode
+
+- state/risk: queued / low
+- requirements: FR-38, FR-41
+- scope: web, tests, docs, README.md, build-log.md
+- gates: pages: python -m pytest -q tests/test_proposals.py tests/test_results_page.py tests/test_bar.py, build: pnpm --dir web build
+- next: See it: open Proposals and Results on a phone and a laptop, and accept, reject and undo a proposal with the keyboard only
 

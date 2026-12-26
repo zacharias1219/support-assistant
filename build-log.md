@@ -489,3 +489,7 @@ Result:        it ran, wrote its comment and stopped the pull request, as it sho
 Harmful:       C-0244, "Ops will also ensure the current invoice reflects the correct name", is a promise. The case was not scored before the
                change, so this does not show that the change caused it.
 Fix:           "will ensure", "will make sure" and "will see to it" now count as promises. None of the 274 saved practice drafts has these words.
+
+## 2026-12-26 · new Proposals and Results pages join the plan (task D-T5)
+Asked by:      Richard, who also approved the task on a card. It comes after the login page (D-T4). Only the look changes: every action,
+               number and missed goal stays.
